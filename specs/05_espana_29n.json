@@ -1,0 +1,360 @@
+{
+ "name": "05_espana_29n",
+ "brand_sub": "España",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -20,
+    35,
+    700
+   ],
+   "title": [
+    [
+     "NUEVO GOBIERNO",
+     84,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "¿QUÉ CAMBIA",
+     120,
+     [
+      235,
+      52,
+      52
+     ]
+    ],
+    [
+     "PARA TI?",
+     120,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "lead": 0.15,
+   "tail": 0.1,
+   "lines": [
+    {
+     "id": "intro",
+     "text": "Nuevo Gobierno en España. ¿Qué cambia para ti?",
+     "keys": [],
+     "nocap": true
+    }
+   ],
+   "elements": {}
+  },
+  {
+   "id": "res",
+   "cam": [
+    -3.7,
+    39.9,
+    3050
+   ],
+   "lines": [
+    {
+     "id": "e1",
+     "text": "El Partido Popular gana con ciento treinta y dos escaños y suma mayoría absoluta con Vox: ciento ochenta y cuatro.",
+     "keys": [
+      "PP",
+      "132",
+      "184."
+     ],
+     "caption": "El PP gana con 132 escaños y suma mayoría absoluta con Vox: 184."
+    },
+    {
+     "id": "e2",
+     "text": "Elecciones 29N: los comicios con más participación desde 1982.",
+     "keys": [],
+     "say": "Son las elecciones con más participación desde mil novecientos ochenta y dos.",
+     "nocap": true
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.9
+     }
+    ],
+    "people": [
+     {
+      "name": "Alberto Núñez Feijóo",
+      "role": "Gana el 29N",
+      "at": {
+       "line": "e1",
+       "off": 0.3
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "seats",
+      "at": {
+       "line": "e1",
+       "off": 0.2
+      }
+     },
+     {
+      "type": "news",
+      "at": {
+       "line": "e2",
+       "off": -0.2
+      },
+      "reads": "e2",
+      "headline": "Elecciones 29N: los comicios con más participación desde 1982",
+      "date": "30 NOV 2026",
+      "keys": [
+       "más",
+       "participación"
+      ],
+      "kind": "tv",
+      "outlet": "Euronews",
+      "color": [
+       0,
+       51,
+       153
+      ],
+      "note": "Titular · fuente: Euronews"
+     }
+    ]
+   }
+  },
+  {
+   "id": "viv",
+   "cam": [
+    -3.7,
+    40.3,
+    4200
+   ],
+   "lines": [
+    {
+     "id": "v1",
+     "text": "Vivienda: un millón de casas en la legislatura y el fin de los topes al alquiler.",
+     "keys": [
+      "millón",
+      "topes"
+     ],
+     "caption": "Vivienda: un millón de casas y fin de los topes al alquiler."
+    },
+    {
+     "id": "v2",
+     "text": "IVA del cuatro por ciento en la primera vivienda para menores de cuarenta años.",
+     "keys": [
+      "4",
+      "%",
+      "40"
+     ],
+     "caption": "IVA del 4 % en la primera vivienda para menores de 40 años."
+    }
+   ],
+   "elements": {
+    "pill": "VIVIENDA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.8
+     }
+    ],
+    "cards": [
+     {
+      "type": "stat",
+      "at": 0.4,
+      "title": "Las promesas en vivienda",
+      "rows": [
+       [
+        "1 M",
+        "viviendas en la legislatura"
+       ],
+       [
+        "4 %",
+        "IVA 1.ª vivienda, menores de 40"
+       ],
+       [
+        "100 %",
+        "avales públicos para comprar"
+       ]
+      ],
+      "note": "Fuentes: programa del PP, vía Qué! e idealista"
+     }
+    ]
+   }
+  },
+  {
+   "id": "imp",
+   "cam": [
+    -3.0,
+    40.0,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "i1",
+     "text": "Impuestos: los jóvenes de dieciocho a treinta y cinco años no pagarían IRPF el primer año.",
+     "keys": [
+      "IRPF"
+     ],
+     "caption": "Impuestos: jóvenes de 18 a 35 años sin IRPF el primer año."
+    },
+    {
+     "id": "i2",
+     "text": "Y más deducción por hijo.",
+     "keys": [
+      "hijo."
+     ]
+    },
+    {
+     "id": "i3",
+     "text": "Ojo: son promesas, y dependen del pacto con Vox.",
+     "keys": [
+      "promesas,",
+      "Vox."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "IMPUESTOS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.0
+     }
+    ],
+    "cards": [
+     {
+      "type": "stat",
+      "at": 0.3,
+      "title": "Las promesas en impuestos",
+      "rows": [
+       [
+        "0 %",
+        "IRPF el primer año (18-35 años)"
+       ],
+       [
+        "+",
+        "deducción por hijo en el IRPF"
+       ]
+      ],
+      "note": "Fuentes: programa del PP, vía Política Electoral y OKDiario"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fuera",
+   "cam": [
+    2,
+    46,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "r1",
+     "text": "Fuera, Macron felicita a Feijóo y Trump celebra la derrota de Sánchez.",
+     "keys": [
+      "Macron",
+      "Trump"
+     ]
+    },
+    {
+     "id": "r2",
+     "text": "Las nuevas Cortes se constituyen el veintitrés de diciembre.",
+     "keys": [
+      "23",
+      "diciembre."
+     ],
+     "caption": "Las nuevas Cortes se constituyen el 23 de diciembre."
+    }
+   ],
+   "elements": {
+    "pill": "REACCIONES",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.2
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.35,
+      "lat": 48.86,
+      "label": "PARÍS",
+      "sub": "Macron felicita a Feijóo",
+      "at": 0.8
+     }
+    ],
+    "flags": [
+     {
+      "code": "us",
+      "xy": [
+       80,
+       640
+      ],
+      "at": {
+       "line": "r1",
+       "off": 1.5
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "outro",
+   "cam": [
+    10,
+    32,
+    900
+   ],
+   "title": [
+    [
+     "SÍGUEME",
+     130,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "Cada día, lo que mueve el mundo",
+     44,
+     [
+      225,
+      225,
+      225
+     ]
+    ]
+   ],
+   "lead": 0.3,
+   "tail": 1.0,
+   "lines": [
+    {
+     "id": "outro",
+     "text": "Sígueme para no perderte nada.",
+     "keys": [],
+     "nocap": true
+    }
+   ],
+   "elements": {}
+  }
+ ]
+}

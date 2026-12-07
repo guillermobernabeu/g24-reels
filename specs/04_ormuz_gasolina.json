@@ -1,0 +1,374 @@
+{
+ "name": "04_ormuz_gasolina",
+ "brand_sub": "Petróleo e Irán",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    40,
+    30,
+    700
+   ],
+   "title": [
+    [
+     "EL ESTRECHO QUE",
+     74,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "TE SUBE",
+     150,
+     [
+      235,
+      52,
+      52
+     ]
+    ],
+    [
+     "LA GASOLINA",
+     100,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "lead": 0.15,
+   "tail": 0.1,
+   "lines": [
+    {
+     "id": "intro",
+     "text": "El estrecho que te está subiendo la gasolina.",
+     "keys": [],
+     "nocap": true
+    }
+   ],
+   "elements": {}
+  },
+  {
+   "id": "h",
+   "cam": [
+    56.4,
+    26.3,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "h1",
+     "text": "Por aquí pasa más del veinte por ciento del petróleo del mundo.",
+     "keys": [
+      "20",
+      "%",
+      "petróleo"
+     ],
+     "caption": "Por aquí pasa más del 20 % del petróleo del mundo."
+    },
+    {
+     "id": "h2",
+     "text": "Y desde la guerra con Irán, está prácticamente cerrado.",
+     "keys": [
+      "cerrado."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTRECHO DE ORMUZ",
+    "tankers": true,
+    "countries": [
+     {
+      "code": "IR",
+      "tint": [
+       140,
+       0,
+       0
+      ],
+      "at": 0.8
+     },
+     {
+      "code": "OM",
+      "at": 1.0
+     },
+     {
+      "code": "AE",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 56.3,
+      "lat": 26.6,
+      "label": "ORMUZ",
+      "at": 1.2
+     }
+    ],
+    "flags": [
+     {
+      "code": "ir",
+      "xy": [
+       80,
+       640
+      ],
+      "at": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "dato",
+   "cam": [
+    56.9,
+    26.0,
+    3900
+   ],
+   "lines": [
+    {
+     "id": "h3",
+     "text": "Antes cruzaban ochenta y cinco barcos al día. El veintidós de noviembre, uno.",
+     "keys": [
+      "85",
+      "uno."
+     ],
+     "caption": "Antes cruzaban 85 barcos al día. El 22 de noviembre, uno."
+    },
+    {
+     "id": "h4",
+     "text": "Y diecisiete petroleros atacados solo este mes.",
+     "keys": [
+      "17",
+      "atacados"
+     ],
+     "caption": "Y 17 petroleros atacados solo este mes."
+    }
+   ],
+   "elements": {
+    "tankers": true,
+    "countries": [
+     {
+      "code": "IR",
+      "tint": [
+       140,
+       0,
+       0
+      ],
+      "at": 0.0
+     },
+     {
+      "code": "OM",
+      "at": 0.0
+     }
+    ],
+    "cards": [
+     {
+      "type": "stat",
+      "at": 0.3,
+      "title": "Ormuz en cifras",
+      "rows": [
+       [
+        "85",
+        "barcos al día antes de la guerra"
+       ],
+       [
+        "1",
+        "barco el 22 de noviembre"
+       ],
+       [
+        "17",
+        "petroleros atacados en noviembre"
+       ]
+      ],
+      "note": "Fuentes: IMF PortWatch y JMIC, vía Straits Daily Brief"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bloqueo",
+   "cam": [
+    54,
+    27,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "b1",
+     "text": "El tráfico de petróleo por Ormuz cae un 40 %: ¿funcionan los ataques de Irán?",
+     "keys": [],
+     "say": "El tráfico de petróleo por Ormuz cae un cuarenta por ciento. ¿Funcionan los ataques de Irán?",
+     "nocap": true
+    },
+    {
+     "id": "b2",
+     "text": "Irán promete usar todos los medios contra el bloqueo naval de Estados Unidos.",
+     "keys": [
+      "bloqueo",
+      "naval"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BLOQUEO NAVAL",
+    "tankers": true,
+    "countries": [
+     {
+      "code": "IR",
+      "tint": [
+       140,
+       0,
+       0
+      ],
+      "at": 0.0
+     },
+     {
+      "code": "SA",
+      "at": 0.5
+     },
+     {
+      "code": "IQ",
+      "at": 0.5
+     }
+    ],
+    "flags": [
+     {
+      "code": "us",
+      "xy": [
+       80,
+       640
+      ],
+      "at": {
+       "line": "b2",
+       "off": 0.2
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "at": 0.2,
+      "reads": "b1",
+      "headline": "El tráfico de petróleo por Ormuz cae un 40 %: ¿funcionan los ataques de Irán?",
+      "date": "24 NOV 2026",
+      "keys": [
+       "40",
+       "%:"
+      ],
+      "kind": "tv",
+      "outlet": "Al Jazeera",
+      "color": [
+       170,
+       110,
+       0
+      ],
+      "note": "Titular traducido · fuente: Al Jazeera",
+      "image": "media/hormuz_iss.jpg",
+      "credit": "NASA · Ormuz desde el espacio"
+     }
+    ]
+   }
+  },
+  {
+   "id": "tu",
+   "cam": [
+    -3.7,
+    39.9,
+    3050
+   ],
+   "lines": [
+    {
+     "id": "g1",
+     "text": "¿Y a ti? El Brent ha pasado de setenta y dos dólares a noventa y cinco.",
+     "keys": [
+      "72",
+      "95",
+      "$."
+     ],
+     "caption": "¿Y a ti? El Brent ha pasado de 72 $ a 95 $."
+    },
+    {
+     "id": "g2",
+     "text": "Y en España la inflación llegó al cuatro coma nueve por ciento en octubre.",
+     "keys": [
+      "4,9",
+      "%"
+     ],
+     "caption": "Y en España la inflación llegó al 4,9 % en octubre."
+    }
+   ],
+   "elements": {
+    "pill": "TU BOLSILLO",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.9
+     }
+    ],
+    "cards": [
+     {
+      "type": "stat",
+      "at": 0.4,
+      "title": "Lo que pagas",
+      "rows": [
+       [
+        "72 $",
+        "Brent, 27 feb (antes de la guerra)"
+       ],
+       [
+        "95 $",
+        "Brent, 27 nov"
+       ],
+       [
+        "4,9 %",
+        "inflación en España, octubre"
+       ]
+      ],
+      "note": "Fuentes: CNBC, Marketcalls e INE"
+     }
+    ]
+   }
+  },
+  {
+   "id": "outro",
+   "cam": [
+    10,
+    32,
+    900
+   ],
+   "title": [
+    [
+     "SÍGUEME",
+     130,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "Cada día, lo que mueve el mundo",
+     44,
+     [
+      225,
+      225,
+      225
+     ]
+    ]
+   ],
+   "lead": 0.3,
+   "tail": 1.0,
+   "lines": [
+    {
+     "id": "outro",
+     "text": "Sígueme para no perderte nada.",
+     "keys": [],
+     "nocap": true
+    }
+   ],
+   "elements": {}
+  }
+ ]
+}

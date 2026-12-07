@@ -1,0 +1,498 @@
+{
+ "name": "02_ucrania_precio_paz",
+ "brand_sub": "Ucrania",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    20,
+    45,
+    700
+   ],
+   "title": [
+    [
+     "¿CEDERÁ UCRANIA",
+     84,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "EL DONBÁS?",
+     150,
+     [
+      235,
+      52,
+      52
+     ]
+    ]
+   ],
+   "lead": 0.15,
+   "tail": 0.1,
+   "lines": [
+    {
+     "id": "intro",
+     "text": "¿Va a entregar Ucrania el Donbás para acabar la guerra?",
+     "keys": [],
+     "nocap": true
+    }
+   ],
+   "elements": {}
+  },
+  {
+   "id": "moscu",
+   "cam": [
+    37.6,
+    55.75,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "m1",
+     "text": "Doce de noviembre: los enviados de Trump aterrizan en Moscú.",
+     "keys": [
+      "12",
+      "Moscú."
+     ],
+     "caption": "12 de noviembre: los enviados de Trump aterrizan en Moscú."
+    },
+    {
+     "id": "m2",
+     "text": "Zelenski descarta ceder el Donbás mientras los enviados de Trump llegan a Moscú.",
+     "keys": [],
+     "nocap": true
+    }
+   ],
+   "elements": {
+    "pill": "MOSCÚ",
+    "countries": [
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.9
+     }
+    ],
+    "pins": [
+     {
+      "lon": 37.62,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "sub": "Kushner y Witkoff con Putin",
+      "at": 1.2
+     }
+    ],
+    "frontlines": [
+     {
+      "pts": [
+       [
+        10,
+        51
+       ],
+       [
+        25,
+        54
+       ],
+       [
+        37.62,
+        55.75
+       ]
+      ],
+      "at": 0.8,
+      "dur": 1.4,
+      "color": [
+       255,
+       255,
+       255
+      ]
+     }
+    ],
+    "flags": [
+     {
+      "code": "us",
+      "xy": [
+       80,
+       640
+      ],
+      "at": 1.0
+     }
+    ],
+    "people": [
+     {
+      "name": "Vladímir Putin",
+      "role": "Presidente de Rusia",
+      "at": {
+       "line": "m1",
+       "off": 0.6
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "at": {
+       "line": "m2",
+       "off": -0.2
+      },
+      "reads": "m2",
+      "headline": "Zelenski descarta ceder el Donbás mientras los enviados de Trump llegan a Moscú",
+      "date": "12 NOV 2026",
+      "keys": [
+       "descarta",
+       "ceder"
+      ],
+      "kind": "paper",
+      "outlet": "Kyiv Post",
+      "color": [
+       20,
+       60,
+       130
+      ],
+      "note": "Titular traducido · fuente: Kyiv Post"
+     }
+    ]
+   }
+  },
+  {
+   "id": "donbas",
+   "cam": [
+    37.6,
+    48.3,
+    3500
+   ],
+   "lines": [
+    {
+     "id": "d1",
+     "text": "Washington presiona a Kiev para que ceda el Donbás.",
+     "keys": [
+      "presiona",
+      "Donbás."
+     ]
+    },
+    {
+     "id": "d2",
+     "text": "La respuesta de Zelenski: así es imposible negociar.",
+     "keys": [
+      "imposible"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "DONBÁS",
+    "countries": [
+     {
+      "code": "RU",
+      "tint": [
+       140,
+       0,
+       0
+      ],
+      "outline": false,
+      "at": 0.7
+     },
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.9
+     }
+    ],
+    "frontlines": [
+     {
+      "pts": [
+       [
+        37.6,
+        49.7
+       ],
+       [
+        37.8,
+        49.0
+       ],
+       [
+        38.0,
+        48.6
+       ],
+       [
+        37.2,
+        48.3
+       ],
+       [
+        37.25,
+        47.8
+       ],
+       [
+        36.3,
+        47.6
+       ],
+       [
+        35.85,
+        47.45
+       ],
+       [
+        34.6,
+        47.2
+       ],
+       [
+        33.4,
+        46.75
+       ],
+       [
+        32.6,
+        46.6
+       ]
+      ],
+      "at": 1.0,
+      "dur": 1.8
+     }
+    ],
+    "pins": [
+     {
+      "lon": 37.8,
+      "lat": 48.0,
+      "label": "DONETSK",
+      "sub": "frente aproximado",
+      "at": 1.5
+     },
+     {
+      "lon": 39.3,
+      "lat": 48.57,
+      "label": "LUGANSK",
+      "at": 1.7
+     }
+    ],
+    "people": [
+     {
+      "name": "Volodímir Zelenski",
+      "role": "Presidente de Ucrania",
+      "at": {
+       "line": "d2",
+       "off": 0.0
+      }
+     }
+    ],
+    "quotes": [
+     {
+      "text": "Así es imposible hablar con nosotros",
+      "who": "Zelenski en Dublín, vía Kyiv Post",
+      "at": {
+       "line": "d2",
+       "off": 0.3
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "alto",
+   "cam": [
+    32,
+    48.6,
+    2550
+   ],
+   "lines": [
+    {
+     "id": "c1",
+     "text": "Zelenski rechaza el acuerdo de Trump que hace pagar a Ucrania por la guerra.",
+     "keys": [],
+     "nocap": true
+    },
+    {
+     "id": "c2",
+     "text": "Su contraoferta: congelar la guerra donde está ahora.",
+     "keys": [
+      "congelar"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LA CONTRAOFERTA",
+    "countries": [
+     {
+      "code": "RU",
+      "tint": [
+       140,
+       0,
+       0
+      ],
+      "outline": false,
+      "at": 0.5
+     },
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.7
+     }
+    ],
+    "frontlines": [
+     {
+      "pts": [
+       [
+        37.6,
+        49.7
+       ],
+       [
+        37.8,
+        49.0
+       ],
+       [
+        38.0,
+        48.6
+       ],
+       [
+        37.2,
+        48.3
+       ],
+       [
+        37.25,
+        47.8
+       ],
+       [
+        36.3,
+        47.6
+       ],
+       [
+        35.85,
+        47.45
+       ],
+       [
+        34.6,
+        47.2
+       ],
+       [
+        33.4,
+        46.75
+       ],
+       [
+        32.6,
+        46.6
+       ]
+      ],
+      "at": 0.6,
+      "dur": 1.2,
+      "color": [
+       255,
+       255,
+       255
+      ]
+     }
+    ],
+    "quotes": [
+     {
+      "text": "Alto el fuego en la línea de contacto",
+      "who": "Zelenski a Al Jazeera, 29 nov",
+      "at": {
+       "line": "c2",
+       "off": 0.2
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "at": 0.2,
+      "reads": "c1",
+      "headline": "Zelenski rechaza el acuerdo de Trump que «hace pagar a Ucrania por la guerra»",
+      "date": "29 NOV 2026",
+      "keys": [
+       "rechaza"
+      ],
+      "kind": "tv",
+      "outlet": "Al Jazeera",
+      "color": [
+       170,
+       110,
+       0
+      ],
+      "note": "Titular traducido · fuente: Al Jazeera"
+     }
+    ]
+   }
+  },
+  {
+   "id": "futuro",
+   "cam": [
+    18,
+    49,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "Zelenski dice que Putin no se retirará. Y Trump insiste en que el acuerdo está cerca.",
+     "keys": [
+      "Putin",
+      "Trump",
+      "cerca."
+     ]
+    },
+    {
+     "id": "q2",
+     "text": "¿Paz congelada o guerra larga? Te leo en comentarios.",
+     "keys": [
+      "Paz",
+      "guerra",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "RU",
+      "tint": [
+       140,
+       0,
+       0
+      ],
+      "outline": false,
+      "at": 0.3
+     },
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "id": "outro",
+   "cam": [
+    10,
+    32,
+    900
+   ],
+   "title": [
+    [
+     "SÍGUEME",
+     130,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "Cada día, lo que mueve el mundo",
+     44,
+     [
+      225,
+      225,
+      225
+     ]
+    ]
+   ],
+   "lead": 0.3,
+   "tail": 1.0,
+   "lines": [
+    {
+     "id": "outro",
+     "text": "Sígueme para no perderte nada.",
+     "keys": [],
+     "nocap": true
+    }
+   ],
+   "elements": {}
+  }
+ ]
+}

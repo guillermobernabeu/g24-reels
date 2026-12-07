@@ -1,0 +1,436 @@
+{
+ "name": "03_rusia_otan",
+ "brand_sub": "Rusia y la OTAN",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    5,
+    45,
+    700
+   ],
+   "title": [
+    [
+     "TRES MISILES RUSOS",
+     80,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "EN POLONIA",
+     150,
+     [
+      235,
+      52,
+      52
+     ]
+    ]
+   ],
+   "lead": 0.15,
+   "tail": 0.1,
+   "lines": [
+    {
+     "id": "intro",
+     "text": "Tres misiles de crucero rusos han caído en Polonia.",
+     "keys": [],
+     "nocap": true
+    }
+   ],
+   "elements": {}
+  },
+  {
+   "id": "pl",
+   "cam": [
+    22.6,
+    50.6,
+    3700
+   ],
+   "lines": [
+    {
+     "id": "p1",
+     "text": "Veinte de noviembre: los restos aparecen en el sureste del país.",
+     "keys": [
+      "20",
+      "restos"
+     ],
+     "caption": "20 de noviembre: los restos aparecen en el sureste del país."
+    },
+    {
+     "id": "p2",
+     "text": "Toman forma la OTAN 3.0 y el impacto de tres misiles Kh-101 en Polonia.",
+     "keys": [],
+     "say": "Toma forma la OTAN tres punto cero, y tres misiles rusos impactan en Polonia.",
+     "nocap": true
+    },
+    {
+     "id": "p3",
+     "text": "Polonia estudia una zona de exclusión aérea junto a su frontera.",
+     "keys": [
+      "exclusión",
+      "aérea"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ÚLTIMA HORA · POLONIA",
+    "countries": [
+     {
+      "code": "BY",
+      "tint": [
+       140,
+       0,
+       0
+      ],
+      "outline": false,
+      "at": 0.6
+     },
+     {
+      "code": "RU",
+      "tint": [
+       140,
+       0,
+       0
+      ],
+      "outline": false,
+      "at": 0.6
+     },
+     {
+      "code": "PL",
+      "flag": "pl",
+      "at": 0.9
+     }
+    ],
+    "missiles": [
+     {
+      "from": [
+       27.5,
+       51.0
+      ],
+      "to": [
+       22.24,
+       50.44
+      ],
+      "at": 1.2
+     },
+     {
+      "from": [
+       27.5,
+       50.0
+      ],
+      "to": [
+       22.77,
+       50.02
+      ],
+      "at": 1.6
+     }
+    ],
+    "pins": [
+     {
+      "lon": 22.24,
+      "lat": 50.44,
+      "label": "RUDNIK",
+      "sub": "restos de Kh-101",
+      "at": 2.6
+     },
+     {
+      "lon": 22.77,
+      "lat": 50.02,
+      "label": "MOŁODYCZ",
+      "at": 3.0
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "at": {
+       "line": "p2",
+       "off": -0.2
+      },
+      "reads": "p2",
+      "headline": "Toman forma la OTAN 3.0 y el impacto de tres misiles Kh-101 en Polonia",
+      "date": "30 NOV 2026",
+      "keys": [
+       "Kh-101"
+      ],
+      "kind": "paper",
+      "outlet": "Defence24",
+      "color": [
+       160,
+       20,
+       20
+      ],
+      "note": "Titular traducido · fuente: Defence24"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lt",
+   "cam": [
+    24.6,
+    55.0,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "l1",
+     "text": "En Lituania, los drones obligan a cerrar los aeropuertos de Vilna y Kaunas.",
+     "keys": [
+      "drones",
+      "aeropuertos"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LITUANIA",
+    "countries": [
+     {
+      "code": "BY",
+      "tint": [
+       140,
+       0,
+       0
+      ],
+      "outline": false,
+      "at": 0.5
+     },
+     {
+      "code": "LT",
+      "flag": "lt",
+      "at": 0.8
+     }
+    ],
+    "drones": [
+     {
+      "from": [
+       27.8,
+       53.8
+      ],
+      "to": [
+       25.28,
+       54.69
+      ],
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 25.28,
+      "lat": 54.69,
+      "label": "VILNA",
+      "sub": "aeropuerto cerrado · 11 nov",
+      "at": 1.2
+     },
+     {
+      "lon": 23.9,
+      "lat": 54.9,
+      "label": "KAUNAS",
+      "at": 1.4
+     }
+    ]
+   }
+  },
+  {
+   "id": "ro",
+   "cam": [
+    26.5,
+    45.6,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "r1",
+     "text": "Y Rumanía contaba en agosto al menos veintitrés incursiones de drones este año.",
+     "keys": [
+      "23",
+      "drones"
+     ],
+     "caption": "Y Rumanía contaba en agosto al menos 23 incursiones de drones este año."
+    },
+    {
+     "id": "r2",
+     "text": "Más que en los cuatro años anteriores juntos.",
+     "keys": [
+      "Más",
+      "juntos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "RUMANÍA",
+    "countries": [
+     {
+      "code": "RO",
+      "flag": "ro",
+      "at": 0.8
+     },
+     {
+      "code": "UA",
+      "outline": true,
+      "at": 0.8
+     }
+    ],
+    "drones": [
+     {
+      "from": [
+       31.5,
+       46.3
+      ],
+      "to": [
+       28.6,
+       45.2
+      ],
+      "at": 0.9
+     }
+    ],
+    "cards": [
+     {
+      "type": "stat",
+      "at": {
+       "line": "r1",
+       "off": 0.3
+      },
+      "title": "Drones rusos en Rumanía",
+      "rows": [
+       [
+        "23",
+        "incursiones en 2026 (hasta agosto)"
+       ],
+       [
+        "18",
+        "de 2022 a 2025"
+       ]
+      ],
+      "note": "Fuente: Ministerio de Defensa rumano, vía ABC News"
+     }
+    ]
+   }
+  },
+  {
+   "id": "otan",
+   "cam": [
+    18,
+    52,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "o1",
+     "text": "La respuesta de Washington: la OTAN tres punto cero.",
+     "keys": [
+      "OTAN",
+      "3.0."
+     ],
+     "caption": "La respuesta de Washington: la OTAN 3.0."
+    },
+    {
+     "id": "o2",
+     "text": "Quiere que Polonia, Alemania, Finlandia y Rumanía carguen con más defensa de Europa.",
+     "keys": [
+      "Polonia,",
+      "Alemania,",
+      "Finlandia",
+      "Rumanía"
+     ]
+    },
+    {
+     "id": "o3",
+     "text": "¿Está Europa lista para defenderse? Te leo.",
+     "keys": [
+      "Europa",
+      "defenderse?"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "OTAN 3.0",
+    "countries": [
+     {
+      "code": "PL",
+      "flag": "pl",
+      "at": {
+       "line": "o2",
+       "off": 0.2
+      }
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": {
+       "line": "o2",
+       "off": 0.5
+      }
+     },
+     {
+      "code": "FI",
+      "flag": "fi",
+      "at": {
+       "line": "o2",
+       "off": 0.8
+      }
+     },
+     {
+      "code": "RO",
+      "flag": "ro",
+      "at": {
+       "line": "o2",
+       "off": 1.1
+      }
+     }
+    ],
+    "flags": [
+     {
+      "code": "us",
+      "xy": [
+       80,
+       640
+      ],
+      "at": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "id": "outro",
+   "cam": [
+    10,
+    32,
+    900
+   ],
+   "title": [
+    [
+     "SÍGUEME",
+     130,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "Cada día, lo que mueve el mundo",
+     44,
+     [
+      225,
+      225,
+      225
+     ]
+    ]
+   ],
+   "lead": 0.3,
+   "tail": 1.0,
+   "lines": [
+    {
+     "id": "outro",
+     "text": "Sígueme para no perderte nada.",
+     "keys": [],
+     "nocap": true
+    }
+   ],
+   "elements": {}
+  }
+ ]
+}
