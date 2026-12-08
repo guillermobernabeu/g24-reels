@@ -272,6 +272,45 @@ def news_card(img, c, t, read_t, read_dur, y0=1150):
         dd.text((x0 + 42, my + bh - 34), c.get("credit", ""), font=F(22, "SemiBold"), fill=(255, 255, 255))
 
 
+def photo_card(img, c, t, y0=1080):
+    """Foto grande de la noticia (type 'photo'): image, credit, opcional label. Entra deslizando y hace zoom lento."""
+    if t <= 0:
+        return
+    k = ease(t / 0.35)
+    x0, x1 = 54, W - 54
+    bw, bh = x1 - x0, int(c.get("h", 640))
+    y = int(y0 + (1 - k) * 260)
+    if y + bh > H - 70:
+        y = H - 70 - bh
+    m = _PHOTO_CACHE.get(c["image"])
+    if m is None:
+        m = _PHOTO_CACHE[c["image"]] = Image.open(os.path.join(BASE, c["image"])).convert("RGB")
+    z = 1.0 + 0.10 * min(t / 6, 1)                      # zoom lento tipo Ken Burns
+    s = max(bw / m.size[0], bh / m.size[1]) * z
+    mm = m.resize((int(m.size[0] * s) + 1, int(m.size[1] * s) + 1), Image.BILINEAR)
+    pan = c.get("pan", 0.5)
+    cx = int((mm.size[0] - bw) * (pan if c.get("dir", 1) > 0 else 1 - pan) * (0.6 + 0.4 * min(t / 6, 1)))
+    cy = int((mm.size[1] - bh) * c.get("focus_y", 0.4))
+    mm = mm.crop((cx, cy, cx + bw, cy + bh))
+    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((x0 + 8, y + 12, x1 + 8, y + bh + 12), 28, fill=(0, 0, 0, 130))
+    img.paste(sh, (0, 0), sh)
+    mask = Image.new("L", (bw, bh), 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, bw - 1, bh - 1), 28, fill=int(255 * min(1, t / 0.2)))
+    img.paste(mm, (x0, y), mask)
+    d = ImageDraw.Draw(img)
+    if c.get("label"):
+        fl = F(40, "Black")
+        lw = tw(d, c["label"].upper(), fl)
+        d.rounded_rectangle((x0 + 24, y + 24, x0 + 24 + lw + 36, y + 90), 14, fill=RED)
+        d.text((x0 + 42, y + 34), c["label"].upper(), font=fl, fill=(255, 255, 255))
+    cr = c.get("credit", "")
+    if cr:
+        fc = F(24, "SemiBold")
+        d.rectangle((x0 + 20, y + bh - 50, x0 + 20 + tw(d, cr, fc) + 28, y + bh - 14), fill=(0, 0, 0))
+        d.text((x0 + 34, y + bh - 46), cr, font=fc, fill=(255, 255, 255))
+
+
 def stat_card(img, c, t, y0=1150):
     if t <= 0:
         return
@@ -350,7 +389,24 @@ def quote_bar(img, text, who, t, y=1020):
     d.text((x0 + (w - tw(d, "— " + who, fs)) / 2, ty + 2), "— " + who, font=fs, fill=(255, 220, 220))
 
 
-def person_tag(img, xy, name, role, t):
+def person_photo(name, photo=None):
+    """Foto del líder: campo 'photo' del spec o media/people/<nombre_sin_tildes>.jpg/.png."""
+    import unicodedata
+    if photo:
+        p = os.path.join(BASE, photo)
+        return p if os.path.exists(p) else None
+    slug = unicodedata.normalize("NFKD", name.lower()).encode("ascii", "ignore").decode().replace(" ", "_").replace("-", "_")
+    for ext in (".jpg", ".jpeg", ".png", ".webp"):
+        p = os.path.join(BASE, "media", "people", slug + ext)
+        if os.path.exists(p):
+            return p
+    return None
+
+
+_PHOTO_CACHE = {}
+
+
+def person_tag(img, xy, name, role, t, photo=None):
     if t <= 0:
         return
     k = ease(t / 0.3)
@@ -358,10 +414,24 @@ def person_tag(img, xy, name, role, t):
     x, y = xy
     r = int(62 * k)
     d.ellipse((x - r - 6, y - r - 6, x + r + 6, y + r + 6), fill=(255, 255, 255))
-    d.ellipse((x - r, y - r, x + r, y + r), fill=(40, 45, 60))
-    ini = (name.split()[0][0] + name.split()[-1][0]).upper()
-    fi = F(int(46 * k) + 1, "Black")
-    d.text((x - tw(d, ini, fi) / 2, y - 28 * k), ini, font=fi, fill=(255, 255, 255))
+    pp = person_photo(name, photo)
+    if pp and r > 2:
+        if pp not in _PHOTO_CACHE:
+            _PHOTO_CACHE[pp] = Image.open(pp).convert("RGB")
+        m = _PHOTO_CACHE[pp]
+        sq = min(m.size)
+        m = m.crop(((m.size[0] - sq) // 2, 0 if m.size[1] > m.size[0] else (m.size[1] - sq) // 2,
+                    (m.size[0] - sq) // 2 + sq, (0 if m.size[1] > m.size[0] else (m.size[1] - sq) // 2) + sq))
+        m = m.resize((2 * r, 2 * r), Image.LANCZOS)
+        mask = Image.new("L", (2 * r, 2 * r), 0)
+        ImageDraw.Draw(mask).ellipse((0, 0, 2 * r - 1, 2 * r - 1), fill=255)
+        img.paste(m, (x - r, y - r), mask)
+        d = ImageDraw.Draw(img)
+    else:
+        d.ellipse((x - r, y - r, x + r, y + r), fill=(40, 45, 60))
+        ini = (name.split()[0][0] + name.split()[-1][0]).upper()
+        fi = F(int(46 * k) + 1, "Black")
+        d.text((x - tw(d, ini, fi) / 2, y - 28 * k), ini, font=fi, fill=(255, 255, 255))
     if k > 0.6:
         fn, fr = F(30, "Black"), F(24, "SemiBold")
         w1, w2 = tw(d, name.upper(), fn), tw(d, role.upper(), fr)
@@ -573,7 +643,7 @@ class Video:
     def drift_end(self, i):
         s = self.spec["stories"][i]
         lon, lat, R = s["cam"]
-        de = s.get("drift", [1.0, 0.15, 1.08])
+        de = s.get("drift", [2.6, 0.35, 1.16])
         return (lon + de[0], lat + de[1], R * de[2])
 
     def cam(self, t):
@@ -634,7 +704,7 @@ class Video:
             if t > self.at(s, fb.get("at", 1.5)):
                 flag_badge(img, fb["code"], fb["xy"])
         for pt in el.get("people", []):
-            person_tag(img, tuple(pt.get("xy", (W - 230, 720))), pt["name"], pt["role"], t - self.at(s, pt["at"]))
+            person_tag(img, tuple(pt.get("xy", (W - 230, 720))), pt["name"], pt["role"], t - self.at(s, pt["at"]), pt.get("photo"))
         for q in el.get("quotes", []):
             qa = self.at(s, q["at"])
             if t < self.at(s, q.get("until", 999)) if "until" in q else True:
@@ -651,14 +721,17 @@ class Video:
                 rt = t - self.lines[rl]["_t"] if rl else 0
                 rd = self.lines[rl]["_d"] if rl else 0
                 news_card(img, active, ct, rt, rd)
+            elif active["type"] == "photo":
+                photo_card(img, active, ct)
             elif active["type"] == "stat":
                 stat_card(img, active, ct)
             elif active["type"] == "seats":
                 seats_card(img, ct)
         # portada / cierre
-        if s.get("title"):
+        title_on = s.get("title") and tl < s.get("title_until", 1e9)
+        if title_on:
             d = ImageDraw.Draw(img)
-            k = ease((tl - 0.05) / 0.4)
+            k = ease((tl - 0.05) / 0.4) * (1 - ease((tl - s.get("title_until", 1e9) + 0.35) / 0.35))
             y = 640
             for txt, size, col in s["title"]:
                 f = F(size, "Black")
@@ -670,7 +743,7 @@ class Video:
         for lid, ts, dur in s["timed"]:
             lt = t - ts
             l = self.lines[lid]
-            if 0 <= lt <= dur + GAP and not l.get("nocap") and not s.get("title"):
+            if 0 <= lt <= dur + GAP and not l.get("nocap") and not title_on:
                 caption(img, l.get("caption", l["text"]), set(l.get("keys", [])), lt, dur)
         brand(img, self.spec.get("brand_sub", "Geopolítica"), self.spec.get("brand"))
         return img

@@ -1,21 +1,27 @@
 {
  "name": "2026-12-08_24h",
- "tempo": 1.18,
+ "tempo": 1.2,
  "brand_sub": "Las últimas 24 horas",
  "stories": [
   {
    "id": "intro",
    "cam": [
-    30,
-    40,
-    620
+    2,
+    24,
+    560
    ],
-   "lead": 0.15,
-   "tail": 0.1,
+   "drift": [
+    50,
+    3,
+    2.1
+   ],
+   "lead": 0.05,
+   "tail": 0.0,
+   "title_until": 2.0,
    "title": [
     [
-     "LAS ÚLTIMAS",
-     64,
+     "EE. UU. DERRIBA",
+     84,
      [
       255,
       255,
@@ -23,21 +29,21 @@
      ]
     ],
     [
-     "24 HORAS",
-     170,
+     "SU PROPIO",
+     84,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "AVIÓN",
+     190,
      [
       235,
       52,
       52
-     ]
-    ],
-    [
-     "EN GEOPOLÍTICA",
-     64,
-     [
-      255,
-      255,
-      255
      ]
     ]
    ],
@@ -45,8 +51,12 @@
     {
      "id": "intro",
      "text": "Estados Unidos derriba su propio avión. Las últimas veinticuatro horas en geopolítica.",
-     "keys": [],
-     "nocap": true
+     "keys": [
+      "24",
+      "horas",
+      "geopolítica."
+     ],
+     "caption": "Estados Unidos derriba su propio avión. Las últimas 24 horas en geopolítica."
     }
    ],
    "elements": {}
@@ -125,6 +135,16 @@
     ],
     "cards": [
      {
+      "type": "photo",
+      "at": {
+       "line": "or1",
+       "off": 0.3
+      },
+      "image": "media/2026-12-08/01.jpg",
+      "credit": "Foto: DVIDS · Fuerza Aérea de EE. UU.",
+      "label": "F-16 de EE. UU."
+     },
+     {
       "type": "news",
       "at": {
        "line": "or2",
@@ -144,9 +164,27 @@
        30,
        30
       ],
-      "note": "Titular · fuente: AP",
-      "image": "media/hormuz_iss.jpg",
-      "credit": "NASA · Ormuz desde el espacio"
+      "note": "Titular · fuente: AP"
+     },
+     {
+      "type": "photo",
+      "at": {
+       "line": "or3",
+       "off": 0.0
+      },
+      "image": "media/2026-12-08/03.jpg",
+      "credit": "Imagen de archivo: OnAlert.gr",
+      "label": "Lancha sin tripulación"
+     },
+     {
+      "type": "photo",
+      "at": {
+       "line": "or3",
+       "off": 1.0
+      },
+      "image": "media/2026-12-08/02.jpg",
+      "credit": "Imagen de archivo: Fox News",
+      "label": "Petrolero en el golfo de Omán"
      }
     ]
    }
@@ -172,6 +210,16 @@
      "text": "Eisenkot dice que ha formado un nuevo Gobierno: un golpe para Netanyahu.",
      "keys": [],
      "nocap": true
+    },
+    {
+     "id": "il3",
+     "text": "El Parlamento lo votará en menos de una semana.",
+     "keys": [
+      "Parlamento",
+      "1",
+      "semana."
+     ],
+     "caption": "El Parlamento lo votará en menos de 1 semana."
     }
    ],
    "elements": {
@@ -193,15 +241,38 @@
     ],
     "people": [
      {
-      "name": "Gadi Eisenkot",
-      "role": "Quiere relevar a Netanyahu",
+      "name": "Benjamin Netanyahu",
+      "role": "Primer ministro en funciones",
+      "xy": [
+       230,
+       720
+      ],
       "at": {
        "line": "il1",
        "off": 0.4
       }
+     },
+     {
+      "name": "Gadi Eisenkot",
+      "role": "Quiere relevarle",
+      "at": {
+       "line": "il1",
+       "off": 1.2
+      }
      }
     ],
     "cards": [
+     {
+      "type": "photo",
+      "at": {
+       "line": "il1",
+       "off": 0.3
+      },
+      "image": "media/2026-12-08/05.jpg",
+      "credit": "Foto: The Jerusalem Post",
+      "focus_y": 0.2,
+      "label": "Gadi Eisenkot"
+     },
      {
       "type": "news",
       "at": {
@@ -223,6 +294,16 @@
        102
       ],
       "note": "Titular traducido · fuente: FOX"
+     },
+     {
+      "type": "photo",
+      "at": {
+       "line": "il3",
+       "off": 0.0
+      },
+      "image": "media/2026-12-08/07.jpg",
+      "credit": "Imagen: Zman Israel",
+      "label": "La Knéset"
      }
     ]
    }
@@ -294,7 +375,41 @@
       }
      }
     ],
+    "people": [
+     {
+      "name": "Jean-Noël Barrot",
+      "role": "Ministro francés de Exteriores",
+      "xy": [
+       230,
+       600
+      ],
+      "at": {
+       "line": "ka3",
+       "off": 0.3
+      }
+     }
+    ],
     "cards": [
+     {
+      "type": "photo",
+      "at": {
+       "line": "ka1",
+       "off": 0.3
+      },
+      "image": "media/2026-12-08/09.jpg",
+      "credit": "Imagen: USNI Proceedings",
+      "label": "Flota rusa en Kaliningrado"
+     },
+     {
+      "type": "photo",
+      "at": {
+       "line": "ka2",
+       "off": 0.4
+      },
+      "image": "media/2026-12-08/10.jpg",
+      "credit": "Mapa: GeographyPin",
+      "label": "Corredor de Suwalki"
+     },
      {
       "type": "news",
       "at": {
@@ -431,6 +546,16 @@
     ],
     "cards": [
      {
+      "type": "photo",
+      "at": {
+       "line": "mo1",
+       "off": 0.3
+      },
+      "image": "media/2026-12-08/12.jpg",
+      "credit": "Imagen: OdessaTransfers",
+      "label": "Aeropuerto de Vnukovo"
+     },
+     {
       "type": "news",
       "at": {
        "line": "mo2",
@@ -452,6 +577,16 @@
        0
       ],
       "note": "Titular traducido · fuente: Reuters"
+     },
+     {
+      "type": "photo",
+      "at": {
+       "line": "mo3",
+       "off": 0.0
+      },
+      "image": "media/2026-12-08/11.jpg",
+      "credit": "Foto: Dalton Hoch · JetPhotos",
+      "label": "El avión: Boeing 757 N874TW"
      }
     ]
    }
