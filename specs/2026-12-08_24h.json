@@ -1,0 +1,508 @@
+{
+ "name": "2026-12-08_24h",
+ "tempo": 1.18,
+ "brand_sub": "Las últimas 24 horas",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    30,
+    40,
+    620
+   ],
+   "lead": 0.15,
+   "tail": 0.1,
+   "title": [
+    [
+     "LAS ÚLTIMAS",
+     64,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "24 HORAS",
+     170,
+     [
+      235,
+      52,
+      52
+     ]
+    ],
+    [
+     "EN GEOPOLÍTICA",
+     64,
+     [
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "lines": [
+    {
+     "id": "intro",
+     "text": "Estados Unidos derriba su propio avión. Las últimas veinticuatro horas en geopolítica.",
+     "keys": [],
+     "nocap": true
+    }
+   ],
+   "elements": {}
+  },
+  {
+   "id": "or",
+   "cam": [
+    56.4,
+    26.3,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "or1",
+     "text": "Empezamos en Ormuz, donde sigue la guerra con Irán.",
+     "keys": [
+      "Ormuz,",
+      "guerra",
+      "Irán."
+     ]
+    },
+    {
+     "id": "or2",
+     "text": "Estados Unidos admite que derribó otra nave suya por error en Oriente Medio.",
+     "keys": [],
+     "nocap": true
+    },
+    {
+     "id": "or3",
+     "text": "El piloto se salvó. Y además ataca un petrolero que salía de Irán.",
+     "keys": [
+      "salvó.",
+      "petrolero"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTRECHO DE ORMUZ",
+    "tankers": true,
+    "countries": [
+     {
+      "code": "IR",
+      "tint": [
+       140,
+       0,
+       0
+      ],
+      "at": 0.8
+     },
+     {
+      "code": "OM",
+      "at": 1.0
+     },
+     {
+      "code": "AE",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 56.3,
+      "lat": 26.6,
+      "label": "ORMUZ",
+      "at": 1.2
+     }
+    ],
+    "flags": [
+     {
+      "code": "us",
+      "xy": [
+       80,
+       640
+      ],
+      "at": 1.0
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "at": {
+       "line": "or2",
+       "off": -0.2
+      },
+      "reads": "or2",
+      "headline": "Estados Unidos admite que derribó otra nave suya por error en Oriente Medio",
+      "date": "6 DIC 2026",
+      "keys": [
+       "por",
+       "error"
+      ],
+      "kind": "agency",
+      "outlet": "AP",
+      "color": [
+       200,
+       30,
+       30
+      ],
+      "note": "Titular · fuente: AP",
+      "image": "media/hormuz_iss.jpg",
+      "credit": "NASA · Ormuz desde el espacio"
+     }
+    ]
+   }
+  },
+  {
+   "id": "il",
+   "cam": [
+    35.0,
+    31.6,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "il1",
+     "text": "En Israel, Netanyahu puede perder el poder.",
+     "keys": [
+      "Netanyahu",
+      "poder."
+     ]
+    },
+    {
+     "id": "il2",
+     "text": "Eisenkot dice que ha formado un nuevo Gobierno: un golpe para Netanyahu.",
+     "keys": [],
+     "nocap": true
+    }
+   ],
+   "elements": {
+    "pill": "ISRAEL",
+    "countries": [
+     {
+      "code": "IL",
+      "flag": "il",
+      "at": 0.9
+     }
+    ],
+    "pins": [
+     {
+      "lon": 35.21,
+      "lat": 31.77,
+      "label": "JERUSALÉN",
+      "at": 1.2
+     }
+    ],
+    "people": [
+     {
+      "name": "Gadi Eisenkot",
+      "role": "Quiere relevar a Netanyahu",
+      "at": {
+       "line": "il1",
+       "off": 0.4
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "at": {
+       "line": "il2",
+       "off": -0.2
+      },
+      "reads": "il2",
+      "headline": "Eisenkot dice que ha formado un nuevo Gobierno, un golpe para Netanyahu",
+      "date": "6 DIC 2026",
+      "keys": [
+       "nuevo",
+       "Gobierno,"
+      ],
+      "kind": "tv",
+      "outlet": "FOX",
+      "color": [
+       0,
+       51,
+       102
+      ],
+      "note": "Titular traducido · fuente: FOX"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ka",
+   "cam": [
+    21.5,
+    53.3,
+    5200
+   ],
+   "lines": [
+    {
+     "id": "ka1",
+     "text": "En Europa, sube la tensión con Rusia por Kaliningrado.",
+     "keys": [
+      "tensión",
+      "Kaliningrado."
+     ]
+    },
+    {
+     "id": "ka2",
+     "text": "Es un trozo de Rusia metido entre Polonia y Lituania.",
+     "keys": [
+      "Polonia",
+      "Lituania."
+     ]
+    },
+    {
+     "id": "ka3",
+     "text": "Francia niega que Europa quiera bloquear Kaliningrado, y apoya a los países bálticos.",
+     "keys": [],
+     "nocap": true
+    }
+   ],
+   "elements": {
+    "pill": "EUROPA · RUSIA",
+    "countries": [
+     {
+      "code": "PL",
+      "flag": "pl",
+      "at": 0.9
+     },
+     {
+      "code": "LT",
+      "flag": "lt",
+      "at": 1.1
+     }
+    ],
+    "pins": [
+     {
+      "lon": 20.5,
+      "lat": 54.71,
+      "label": "KALININGRADO",
+      "sub": "Rusia",
+      "at": {
+       "line": "ka2",
+       "off": 0.2
+      }
+     }
+    ],
+    "quotes": [
+     {
+      "text": "No tenemos ninguna pretensión territorial",
+      "who": "Jean-Noël Barrot, ministro francés, 6 dic",
+      "at": {
+       "line": "ka3",
+       "off": 1.2
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "at": {
+       "line": "ka3",
+       "off": -0.2
+      },
+      "reads": "ka3",
+      "headline": "Francia niega que Europa quiera bloquear Kaliningrado y reafirma su apoyo a los países bálticos",
+      "date": "6 DIC 2026",
+      "keys": [
+       "bloquear",
+       "Kaliningrado"
+      ],
+      "kind": "tv",
+      "outlet": "Euronews",
+      "color": [
+       0,
+       51,
+       153
+      ],
+      "note": "Titular · fuente: Euronews"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mo",
+   "cam": [
+    33.0,
+    56.0,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "mo1",
+     "text": "Y en Moscú, un aterrizaje misterioso.",
+     "keys": [
+      "Moscú,",
+      "misterioso."
+     ]
+    },
+    {
+     "id": "mo2",
+     "text": "Un avión del Gobierno de Estados Unidos aterriza en Moscú sin ninguna visita anunciada.",
+     "keys": [],
+     "nocap": true
+    },
+    {
+     "id": "mo3",
+     "text": "Nadie ha dicho quién iba dentro.",
+     "keys": [
+      "quién",
+      "dentro."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "RUSIA",
+    "countries": [
+     {
+      "code": "RU",
+      "tint": [
+       140,
+       0,
+       0
+      ],
+      "outline": false,
+      "at": 0.7
+     },
+     {
+      "code": "LV",
+      "flag": "lv",
+      "at": 0.9
+     }
+    ],
+    "pins": [
+     {
+      "lon": 24.1,
+      "lat": 56.95,
+      "label": "RIGA",
+      "at": 0.9
+     },
+     {
+      "lon": 37.62,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "at": 1.1
+     }
+    ],
+    "frontlines": [
+     {
+      "pts": [
+       [
+        24.1,
+        56.95
+       ],
+       [
+        28.5,
+        56.6
+       ],
+       [
+        33.0,
+        56.2
+       ],
+       [
+        37.62,
+        55.75
+       ]
+      ],
+      "at": {
+       "line": "mo1",
+       "off": 0.4
+      },
+      "dur": 1.6,
+      "color": [
+       255,
+       255,
+       255
+      ]
+     }
+    ],
+    "flags": [
+     {
+      "code": "us",
+      "xy": [
+       80,
+       640
+      ],
+      "at": {
+       "line": "mo1",
+       "off": 0.6
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "at": {
+       "line": "mo2",
+       "off": -0.2
+      },
+      "reads": "mo2",
+      "headline": "Un avión del Gobierno de EE. UU. aterriza en Moscú sin visita anunciada, según datos de vuelo",
+      "date": "6 DIC 2026",
+      "keys": [
+       "sin",
+       "visita",
+       "anunciada,"
+      ],
+      "kind": "agency",
+      "outlet": "Reuters",
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "note": "Titular traducido · fuente: Reuters"
+     }
+    ]
+   }
+  },
+  {
+   "id": "outro",
+   "cam": [
+    10,
+    32,
+    900
+   ],
+   "lead": 0.3,
+   "tail": 1.0,
+   "title": [
+    [
+     "SÍGUEME",
+     130,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "@geo24news",
+     64,
+     [
+      235,
+      52,
+      52
+     ]
+    ],
+    [
+     "Cada día, las últimas 24 horas",
+     44,
+     [
+      225,
+      225,
+      225
+     ]
+    ]
+   ],
+   "lines": [
+    {
+     "id": "outro",
+     "text": "Sígueme en G24 News para no perderte las próximas veinticuatro horas.",
+     "keys": [],
+     "nocap": true
+    }
+   ],
+   "elements": {}
+  }
+ ]
+}
