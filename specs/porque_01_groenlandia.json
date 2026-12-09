@@ -1,0 +1,491 @@
+{
+ "name": "porque_01_groenlandia",
+ "tempo": 1.15,
+ "brand_sub": "¿Por qué quieren…?",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -42,
+    70,
+    900
+   ],
+   "drift": [
+    40,
+    6,
+    2.6
+   ],
+   "lead": 0.05,
+   "tail": 0.0,
+   "title_until": 2.2,
+   "title": [
+    [
+     "¿POR QUÉ",
+     90,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "TRUMP QUIERE",
+     84,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "GROENLANDIA?",
+     118,
+     [
+      235,
+      52,
+      52
+     ]
+    ]
+   ],
+   "lines": [
+    {
+     "id": "intro",
+     "text": "¿Por qué Trump quiere Groenlandia, la isla más grande del mundo? Tres razones.",
+     "keys": [
+      "Groenlandia?",
+      "3",
+      "razones."
+     ],
+     "caption": "¿Por qué Trump quiere Groenlandia? 3 razones."
+    }
+   ],
+   "elements": {}
+  },
+  {
+   "id": "sitio",
+   "cam": [
+    -45,
+    68,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "g1",
+     "text": "Razón uno: el sitio. Groenlandia está justo entre Estados Unidos y Rusia.",
+     "keys": [
+      "sitio.",
+      "EE.",
+      "UU.",
+      "Rusia."
+     ],
+     "caption": "Razón 1: el sitio. Groenlandia está justo entre EE. UU. y Rusia."
+    },
+    {
+     "id": "g2",
+     "text": "Por encima pasa el camino más corto de un misil ruso hacia Estados Unidos.",
+     "keys": [
+      "más",
+      "corto",
+      "misil"
+     ],
+     "caption": "Por encima pasa el camino más corto de un misil ruso hacia EE. UU."
+    },
+    {
+     "id": "g3",
+     "text": "Por eso Estados Unidos ya tiene allí una base militar: Pituffik.",
+     "keys": [
+      "base",
+      "militar:",
+      "Pituffik."
+     ],
+     "caption": "Por eso EE. UU. ya tiene allí una base militar: Pituffik."
+    }
+   ],
+   "elements": {
+    "pill": "GROENLANDIA",
+    "countries": [
+     {
+      "code": "GL",
+      "at": 0.8
+     }
+    ],
+    "flags": [
+     {
+      "code": "us",
+      "xy": [
+       80,
+       640
+      ],
+      "at": {
+       "line": "g1",
+       "off": 1.0
+      }
+     },
+     {
+      "code": "gl",
+      "xy": [
+       80,
+       760
+      ],
+      "at": 0.8
+     }
+    ],
+    "frontlines": [
+     {
+      "pts": [
+       [
+        55,
+        70
+       ],
+       [
+        20,
+        80
+       ],
+       [
+        -20,
+        83
+       ],
+       [
+        -68.7,
+        76.5
+       ],
+       [
+        -90,
+        62
+       ]
+      ],
+      "at": {
+       "line": "g2",
+       "off": 0.3
+      },
+      "dur": 1.8,
+      "color": [
+       255,
+       255,
+       255
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "lon": -68.7,
+      "lat": 76.53,
+      "label": "PITUFFIK",
+      "sub": "base de EE. UU.",
+      "at": {
+       "line": "g3",
+       "off": 0.3
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "photo",
+      "at": {
+       "line": "g1",
+       "off": 0.3
+      },
+      "image": "media/porque/gl/02.jpg",
+      "credit": "Foto: NASA",
+      "label": "Bahía junto a la base de Pituffik"
+     },
+     {
+      "type": "photo",
+      "at": {
+       "line": "g3",
+       "off": 0.2
+      },
+      "image": "media/porque/gl/01.jpg",
+      "credit": "Foto: NASA",
+      "label": "Avión en la base de Pituffik"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bajo",
+   "cam": [
+    -46,
+    63,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "m1",
+     "text": "Razón dos: lo que hay debajo. Bajo el hielo hay tierras raras.",
+     "keys": [
+      "debajo.",
+      "tierras",
+      "raras."
+     ],
+     "caption": "Razón 2: lo que hay debajo. Bajo el hielo hay tierras raras."
+    },
+    {
+     "id": "m2",
+     "text": "Son los metales de los móviles, los coches eléctricos y los misiles.",
+     "keys": [
+      "móviles,",
+      "coches",
+      "misiles."
+     ]
+    },
+    {
+     "id": "m3",
+     "text": "Y hoy casi todo su refinado lo controla China.",
+     "keys": [
+      "casi",
+      "todo",
+      "China."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GROENLANDIA · MINERALES",
+    "countries": [
+     {
+      "code": "GL",
+      "at": 0.6
+     }
+    ],
+    "pins": [
+     {
+      "lon": -45.9,
+      "lat": 60.97,
+      "label": "TIERRAS RARAS",
+      "sub": "sur de Groenlandia",
+      "at": {
+       "line": "m1",
+       "off": 1.2
+      }
+     }
+    ],
+    "flags": [
+     {
+      "code": "cn",
+      "xy": [
+       80,
+       640
+      ],
+      "at": {
+       "line": "m3",
+       "off": 0.3
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "photo",
+      "at": {
+       "line": "m1",
+       "off": 0.2
+      },
+      "image": "media/porque/gl/03.jpg",
+      "credit": "Foto: NASA",
+      "label": "El hielo de Groenlandia, desde el aire"
+     },
+     {
+      "type": "photo",
+      "at": {
+       "line": "m2",
+       "off": 0.0
+      },
+      "image": "media/porque/gl/05.jpg",
+      "credit": "Foto: cedida",
+      "label": "Montañas ricas en minerales"
+     },
+     {
+      "type": "photo",
+      "at": {
+       "line": "m3",
+       "off": 0.2
+      },
+      "image": "media/porque/gl/04.jpg",
+      "credit": "Imagen: NASA",
+      "label": "Bayan Obo (China): la mayor mina de tierras raras"
+     }
+    ]
+   }
+  },
+  {
+   "id": "acuerdo",
+   "cam": [
+    -25,
+    64,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "a1",
+     "text": "Razón tres: que China y Rusia no lleguen antes.",
+     "keys": [
+      "China",
+      "Rusia",
+      "antes."
+     ],
+     "caption": "Razón 3: que China y Rusia no lleguen antes."
+    },
+    {
+     "id": "a2",
+     "text": "En septiembre, Trump anunció un acuerdo con Dinamarca y Groenlandia.",
+     "keys": [],
+     "nocap": true
+    },
+    {
+     "id": "a3",
+     "text": "Pero Dinamarca insiste en que la isla sigue siendo suya.",
+     "keys": [
+      "sigue",
+      "siendo",
+      "suya."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "DINAMARCA · GROENLANDIA",
+    "countries": [
+     {
+      "code": "GL",
+      "at": 0.6
+     },
+     {
+      "code": "DK",
+      "at": {
+       "line": "a2",
+       "off": 0.4
+      }
+     }
+    ],
+    "flags": [
+     {
+      "code": "dk",
+      "xy": [
+       80,
+       640
+      ],
+      "at": {
+       "line": "a2",
+       "off": 0.4
+      }
+     }
+    ],
+    "pins": [
+     {
+      "lon": -51.7,
+      "lat": 64.18,
+      "label": "NUUK",
+      "sub": "capital",
+      "at": {
+       "line": "a1",
+       "off": 0.6
+      }
+     }
+    ],
+    "people": [
+     {
+      "name": "Donald Trump",
+      "role": "Presidente de EE. UU.",
+      "xy": [
+       560,
+       800
+      ],
+      "at": {
+       "line": "a2",
+       "off": 0.1
+      }
+     },
+     {
+      "name": "Mette Frederiksen",
+      "role": "Primera ministra de Dinamarca",
+      "at": {
+       "line": "a3",
+       "off": 0.1
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "photo",
+      "at": {
+       "line": "a1",
+       "off": 0.3
+      },
+      "image": "media/porque/gl/06.jpg",
+      "credit": "Foto: cedida",
+      "label": "Nuuk, la capital de Groenlandia"
+     },
+     {
+      "type": "news",
+      "at": {
+       "line": "a2",
+       "off": -0.2
+      },
+      "reads": "a2",
+      "headline": "Trump anuncia acuerdo por Groenlandia: «otorga a Estados Unidos el control permanente sobre la seguridad»",
+      "date": "18 SEP 2026",
+      "keys": [
+       "control",
+       "permanente"
+      ],
+      "kind": "paper",
+      "outlet": "Expansión",
+      "color": [
+       200,
+       16,
+       46
+      ],
+      "note": "Titular · fuente: Expansión"
+     }
+    ]
+   }
+  },
+  {
+   "id": "outro",
+   "cam": [
+    10,
+    40,
+    900
+   ],
+   "lead": 0.3,
+   "tail": 1.0,
+   "title": [
+    [
+     "SÍGUEME",
+     130,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "@geo24news",
+     64,
+     [
+      235,
+      52,
+      52
+     ]
+    ],
+    [
+     "Serie: ¿Por qué quieren…?",
+     44,
+     [
+      225,
+      225,
+      225
+     ]
+    ]
+   ],
+   "lines": [
+    {
+     "id": "outro",
+     "text": "Sígueme en G24 News. En el próximo vídeo: por qué todos quieren el Ártico.",
+     "keys": [],
+     "say": "Sígueme en Ge veinticuatro News. En el próximo vídeo: por qué todos quieren el Ártico.",
+     "nocap": true
+    }
+   ],
+   "elements": {}
+  }
+ ]
+}

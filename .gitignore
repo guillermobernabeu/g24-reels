@@ -2,3 +2,9 @@ __pycache__/
 v3/
 *.onnx
 voices.bin
+media/people/
+media/porque/gl/05.*
+media/porque/gl/06.*
+media/porque/ar/05.*
+media/porque/ar/06.*
+media/porque/cn/0[2-6].*

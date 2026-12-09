@@ -1,0 +1,422 @@
+{
+ "name": "porque_03_islas_china",
+ "tempo": 1.15,
+ "brand_sub": "¿Por qué quieren…?",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    114,
+    16,
+    900
+   ],
+   "drift": [
+    -6,
+    -2,
+    2.8
+   ],
+   "lead": 0.05,
+   "tail": 0.0,
+   "title_until": 2.2,
+   "title": [
+    [
+     "CHINA",
+     120,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "FABRICA",
+     100,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "ISLAS",
+     190,
+     [
+      235,
+      52,
+      52
+     ]
+    ]
+   ],
+   "lines": [
+    {
+     "id": "intro",
+     "text": "China está fabricando islas en mitad del mar. ¿Por qué?",
+     "keys": [
+      "fabricando",
+      "islas",
+      "¿Por",
+      "qué?"
+     ]
+    }
+   ],
+   "elements": {}
+  },
+  {
+   "id": "como",
+   "cam": [
+    111.8,
+    16.6,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "c1",
+     "text": "Echa arena sobre arrecifes de coral hasta que salen del agua.",
+     "keys": [
+      "arena",
+      "coral"
+     ]
+    },
+    {
+     "id": "c2",
+     "text": "Este año ha terminado la primera parte de la que puede ser la isla más grande de la zona.",
+     "keys": [],
+     "nocap": true
+    },
+    {
+     "id": "c3",
+     "text": "Mide casi seis kilómetros, con una recta de más de tres que podría ser una pista para aviones.",
+     "keys": [
+      "6",
+      "km,",
+      "pista",
+      "aviones."
+     ],
+     "caption": "Mide casi 6 km, con una recta de más de 3 que podría ser una pista para aviones."
+    }
+   ],
+   "elements": {
+    "pill": "ISLAS PARACEL",
+    "countries": [
+     {
+      "code": "CN",
+      "tint": [
+       140,
+       0,
+       0
+      ],
+      "at": 0.6
+     },
+     {
+      "code": "VN",
+      "flag": "vn",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 111.6,
+      "lat": 16.47,
+      "label": "ARRECIFE ANTELOPE",
+      "sub": "isla nueva",
+      "at": {
+       "line": "c1",
+       "off": 0.8
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "photo",
+      "at": {
+       "line": "c1",
+       "off": 0.1
+      },
+      "image": "media/porque/cn/05.jpg",
+      "credit": "Imagen: Victor Robert Lee · Airbus",
+      "label": "Dragas chinas echando arena (arrecife Subi)"
+     },
+     {
+      "type": "photo",
+      "at": {
+       "line": "c1",
+       "off": 1.6
+      },
+      "image": "media/porque/cn/02.jpg",
+      "credit": "Imagen: Planet Labs · BBC",
+      "focus_y": 0.3,
+      "label": "Antelope: de arrecife a isla en 6 meses"
+     },
+     {
+      "type": "news",
+      "at": {
+       "line": "c2",
+       "off": -0.2
+      },
+      "reads": "c2",
+      "headline": "China completa la primera fase de obras en un arrecife disputado del mar de China Meridional, según imágenes",
+      "date": "19 AGO 2026",
+      "keys": [
+       "primera",
+       "fase"
+      ],
+      "kind": "agency",
+      "outlet": "Reuters",
+      "color": [
+       255,
+       128,
+       0
+      ],
+      "note": "Titular traducido · fuente: Reuters"
+     },
+     {
+      "type": "photo",
+      "at": {
+       "line": "c3",
+       "off": 0.2
+      },
+      "image": "media/porque/cn/03.jpg",
+      "credit": "Imagen: Vantor · Open Source Centre",
+      "label": "Obras en Antelope, febrero de 2026"
+     }
+    ]
+   }
+  },
+  {
+   "id": "paraque",
+   "cam": [
+    113.5,
+    12,
+    4800
+   ],
+   "lines": [
+    {
+     "id": "p1",
+     "text": "¿Para qué? Por este mar pasa una gran parte del comercio del mundo.",
+     "keys": [
+      "¿Para",
+      "qué?",
+      "comercio"
+     ]
+    },
+    {
+     "id": "p2",
+     "text": "En sus aguas hay pesca, y debajo, petróleo y gas.",
+     "keys": [
+      "pesca,",
+      "petróleo",
+      "gas."
+     ]
+    },
+    {
+     "id": "p3",
+     "text": "Con islas, pistas y bases, China puede vigilarlo todo.",
+     "keys": [
+      "bases,",
+      "vigilarlo",
+      "todo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MAR DE CHINA MERIDIONAL",
+    "tankers": true,
+    "countries": [
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.6
+     }
+    ],
+    "pins": [
+     {
+      "lon": 112.89,
+      "lat": 9.55,
+      "label": "FIERY CROSS",
+      "sub": "pista de 3 km",
+      "at": {
+       "line": "p3",
+       "off": 0.2
+      }
+     },
+     {
+      "lon": 111.6,
+      "lat": 16.47,
+      "label": "ANTELOPE",
+      "at": {
+       "line": "p3",
+       "off": 0.6
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "photo",
+      "at": {
+       "line": "p2",
+       "off": 0.0
+      },
+      "image": "media/porque/cn/01.jpg",
+      "credit": "Foto: NASA (ISS)",
+      "label": "Luces de barcos de pesca, desde el espacio"
+     },
+     {
+      "type": "photo",
+      "at": {
+       "line": "p3",
+       "off": 0.2
+      },
+      "image": "media/porque/cn/04.jpg",
+      "credit": "Imagen: CSIS AMTI",
+      "focus_y": 0.5,
+      "label": "Fiery Cross: una isla con pista y puerto"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pelea",
+   "cam": [
+    114,
+    13,
+    5200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "Pero Vietnam y Filipinas también dicen que esas aguas son suyas.",
+     "keys": [
+      "Vietnam",
+      "Filipinas",
+      "suyas."
+     ]
+    },
+    {
+     "id": "q2",
+     "text": "Y la ley del mar no da aguas propias a una isla hecha a mano.",
+     "keys": [
+      "ley",
+      "del",
+      "mar",
+      "mano."
+     ]
+    },
+    {
+     "id": "q3",
+     "text": "China dice que la isla será para uso civil: el tiempo, la pesca y la ciencia.",
+     "keys": [
+      "uso",
+      "civil:"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "AGUAS EN DISPUTA",
+    "countries": [
+     {
+      "code": "VN",
+      "flag": "vn",
+      "at": 0.6
+     },
+     {
+      "code": "PH",
+      "flag": "ph",
+      "at": 0.9
+     },
+     {
+      "code": "CN",
+      "tint": [
+       140,
+       0,
+       0
+      ],
+      "outline": false,
+      "at": {
+       "line": "q3",
+       "off": 0.0
+      }
+     }
+    ],
+    "flags": [
+     {
+      "code": "vn",
+      "xy": [
+       80,
+       640
+      ],
+      "at": 0.6
+     },
+     {
+      "code": "ph",
+      "xy": [
+       80,
+       760
+      ],
+      "at": 0.9
+     }
+    ],
+    "cards": [
+     {
+      "type": "photo",
+      "at": {
+       "line": "q2",
+       "off": 0.0
+      },
+      "image": "media/porque/cn/06.jpg",
+      "credit": "Imagen: Planet Labs",
+      "label": "Antes y después: un arrecife convertido en isla"
+     }
+    ]
+   }
+  },
+  {
+   "id": "outro",
+   "cam": [
+    10,
+    40,
+    900
+   ],
+   "lead": 0.3,
+   "tail": 1.0,
+   "title": [
+    [
+     "SÍGUEME",
+     130,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "@geo24news",
+     64,
+     [
+      235,
+      52,
+      52
+     ]
+    ],
+    [
+     "Serie: ¿Por qué quieren…?",
+     44,
+     [
+      225,
+      225,
+      225
+     ]
+    ]
+   ],
+   "lines": [
+    {
+     "id": "outro",
+     "text": "Sígueme en G24 News. Dime en comentarios qué país quieres en el próximo.",
+     "keys": [],
+     "say": "Sígueme en Ge veinticuatro News. Dime en comentarios qué país quieres en el próximo.",
+     "nocap": true
+    }
+   ],
+   "elements": {}
+  }
+ ]
+}
