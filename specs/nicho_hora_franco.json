@@ -1,0 +1,852 @@
+{
+ "name": "nicho_hora_franco",
+ "tempo": 1.15,
+ "brand_sub": "Lo que no ves",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40.4,
+    900
+   ],
+   "drift": [
+    30,
+    3,
+    2.6
+   ],
+   "lead": 0.05,
+   "tail": 0.0,
+   "title_until": 2.2,
+   "title": [
+    [
+     "VIVES CON",
+     92,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "LA HORA",
+     92,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "DE FRANCO",
+     128,
+     [
+      235,
+      52,
+      52
+     ]
+    ]
+   ],
+   "lines": [
+    {
+     "id": "intro",
+     "text": "Tu reloj sigue marcando la hora que puso Franco. Sí, en dos mil veintiséis. Y casi nadie lo sabe.",
+     "keys": [
+      "Franco.",
+      "2026."
+     ],
+     "caption": "Tu reloj sigue marcando la hora que puso Franco. Sí, en 2026. Y casi nadie lo sabe."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "photo",
+      "at": {
+       "line": "intro",
+       "off": 2.3
+      },
+      "image": "media/hora/01.jpg",
+      "credit": "Foto: archivo",
+      "label": "Francisco Franco"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1940",
+   "cam": [
+    8,
+    47,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "f1",
+     "text": "En mil novecientos cuarenta, en plena Segunda Guerra Mundial, Franco adelantó todos los relojes de España una hora.",
+     "keys": [
+      "1940,",
+      "una",
+      "hora."
+     ],
+     "caption": "En 1940, en plena Segunda Guerra Mundial, Franco adelantó todos los relojes de España una hora."
+    },
+    {
+     "id": "f2",
+     "text": "Pasamos a tener la hora de Berlín, París y Roma.",
+     "keys": [
+      "Berlín,",
+      "París",
+      "Roma."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "1940 · EL CAMBIO",
+    "countries": [
+     {
+      "code": "ES",
+      "at": 0.4
+     },
+     {
+      "code": "DE",
+      "at": {
+       "line": "f2",
+       "off": 0.5
+      }
+     },
+     {
+      "code": "FR",
+      "at": {
+       "line": "f2",
+       "off": 0.9
+      }
+     },
+     {
+      "code": "IT",
+      "at": {
+       "line": "f2",
+       "off": 1.3
+      }
+     }
+    ],
+    "pins": [
+     {
+      "lon": 13.4,
+      "lat": 52.52,
+      "label": "BERLÍN",
+      "at": {
+       "line": "f2",
+       "off": 0.5
+      }
+     },
+     {
+      "lon": 2.35,
+      "lat": 48.86,
+      "label": "PARÍS",
+      "at": {
+       "line": "f2",
+       "off": 0.9
+      }
+     },
+     {
+      "lon": 12.5,
+      "lat": 41.9,
+      "label": "ROMA",
+      "at": {
+       "line": "f2",
+       "off": 1.3
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "photo",
+      "at": {
+       "line": "f1",
+       "off": 0.3
+      },
+      "image": "media/hora/03.jpg",
+      "credit": "Foto: cedida",
+      "label": "El reloj de la Puerta del Sol, en Madrid"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mapa",
+   "cam": [
+    -28,
+    32,
+    760
+   ],
+   "drift": [
+    8,
+    4,
+    1.25
+   ],
+   "lines": [
+    {
+     "id": "m1",
+     "text": "El problema: mira el mapa. La línea de Greenwich, la que marca la hora cero, pasa por España.",
+     "keys": [
+      "Greenwich,",
+      "hora",
+      "cero,"
+     ]
+    },
+    {
+     "id": "m2",
+     "text": "Portugal y Reino Unido, a nuestra altura, van una hora menos. Nosotros no.",
+     "keys": [
+      "Portugal",
+      "Reino",
+      "Unido,",
+      "no."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LA HORA CERO PASA POR ESPAÑA",
+    "frontlines": [
+     {
+      "pts": [
+       [
+        0,
+        84
+       ],
+       [
+        0,
+        82
+       ],
+       [
+        0,
+        80
+       ],
+       [
+        0,
+        78
+       ],
+       [
+        0,
+        76
+       ],
+       [
+        0,
+        74
+       ],
+       [
+        0,
+        72
+       ],
+       [
+        0,
+        70
+       ],
+       [
+        0,
+        68
+       ],
+       [
+        0,
+        66
+       ],
+       [
+        0,
+        64
+       ],
+       [
+        0,
+        62
+       ],
+       [
+        0,
+        60
+       ],
+       [
+        0,
+        58
+       ],
+       [
+        0,
+        56
+       ],
+       [
+        0,
+        54
+       ],
+       [
+        0,
+        52
+       ],
+       [
+        0,
+        50
+       ],
+       [
+        0,
+        48
+       ],
+       [
+        0,
+        46
+       ],
+       [
+        0,
+        44
+       ],
+       [
+        0,
+        42
+       ],
+       [
+        0,
+        40
+       ],
+       [
+        0,
+        38
+       ],
+       [
+        0,
+        36
+       ],
+       [
+        0,
+        34
+       ],
+       [
+        0,
+        32
+       ],
+       [
+        0,
+        30
+       ],
+       [
+        0,
+        28
+       ],
+       [
+        0,
+        26
+       ],
+       [
+        0,
+        24
+       ],
+       [
+        0,
+        22
+       ],
+       [
+        0,
+        20
+       ],
+       [
+        0,
+        18
+       ],
+       [
+        0,
+        16
+       ],
+       [
+        0,
+        14
+       ],
+       [
+        0,
+        12
+       ],
+       [
+        0,
+        10
+       ],
+       [
+        0,
+        8
+       ],
+       [
+        0,
+        6
+       ],
+       [
+        0,
+        4
+       ],
+       [
+        0,
+        2
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        -2
+       ],
+       [
+        0,
+        -4
+       ],
+       [
+        0,
+        -6
+       ],
+       [
+        0,
+        -8
+       ],
+       [
+        0,
+        -10
+       ],
+       [
+        0,
+        -12
+       ],
+       [
+        0,
+        -14
+       ],
+       [
+        0,
+        -16
+       ],
+       [
+        0,
+        -18
+       ],
+       [
+        0,
+        -20
+       ],
+       [
+        0,
+        -22
+       ],
+       [
+        0,
+        -24
+       ],
+       [
+        0,
+        -26
+       ],
+       [
+        0,
+        -28
+       ],
+       [
+        0,
+        -30
+       ],
+       [
+        0,
+        -32
+       ],
+       [
+        0,
+        -34
+       ],
+       [
+        0,
+        -36
+       ],
+       [
+        0,
+        -38
+       ],
+       [
+        0,
+        -40
+       ],
+       [
+        0,
+        -42
+       ],
+       [
+        0,
+        -44
+       ],
+       [
+        0,
+        -46
+       ],
+       [
+        0,
+        -48
+       ]
+      ],
+      "at": {
+       "line": "m1",
+       "off": 1.0
+      },
+      "dur": 2.4,
+      "color": [
+       255,
+       40,
+       40
+      ],
+      "width": 12
+     }
+    ],
+    "countries": [
+     {
+      "code": "ES",
+      "at": 0.4
+     },
+     {
+      "code": "PT",
+      "at": {
+       "line": "m2",
+       "off": 0.2
+      }
+     },
+     {
+      "code": "GB",
+      "at": {
+       "line": "m2",
+       "off": 0.8
+      }
+     }
+    ],
+    "flags": [
+     {
+      "code": "pt",
+      "xy": [
+       80,
+       640
+      ],
+      "at": {
+       "line": "m2",
+       "off": 0.2
+      }
+     },
+     {
+      "code": "gb",
+      "xy": [
+       80,
+       760
+      ],
+      "at": {
+       "line": "m2",
+       "off": 0.8
+      }
+     }
+    ],
+    "pins": [
+     {
+      "lon": 0,
+      "lat": 51.48,
+      "label": "GREENWICH",
+      "sub": "hora cero",
+      "at": {
+       "line": "m1",
+       "off": 2.2
+      }
+     },
+     {
+      "lon": -0.04,
+      "lat": 39.99,
+      "label": "CASTELLÓN",
+      "sub": "la línea pasa por aquí",
+      "at": {
+       "line": "m1",
+       "off": 3.2
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "hitler",
+   "cam": [
+    4,
+    48,
+    1100
+   ],
+   "lines": [
+    {
+     "id": "h1",
+     "text": "Mucha gente dice que lo hizo para hacerle un guiño a Hitler.",
+     "keys": [
+      "guiño",
+      "Hitler."
+     ]
+    },
+    {
+     "id": "h2",
+     "text": "Los astrónomos lo matizan: era para ir con la Europa de entonces.",
+     "keys": [],
+     "nocap": true
+    },
+    {
+     "id": "h3",
+     "text": "Pero cuando acabó la guerra, Reino Unido volvió a su hora… y España se quedó con la de Franco.",
+     "keys": [
+      "Reino",
+      "Unido",
+      "Franco."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿FUE POR HITLER?",
+    "countries": [
+     {
+      "code": "GB",
+      "at": {
+       "line": "h3",
+       "off": 0.4
+      }
+     },
+     {
+      "code": "ES",
+      "at": {
+       "line": "h3",
+       "off": 2.6
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "at": {
+       "line": "h2",
+       "off": -0.2
+      },
+      "reads": "h2",
+      "headline": "El bulo del huso horario nazi en España: nos roba sueño, pero nos alinea con Europa",
+      "date": "27 MAR 2026",
+      "keys": [],
+      "note": "Titular · fuente: Euronews",
+      "kind": "tv",
+      "outlet": "Euronews",
+      "color": [
+       0,
+       61,
+       165
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ti",
+   "cam": [
+    -8.5,
+    42.8,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "t1",
+     "text": "¿Y a ti qué? En verano, en Galicia, el sol se pone sobre las diez de la noche.",
+     "keys": [
+      "Galicia,",
+      "10",
+      "noche."
+     ],
+     "caption": "¿Y a ti qué? En verano, en Galicia, el sol se pone sobre las 10 de la noche."
+    },
+    {
+     "id": "t2",
+     "text": "Por eso muchos expertos creen que comemos y cenamos tan tarde: nuestro reloj va por delante del sol.",
+     "keys": [
+      "cenamos",
+      "tarde:",
+      "sol."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿Y A TI QUÉ?",
+    "pins": [
+     {
+      "lon": -9.26,
+      "lat": 42.88,
+      "label": "FISTERRA",
+      "sub": "puesta de sol a las 22:00",
+      "at": {
+       "line": "t1",
+       "off": 1.0
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "photo",
+      "at": {
+       "line": "t1",
+       "off": 0.2
+      },
+      "image": "media/hora/04.jpg",
+      "credit": "Foto: cedida",
+      "label": "Puesta de sol en Galicia"
+     },
+     {
+      "type": "photo",
+      "at": {
+       "line": "t2",
+       "off": 0.0
+      },
+      "image": "media/hora/05.jpg",
+      "credit": "Foto: cedida",
+      "label": "Cenar tarde: muy de aquí"
+     }
+    ]
+   }
+  },
+  {
+   "id": "europa",
+   "cam": [
+    4.35,
+    50.85,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "e1",
+     "text": "En dos mil veinticinco, España pidió a Europa dejar de cambiar la hora.",
+     "keys": [],
+     "nocap": true
+    },
+    {
+     "id": "e2",
+     "text": "Pero de momento no hay acuerdo, y la hora de Franco sigue ahí.",
+     "keys": [
+      "no",
+      "hay",
+      "acuerdo,",
+      "Franco"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿VA A CAMBIAR?",
+    "flags": [
+     {
+      "code": "eu",
+      "xy": [
+       80,
+       640
+      ],
+      "at": 0.4
+     }
+    ],
+    "people": [
+     {
+      "name": "Pedro Sánchez",
+      "role": "Presidente del Gobierno",
+      "xy": [
+       560,
+       800
+      ],
+      "at": {
+       "line": "e1",
+       "off": 0.1
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "at": {
+       "line": "e1",
+       "off": -0.2
+      },
+      "reads": "e1",
+      "headline": "El Gobierno propone a la Unión Europea acabar con el cambio de hora a partir de 2026",
+      "date": "20 OCT 2025",
+      "keys": [],
+      "note": "Titular · fuente: elDiario.es",
+      "kind": "paper",
+      "outlet": "elDiario.es",
+      "color": [
+       0,
+       90,
+       160
+      ]
+     },
+     {
+      "type": "photo",
+      "at": {
+       "line": "e2",
+       "off": 0.1
+      },
+      "image": "media/hora/06.jpg",
+      "credit": "Foto: cedida",
+      "label": "El Parlamento Europeo"
+     }
+    ]
+   }
+  },
+  {
+   "id": "outro",
+   "cam": [
+    -3.7,
+    40.4,
+    900
+   ],
+   "lead": 0.3,
+   "tail": 1.2,
+   "title": [
+    [
+     "¿PORTUGAL",
+     96,
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "O FRANCO?",
+     110,
+     [
+      235,
+      52,
+      52
+     ]
+    ],
+    [
+     "Te leo en comentarios",
+     46,
+     [
+      225,
+      225,
+      225
+     ]
+    ],
+    [
+     "@geo24news",
+     56,
+     [
+      235,
+      52,
+      52
+     ]
+    ]
+   ],
+   "lines": [
+    {
+     "id": "outro",
+     "text": "¿Tú volverías a la hora de Portugal o te quedas con la de Franco? Te leo en comentarios. Sígueme en G24 News.",
+     "keys": [],
+     "say": "¿Tú volverías a la hora de Portugal o te quedas con la de Franco? Te leo en comentarios. Sígueme en Ge veinticuatro News.",
+     "nocap": true
+    }
+   ],
+   "elements": {}
+  }
+ ]
+}

@@ -477,6 +477,7 @@ def pin(img, xy, label, sub=None, t=1.0):
         fs = F(24, "SemiBold")
         sw = tw(d, sub, fs)
         sx = lx if lx > x else lx + w + 28 - sw - 24
+        sx = min(max(sx, 20), W - 20 - sw - 24)
         d.rounded_rectangle((sx, y + 28, sx + sw + 24, y + 62), 8, fill=(255, 255, 255))
         d.text((sx + 12, y + 31), sub, font=fs, fill=(20, 20, 20))
 
@@ -704,7 +705,7 @@ class Video:
             a0 = self.at(s, cc.get("at", 1.0))
             draw_country(img, cc["code"], c, cc.get("flag"), cc.get("tint"), min(1, max(0, (t - a0) / 0.4)), cc.get("outline", True))
         for fl in el.get("frontlines", []):
-            polyline_draw(img, fl["pts"], c, t - self.at(s, fl["at"]), fl.get("dur", 1.5), tuple(fl.get("color", (255, 40, 40))))
+            polyline_draw(img, fl["pts"], c, t - self.at(s, fl["at"]), fl.get("dur", 1.5), tuple(fl.get("color", (255, 40, 40))), fl.get("width", 7))
         if el.get("tankers"):
             tankers(img, c, t - s["t0"])
         for dr in el.get("drones", []):
