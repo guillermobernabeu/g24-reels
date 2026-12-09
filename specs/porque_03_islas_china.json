@@ -50,12 +50,12 @@
    "lines": [
     {
      "id": "intro",
-     "text": "China está fabricando islas en mitad del mar. ¿Por qué?",
+     "text": "China ha fabricado una isla de la nada, en pocos meses, en mitad del mar. Te explico cómo… y para qué.",
      "keys": [
-      "fabricando",
-      "islas",
-      "¿Por",
-      "qué?"
+      "isla",
+      "nada,",
+      "cómo…",
+      "qué."
      ]
     }
    ],
@@ -71,53 +71,56 @@
    "lines": [
     {
      "id": "c1",
-     "text": "Echa arena sobre arrecifes de coral hasta que salen del agua.",
+     "text": "Paso uno: buscan un arrecife, unas rocas de coral que están justo debajo del agua.",
      "keys": [
-      "arena",
+      "Paso",
+      "1:",
       "coral"
-     ]
+     ],
+     "caption": "Paso 1: buscan un arrecife, unas rocas de coral que están justo debajo del agua."
     },
     {
      "id": "c2",
-     "text": "Este año ha terminado la primera parte de la que puede ser la isla más grande de la zona.",
+     "text": "Paso dos: barcos aspiradora chupan arena del fondo y la escupen encima, hasta que sale del agua.",
+     "keys": [
+      "Paso",
+      "2:",
+      "aspiradora",
+      "arena"
+     ],
+     "caption": "Paso 2: barcos aspiradora chupan arena del fondo y la escupen encima, hasta que sale del agua."
+    },
+    {
+     "id": "c3",
+     "text": "Paso tres: construyen. Esta se llama Antelope y mide casi seis kilómetros.",
      "keys": [],
      "nocap": true
     },
     {
-     "id": "c3",
-     "text": "Mide casi seis kilómetros, con una recta de más de tres que podría ser una pista para aviones.",
+     "id": "c4",
+     "text": "Y tiene una recta de más de tres kilómetros: justo lo que mide una pista de aviones.",
      "keys": [
-      "6",
-      "km,",
+      "3",
+      "km:",
       "pista",
       "aviones."
      ],
-     "caption": "Mide casi 6 km, con una recta de más de 3 que podría ser una pista para aviones."
+     "caption": "Y tiene una recta de más de 3 km: justo lo que mide una pista de aviones."
     }
    ],
    "elements": {
-    "pill": "ISLAS PARACEL",
+    "pill": "CÓMO SE HACE UNA ISLA",
     "countries": [
      {
       "code": "CN",
-      "tint": [
-       140,
-       0,
-       0
-      ],
       "at": 0.6
-     },
-     {
-      "code": "VN",
-      "flag": "vn",
-      "at": 1.0
      }
     ],
     "pins": [
      {
       "lon": 111.6,
       "lat": 16.47,
-      "label": "ARRECIFE ANTELOPE",
+      "label": "ANTELOPE",
       "sub": "isla nueva",
       "at": {
        "line": "c1",
@@ -130,36 +133,33 @@
       "type": "photo",
       "at": {
        "line": "c1",
-       "off": 0.1
-      },
-      "image": "media/porque/cn/05.jpg",
-      "credit": "Imagen: Victor Robert Lee · Airbus",
-      "label": "Dragas chinas echando arena (arrecife Subi)"
-     },
-     {
-      "type": "photo",
-      "at": {
-       "line": "c1",
-       "off": 1.6
+       "off": 0.4
       },
       "image": "media/porque/cn/02.jpg",
       "credit": "Imagen: Planet Labs · BBC",
       "focus_y": 0.3,
-      "label": "Antelope: de arrecife a isla en 6 meses"
+      "label": "Antelope: de arrecife a isla en pocos meses"
+     },
+     {
+      "type": "photo",
+      "at": {
+       "line": "c2",
+       "off": 0.2
+      },
+      "image": "media/porque/cn/05.jpg",
+      "credit": "Imagen: Victor Robert Lee · Airbus",
+      "label": "Barcos aspiradora echando arena"
      },
      {
       "type": "news",
       "at": {
-       "line": "c2",
+       "line": "c3",
        "off": -0.2
       },
-      "reads": "c2",
+      "reads": "c3",
       "headline": "China completa la primera fase de obras en un arrecife disputado del mar de China Meridional, según imágenes",
       "date": "19 AGO 2026",
-      "keys": [
-       "primera",
-       "fase"
-      ],
+      "keys": [],
       "kind": "agency",
       "outlet": "Reuters",
       "color": [
@@ -172,12 +172,12 @@
      {
       "type": "photo",
       "at": {
-       "line": "c3",
-       "off": 0.2
+       "line": "c4",
+       "off": 0.1
       },
       "image": "media/porque/cn/03.jpg",
       "credit": "Imagen: Vantor · Open Source Centre",
-      "label": "Obras en Antelope, febrero de 2026"
+      "label": "Obras en Antelope (febrero de 2026)"
      }
     ]
    }
@@ -187,44 +187,45 @@
    "cam": [
     113.5,
     12,
-    4800
+    1400
    ],
    "lines": [
     {
      "id": "p1",
-     "text": "¿Para qué? Por este mar pasa una gran parte del comercio del mundo.",
+     "text": "¿Y para qué tanto esfuerzo? Este mar es como una autopista: por aquí pasa una parte enorme de lo que se compra en el mundo.",
      "keys": [
-      "¿Para",
-      "qué?",
-      "comercio"
+      "autopista:",
+      "enorme"
      ]
     },
     {
      "id": "p2",
-     "text": "En sus aguas hay pesca, y debajo, petróleo y gas.",
+     "text": "Además, tiene mucho pescado, y petróleo y gas escondidos bajo el fondo.",
      "keys": [
-      "pesca,",
+      "pescado,",
       "petróleo",
-      "gas."
+      "gas"
      ]
     },
     {
      "id": "p3",
-     "text": "Con islas, pistas y bases, China puede vigilarlo todo.",
+     "text": "Con islas, pistas y puertos en medio, China puede vigilar quién pasa. Como poner torres de vigilancia en la autopista.",
      "keys": [
-      "bases,",
-      "vigilarlo",
-      "todo."
+      "vigilar",
+      "torres"
      ]
     }
    ],
    "elements": {
-    "pill": "MAR DE CHINA MERIDIONAL",
+    "pill": "PARA QUÉ LA QUIERE",
     "tankers": true,
-    "countries": [
+    "flags": [
      {
-      "code": "CN",
-      "flag": "cn",
+      "code": "cn",
+      "xy": [
+       80,
+       640
+      ],
       "at": 0.6
      }
     ],
@@ -233,7 +234,7 @@
       "lon": 112.89,
       "lat": 9.55,
       "label": "FIERY CROSS",
-      "sub": "pista de 3 km",
+      "sub": "isla con pista",
       "at": {
        "line": "p3",
        "off": 0.2
@@ -258,7 +259,7 @@
       },
       "image": "media/porque/cn/01.jpg",
       "credit": "Foto: NASA (ISS)",
-      "label": "Luces de barcos de pesca, desde el espacio"
+      "label": "Luces de barcos de pesca vistas desde el espacio"
      },
      {
       "type": "photo",
@@ -269,7 +270,7 @@
       "image": "media/porque/cn/04.jpg",
       "credit": "Imagen: CSIS AMTI",
       "focus_y": 0.5,
-      "label": "Fiery Cross: una isla con pista y puerto"
+      "label": "Fiery Cross: otra isla china con pista y puerto"
      }
     ]
    }
@@ -279,62 +280,55 @@
    "cam": [
     114,
     13,
-    5200
+    1500
    ],
    "lines": [
     {
      "id": "q1",
-     "text": "Pero Vietnam y Filipinas también dicen que esas aguas son suyas.",
+     "text": "El problema: Vietnam y Filipinas dicen que ese mar también es suyo.",
      "keys": [
       "Vietnam",
       "Filipinas",
-      "suyas."
+      "suyo."
      ]
     },
     {
      "id": "q2",
-     "text": "Y la ley del mar no da aguas propias a una isla hecha a mano.",
+     "text": "Y las normas del mar que firmaron casi todos los países dicen que una isla hecha a mano no te da el agua de alrededor.",
      "keys": [
-      "ley",
-      "del",
-      "mar",
-      "mano."
+      "hecha",
+      "a",
+      "mano"
      ]
     },
     {
      "id": "q3",
-     "text": "China dice que la isla será para uso civil: el tiempo, la pesca y la ciencia.",
+     "text": "China responde que no es militar: que es para el tiempo, la pesca y la ciencia.",
      "keys": [
-      "uso",
-      "civil:"
+      "tiempo,",
+      "pesca",
+      "ciencia."
+     ]
+    },
+    {
+     "id": "q4",
+     "text": "Una isla falsa… pero con un poder muy real.",
+     "keys": [
+      "falsa…",
+      "real."
      ]
     }
    ],
    "elements": {
-    "pill": "AGUAS EN DISPUTA",
+    "pill": "EL PROBLEMA",
     "countries": [
      {
       "code": "VN",
-      "flag": "vn",
       "at": 0.6
      },
      {
       "code": "PH",
-      "flag": "ph",
       "at": 0.9
-     },
-     {
-      "code": "CN",
-      "tint": [
-       140,
-       0,
-       0
-      ],
-      "outline": false,
-      "at": {
-       "line": "q3",
-       "off": 0.0
-      }
      }
     ],
     "flags": [
@@ -410,9 +404,9 @@
    "lines": [
     {
      "id": "outro",
-     "text": "Sígueme en G24 News. Dime en comentarios qué país quieres en el próximo.",
+     "text": "Sígueme en G24 News. Y dime en comentarios qué país quieres en el próximo vídeo.",
      "keys": [],
-     "say": "Sígueme en Ge veinticuatro News. Dime en comentarios qué país quieres en el próximo.",
+     "say": "Sígueme en Ge veinticuatro News. Y dime en comentarios qué país quieres en el próximo vídeo.",
      "nocap": true
     }
    ],

@@ -50,13 +50,22 @@
    "lines": [
     {
      "id": "intro",
-     "text": "¿Por qué Trump quiere Groenlandia, la isla más grande del mundo? Tres razones.",
+     "text": "Trump quiere quedarse con una isla de hielo donde vive menos gente que en Ávila.",
      "keys": [
-      "Groenlandia?",
-      "3",
-      "razones."
-     ],
-     "caption": "¿Por qué Trump quiere Groenlandia? 3 razones."
+      "isla",
+      "hielo",
+      "Ávila."
+     ]
+    },
+    {
+     "id": "intro2",
+     "text": "Parece una locura… hasta que miras el mapa. Te doy tres pistas.",
+     "keys": [
+      "locura…",
+      "mapa.",
+      "tres",
+      "pistas."
+     ]
     }
    ],
    "elements": {}
@@ -71,38 +80,37 @@
    "lines": [
     {
      "id": "g1",
-     "text": "Razón uno: el sitio. Groenlandia está justo entre Estados Unidos y Rusia.",
+     "text": "Pista uno: está justo en medio, entre Estados Unidos y Rusia.",
      "keys": [
-      "sitio.",
-      "EE.",
-      "UU.",
-      "Rusia."
+      "Pista",
+      "1:",
+      "medio,"
      ],
-     "caption": "Razón 1: el sitio. Groenlandia está justo entre EE. UU. y Rusia."
+     "caption": "Pista 1: está justo en medio, entre EE. UU. y Rusia."
     },
     {
      "id": "g2",
-     "text": "Por encima pasa el camino más corto de un misil ruso hacia Estados Unidos.",
+     "text": "Si Rusia lanzara un misil contra Estados Unidos, el camino más corto pasaría por encima de la isla.",
      "keys": [
+      "misil",
       "más",
-      "corto",
-      "misil"
+      "corto"
      ],
-     "caption": "Por encima pasa el camino más corto de un misil ruso hacia EE. UU."
+     "caption": "Si Rusia lanzara un misil contra EE. UU., el camino más corto pasaría por encima de la isla."
     },
     {
      "id": "g3",
-     "text": "Por eso Estados Unidos ya tiene allí una base militar: Pituffik.",
+     "text": "Por eso Estados Unidos ya tiene allí una base, Pituffik, que vigila el cielo día y noche.",
      "keys": [
-      "base",
-      "militar:",
-      "Pituffik."
+      "base,",
+      "vigila",
+      "cielo"
      ],
-     "caption": "Por eso EE. UU. ya tiene allí una base militar: Pituffik."
+     "caption": "Por eso EE. UU. ya tiene allí una base, Pituffik, que vigila el cielo día y noche."
     }
    ],
    "elements": {
-    "pill": "GROENLANDIA",
+    "pill": "PISTA 1 · ESTÁ EN MEDIO",
     "countries": [
      {
       "code": "GL",
@@ -187,7 +195,7 @@
       },
       "image": "media/porque/gl/02.jpg",
       "credit": "Foto: NASA",
-      "label": "Bahía junto a la base de Pituffik"
+      "label": "La bahía de la base de Pituffik"
      },
      {
       "type": "photo",
@@ -197,7 +205,7 @@
       },
       "image": "media/porque/gl/01.jpg",
       "credit": "Foto: NASA",
-      "label": "Avión en la base de Pituffik"
+      "label": "Un avión en la base de Pituffik"
      }
     ]
    }
@@ -212,35 +220,37 @@
    "lines": [
     {
      "id": "m1",
-     "text": "Razón dos: lo que hay debajo. Bajo el hielo hay tierras raras.",
+     "text": "Pista dos: lo que hay debajo del hielo. Metales que necesitan tu móvil, los coches eléctricos y los aviones de guerra.",
      "keys": [
-      "debajo.",
-      "tierras",
-      "raras."
+      "Pista",
+      "2:",
+      "móvil,",
+      "eléctricos"
      ],
-     "caption": "Razón 2: lo que hay debajo. Bajo el hielo hay tierras raras."
+     "caption": "Pista 2: lo que hay debajo del hielo. Metales que necesitan tu móvil, los coches eléctricos y los aviones de guerra."
     },
     {
      "id": "m2",
-     "text": "Son los metales de los móviles, los coches eléctricos y los misiles.",
+     "text": "Se llaman tierras raras. Y hoy casi todas pasan por China antes de llegar a las fábricas.",
      "keys": [
-      "móviles,",
-      "coches",
-      "misiles."
+      "tierras",
+      "raras.",
+      "China"
      ]
     },
     {
      "id": "m3",
-     "text": "Y hoy casi todo su refinado lo controla China.",
+     "text": "O sea: si China dice que no, muchas fábricas se quedan sin piezas. Groenlandia sería otra salida.",
      "keys": [
-      "casi",
-      "todo",
-      "China."
+      "sin",
+      "piezas.",
+      "otra",
+      "salida."
      ]
     }
    ],
    "elements": {
-    "pill": "GROENLANDIA · MINERALES",
+    "pill": "PISTA 2 · LO QUE HAY DEBAJO",
     "countries": [
      {
       "code": "GL",
@@ -255,7 +265,7 @@
       "sub": "sur de Groenlandia",
       "at": {
        "line": "m1",
-       "off": 1.2
+       "off": 2.0
       }
      }
     ],
@@ -267,8 +277,8 @@
        640
       ],
       "at": {
-       "line": "m3",
-       "off": 0.3
+       "line": "m2",
+       "off": 1.4
       }
      }
     ],
@@ -281,33 +291,33 @@
       },
       "image": "media/porque/gl/03.jpg",
       "credit": "Foto: NASA",
-      "label": "El hielo de Groenlandia, desde el aire"
+      "label": "El hielo de Groenlandia desde el aire"
+     },
+     {
+      "type": "photo",
+      "at": {
+       "line": "m1",
+       "off": 3.2
+      },
+      "image": "media/porque/gl/05.jpg",
+      "credit": "Foto: cedida",
+      "label": "Montañas llenas de minerales"
      },
      {
       "type": "photo",
       "at": {
        "line": "m2",
-       "off": 0.0
-      },
-      "image": "media/porque/gl/05.jpg",
-      "credit": "Foto: cedida",
-      "label": "Montañas ricas en minerales"
-     },
-     {
-      "type": "photo",
-      "at": {
-       "line": "m3",
-       "off": 0.2
+       "off": 1.2
       },
       "image": "media/porque/gl/04.jpg",
       "credit": "Imagen: NASA",
-      "label": "Bayan Obo (China): la mayor mina de tierras raras"
+      "label": "La mayor mina de tierras raras está en China"
      }
     ]
    }
   },
   {
-   "id": "acuerdo",
+   "id": "puerta",
    "cam": [
     -25,
     64,
@@ -316,32 +326,42 @@
    "lines": [
     {
      "id": "a1",
-     "text": "Razón tres: que China y Rusia no lleguen antes.",
+     "text": "Pista tres: el hielo se está derritiendo, y se abren caminos nuevos por el mar, justo al lado de la isla.",
      "keys": [
-      "China",
-      "Rusia",
-      "antes."
+      "Pista",
+      "3:",
+      "derritiendo,",
+      "caminos"
      ],
-     "caption": "Razón 3: que China y Rusia no lleguen antes."
+     "caption": "Pista 3: el hielo se está derritiendo, y se abren caminos nuevos por el mar, justo al lado de la isla."
     },
     {
      "id": "a2",
-     "text": "En septiembre, Trump anunció un acuerdo con Dinamarca y Groenlandia.",
+     "text": "Por eso, en septiembre, Trump anunció un acuerdo para controlar la seguridad de Groenlandia para siempre.",
      "keys": [],
      "nocap": true
     },
     {
      "id": "a3",
-     "text": "Pero Dinamarca insiste en que la isla sigue siendo suya.",
+     "text": "Dinamarca, de la que forma parte la isla, dice que sigue siendo suya.",
      "keys": [
       "sigue",
       "siendo",
       "suya."
      ]
+    },
+    {
+     "id": "a4",
+     "text": "Así que no es solo hielo: es un vigilante, una mina y una puerta. Todo en una isla.",
+     "keys": [
+      "vigilante,",
+      "mina",
+      "puerta."
+     ]
     }
    ],
    "elements": {
-    "pill": "DINAMARCA · GROENLANDIA",
+    "pill": "PISTA 3 · UNA PUERTA",
     "countries": [
      {
       "code": "GL",
@@ -350,8 +370,8 @@
      {
       "code": "DK",
       "at": {
-       "line": "a2",
-       "off": 0.4
+       "line": "a3",
+       "off": 0.0
       }
      }
     ],
@@ -363,8 +383,8 @@
        640
       ],
       "at": {
-       "line": "a2",
-       "off": 0.4
+       "line": "a3",
+       "off": 0.0
       }
      }
     ],
@@ -373,7 +393,7 @@
       "lon": -51.7,
       "lat": 64.18,
       "label": "NUUK",
-      "sub": "capital",
+      "sub": "la capital",
       "at": {
        "line": "a1",
        "off": 0.6
@@ -422,10 +442,7 @@
       "reads": "a2",
       "headline": "Trump anuncia acuerdo por Groenlandia: «otorga a Estados Unidos el control permanente sobre la seguridad»",
       "date": "18 SEP 2026",
-      "keys": [
-       "control",
-       "permanente"
-      ],
+      "keys": [],
       "kind": "paper",
       "outlet": "Expansión",
       "color": [
@@ -479,9 +496,9 @@
    "lines": [
     {
      "id": "outro",
-     "text": "Sígueme en G24 News. En el próximo vídeo: por qué todos quieren el Ártico.",
+     "text": "Sígueme en G24 News. En el próximo vídeo: el atajo que aparece cuando se derrite el hielo.",
      "keys": [],
-     "say": "Sígueme en Ge veinticuatro News. En el próximo vídeo: por qué todos quieren el Ártico.",
+     "say": "Sígueme en Ge veinticuatro News. En el próximo vídeo: el atajo que aparece cuando se derrite el hielo.",
      "nocap": true
     }
    ],

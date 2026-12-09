@@ -12,6 +12,7 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 A = lambda p: os.path.join(BASE, "assets", p)
 F = lambda s, w="Bold": ImageFont.truetype(f"/usr/share/fonts/opentype/inter/Inter-{w}.otf", s)
 RED = (235, 52, 52)
+LABEL_BG, LABEL_FG = (255, 200, 40), (15, 15, 15)   # rótulos de foto: amarillo, distinto de los subtítulos
 GAP, FLY = 0.06, 1.6
 
 # ---------------- texturas ----------------
@@ -166,8 +167,11 @@ def caption(img, text, keys, t, dur, y=330):
     g = next(gr for gr in groups if i in gr)
     g0 = g[0]
     chunk = words[g0:g[-1] + 1]
-    f = F(72, "Black")
     d = ImageDraw.Draw(img)
+    fs = 72
+    while fs > 44 and tw(d, " ".join(chunk), F(fs, "Black")) > W - 100:
+        fs -= 4
+    f = F(fs, "Black")
     x = (W - tw(d, " ".join(chunk), f)) / 2
     for j, w in enumerate(chunk):
         if g0 + j <= i:
@@ -248,8 +252,8 @@ def news_card(img, c, t, read_t, read_dur, y0=1150):
         for w in ln:
             ww = tw(d, w, fh)
             if wi < n_read:
-                d.rectangle((x - 4, ty + 6, x + ww + 6, ty + 60), fill=(255, 196, 204))
-            col = (200, 20, 30) if w.strip(".,:;«»'\"") in keys else (18, 18, 18)
+                d.rectangle((x - 4, ty + 6, x + ww + 6, ty + 60), fill=(255, 236, 160))
+            col = (18, 18, 18)
             d.text((x, ty), w, font=fh, fill=col)
             x += ww + tw(d, " ", fh)
             wi += 1
@@ -300,10 +304,19 @@ def photo_card(img, c, t, y0=1080):
     img.paste(mm, (x0, y), mask)
     d = ImageDraw.Draw(img)
     if c.get("label"):
-        fl = F(40, "Black")
-        lw = tw(d, c["label"].upper(), fl)
-        d.rounded_rectangle((x0 + 24, y + 24, x0 + 24 + lw + 36, y + 90), 14, fill=RED)
-        d.text((x0 + 42, y + 34), c["label"].upper(), font=fl, fill=(255, 255, 255))
+        lab = c["label"].upper()
+        maxw = bw - 100
+        for fs in (40, 36, 32):
+            fl = F(fs, "Black")
+            lines = [" ".join(l) for l in wrap(d, lab, fl, maxw)]
+            if len(lines) <= 2:
+                break
+        lh = fs + 14
+        boxw = max(tw(d, l, fl) for l in lines) + 44
+        bx0 = (x0 + x1) / 2 - boxw / 2
+        d.rounded_rectangle((bx0, y + 24, bx0 + boxw, y + 24 + lh * len(lines) + 22), 14, fill=LABEL_BG)
+        for i, l in enumerate(lines):
+            d.text(((x0 + x1) / 2 - tw(d, l, fl) / 2, y + 34 + i * lh), l, font=fl, fill=LABEL_FG)
     cr = c.get("credit", "")
     if cr:
         fc = F(24, "SemiBold")
@@ -329,7 +342,7 @@ def stat_card(img, c, t, y0=1150):
     for i, (big, label) in enumerate(rows):
         kk = ease((t - 0.25 - i * 0.35) / 0.4)
         if kk > 0:
-            d.text((x0 + 40, ry), big, font=F(72, "Black"), fill=RED + (int(255 * kk),))
+            d.text((x0 + 40, ry), big, font=F(72, "Black"), fill=(25, 80, 180) + (int(255 * kk),))
             d.text((x0 + 60 + tw(d, big, F(72, "Black")), ry + 24), label, font=F(34, "SemiBold"), fill=(40, 40, 40, int(255 * kk)))
         ry += 96
     d.text((x0 + 40, ry + 4), c.get("note", ""), font=F(24, "Medium"), fill=(130, 130, 130))
@@ -457,6 +470,7 @@ def pin(img, xy, label, sub=None, t=1.0):
     f = F(30, "Black")
     w = tw(d, label, f)
     lx = x + 24 if x + 24 + w + 28 < W - 20 else x - 24 - w - 28
+    lx = min(max(lx, 20), W - 20 - w - 28)
     d.rounded_rectangle((lx, y - 26, lx + w + 28, y + 22), 10, fill=(15, 15, 15))
     d.text((lx + 14, y - 22), label, font=f, fill=(255, 255, 255))
     if sub:
@@ -555,7 +569,10 @@ def drones(img, a, b, cam, t, n=6, dur=3.0):
 
 def pill(img, text, color=RED, y=480):
     d = ImageDraw.Draw(img)
-    f = F(40, "Black")
+    fs = 40
+    while fs > 26 and tw(d, text, F(fs, "Black")) > W - 160:
+        fs -= 2
+    f = F(fs, "Black")
     w = tw(d, text, f)
     x = (W - w) / 2 - 30
     d.rounded_rectangle((x, y, x + w + 60, y + 70), 35, fill=color)

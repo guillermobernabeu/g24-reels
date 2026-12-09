@@ -20,8 +20,8 @@
    "title_until": 2.2,
    "title": [
     [
-     "¿POR QUÉ TODOS",
-     80,
+     "EL ATAJO",
+     110,
      [
       255,
       255,
@@ -29,7 +29,7 @@
      ]
     ],
     [
-     "QUIEREN",
+     "QUE ABRE",
      84,
      [
       255,
@@ -38,8 +38,8 @@
      ]
     ],
     [
-     "EL ÁRTICO?",
-     136,
+     "EL DESHIELO",
+     112,
      [
       235,
       52,
@@ -50,16 +50,140 @@
    "lines": [
     {
      "id": "intro",
-     "text": "El hielo del Ártico se derrite, y ahora todos lo quieren. ¿Por qué?",
+     "text": "Hay un atajo en el mar que solo existe porque el hielo se está derritiendo. Y todos lo quieren.",
      "keys": [
-      "derrite,",
-      "todos",
-      "¿Por",
-      "qué?"
+      "atajo",
+      "derritiendo.",
+      "todos"
      ]
     }
    ],
    "elements": {}
+  },
+  {
+   "id": "abajo",
+   "cam": [
+    50,
+    32,
+    620
+   ],
+   "lines": [
+    {
+     "id": "r1",
+     "text": "Casi todo lo que compras hecho en China llega en barco. Y el camino normal va por abajo, dando media vuelta al mundo.",
+     "keys": [
+      "barco.",
+      "abajo,",
+      "media",
+      "vuelta"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "EL CAMINO DE SIEMPRE",
+    "countries": [
+     {
+      "code": "CN",
+      "at": 0.5
+     }
+    ],
+    "frontlines": [
+     {
+      "pts": [
+       [
+        121.5,
+        29.9
+       ],
+       [
+        114,
+        18
+       ],
+       [
+        104,
+        2
+       ],
+       [
+        95,
+        6
+       ],
+       [
+        80,
+        6
+       ],
+       [
+        60,
+        13
+       ],
+       [
+        43.4,
+        12.6
+       ],
+       [
+        38,
+        20
+       ],
+       [
+        32.5,
+        30
+       ],
+       [
+        25,
+        34
+       ],
+       [
+        10,
+        37.5
+       ],
+       [
+        -5.6,
+        36
+       ],
+       [
+        -10,
+        43
+       ],
+       [
+        -5,
+        48.5
+       ],
+       [
+        4.4,
+        51.9
+       ]
+      ],
+      "at": {
+       "line": "r1",
+       "off": 2.0
+      },
+      "dur": 3.0,
+      "color": [
+       255,
+       255,
+       255
+      ]
+     }
+    ],
+    "pins": [
+     {
+      "lon": 121.5,
+      "lat": 29.9,
+      "label": "CHINA",
+      "at": {
+       "line": "r1",
+       "off": 0.8
+      }
+     },
+     {
+      "lon": 4.4,
+      "lat": 51.9,
+      "label": "EUROPA",
+      "at": {
+       "line": "r1",
+       "off": 4.0
+      }
+     }
+    ]
+   }
   },
   {
    "id": "atajo",
@@ -70,55 +194,24 @@
    ],
    "lines": [
     {
-     "id": "r1",
-     "text": "Porque se abre un atajo: un camino por mar de China a Europa, por encima de Rusia.",
-     "keys": [
-      "atajo:",
-      "China",
-      "Europa,"
-     ]
-    },
-    {
      "id": "r2",
-     "text": "En agosto, un barco chino hizo la ruta en unos veinte días: la mitad de lo normal.",
+     "text": "Pero en agosto, un barco chino hizo otro camino: por arriba, cruzando el Ártico.",
      "keys": [],
      "nocap": true
     },
     {
      "id": "r3",
-     "text": "Y así se libra de Ormuz y del mar Rojo.",
+     "text": "Tardó unos veinte días: la mitad de lo normal. Y sin pasar cerca de zonas en guerra.",
      "keys": [
-      "Ormuz",
-      "Rojo."
-     ]
+      "20",
+      "días:",
+      "mitad"
+     ],
+     "caption": "Tardó unos 20 días: la mitad de lo normal. Y sin pasar cerca de zonas en guerra."
     }
    ],
    "elements": {
-    "pill": "RUTA DEL ÁRTICO",
-    "countries": [
-     {
-      "code": "CN",
-      "at": 0.7
-     }
-    ],
-    "flags": [
-     {
-      "code": "cn",
-      "xy": [
-       80,
-       640
-      ],
-      "at": 0.7
-     },
-     {
-      "code": "ru",
-      "xy": [
-       80,
-       760
-      ],
-      "at": 1.0
-     }
-    ],
+    "pill": "EL ATAJO POR ARRIBA",
     "frontlines": [
      {
       "pts": [
@@ -184,10 +277,10 @@
        ]
       ],
       "at": {
-       "line": "r1",
+       "line": "r2",
        "off": 0.6
       },
-      "dur": 2.4,
+      "dur": 2.6,
       "color": [
        255,
        255,
@@ -195,39 +288,17 @@
       ]
      }
     ],
-    "pins": [
+    "flags": [
      {
-      "lon": 121.5,
-      "lat": 29.9,
-      "label": "NINGBO",
-      "sub": "China",
-      "at": {
-       "line": "r1",
-       "off": 0.8
-      }
-     },
-     {
-      "lon": 4.4,
-      "lat": 51.9,
-      "label": "ROTTERDAM",
-      "sub": "Europa",
-      "at": {
-       "line": "r1",
-       "off": 2.2
-      }
+      "code": "cn",
+      "xy": [
+       80,
+       640
+      ],
+      "at": 0.5
      }
     ],
     "cards": [
-     {
-      "type": "photo",
-      "at": {
-       "line": "r1",
-       "off": 0.2
-      },
-      "image": "media/porque/ar/01.jpg",
-      "credit": "Foto: NASA",
-      "label": "El hielo del Ártico, visto desde el espacio"
-     },
      {
       "type": "news",
       "at": {
@@ -237,11 +308,7 @@
       "reads": "r2",
       "headline": "¿Puede la nueva ruta del Ártico de China sustituir a los pasos de Oriente Medio?",
       "date": "17 AGO 2026",
-      "keys": [
-       "ruta",
-       "del",
-       "Ártico"
-      ],
+      "keys": [],
       "kind": "tv",
       "outlet": "Al Jazeera",
       "color": [
@@ -259,7 +326,7 @@
       },
       "image": "media/porque/ar/05.jpg",
       "credit": "Foto: cedida",
-      "label": "El «Dubai Tower», el barco chino del Ártico"
+      "label": "El «Dubai Tower», el barco chino del atajo"
      }
     ]
    }
@@ -274,36 +341,36 @@
    "lines": [
     {
      "id": "u1",
-     "text": "Pero el camino pasa por la costa de Rusia, y Rusia cobra por usarlo.",
+     "text": "Pero hay un problema: el atajo pasa pegado a la costa de Rusia. Y Rusia cobra por usarlo.",
      "keys": [
-      "Rusia,",
+      "problema:",
+      "Rusia.",
       "cobra"
      ]
     },
     {
      "id": "u2",
-     "text": "Este año ha batido su récord: más de cuarenta millones de toneladas.",
+     "text": "Además, todavía hay hielo. Hacen falta rompehielos: barcos gigantes que abren el camino. Y el que más tiene es Rusia.",
      "keys": [
-      "récord:",
-      "40",
-      "millones"
-     ],
-     "caption": "Este año ha batido su récord: más de 40 millones de toneladas."
+      "rompehielos:",
+      "abren",
+      "camino."
+     ]
     },
     {
      "id": "u3",
-     "text": "Y quiere abrirlo todo el año a partir de dos mil veintisiete.",
+     "text": "Este año ha pasado por ahí más carga que nunca. Y Rusia quiere tenerlo abierto todo el año desde dos mil veintisiete.",
      "keys": [
-      "todo",
-      "el",
-      "año",
+      "más",
+      "que",
+      "nunca.",
       "2027."
      ],
-     "caption": "Y quiere abrirlo todo el año a partir de 2027."
+     "caption": "Este año ha pasado por ahí más carga que nunca. Y Rusia quiere tenerlo abierto todo el año desde 2027."
     }
    ],
    "elements": {
-    "pill": "RUSIA · RUTA DEL NORTE",
+    "pill": "EL DUEÑO DEL ATAJO",
     "countries": [
      {
       "code": "RU",
@@ -368,51 +435,38 @@
        "line": "u1",
        "off": 0.2
       },
+      "image": "media/porque/ar/01.jpg",
+      "credit": "Foto: NASA",
+      "label": "El hielo del Ártico desde el espacio"
+     },
+     {
+      "type": "photo",
+      "at": {
+       "line": "u2",
+       "off": 0.6
+      },
       "image": "media/porque/ar/06.jpg",
       "credit": "Foto: cedida",
-      "label": "El rompehielos nuclear ruso «Arktika»"
+      "label": "Un rompehielos nuclear ruso"
      },
      {
       "type": "stat",
       "at": {
-       "line": "u2",
+       "line": "u3",
        "off": 0.0
       },
-      "title": "La ruta rusa del Ártico",
+      "title": "El atajo ruso del Ártico",
       "rows": [
        [
-        "+40 M",
-        "toneladas en 2026, récord"
+        "Récord",
+        "más carga que nunca en 2026"
        ],
        [
         "2027",
-        "abierta todo el año"
+        "abierto todo el año"
        ]
       ],
-      "note": "Fuente: gCaptain (23 y 16 nov 2026)"
-     },
-     {
-      "type": "news",
-      "at": {
-       "line": "u3",
-       "off": 0.2
-      },
-      "reads": "u3",
-      "headline": "Rusia empezará a navegar la ruta del Ártico todo el año a principios de 2027",
-      "date": "16 NOV 2026",
-      "keys": [
-       "todo",
-       "el",
-       "año"
-      ],
-      "kind": "paper",
-      "outlet": "gCaptain",
-      "color": [
-       0,
-       70,
-       140
-      ],
-      "note": "Titular traducido · fuente: gCaptain"
+      "note": "Fuente: gCaptain (16 y 23 nov 2026)"
      }
     ]
    }
@@ -427,26 +481,33 @@
    "lines": [
     {
      "id": "e1",
-     "text": "¿Y Estados Unidos? Va por detrás.",
+     "text": "¿Y Estados Unidos? Solo toca el Ártico por Alaska, y se ha quedado atrás.",
      "keys": [
-      "EE.",
-      "UU.?",
-      "detrás."
+      "Alaska,",
+      "atrás."
      ],
-     "caption": "¿Y EE. UU.? Va por detrás."
+     "caption": "¿Y EE. UU.? Solo toca el Ártico por Alaska, y se ha quedado atrás."
     },
     {
      "id": "e2",
-     "text": "Solo toca el Ártico por Alaska. Por eso Trump quiere Groenlandia: para no quedarse fuera.",
+     "text": "¿Te acuerdas de Groenlandia? Es la otra puerta del Ártico. Ahora entiendes por qué Trump la quiere.",
      "keys": [
-      "Alaska.",
-      "Groenlandia:",
-      "fuera."
+      "Groenlandia?",
+      "otra",
+      "puerta"
+     ]
+    },
+    {
+     "id": "e3",
+     "text": "Cuanto más se derrite el hielo, más vale tener la llave del atajo.",
+     "keys": [
+      "llave",
+      "atajo."
      ]
     }
    ],
    "elements": {
-    "pill": "ESTADOS UNIDOS",
+    "pill": "LA OTRA PUERTA",
     "countries": [
      {
       "code": "US",
@@ -456,7 +517,7 @@
       "code": "GL",
       "at": {
        "line": "e2",
-       "off": 1.6
+       "off": 0.8
       }
      }
     ],
@@ -468,16 +529,27 @@
        640
       ],
       "at": 0.7
+     },
+     {
+      "code": "gl",
+      "xy": [
+       80,
+       760
+      ],
+      "at": {
+       "line": "e2",
+       "off": 0.8
+      }
      }
     ],
     "pins": [
      {
-      "lon": -168.9,
-      "lat": 65.8,
-      "label": "ESTRECHO DE BERING",
+      "lon": -150,
+      "lat": 64.8,
+      "label": "ALASKA",
       "at": {
-       "line": "e2",
-       "off": 0.2
+       "line": "e1",
+       "off": 1.4
       }
      }
     ],
@@ -486,11 +558,11 @@
       "type": "photo",
       "at": {
        "line": "e1",
-       "off": 0.1
+       "off": 0.2
       },
       "image": "media/porque/ar/02.jpg",
       "credit": "Foto: NASA",
-      "label": "Rompehielos de EE. UU. en el Ártico"
+      "label": "Científicos de EE. UU. sobre el hielo del Ártico"
      }
     ]
    }
@@ -536,9 +608,9 @@
    "lines": [
     {
      "id": "outro",
-     "text": "Sígueme en G24 News. En el próximo vídeo: por qué China fabrica islas en el mar.",
+     "text": "Sígueme en G24 News. En el próximo vídeo: la isla que China ha fabricado de la nada.",
      "keys": [],
-     "say": "Sígueme en Ge veinticuatro News. En el próximo vídeo: por qué China fabrica islas en el mar.",
+     "say": "Sígueme en Ge veinticuatro News. En el próximo vídeo: la isla que China ha fabricado de la nada.",
      "nocap": true
     }
    ],
