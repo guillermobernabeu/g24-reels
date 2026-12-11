@@ -63,4 +63,25 @@ Gasto: unos 500 caracteres por vídeo.
 - **Imágenes reales de la noticia** en cada tarjeta siempre que se pueda, con su crédito. Solo imágenes de uso libre: fotos de gobiernos de EE. UU. (dominio público: defense.gov, state.gov, navy.mil, NASA), webs oficiales con licencia CC BY (citar autor) o imágenes que pase el usuario. Nada de fotos de agencias o periódicos (AP, Reuters, EFE…), y no descargues fotos de líderes: van en la ficha con hueco para foto y las pone el usuario. Si no hay imagen libre, usa la animación del mapa.
 - **Nombre del canal**: en el spec, `"brand": "<nombre>"` (por defecto G24, el nombre del canal).
 - **Logo**: G24, opción A (la G es el globo rojo + «24» blanco, en pastilla oscura). Sale solo arriba a la izquierda en todos los fotogramas (`assets/logo_g24.png`). Foto de perfil: `assets/logo_icono.png`. No lo cambies.
-- **Cuenta**: @geo24news en Instagram y TikTok. El cierre de cada vídeo dice «Sígueme en @geo24news» y lo pone en pantalla.
+- **Cuenta**: @geo24.news en TikTok (con punto). Desde la v4 no hay cierre de «Sígueme»: el @ va fijo bajo el logo.
+
+## Plantilla v4 (11-12-2026): «Las últimas 24 horas», estilo Motion Media
+Formato base del canal desde el 11-12-2026. Lo fijo lo pone el motor; cada día solo cambia el guion.
+- `engine4.py`: motor v4 (usa las piezas de engine3). Globo oscuro con viñeta, países con su bandera y el bando contrario en rojo,
+  subtítulos en caja negra (frase entera, clave en rojo), portada fija «LAS ÚLTIMAS 24 HORAS EN GEOPOLÍTICA» (0-2,4 s),
+  tarjetas de 4,2 s como máximo, arcos rojos, @geo24.news fijo bajo el logo, sin cierre de «Sígueme».
+- `g24v4.py`: convierte un guion corto (`guiones/AAAA-MM-DD_24h.py`) en spec. Ver el guion del 11-12-2026 como ejemplo.
+- Estructura del guion: gancho (1 frase, la noticia más fuerte) → 5-6 noticias del mismo hilo con frase puente → «¿Y España?» → pregunta final.
+- Flujo diario:
+```bash
+python3 g24v4.py guiones/X.py                 # -> specs/X.json
+python3 engine4.py specs/X.json lines         # textos para ElevenLabs (Rodrigo, eleven_v4, 1 toma)
+# mp3 en v3/X/voz/<id>.mp3 (el plan gratuito limita las generaciones por minuto: ir en tandas de ~12)
+python3 engine4.py specs/X.json audio
+python3 engine4.py specs/X.json check         # avisos: titulares largos, huecos sin tarjeta, imágenes repetidas
+python3 engine4.py specs/X.json sheet 12      # v3/X/sheet.jpg para revisar
+python3 engine4.py specs/X.json part 0 2 & python3 engine4.py specs/X.json part 1 2 & wait
+python3 engine4.py specs/X.json final 2       # v3/X.mp4
+python3 engine4.py specs/X.json post          # texto del post
+```
+- La cuenta es **@geo24.news** (con punto).

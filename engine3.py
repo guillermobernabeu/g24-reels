@@ -810,7 +810,7 @@ class Video:
         out = os.path.join(self.dir, f"part{part}.mp4")
         tmp = out.replace(".mp4", ".tmp.mp4")
         p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                              "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
+                              "-c:v", "libx264", "-preset", "veryfast", "-crf", os.environ.get("G24_CRF", "18"), "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
         for f in range(a, b):
             p.stdin.write(self.frame(f / FPS).tobytes())
         p.stdin.close()

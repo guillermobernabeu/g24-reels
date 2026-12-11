@@ -1,0 +1,688 @@
+{
+ "name": "2026-12-11_24h",
+ "tempo": 1.1,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v4",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    24,
+    53,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Putin promete blindar Kaliningrado y presume de tener más armas nucleares de corto alcance que la OTAN.",
+     "keys": [
+      "Kaliningrado",
+      "nucleares",
+      "OTAN"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "arcs": [
+     {
+      "from": [
+       37.62,
+       55.75
+      ],
+      "to": [
+       20.51,
+       54.71
+      ],
+      "at": 0.2,
+      "dur": 1.0
+     },
+     {
+      "from": [
+       37.62,
+       55.75
+      ],
+      "to": [
+       13.4,
+       52.52
+      ],
+      "at": 0.6,
+      "dur": 1.2
+     },
+     {
+      "from": [
+       37.62,
+       55.75
+      ],
+      "to": [
+       -0.13,
+       51.51
+      ],
+      "at": 1.0,
+      "dur": 1.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    -3,
+    1.5,
+    2.2
+   ]
+  },
+  {
+   "id": "kal",
+   "cam": [
+    20.8,
+    54.6,
+    5200
+   ],
+   "lines": [
+    {
+     "id": "kal1",
+     "text": "En su rueda de prensa de fin de año, Putin anunció más defensas militares en Kaliningrado,",
+     "keys": [
+      "Putin",
+      "Kaliningrado"
+     ]
+    },
+    {
+     "id": "kal2",
+     "text": "un trozo de Rusia metido entre Polonia y Lituania.",
+     "keys": [
+      "Rusia",
+      "Polonia",
+      "Lituania"
+     ]
+    },
+    {
+     "id": "kal3",
+     "text": "Dice que Europa planea bloquearlo. La OTAN responde que eso no tiene ningún fundamento.",
+     "keys": [
+      "bloquearlo",
+      "OTAN",
+      "fundamento"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "KALININGRADO",
+    "countries": [
+     {
+      "code": "PL",
+      "flag": "pl",
+      "at": 0.5
+     },
+     {
+      "code": "LT",
+      "flag": "lt",
+      "at": 0.75
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 20.51,
+      "lat": 54.71,
+      "label": "KALININGRADO",
+      "sub": "Rusia",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Euronews",
+      "kind": "tv",
+      "date": "10 DIC 2026",
+      "headline": "Putin promete reforzar Kaliningrado y el arsenal nuclear ruso",
+      "keys": [
+       "Kaliningrado",
+       "nuclear"
+      ],
+      "at": {
+       "line": "kal1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Euronews",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "news",
+      "outlet": "BioBioChile",
+      "kind": "paper",
+      "date": "10 DIC 2026",
+      "headline": "La OTAN tacha de «infundadas» las afirmaciones de Rusia sobre Kaliningrado",
+      "keys": [
+       "«infundadas»"
+      ],
+      "at": {
+       "line": "kal3",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: BioBioChile",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "zap",
+   "cam": [
+    35.2,
+    47.6,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "zap1",
+     "text": "Y no es lo único. Un día antes, Putin prometió quedarse con toda la región ucraniana de Zaporiyia.",
+     "keys": [
+      "toda",
+      "Zaporiyia"
+     ]
+    },
+    {
+     "id": "zap2",
+     "text": "Su jefe militar dice que ya prepara el asalto a la ciudad. Ucrania lo niega.",
+     "keys": [
+      "asalto",
+      "niega"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ZAPORIYIA · UCRANIA",
+    "countries": [
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 35.14,
+      "lat": 47.84,
+      "label": "ZAPORIYIA",
+      "at": 0.7
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Euronews",
+      "kind": "tv",
+      "date": "9 DIC 2026",
+      "headline": "Rusia promete tomar toda Zaporiyia mientras EE. UU. presiona por la paz",
+      "keys": [
+       "toda",
+       "Zaporiyia"
+      ],
+      "at": {
+       "line": "zap1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Euronews (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "stat",
+      "title": "Zaporiyia, según Moscú",
+      "rows": [
+       [
+        "85 %",
+        "de la región, en manos rusas"
+       ],
+       [
+        "800.000",
+        "habitantes antes de la guerra"
+       ]
+      ],
+      "note": "Cifras de Rusia (Gerasimov). Ucrania las discute.",
+      "at": {
+       "line": "zap2",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "ger",
+   "cam": [
+    20.5,
+    51.5,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "ger1",
+     "text": "Mientras tanto, Moscú apunta a Alemania.",
+     "keys": [
+      "Alemania"
+     ]
+    },
+    {
+     "id": "ger2",
+     "text": "Según la tele pública alemana, sus espías pasarán a Ucrania desde enero la ubicación de objetivos dentro de Rusia.",
+     "keys": [
+      "espías",
+      "objetivos",
+      "Rusia"
+     ]
+    },
+    {
+     "id": "ger3",
+     "text": "Y Rusia avisa: cualquier especialista militar extranjero en Ucrania será un objetivo.",
+     "keys": [
+      "objetivo"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ALEMANIA",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     },
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.75
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "arcs": [
+     {
+      "from": [
+       13.4,
+       52.52
+      ],
+      "to": [
+       30.52,
+       50.45
+      ],
+      "at": 0.8,
+      "dur": 1.2
+     }
+    ],
+    "quotes": [
+     {
+      "text": "Todos los especialistas militares extranjeros en Ucrania son objetivos legítimos",
+      "who": "María Zajárova, portavoz de Exteriores de Rusia",
+      "at": {
+       "line": "ger3",
+       "off": 0.1
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "WDR · tagesschau",
+      "kind": "tv",
+      "date": "7 DIC 2026",
+      "headline": "El espionaje alemán pasará a Ucrania coordenadas de objetivos militares en Rusia",
+      "keys": [
+       "coordenadas",
+       "Rusia"
+      ],
+      "at": {
+       "line": "ger2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: WDR · tagesschau (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "est",
+   "cam": [
+    26.0,
+    58.8,
+    4200
+   ],
+   "lines": [
+    {
+     "id": "est1",
+     "text": "Y en la frontera ya se preparan.",
+     "keys": [
+      "frontera"
+     ]
+    },
+    {
+     "id": "est2",
+     "text": "Unos cien ingenieros del ejército británico cavan trincheras y búnkeres en Estonia, pegados a Rusia.",
+     "keys": [
+      "100",
+      "trincheras",
+      "búnkeres"
+     ],
+     "caption": "Unos 100 ingenieros del ejército británico cavan trincheras y búnkeres en Estonia, pegados a Rusia."
+    },
+    {
+     "id": "est3",
+     "text": "Y su ministro de Defensa avisa: la guerra puede llegar en dos mil veintiocho.",
+     "keys": [
+      "guerra",
+      "2028."
+     ],
+     "caption": "Y su ministro de Defensa avisa: la guerra puede llegar en 2028."
+    }
+   ],
+   "elements": {
+    "pill": "ESTONIA",
+    "countries": [
+     {
+      "code": "EE",
+      "flag": "ee",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 28.19,
+      "lat": 59.38,
+      "label": "NARVA",
+      "sub": "frontera con Rusia",
+      "at": 0.8
+     }
+    ],
+    "quotes": [
+     {
+      "text": "La guerra puede llegar en 2028",
+      "who": "Martin Herem, ministro de Defensa de Estonia",
+      "at": {
+       "line": "est3",
+       "off": 0.3
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Fox News",
+      "kind": "tv",
+      "date": "9 DIC 2026",
+      "headline": "El ejército británico cava trincheras y túneles en la frontera de Estonia con Rusia",
+      "keys": [
+       "trincheras",
+       "túneles"
+      ],
+      "at": {
+       "line": "est2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Fox News (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "uk",
+   "cam": [
+    -2.5,
+    53.8,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "uk1",
+     "text": "En Reino Unido, un informe pide tener una segunda arma nuclear, propia,",
+     "keys": [
+      "segunda",
+      "nuclear"
+     ]
+    },
+    {
+     "id": "uk2",
+     "text": "porque ya hay dudas de que Estados Unidos les vaya a defender. Lo apoya un ex jefe de la OTAN.",
+     "keys": [
+      "dudas",
+      "defender",
+      "OTAN"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "REINO UNIDO",
+    "countries": [
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.5
+     }
+    ],
+    "quotes": [
+     {
+      "text": "Por primera vez hay dudas reales",
+      "who": "Lord Robertson, ex secretario general de la OTAN",
+      "at": {
+       "line": "uk2",
+       "off": 0.2
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "The Independent",
+      "kind": "paper",
+      "date": "7 DIC 2026",
+      "headline": "Reino Unido necesita una segunda arma nuclear ante las «dudas reales» de que EE. UU. defienda a sus aliados",
+      "keys": [
+       "segunda",
+       "«dudas",
+       "reales»"
+      ],
+      "at": {
+       "line": "uk1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: The Independent (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "es",
+   "cam": [
+    10,
+    47,
+    1100
+   ],
+   "lines": [
+    {
+     "id": "es1",
+     "text": "¿Y España? Tiene soldados con la OTAN en Letonia, junto a la frontera rusa.",
+     "keys": [
+      "España",
+      "Letonia"
+     ]
+    },
+    {
+     "id": "es2",
+     "text": "Y Europa acaba de acordar que sus tropas puedan cruzar fronteras con permiso en cinco días como máximo.",
+     "keys": [
+      "tropas",
+      "5",
+      "días"
+     ],
+     "caption": "Y Europa acaba de acordar que sus tropas puedan cruzar fronteras con permiso en 5 días como máximo."
+    }
+   ],
+   "elements": {
+    "pill": "¿Y ESPAÑA?",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "LV",
+      "flag": "lv",
+      "at": 0.75
+     }
+    ],
+    "arcs": [
+     {
+      "from": [
+       -3.7,
+       40.42
+      ],
+      "to": [
+       24.43,
+       57.08
+      ],
+      "at": 0.6,
+      "dur": 1.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Euronews",
+      "kind": "tv",
+      "date": "10 DIC 2026",
+      "headline": "Acuerdo europeo para acelerar el traslado de tropas y material militar",
+      "keys": [
+       "tropas"
+      ],
+      "at": {
+       "line": "es2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Euronews",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "q",
+   "cam": [
+    14,
+    52,
+    1100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Crees que Europa se está preparando para una guerra? Te leo en comentarios.",
+     "keys": [
+      "Europa",
+      "guerra?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿Y TÚ QUÉ CREES?"
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    6,
+    1,
+    0.9
+   ]
+  }
+ ],
+ "post": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍\n🇷🇺 Putin promete reforzar Kaliningrado y presume de arsenal nuclear; la OTAN dice que sus acusaciones son infundadas\n🇺🇦 Rusia promete quedarse con toda la región de Zaporiyia\n🇩🇪 Los espías alemanes pasarán a Ucrania coordenadas de objetivos en Rusia; Moscú avisa a Berlín\n🇪🇪 Soldados británicos cavan trincheras en Estonia: «La guerra puede llegar en 2028»\n🇬🇧 Reino Unido estudia una segunda arma nuclear por las dudas sobre EE. UU.\n🇪🇸 Europa acelera el paso de tropas entre países: permisos en 5 días\n¿Crees que Europa se está preparando para una guerra? 👇\nFuentes: Euronews, BioBioChile, The Moscow Times, WDR, Fox News, The Independent.\n#geopolitica #noticias #rusia #otan #europa #españa #ucrania"
+}
