@@ -1,0 +1,548 @@
+{
+ "name": "2026-12-12_24h",
+ "tempo": 1.1,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v4",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    80,
+    48,
+    900
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Zelenski avisa: Rusia prepara cincuenta mil soldados norcoreanos más para su guerra.",
+     "keys": [
+      "50.000",
+      "norcoreanos"
+     ],
+     "caption": "Zelenski avisa: Rusia prepara 50.000 soldados norcoreanos más para su guerra."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "KP",
+      "flag": "kp",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "arcs": [
+     {
+      "from": [
+       125.75,
+       39.02
+      ],
+      "to": [
+       37.62,
+       55.75
+      ],
+      "at": 0.3,
+      "dur": 1.6
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    -8,
+    2,
+    1.3
+   ]
+  },
+  {
+   "id": "nk",
+   "cam": [
+    95,
+    50,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "nk1",
+     "text": "Se sumarían a los miles que Corea del Norte ya ha enviado para luchar junto a Rusia.",
+     "keys": [
+      "miles",
+      "Corea",
+      "Norte"
+     ]
+    },
+    {
+     "id": "nk2",
+     "text": "Y lanza un aviso a Europa: ya no hay líneas rojas.",
+     "keys": [
+      "Europa",
+      "líneas",
+      "rojas."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "COREA DEL NORTE · RUSIA",
+    "countries": [
+     {
+      "code": "KP",
+      "flag": "kp",
+      "at": 0.5
+     },
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.75
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "arcs": [
+     {
+      "from": [
+       125.75,
+       39.02
+      ],
+      "to": [
+       30.52,
+       50.45
+      ],
+      "at": 0.5,
+      "dur": 1.6
+     }
+    ],
+    "quotes": [
+     {
+      "text": "Ya no hay líneas rojas. Todo eso es pasado",
+      "who": "Volodímir Zelenski, presidente de Ucrania",
+      "at": {
+       "line": "nk2",
+       "off": 0.2
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Moncloa.com",
+      "kind": "paper",
+      "date": "10 DIC 2026",
+      "headline": "Zelenski: Moscú planea desplegar 50.000 norcoreanos más en Ucrania",
+      "keys": [
+       "50.000",
+       "norcoreanos"
+      ],
+      "at": {
+       "line": "nk1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Moncloa.com",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "dr",
+   "cam": [
+    16,
+    51,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "dr1",
+     "text": "Drones rusos ya han entrado en Rumanía, Moldavia, Alemania y Dinamarca.",
+     "keys": [
+      "Rumanía,",
+      "Moldavia,",
+      "Alemania",
+      "Dinamarca."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "DRONES EN EUROPA",
+    "countries": [
+     {
+      "code": "RO",
+      "flag": "ro",
+      "at": 0.5
+     },
+     {
+      "code": "MD",
+      "flag": "md",
+      "at": 0.75
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 1.0
+     },
+     {
+      "code": "DK",
+      "flag": "dk",
+      "at": 1.25
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "stat",
+      "title": "Drones rusos, según Zelenski",
+      "rows": [
+       [
+        "RO",
+        "Rumanía"
+       ],
+       [
+        "MD",
+        "Moldavia"
+       ],
+       [
+        "DE",
+        "Alemania"
+       ],
+       [
+        "DK",
+        "Dinamarca"
+       ]
+      ],
+      "note": "Declaraciones del 10 DIC 2026",
+      "at": {
+       "line": "dr1",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "zap",
+   "cam": [
+    35.2,
+    47.7,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "zap1",
+     "text": "Mientras tanto, dos ataques rusos contra autobuses en Zaporiyia dejan al menos veinticinco muertos.",
+     "keys": [
+      "autobuses",
+      "25",
+      "muertos."
+     ],
+     "caption": "Mientras tanto, dos ataques rusos contra autobuses en Zaporiyia dejan al menos 25 muertos."
+    },
+    {
+     "id": "zap2",
+     "text": "Y la ONU avisa: nunca habían muerto tantos civiles desde dos mil veintidós.",
+     "keys": [
+      "ONU",
+      "civiles",
+      "2022."
+     ],
+     "caption": "Y la ONU avisa: nunca habían muerto tantos civiles desde 2022."
+    }
+   ],
+   "elements": {
+    "pill": "ZAPORIYIA · UCRANIA",
+    "countries": [
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 35.14,
+      "lat": 47.84,
+      "label": "ZAPORIYIA",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Forbes Ucrania",
+      "kind": "paper",
+      "date": "11 DIC 2026",
+      "headline": "Al menos 25 muertos en dos ataques rusos contra autobuses en Zaporiyia",
+      "keys": [
+       "25",
+       "autobuses"
+      ],
+      "at": {
+       "line": "zap1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Forbes Ucrania (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "stat",
+      "title": "Civiles muertos en Ucrania (jun-nov)",
+      "rows": [
+       [
+        "2.087",
+        "en 2026"
+       ],
+       [
+        "+76 %",
+        "que en 2025"
+       ]
+      ],
+      "note": "Fuente: ONU, 9 DIC 2026. Zona controlada por Ucrania.",
+      "at": {
+       "line": "zap2",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "tag",
+   "cam": [
+    38.5,
+    47.6,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "tag1",
+     "text": "Y la guerra también llega a Rusia: tras un ataque ucraniano con misiles, Taganrog declara un día de luto.",
+     "keys": [
+      "Rusia:",
+      "misiles,",
+      "luto."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "TAGANROG · RUSIA",
+    "countries": [
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 38.9,
+      "lat": 47.22,
+      "label": "TAGANROG",
+      "sub": "Rusia",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "TASS (medio estatal ruso)",
+      "kind": "agency",
+      "date": "10 DIC 2026",
+      "headline": "Taganrog declara el 11 de diciembre día de luto tras el ataque ucraniano",
+      "keys": [
+       "luto"
+      ],
+      "at": {
+       "line": "tag1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: TASS (medio estatal ruso) (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "es",
+   "cam": [
+    2,
+    46,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "es1",
+     "text": "¿Y España? Sánchez ha pedido retrasar hasta enero la negociación del presupuesto europeo.",
+     "keys": [
+      "España?",
+      "enero"
+     ]
+    },
+    {
+     "id": "es2",
+     "text": "Y con él se retrasa el préstamo de cuarenta y cinco mil millones de euros para Ucrania.",
+     "keys": [
+      "45.000",
+      "millones",
+      "Ucrania."
+     ],
+     "caption": "Y con él se retrasa el préstamo de 45.000 millones de euros para Ucrania."
+    }
+   ],
+   "elements": {
+    "pill": "¿Y ESPAÑA?",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.75
+     }
+    ],
+    "arcs": [
+     {
+      "from": [
+       -3.7,
+       40.42
+      ],
+      "to": [
+       4.35,
+       50.85
+      ],
+      "at": 0.5,
+      "dur": 1.2
+     }
+    ],
+    "quotes": [
+     {
+      "text": "Confío en que llegaremos a una conclusión satisfactoria el próximo año",
+      "who": "Friedrich Merz, canciller de Alemania",
+      "at": {
+       "line": "es2",
+       "off": 0.3
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Infobae",
+      "kind": "paper",
+      "date": "10 DIC 2026",
+      "headline": "Alemania, Países Bajos e Irlanda critican el aplazamiento del presupuesto de la UE tras la petición de Sánchez",
+      "keys": [
+       "aplazamiento",
+       "Sánchez"
+      ],
+      "at": {
+       "line": "es1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Infobae",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "q",
+   "cam": [
+    14,
+    52,
+    1100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Debe Europa seguir pagando la defensa de Ucrania? Te leo en comentarios.",
+     "keys": [
+      "Europa",
+      "Ucrania?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿Y TÚ QUÉ CREES?"
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    6,
+    1,
+    0.9
+   ]
+  }
+ ],
+ "post": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍\n🇰🇵 Zelenski: Rusia prepara 50.000 soldados norcoreanos más. «Ya no hay líneas rojas»\n🇪🇺 Drones rusos ya han entrado en Rumanía, Moldavia, Alemania y Dinamarca\n🇺🇦 Dos ataques rusos contra autobuses en Zaporiyia: al menos 25 muertos. La ONU: récord de civiles muertos desde 2022\n🇷🇺 Taganrog declara día de luto tras un ataque ucraniano con misiles\n🇪🇸 Sánchez retrasa a enero el presupuesto europeo y, con él, el préstamo de 45.000 millones a Ucrania\n¿Debe Europa seguir pagando la defensa de Ucrania? 👇\nFuentes: Moncloa.com, Forbes Ucrania, ONU, TASS, Infobae.\n#geopolitica #noticias #rusia #ucrania #europa #españa #coreadelnorte"
+}

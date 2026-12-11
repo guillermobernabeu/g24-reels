@@ -74,5 +74,9 @@ Después: commit de guion, specs, `videos/`, `carruseles/`, `voz/` y `cola/` en 
 **No programes en Metricool desde aquí**: lo hace Claude Code en el ordenador del usuario leyendo `cola/` (ver
 `CODE_METRICOOL.md`). Avisa al usuario con el titular, las piezas generadas y que Code ya puede programarlas.
 
+Red: los audios se descargan de `elevenlabsusercontent.com` y las imágenes de Wikimedia. Hace falta el entorno
+cloud «g24-reels» (permite esos dominios). Las URLs firmadas caducan: si caducan, pide otras con
+`creative_get_flow_run_status` (gratis), nunca regeneres la voz.
+
 ## Si algo falla
 Para en el paso que falle, no gastes más créditos y cuenta al usuario qué ha pasado y qué falta.
