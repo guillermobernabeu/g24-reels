@@ -47,5 +47,32 @@ y lo deja en Metricool **pendiente de revisión del usuario**. Léelas enteras a
 9. Avisa al usuario con `SendUserMessage`: titular del día, duración, enlace al planificador de Metricool y lo que tiene que
    hacer (aprobar o programar). Envía también el MP4 con `SendUserFile` para que lo vea en el móvil.
 
+## Sistema de producción (desde el 11-12-2026): una locución, muchas piezas
+Sustituye a los pasos 7-9 de arriba. La voz (ElevenLabs, plan gratuito: 10.000 caracteres al mes) es lo único que gasta
+créditos; el render es gratis. Cada locución tiene que dar el máximo de publicaciones.
+
+Ahorro de voz:
+- Guion de ~60 s (unos 1.100 caracteres). Antes de locutar, cuenta los caracteres de `lines` y compáralos con lo que queda
+  (`account_get_usage`). Si no llega, para y avisa.
+- Nunca relocutes una frase que ya existe: los mp3 de cada día se guardan en `voz/<nombre>/`.
+
+Paso de imágenes (entre el guion y el render):
+- Para cada tarjeta, busca una imagen real de la noticia solo de uso libre (gobierno de EE. UU., Wikimedia Commons, CC BY con
+  autor). Guárdala en `media/<nombre>/` con su `credit`. Nada de agencias, periódicos ni fotos de líderes.
+- Las que no consigas, pídeselas al usuario en un solo mensaje: noticia, qué imagen, nombre de archivo y carpeta.
+  Si no llegan a tiempo, la tarjeta va sin foto (animación del mapa) y el vídeo no se retrasa.
+
+Piezas extra (0 caracteres de voz):
+```bash
+python3 g24extra.py specs/<nombre>.json clips kal est ger      # 3 noticias más fuertes -> specs/<nombre>_clip_<id>.json
+python3 g24extra.py specs/<nombre>_clip_kal.json render        # -> v3/<nombre>_clip_kal.mp4 (15-25 s); igual con los demás
+python3 engine4.py specs/<nombre>_clip_kal.json sheet 6        # revisar
+python3 g24extra.py specs/<nombre>.json carousel               # -> v3/<nombre>/carrusel/*.jpg (revisar _sheet.jpg)
+python3 g24extra.py specs/<nombre>.json publish kal est ger    # videos/, carruseles/, voz/ y cola/<nombre>.json
+```
+Después: commit de guion, specs, `videos/`, `carruseles/`, `voz/` y `cola/` en `plantilla-v4` y push.
+**No programes en Metricool desde aquí**: lo hace Claude Code en el ordenador del usuario leyendo `cola/` (ver
+`CODE_METRICOOL.md`). Avisa al usuario con el titular, las piezas generadas y que Code ya puede programarlas.
+
 ## Si algo falla
 Para en el paso que falle, no gastes más créditos y cuenta al usuario qué ha pasado y qué falta.

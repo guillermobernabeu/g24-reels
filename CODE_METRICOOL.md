@@ -1,0 +1,31 @@
+# G24 — Instrucciones para Claude Code: programar la cola en Metricool
+
+Claude (en el proyecto de claude.ai) genera los vídeos y deja en esta rama (`plantilla-v4`) un manifiesto por reel en
+`cola/AAAA-MM-DD_24h.json`. Tu trabajo, en el ordenador del usuario, es **programar en Metricool las piezas pendientes**.
+No generas vídeos ni gastas créditos de voz.
+
+## Pasos
+1. `git pull` de la rama `plantilla-v4`.
+2. Para cada `cola/*.json`, recorre `piezas` con `"estado": "pendiente"`:
+   - Comprueba que cada URL de `media` responde 200 (`curl -sI`). Si no, sáltala y avisa.
+   - Si `fecha` ya ha pasado, no la programes: muévela al siguiente hueco libre del calendario (ver abajo) y anótalo.
+   - Comprueba en `getScheduledPosts` que no hay ya un post con el mismo vídeo (evita duplicados).
+3. Programa con el conector de Metricool: marca `geo24news`, `blogId` 8661202, zona `Europe/Madrid`.
+   - Primero `createScheduledPostForReview` (revisión del usuario). Si el plan no permite revisión,
+     `createScheduledPost` con `"draft": true`. **Nunca publiques sin revisión** salvo que el usuario lo diga.
+   - `publicationDate` = {`dateTime`: `fecha`, `timezone`: `Europe/Madrid`}; `text` = `texto`; `media` = `media`.
+   - Según `tipo`:
+     - `reel` y `clip`: `providers` = tiktok + instagram; `tiktokData` = {"title": `titulo_tiktok`, "isAigc": true};
+       `instagramData` = {"type": "REEL", "showReelOnFeed": true, "isAiGenerated": false}.
+     - `carrusel`: `providers` = instagram; `instagramData` = {"type": "POST"}; `media` = todas las imágenes en orden.
+4. Escribe en la pieza `"estado": "programado"`, `"plannerUrl"` y la fecha final. Commit («cola: programado AAAA-MM-DD») y push.
+5. Resume al usuario: qué se ha programado, cuándo, y el enlace al planificador para aprobar.
+
+## Calendario (Madrid)
+- Reel «Las últimas 24 horas»: 20:30 del día D.
+- Clips de una noticia: D+1 09:00, D+1 14:00, D+2 09:00, D+2 14:00, D+3 09:00.
+- Carrusel: D+1 18:00.
+- Como mucho 4 publicaciones al día por red. Si un hueco está ocupado, el siguiente libre de esta lista: 09:00, 14:00, 18:00, 20:30, 22:30.
+
+## Si algo falla
+Para, no reintentes en bucle, deja la pieza en `pendiente` y avisa al usuario de qué falló.

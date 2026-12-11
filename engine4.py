@@ -125,11 +125,14 @@ def arc4(img, a, b, cam, t, dur=1.2, lift=0.22):
 
 
 # ---------------- portada fija ----------------
-def cover(img, t):
-    if t >= COVER_UNTIL:
+def cover(img, t, until=COVER_UNTIL, text=None):
+    """Portada fija. text=None -> «LAS ÚLTIMAS 24 HORAS EN GEOPOLÍTICA»; text=[arriba, grande, abajo] -> portada de clip."""
+    if t >= until:
         return
+    if text:
+        return cover_clip(img, t, until, text)
     k_in = ease(t / 0.25) if t > 0 else 1.0
-    k = k_in * (1 - ease((t - COVER_UNTIL + 0.3) / 0.3))
+    k = k_in * (1 - ease((t - until + 0.3) / 0.3))
     if k <= 0:
         return
     d = ImageDraw.Draw(img)
@@ -157,8 +160,62 @@ def cover(img, t):
     img.paste(ov, (0, 0), ov)
 
 
+def cover_clip(img, t, until, text):
+    """Portada de clip: «ÚLTIMA HORA» / LUGAR en rojo, grande / subtítulo."""
+    k_in = ease(t / 0.25) if t > 0 else 1.0
+    k = k_in * (1 - ease((t - until + 0.3) / 0.3))
+    if k <= 0:
+        return
+    top, big, bottom = (list(text) + ["", "", ""])[:3]
+    d = ImageDraw.Draw(img)
+    a = int(255 * k)
+    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    od = ImageDraw.Draw(ov)
+    y = 600 + (1 - k) * 30
+    f1 = F(64, "Black")
+    fs = 170
+    while fs > 70 and tw(d, big.upper(), F(fs, "Black")) > W - 120:
+        fs -= 6
+    f2 = F(fs, "Black")
+    for txt, f, col, dy in ((top.upper(), f1, (255, 255, 255), 84), (big.upper(), f2, RED, fs + 20), (bottom.upper(), F(56, "Black"), (255, 255, 255), 90)):
+        if txt:
+            x = (W - tw(d, txt, f)) / 2
+            od.text((x + 4, y + 6), txt, font=f, fill=(0, 0, 0, a))
+            od.text((x, y), txt, font=f, fill=col + (a,))
+        y += dy
+    od.line((W / 2 - 300 * k, y, W / 2 + 300 * k, y), fill=RED + (a,), width=7)
+    img.paste(ov, (0, 0), ov)
+
+
+def text_box(img, text, keys, y, fs=54, maxw=W - 200):
+    """Texto fijo en caja negra (para el carrusel): varias líneas, claves en rojo."""
+    d = ImageDraw.Draw(img)
+    f = F(fs, "Black")
+    rows = [" ".join(r) for r in wrap(d, text, f, maxw) if r]
+    bw = max(tw(d, r, f) for r in rows)
+    x0 = (W - bw) / 2
+    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(ov).rounded_rectangle((x0 - 34, y - 22, x0 + bw + 34, y + len(rows) * (fs + 18) + 14), 22, fill=(0, 0, 0, 190))
+    img.paste(ov, (0, 0), ov)
+    d = ImageDraw.Draw(img)
+    for r in rows:
+        x = (W - tw(d, r, f)) / 2
+        for w in r.split():
+            col = RED if w.strip(".,:;¿?¡!«»") in keys or w in keys else (255, 255, 255)
+            d.text((x, y), w, font=f, fill=col)
+            x += tw(d, w + " ", f)
+        y += fs + 18
+    return y
+
+
 # ---------------- vídeo v4 ----------------
 class Video4(e3.Video):
+    no_caps = False   # True -> sin subtítulos (fotogramas del carrusel)
+
+    @property
+    def cover_until(self):
+        return self.spec.get("cover_until", COVER_UNTIL)
+
     def card_window(self, s, cards, t):
         """Tarjeta activa y su tiempo; cada una dura como mucho CARD_MAX (o lo que tarda en leerse)."""
         active = None
@@ -197,7 +254,7 @@ class Video4(e3.Video):
             ta = t - self.at(s, p.get("at", 0.9))
             if ta > 0:
                 e3.pin(img, project(p["lon"], p["lat"], c), p["label"], p.get("sub"), ta)
-        if el.get("pill") and tl > 0.3 and t >= COVER_UNTIL:
+        if el.get("pill") and tl > 0.3 and t >= self.cover_until:
             e3.pill(img, el["pill"], y=470)
         for fb in el.get("flags", []):
             if t > self.at(s, fb.get("at", 1.0)):
@@ -220,13 +277,13 @@ class Video4(e3.Video):
                 e3.photo_card(img, active, ct, y0=active.get("y", 1080) + drop)
             elif active["type"] == "stat":
                 e3.stat_card(img, active, ct, y0=active.get("y", 1150) + drop)
-        cover_on = t < COVER_UNTIL and self.spec.get("cover", True)
+        cover_on = t < self.cover_until and self.spec.get("cover", True)
         if cover_on:
-            cover(img, t)
+            cover(img, t, self.cover_until, self.spec.get("cover_text"))
         for lid, ts, du in s["timed"]:
             lt = t - ts
             l = self.lines[lid]
-            if 0 <= lt <= du + e3.GAP and not l.get("nocap") and not cover_on:
+            if 0 <= lt <= du + e3.GAP and not l.get("nocap") and not cover_on and not self.no_caps:
                 e3.caption(img, l.get("caption", l["text"]), set(l.get("keys", [])), lt, du)
         e3.brand(img, "")
         ImageDraw.Draw(img).text((54, 162), HANDLE, font=F(32, "Bold"), fill=(235, 235, 235))
