@@ -18,7 +18,14 @@
    "fecha": "2026-12-12T20:30:00",
    "texto": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍\n🇰🇵 Zelenski: Rusia prepara 50.000 soldados norcoreanos más. «Ya no hay líneas rojas»\n🇪🇺 Drones rusos ya han entrado en Rumanía, Moldavia, Alemania y Dinamarca\n🇺🇦 Dos ataques rusos contra autobuses en Zaporiyia: al menos 25 muertos. La ONU: récord de civiles muertos desde 2022\n🇷🇺 Taganrog declara día de luto tras un ataque ucraniano con misiles\n🇪🇸 Sánchez retrasa a enero el presupuesto europeo y, con él, el préstamo de 45.000 millones a Ucrania\n¿Debe Europa seguir pagando la defensa de Ucrania? 👇\nFuentes: Moncloa.com, Forbes Ucrania, ONU, TASS, Infobae. Fotos: Wikimedia Commons (créditos en el vídeo).\n#geopolitica #noticias #rusia #ucrania #europa #españa #coreadelnorte",
    "titulo_tiktok": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍",
-   "estado": "pendiente"
+   "estado": "programado",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8661202&openWithPostUuid=3918854690413232662",
+   "fecha_programada": "2026-12-12T20:30:00",
+   "borrador": true,
+   "ia_declarada": {
+    "tiktok": true,
+    "instagram": true
+   }
   },
   {
    "id": "2026-12-12_24h_clip_nk",
@@ -34,7 +41,14 @@
    "fecha": "2026-12-13T09:00:00",
    "texto": "Zelenski: Moscú planea desplegar 50.000 norcoreanos más en Ucrania 🌍\n¿Debe Europa seguir pagando la defensa de Ucrania? 👇\nFuente: Moncloa.com.\n#geopolitica #noticias #rusia #ucrania #europa #españa #coreadelnorte",
    "titulo_tiktok": "Zelenski: Moscú planea desplegar 50.000 norcoreanos más en Ucrania 🌍",
-   "estado": "pendiente"
+   "estado": "programado",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8661202&openWithPostUuid=1688761842301879076",
+   "fecha_programada": "2026-12-13T09:00:00",
+   "borrador": true,
+   "ia_declarada": {
+    "tiktok": true,
+    "instagram": true
+   }
   },
   {
    "id": "2026-12-12_24h_clip_zap",
@@ -50,7 +64,14 @@
    "fecha": "2026-12-13T14:00:00",
    "texto": "Al menos 25 muertos en dos ataques rusos contra autobuses en Zaporiyia 🌍\n¿Debe Europa seguir pagando la defensa de Ucrania? 👇\nFuente: Forbes Ucrania.\n#geopolitica #noticias #rusia #ucrania #europa #españa #coreadelnorte",
    "titulo_tiktok": "Al menos 25 muertos en dos ataques rusos contra autobuses en Zaporiyia 🌍",
-   "estado": "pendiente"
+   "estado": "programado",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8661202&openWithPostUuid=230610345854061929",
+   "fecha_programada": "2026-12-13T14:00:00",
+   "borrador": true,
+   "ia_declarada": {
+    "tiktok": true,
+    "instagram": true
+   }
   },
   {
    "id": "2026-12-12_24h_clip_es",
@@ -65,8 +86,15 @@
    ],
    "fecha": "2026-12-14T09:00:00",
    "texto": "Alemania, Países Bajos e Irlanda critican el aplazamiento del presupuesto de la UE tras la petición de Sánchez 🌍\n¿Debe Europa seguir pagando la defensa de Ucrania? 👇\nFuente: Infobae.\n#geopolitica #noticias #rusia #ucrania #europa #españa #coreadelnorte",
-   "titulo_tiktok": "Alemania, Países Bajos e Irlanda critican el aplazamiento del presupuesto de la UE tras la",
-   "estado": "pendiente"
+   "titulo_tiktok": "Alemania, Países Bajos e Irlanda critican el aplazamiento del presupuesto de la UE",
+   "estado": "programado",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8661202&openWithPostUuid=1023881955450375873",
+   "fecha_programada": "2026-12-14T09:00:00",
+   "borrador": true,
+   "ia_declarada": {
+    "tiktok": true,
+    "instagram": true
+   }
   },
   {
    "id": "2026-12-12_24h_carrusel",
@@ -86,7 +114,13 @@
    ],
    "fecha": "2026-12-13T18:00:00",
    "texto": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍\n🇰🇵 Zelenski: Rusia prepara 50.000 soldados norcoreanos más. «Ya no hay líneas rojas»\n🇪🇺 Drones rusos ya han entrado en Rumanía, Moldavia, Alemania y Dinamarca\n🇺🇦 Dos ataques rusos contra autobuses en Zaporiyia: al menos 25 muertos. La ONU: récord de civiles muertos desde 2022\n🇷🇺 Taganrog declara día de luto tras un ataque ucraniano con misiles\n🇪🇸 Sánchez retrasa a enero el presupuesto europeo y, con él, el préstamo de 45.000 millones a Ucrania\n¿Debe Europa seguir pagando la defensa de Ucrania? 👇\nFuentes: Moncloa.com, Forbes Ucrania, ONU, TASS, Infobae.\n#geopolitica #noticias #rusia #ucrania #europa #españa #coreadelnorte",
-   "estado": "pendiente"
+   "estado": "programado",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8661202&openWithPostUuid=-7012675040834730344",
+   "fecha_programada": "2026-12-13T18:00:00",
+   "borrador": true,
+   "ia_declarada": {
+    "instagram": true
+   }
   }
  ]
 }
