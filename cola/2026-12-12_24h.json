@@ -21,7 +21,7 @@
    "estado": "programado",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8661202&openWithPostUuid=3918854690413232662",
    "fecha_programada": "2026-12-12T20:30:00",
-   "borrador": true,
+   "borrador": false,
    "ia_declarada": {
     "tiktok": true,
     "instagram": true
@@ -44,7 +44,7 @@
    "estado": "programado",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8661202&openWithPostUuid=1688761842301879076",
    "fecha_programada": "2026-12-13T09:00:00",
-   "borrador": true,
+   "borrador": false,
    "ia_declarada": {
     "tiktok": true,
     "instagram": true
@@ -67,7 +67,7 @@
    "estado": "programado",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8661202&openWithPostUuid=230610345854061929",
    "fecha_programada": "2026-12-13T14:00:00",
-   "borrador": true,
+   "borrador": false,
    "ia_declarada": {
     "tiktok": true,
     "instagram": true
@@ -90,7 +90,7 @@
    "estado": "programado",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8661202&openWithPostUuid=1023881955450375873",
    "fecha_programada": "2026-12-14T09:00:00",
-   "borrador": true,
+   "borrador": false,
    "ia_declarada": {
     "tiktok": true,
     "instagram": true
@@ -117,7 +117,7 @@
    "estado": "programado",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8661202&openWithPostUuid=-7012675040834730344",
    "fecha_programada": "2026-12-13T18:00:00",
-   "borrador": true,
+   "borrador": false,
    "ia_declarada": {
     "instagram": true
    }
