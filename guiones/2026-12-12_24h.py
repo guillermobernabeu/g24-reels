@@ -5,6 +5,7 @@
 #  Forbes Ucrania (vía Forbes, 11-12): dos ataques rusos contra autobuses en Zaporiyia, al menos 25 muertos (cifras provisionales de las autoridades locales)
 #  ONU Ucrania, 09-12: 2.087 civiles muertos y 12.390 heridos entre junio y noviembre de 2026, +76 % frente a 2025
 #  TASS, 10-12: Taganrog declara el 11-12 día de luto tras el ataque ucraniano con misiles del 9-12
+#  Imágenes (Wikimedia Commons, uso libre): media/2026-12-12_24h/creditos.txt
 #  Infobae, 10-12: Alemania, Países Bajos e Irlanda critican el aplazamiento a enero del presupuesto de la UE pedido por Sánchez; el préstamo de 45.000 M€ a Ucrania queda pendiente; Merz: «Confío en que llegaremos a una conclusión satisfactoria el próximo año»
 
 MOSCU = [37.62, 55.75]
@@ -36,7 +37,8 @@ GUION = {
                  "keys": ["miles", "Corea", "Norte"],
                  "card": {"type": "news", "outlet": "Moncloa.com", "kind": "paper", "date": "10 DIC 2026",
                           "headline": "Zelenski: Moscú planea desplegar 50.000 norcoreanos más en Ucrania",
-                          "keys": ["50.000", "norcoreanos"]}},
+                          "keys": ["50.000", "norcoreanos"],
+                          "image": "media/2026-12-12_24h/nk.jpg", "credit": "Foto: B. Trembath / EE. UU. (dominio público)"}},
                 {"text": "Y lanza un aviso a Europa: ya no hay líneas rojas.",
                  "keys": ["Europa", "líneas", "rojas."]},
             ],
@@ -64,7 +66,8 @@ GUION = {
                  "keys": ["autobuses", "25", "muertos."],
                  "card": {"type": "news", "outlet": "Forbes Ucrania", "kind": "paper", "date": "11 DIC 2026", "translated": True,
                           "headline": "Al menos 25 muertos en dos ataques rusos contra autobuses en Zaporiyia",
-                          "keys": ["25", "autobuses"]}},
+                          "keys": ["25", "autobuses"],
+                          "image": "media/2026-12-12_24h/zap.jpg", "credit": "Zaporiyia. Foto: Alexey Tolmachov, CC BY-SA 4.0"}},
                 {"text": "Y la ONU avisa: nunca habían muerto tantos civiles desde dos mil veintidós.",
                  "caption": "Y la ONU avisa: nunca habían muerto tantos civiles desde 2022.",
                  "keys": ["ONU", "civiles", "2022."],
@@ -82,7 +85,8 @@ GUION = {
                  "keys": ["Rusia:", "misiles,", "luto."],
                  "card": {"type": "news", "outlet": "TASS (medio estatal ruso)", "kind": "agency", "date": "10 DIC 2026", "translated": True,
                           "headline": "Taganrog declara el 11 de diciembre día de luto tras el ataque ucraniano",
-                          "keys": ["luto"]}},
+                          "keys": ["luto"],
+                          "image": "media/2026-12-12_24h/tag.jpg", "credit": "Taganrog. Foto: ISasha (dominio público)"}},
             ],
         },
         {
@@ -94,7 +98,8 @@ GUION = {
                  "keys": ["España?", "enero"],
                  "card": {"type": "news", "outlet": "Infobae", "kind": "paper", "date": "10 DIC 2026",
                           "headline": "Alemania, Países Bajos e Irlanda critican el aplazamiento del presupuesto de la UE tras la petición de Sánchez",
-                          "keys": ["aplazamiento", "Sánchez"]}},
+                          "keys": ["aplazamiento", "Sánchez"],
+                          "image": "media/2026-12-12_24h/es.jpg", "credit": "Comisión Europea. Foto: KenSwe72, CC BY 4.0"}},
                 {"text": "Y con él se retrasa el préstamo de cuarenta y cinco mil millones de euros para Ucrania.",
                  "caption": "Y con él se retrasa el préstamo de 45.000 millones de euros para Ucrania.",
                  "keys": ["45.000", "millones", "Ucrania."]},
@@ -117,6 +122,6 @@ GUION = {
 🇷🇺 Taganrog declara día de luto tras un ataque ucraniano con misiles
 🇪🇸 Sánchez retrasa a enero el presupuesto europeo y, con él, el préstamo de 45.000 millones a Ucrania
 ¿Debe Europa seguir pagando la defensa de Ucrania? 👇
-Fuentes: Moncloa.com, Forbes Ucrania, ONU, TASS, Infobae.
+Fuentes: Moncloa.com, Forbes Ucrania, ONU, TASS, Infobae. Fotos: Wikimedia Commons (créditos en el vídeo).
 #geopolitica #noticias #rusia #ucrania #europa #españa #coreadelnorte""",
 }

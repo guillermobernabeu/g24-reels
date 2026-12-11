@@ -1,0 +1,149 @@
+{
+ "name": "2026-12-12_24h_clip_nk",
+ "tempo": 1.1,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v4-clip",
+ "parent": "2026-12-12_24h",
+ "cover_until": 1.8,
+ "cover_text": [
+  "ÚLTIMA HORA",
+  "COREA DEL NORTE",
+  ""
+ ],
+ "stories": [
+  {
+   "id": "nk",
+   "cam": [
+    95,
+    50,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "nk1",
+     "text": "Se sumarían a los miles que Corea del Norte ya ha enviado para luchar junto a Rusia.",
+     "keys": [
+      "miles",
+      "Corea",
+      "Norte"
+     ]
+    },
+    {
+     "id": "nk2",
+     "text": "Y lanza un aviso a Europa: ya no hay líneas rojas.",
+     "keys": [
+      "Europa",
+      "líneas",
+      "rojas."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "COREA DEL NORTE · RUSIA",
+    "countries": [
+     {
+      "code": "KP",
+      "flag": "kp",
+      "at": 0.5
+     },
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.75
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "arcs": [
+     {
+      "from": [
+       125.75,
+       39.02
+      ],
+      "to": [
+       30.52,
+       50.45
+      ],
+      "at": 0.5,
+      "dur": 1.6
+     }
+    ],
+    "quotes": [
+     {
+      "text": "Ya no hay líneas rojas. Todo eso es pasado",
+      "who": "Volodímir Zelenski, presidente de Ucrania",
+      "at": {
+       "line": "nk2",
+       "off": 0.2
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Moncloa.com",
+      "kind": "paper",
+      "date": "10 DIC 2026",
+      "headline": "Zelenski: Moscú planea desplegar 50.000 norcoreanos más en Ucrania",
+      "keys": [
+       "50.000",
+       "norcoreanos"
+      ],
+      "image": "media/2026-12-12_24h/nk.jpg",
+      "credit": "Foto: B. Trembath / EE. UU. (dominio público)",
+      "at": {
+       "line": "nk1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Moncloa.com",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05
+  },
+  {
+   "id": "q",
+   "cam": [
+    14,
+    52,
+    1100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Debe Europa seguir pagando la defensa de Ucrania? Te leo en comentarios.",
+     "keys": [
+      "Europa",
+      "Ucrania?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿Y TÚ QUÉ CREES?"
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    6,
+    1,
+    0.9
+   ]
+  }
+ ],
+ "post": "Zelenski: Moscú planea desplegar 50.000 norcoreanos más en Ucrania 🌍\n¿Debe Europa seguir pagando la defensa de Ucrania? 👇\nFuente: Moncloa.com.\n#geopolitica #noticias #rusia #ucrania #europa #españa #coreadelnorte"
+}

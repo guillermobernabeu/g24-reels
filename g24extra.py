@@ -101,6 +101,16 @@ def _crop(img):
     return c
 
 
+def card_height(c):
+    if c.get("type") == "stat":
+        return 160 + 96 * len(c["rows"])
+    if c.get("type") == "news":
+        dd = ImageDraw.Draw(Image.new("RGB", (1, 1)))
+        n = len(e3.wrap(dd, c["headline"], F(50, "Bold"), W - 128 - 80))
+        return 112 + n * 64 + 52 + (330 if c.get("image") else 0)
+    return 0
+
+
 def carousel(spec_path):
     v = e4.Video4(spec_path)
     if not hasattr(v, "total"):
@@ -125,7 +135,15 @@ def carousel(spec_path):
     for s in st[1:]:
         el = s.get("elements", {})
         evs = [v.at(s, c["at"]) for c in el.get("cards", [])] + [v.at(s, q["at"]) for q in el.get("quotes", [])]
-        t = min(evs) + 1.2 if evs else s["t0"] + (s["t1"] - s["t0"]) * 0.7
+        extra = 1.2
+        for c in el.get("cards", []):
+            # que la tarjeta quepa entera en el recorte 4:5 (y que las filas de las estadísticas ya hayan entrado)
+            h = card_height(c)
+            if h and c.get("y", 1150) + h > Y0 + CH - 40:
+                c["y"] = max(700, Y0 + CH - 40 - h)
+            if c.get("type") == "stat":
+                extra = max(extra, 0.25 + 0.35 * (len(c["rows"]) - 1) + 0.5)
+        t = min(evs) + extra if evs else s["t0"] + (s["t1"] - s["t0"]) * 0.7
         t = min(t, s["t1"] - 0.05)
         im = v.frame(t)
         l = s["lines"][0]

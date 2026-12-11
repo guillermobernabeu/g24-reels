@@ -1,0 +1,92 @@
+{
+ "fecha_reel": "2026-12-12",
+ "zona": "Europe/Madrid",
+ "marca": "geo24news",
+ "blogId": 8661202,
+ "piezas": [
+  {
+   "id": "2026-12-12_24h",
+   "tipo": "reel",
+   "archivo": "videos/2026-12-12_24h.mp4",
+   "media": [
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/videos/2026-12-12_24h.mp4"
+   ],
+   "redes": [
+    "tiktok",
+    "instagram"
+   ],
+   "fecha": "2026-12-12T20:30:00",
+   "texto": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍\n🇰🇵 Zelenski: Rusia prepara 50.000 soldados norcoreanos más. «Ya no hay líneas rojas»\n🇪🇺 Drones rusos ya han entrado en Rumanía, Moldavia, Alemania y Dinamarca\n🇺🇦 Dos ataques rusos contra autobuses en Zaporiyia: al menos 25 muertos. La ONU: récord de civiles muertos desde 2022\n🇷🇺 Taganrog declara día de luto tras un ataque ucraniano con misiles\n🇪🇸 Sánchez retrasa a enero el presupuesto europeo y, con él, el préstamo de 45.000 millones a Ucrania\n¿Debe Europa seguir pagando la defensa de Ucrania? 👇\nFuentes: Moncloa.com, Forbes Ucrania, ONU, TASS, Infobae. Fotos: Wikimedia Commons (créditos en el vídeo).\n#geopolitica #noticias #rusia #ucrania #europa #españa #coreadelnorte",
+   "titulo_tiktok": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍",
+   "estado": "pendiente"
+  },
+  {
+   "id": "2026-12-12_24h_clip_nk",
+   "tipo": "clip",
+   "archivo": "videos/2026-12-12_24h_clip_nk.mp4",
+   "media": [
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/videos/2026-12-12_24h_clip_nk.mp4"
+   ],
+   "redes": [
+    "tiktok",
+    "instagram"
+   ],
+   "fecha": "2026-12-13T09:00:00",
+   "texto": "Zelenski: Moscú planea desplegar 50.000 norcoreanos más en Ucrania 🌍\n¿Debe Europa seguir pagando la defensa de Ucrania? 👇\nFuente: Moncloa.com.\n#geopolitica #noticias #rusia #ucrania #europa #españa #coreadelnorte",
+   "titulo_tiktok": "Zelenski: Moscú planea desplegar 50.000 norcoreanos más en Ucrania 🌍",
+   "estado": "pendiente"
+  },
+  {
+   "id": "2026-12-12_24h_clip_zap",
+   "tipo": "clip",
+   "archivo": "videos/2026-12-12_24h_clip_zap.mp4",
+   "media": [
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/videos/2026-12-12_24h_clip_zap.mp4"
+   ],
+   "redes": [
+    "tiktok",
+    "instagram"
+   ],
+   "fecha": "2026-12-13T14:00:00",
+   "texto": "Al menos 25 muertos en dos ataques rusos contra autobuses en Zaporiyia 🌍\n¿Debe Europa seguir pagando la defensa de Ucrania? 👇\nFuente: Forbes Ucrania.\n#geopolitica #noticias #rusia #ucrania #europa #españa #coreadelnorte",
+   "titulo_tiktok": "Al menos 25 muertos en dos ataques rusos contra autobuses en Zaporiyia 🌍",
+   "estado": "pendiente"
+  },
+  {
+   "id": "2026-12-12_24h_clip_es",
+   "tipo": "clip",
+   "archivo": "videos/2026-12-12_24h_clip_es.mp4",
+   "media": [
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/videos/2026-12-12_24h_clip_es.mp4"
+   ],
+   "redes": [
+    "tiktok",
+    "instagram"
+   ],
+   "fecha": "2026-12-14T09:00:00",
+   "texto": "Alemania, Países Bajos e Irlanda critican el aplazamiento del presupuesto de la UE tras la petición de Sánchez 🌍\n¿Debe Europa seguir pagando la defensa de Ucrania? 👇\nFuente: Infobae.\n#geopolitica #noticias #rusia #ucrania #europa #españa #coreadelnorte",
+   "titulo_tiktok": "Alemania, Países Bajos e Irlanda critican el aplazamiento del presupuesto de la UE tras la",
+   "estado": "pendiente"
+  },
+  {
+   "id": "2026-12-12_24h_carrusel",
+   "tipo": "carrusel",
+   "archivo": "carruseles/2026-12-12_24h",
+   "media": [
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/carruseles/2026-12-12_24h/01.jpg",
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/carruseles/2026-12-12_24h/02.jpg",
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/carruseles/2026-12-12_24h/03.jpg",
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/carruseles/2026-12-12_24h/04.jpg",
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/carruseles/2026-12-12_24h/05.jpg",
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/carruseles/2026-12-12_24h/06.jpg",
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/carruseles/2026-12-12_24h/07.jpg"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "fecha": "2026-12-13T18:00:00",
+   "texto": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍\n🇰🇵 Zelenski: Rusia prepara 50.000 soldados norcoreanos más. «Ya no hay líneas rojas»\n🇪🇺 Drones rusos ya han entrado en Rumanía, Moldavia, Alemania y Dinamarca\n🇺🇦 Dos ataques rusos contra autobuses en Zaporiyia: al menos 25 muertos. La ONU: récord de civiles muertos desde 2022\n🇷🇺 Taganrog declara día de luto tras un ataque ucraniano con misiles\n🇪🇸 Sánchez retrasa a enero el presupuesto europeo y, con él, el préstamo de 45.000 millones a Ucrania\n¿Debe Europa seguir pagando la defensa de Ucrania? 👇\nFuentes: Moncloa.com, Forbes Ucrania, ONU, TASS, Infobae.\n#geopolitica #noticias #rusia #ucrania #europa #españa #coreadelnorte",
+   "estado": "pendiente"
+  }
+ ]
+}

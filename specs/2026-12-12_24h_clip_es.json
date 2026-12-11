@@ -1,0 +1,140 @@
+{
+ "name": "2026-12-12_24h_clip_es",
+ "tempo": 1.1,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v4-clip",
+ "parent": "2026-12-12_24h",
+ "cover_until": 1.8,
+ "cover_text": [
+  "ÚLTIMA HORA",
+  "¿Y ESPAÑA?",
+  ""
+ ],
+ "stories": [
+  {
+   "id": "es",
+   "cam": [
+    2,
+    46,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "es1",
+     "text": "¿Y España? Sánchez ha pedido retrasar hasta enero la negociación del presupuesto europeo.",
+     "keys": [
+      "España?",
+      "enero"
+     ]
+    },
+    {
+     "id": "es2",
+     "text": "Y con él se retrasa el préstamo de cuarenta y cinco mil millones de euros para Ucrania.",
+     "keys": [
+      "45.000",
+      "millones",
+      "Ucrania."
+     ],
+     "caption": "Y con él se retrasa el préstamo de 45.000 millones de euros para Ucrania."
+    }
+   ],
+   "elements": {
+    "pill": "¿Y ESPAÑA?",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.75
+     }
+    ],
+    "arcs": [
+     {
+      "from": [
+       -3.7,
+       40.42
+      ],
+      "to": [
+       4.35,
+       50.85
+      ],
+      "at": 0.5,
+      "dur": 1.2
+     }
+    ],
+    "quotes": [
+     {
+      "text": "Confío en que llegaremos a una conclusión satisfactoria el próximo año",
+      "who": "Friedrich Merz, canciller de Alemania",
+      "at": {
+       "line": "es2",
+       "off": 0.3
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Infobae",
+      "kind": "paper",
+      "date": "10 DIC 2026",
+      "headline": "Alemania, Países Bajos e Irlanda critican el aplazamiento del presupuesto de la UE tras la petición de Sánchez",
+      "keys": [
+       "aplazamiento",
+       "Sánchez"
+      ],
+      "image": "media/2026-12-12_24h/es.jpg",
+      "credit": "Comisión Europea. Foto: KenSwe72, CC BY 4.0",
+      "at": {
+       "line": "es1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Infobae",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05
+  },
+  {
+   "id": "q",
+   "cam": [
+    14,
+    52,
+    1100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Debe Europa seguir pagando la defensa de Ucrania? Te leo en comentarios.",
+     "keys": [
+      "Europa",
+      "Ucrania?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿Y TÚ QUÉ CREES?"
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    6,
+    1,
+    0.9
+   ]
+  }
+ ],
+ "post": "Alemania, Países Bajos e Irlanda critican el aplazamiento del presupuesto de la UE tras la petición de Sánchez 🌍\n¿Debe Europa seguir pagando la defensa de Ucrania? 👇\nFuente: Infobae.\n#geopolitica #noticias #rusia #ucrania #europa #españa #coreadelnorte"
+}

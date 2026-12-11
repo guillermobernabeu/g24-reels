@@ -1,0 +1,148 @@
+{
+ "name": "2026-12-12_24h_clip_zap",
+ "tempo": 1.1,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v4-clip",
+ "parent": "2026-12-12_24h",
+ "cover_until": 1.8,
+ "cover_text": [
+  "ÚLTIMA HORA",
+  "ZAPORIYIA",
+  ""
+ ],
+ "stories": [
+  {
+   "id": "zap",
+   "cam": [
+    35.2,
+    47.7,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "zap1",
+     "text": "Mientras tanto, dos ataques rusos contra autobuses en Zaporiyia dejan al menos veinticinco muertos.",
+     "keys": [
+      "autobuses",
+      "25",
+      "muertos."
+     ],
+     "caption": "Mientras tanto, dos ataques rusos contra autobuses en Zaporiyia dejan al menos 25 muertos."
+    },
+    {
+     "id": "zap2",
+     "text": "Y la ONU avisa: nunca habían muerto tantos civiles desde dos mil veintidós.",
+     "keys": [
+      "ONU",
+      "civiles",
+      "2022."
+     ],
+     "caption": "Y la ONU avisa: nunca habían muerto tantos civiles desde 2022."
+    }
+   ],
+   "elements": {
+    "pill": "ZAPORIYIA · UCRANIA",
+    "countries": [
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 35.14,
+      "lat": 47.84,
+      "label": "ZAPORIYIA",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Forbes Ucrania",
+      "kind": "paper",
+      "date": "11 DIC 2026",
+      "headline": "Al menos 25 muertos en dos ataques rusos contra autobuses en Zaporiyia",
+      "keys": [
+       "25",
+       "autobuses"
+      ],
+      "image": "media/2026-12-12_24h/zap.jpg",
+      "credit": "Zaporiyia. Foto: Alexey Tolmachov, CC BY-SA 4.0",
+      "at": {
+       "line": "zap1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Forbes Ucrania (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "stat",
+      "title": "Civiles muertos en Ucrania (jun-nov)",
+      "rows": [
+       [
+        "2.087",
+        "en 2026"
+       ],
+       [
+        "+76 %",
+        "que en 2025"
+       ]
+      ],
+      "note": "Fuente: ONU, 9 DIC 2026. Zona controlada por Ucrania.",
+      "at": {
+       "line": "zap2",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05
+  },
+  {
+   "id": "q",
+   "cam": [
+    14,
+    52,
+    1100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Debe Europa seguir pagando la defensa de Ucrania? Te leo en comentarios.",
+     "keys": [
+      "Europa",
+      "Ucrania?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿Y TÚ QUÉ CREES?"
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    6,
+    1,
+    0.9
+   ]
+  }
+ ],
+ "post": "Al menos 25 muertos en dos ataques rusos contra autobuses en Zaporiyia 🌍\n¿Debe Europa seguir pagando la defensa de Ucrania? 👇\nFuente: Forbes Ucrania.\n#geopolitica #noticias #rusia #ucrania #europa #españa #coreadelnorte"
+}

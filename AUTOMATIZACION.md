@@ -33,8 +33,9 @@ y lo deja en Metricool **pendiente de revisión del usuario**. Léelas enteras a
    Si una llamada falla por límite, espera 60 s y lanza solo las que fallaron. Nunca repitas una que funcionó.
    Descarga cada `preview_url` con curl a `v3/<nombre>/voz/<id>.mp3`. Si ElevenLabs dice que no quedan créditos, para y avisa.
 5. `python3 engine4.py specs/<nombre>.json audio` → `sheet 12` → mira `v3/<nombre>/sheet.jpg` (textos sin cortar, nada tapado).
-6. Render: `python3 engine4.py specs/<nombre>.json part 0 2 & python3 engine4.py specs/<nombre>.json part 1 2 & wait`,
-   luego `G24_CRF=24 python3 engine4.py specs/<nombre>.json final 2` (deja el MP4 por debajo de 40 MB).
+6. Render: `export G24_CRF=24` (la compresión se aplica al renderizar las partes, no en `final`), luego
+   `python3 engine4.py specs/<nombre>.json part 0 2 & python3 engine4.py specs/<nombre>.json part 1 2 & wait` y
+   `python3 engine4.py specs/<nombre>.json final 2` (el MP4 tiene que quedar por debajo de 40 MB; con CRF 24 ≈ 20 MB).
 7. Copia el MP4 a `videos/<nombre>.mp4`, haz commit del guion, el spec y el vídeo en `plantilla-v4` y push.
    URL pública: `https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/videos/<nombre>.mp4`.
 8. Metricool, para las 20:30 de hoy (Madrid):
@@ -58,7 +59,9 @@ Ahorro de voz:
 
 Paso de imágenes (entre el guion y el render):
 - Para cada tarjeta, busca una imagen real de la noticia solo de uso libre (gobierno de EE. UU., Wikimedia Commons, CC BY con
-  autor). Guárdala en `media/<nombre>/` con su `credit`. Nada de agencias, periódicos ni fotos de líderes.
+  autor). Guárdala en `media/<nombre>/` con su `credit` (campos `image` y `credit` de la tarjeta `news`) y apunta origen y licencia
+  en `media/<nombre>/creditos.txt`. Descarga con la API de Commons y `upload.wikimedia.org/.../thumb/.../1280px-<archivo>`
+  (thumb.wikimedia.org está bloqueado; si da 429, espera 30-60 s). Las tarjetas `stat` no llevan foto. Nada de agencias, periódicos ni fotos de líderes.
 - Las que no consigas, pídeselas al usuario en un solo mensaje: noticia, qué imagen, nombre de archivo y carpeta.
   Si no llegan a tiempo, la tarjeta va sin foto (animación del mapa) y el vídeo no se retrasa.
 
