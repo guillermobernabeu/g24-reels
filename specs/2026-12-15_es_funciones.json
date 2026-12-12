@@ -1,0 +1,276 @@
+{
+ "name": "2026-12-15_es_funciones",
+ "tempo": 1.1,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v4",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40.0,
+    1600
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Sánchez perdió las elecciones, pero sigue siendo presidente. ¿Cómo es posible?",
+     "keys": [
+      "perdió",
+      "presidente."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    -4,
+    1,
+    1.2
+   ]
+  },
+  {
+   "id": "el",
+   "cam": [
+    -3.7,
+    40.2,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "el1",
+     "text": "El veintinueve de noviembre ganó el PP, y con Vox suma mayoría absoluta.",
+     "keys": [
+      "PP,",
+      "Vox",
+      "absoluta."
+     ],
+     "caption": "El 29 de noviembre ganó el PP, y con Vox suma mayoría absoluta."
+    },
+    {
+     "id": "el2",
+     "text": "Pero hasta que haya nuevo presidente, el Gobierno sigue: está en funciones.",
+     "keys": [
+      "nuevo",
+      "presidente,",
+      "funciones."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ELECCIONES 29N",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "stat",
+      "title": "Elecciones del 29 de noviembre",
+      "rows": [
+       [
+        "132",
+        "escaños del PP"
+       ],
+       [
+        "176",
+        "para la mayoría absoluta"
+       ]
+      ],
+      "note": "PP y Vox la superan juntos",
+      "at": {
+       "line": "el1",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "ley",
+   "cam": [
+    -3.7,
+    40.42,
+    800
+   ],
+   "lines": [
+    {
+     "id": "ley1",
+     "text": "Un Gobierno en funciones solo puede encargarse del día a día.",
+     "keys": [
+      "día",
+      "a",
+      "día."
+     ]
+    },
+    {
+     "id": "ley2",
+     "text": "No puede aprobar presupuestos ni enviar leyes nuevas al Congreso.",
+     "keys": [
+      "presupuestos",
+      "leyes"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿QUÉ PUEDE HACER?",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "stat",
+      "title": "Gobierno en funciones (Ley del Gobierno, art. 21)",
+      "rows": [
+       [
+        "SÍ",
+        "Gestión del día a día"
+       ],
+       [
+        "NO",
+        "Presupuestos"
+       ],
+       [
+        "NO",
+        "Leyes nuevas"
+       ]
+      ],
+      "note": "Ley 50/1997, del Gobierno",
+      "at": {
+       "line": "ley2",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "cal",
+   "cam": [
+    -3.7,
+    40.42,
+    1100
+   ],
+   "lines": [
+    {
+     "id": "cal1",
+     "text": "El veintitrés de diciembre se forman las nuevas Cortes, y después el Rey consulta a los partidos.",
+     "keys": [
+      "23",
+      "Cortes,",
+      "Rey"
+     ],
+     "caption": "El 23 de diciembre se forman las nuevas Cortes, y después el Rey consulta a los partidos."
+    },
+    {
+     "id": "cal2",
+     "text": "Y la investidura de Feijóo se espera para mediados de enero.",
+     "keys": [
+      "Feijóo",
+      "enero."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "EL CALENDARIO",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "CONGRESO",
+      "sub": "Madrid",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Infobae",
+      "kind": "paper",
+      "date": "4 DIC 2026",
+      "headline": "El presidente del Senado pone fecha a la investidura de Feijóo: «Confío que entre el 15-20 de enero»",
+      "keys": [
+       "15-20",
+       "enero"
+      ],
+      "at": {
+       "line": "cal2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Infobae",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40.0,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Debería haber un plazo máximo para estar en funciones? Te leo en comentarios.",
+     "keys": [
+      "plazo",
+      "máximo",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿Y TÚ QUÉ CREES?"
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    3,
+    1,
+    0.9
+   ]
+  }
+ ],
+ "post": "¿Por qué Sánchez sigue siendo presidente si perdió las elecciones? 🇪🇸\n🗳️ El 29N ganó el PP, que con Vox suma mayoría absoluta\n🏛️ Hasta que haya nuevo presidente, el Gobierno sigue «en funciones»\n✅ Puede: gestionar el día a día\n❌ No puede: aprobar presupuestos ni enviar leyes nuevas (Ley del Gobierno, art. 21)\n📅 23 de diciembre: nuevas Cortes. Investidura de Feijóo, prevista para mediados de enero\n¿Debería haber un plazo máximo para estar en funciones? 👇\nFuentes: Ley 50/1997, BOE, Infobae. Fotos: Wikimedia Commons.\n#españa #politica #gobierno #feijoo #sanchez #explicado",
+ "cover_text": [
+  "¿QUÉ ES UN GOBIERNO",
+  "EN FUNCIONES?",
+  "EN 1 MINUTO"
+ ],
+ "hora": "13:00"
+}

@@ -1,0 +1,361 @@
+{
+ "name": "2026-12-13_es_aforados",
+ "tempo": 1.1,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v4",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -8,
+    36,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Un exministro elige ser senador, y así sigue aforado. ¿Qué significa eso?",
+     "keys": [
+      "senador,",
+      "aforado."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "arcs": [
+     {
+      "from": [
+       -15.6,
+       28.3
+      ],
+      "to": [
+       -3.7,
+       40.42
+      ],
+      "at": 0.3,
+      "dur": 1.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    -4,
+    1,
+    1.2
+   ]
+  },
+  {
+   "id": "tor",
+   "cam": [
+    -15.6,
+    28.3,
+    900
+   ],
+   "lines": [
+    {
+     "id": "tor1",
+     "text": "Ángel Víctor Torres, exministro de Sánchez, será senador por Canarias.",
+     "keys": [
+      "Torres,",
+      "senador"
+     ]
+    },
+    {
+     "id": "tor2",
+     "text": "Con ese cargo sigue aforado ante el Supremo, con la causa de las mascarillas de Canarias abierta.",
+     "keys": [
+      "aforado",
+      "Supremo,",
+      "mascarillas"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CANARIAS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -15.43,
+      "lat": 28.1,
+      "label": "CANARIAS",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Libertad Digital",
+      "kind": "paper",
+      "date": "11 DIC 2026",
+      "headline": "Ángel Víctor Torres elige ser senador autonómico y seguirá aforado ante el Supremo",
+      "keys": [
+       "senador",
+       "aforado"
+      ],
+      "at": {
+       "line": "tor1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Libertad Digital",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "stat",
+      "title": "Ángel Víctor Torres",
+      "rows": [
+       [
+        "ANTES",
+        "Ministro"
+       ],
+       [
+        "AHORA",
+        "Senador por Canarias"
+       ]
+      ],
+      "note": "Fuente: Libertad Digital, 11 DIC 2026",
+      "at": {
+       "line": "tor2",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40.42,
+    700
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Ser aforado significa que no te juzga un juzgado normal, sino un tribunal superior.",
+     "keys": [
+      "normal,",
+      "superior."
+     ]
+    },
+    {
+     "id": "que2",
+     "text": "Para diputados y senadores lo dice la Constitución: los juzga el Supremo.",
+     "keys": [
+      "Constitución:",
+      "Supremo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿QUÉ ES UN AFORADO?",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "TRIBUNAL SUPREMO",
+      "sub": "Madrid",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "stat",
+      "title": "Constitución, artículo 71.3",
+      "rows": [
+       [
+        "DIPUTADOS",
+        "los juzga el Supremo"
+       ],
+       [
+        "SENADORES",
+        "los juzga el Supremo"
+       ]
+      ],
+      "note": "Sala de lo Penal del Tribunal Supremo",
+      "at": {
+       "line": "que2",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "pq",
+   "cam": [
+    -3.7,
+    40.0,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "pq1",
+     "text": "La idea es protegerlos de denuncias falsas para presionarlos.",
+     "keys": [
+      "protegerlos",
+      "presionarlos."
+     ]
+    },
+    {
+     "id": "pq2",
+     "text": "Pero muchos lo ven como un privilegio que el resto de ciudadanos no tiene.",
+     "keys": [
+      "privilegio",
+      "ciudadanos"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿PRIVILEGIO O PROTECCIÓN?",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "stat",
+      "title": "El aforamiento",
+      "rows": [
+       [
+        "A FAVOR",
+        "Frena denuncias para presionar"
+       ],
+       [
+        "EN CONTRA",
+        "Privilegio frente al resto"
+       ]
+      ],
+      "at": {
+       "line": "pq1",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "ab",
+   "cam": [
+    -3.7,
+    40.42,
+    1100
+   ],
+   "lines": [
+    {
+     "id": "ab1",
+     "text": "Ojo: ser aforado no te libra de nada. Ábalos lo era, y el Supremo le condenó a veinticuatro años.",
+     "keys": [
+      "nada.",
+      "Ábalos",
+      "24"
+     ],
+     "caption": "Ojo: ser aforado no te libra de nada. Ábalos lo era, y el Supremo le condenó a 24 años."
+    }
+   ],
+   "elements": {
+    "pill": "CASO MASCARILLAS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Poder Judicial",
+      "kind": "data",
+      "date": "22 JUN 2026",
+      "headline": "El Tribunal Supremo condena al exministro José Luis Ábalos a 24 años de prisión",
+      "keys": [
+       "24",
+       "años"
+      ],
+      "at": {
+       "line": "ab1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Poder Judicial",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40.0,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Quitarías los aforamientos a los políticos? Te leo en comentarios.",
+     "keys": [
+      "aforamientos",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿Y TÚ QUÉ CREES?"
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    3,
+    1,
+    0.9
+   ]
+  }
+ ],
+ "post": "¿Qué es estar aforado? Te lo explico en 1 minuto ⚖️\n🇪🇸 Ángel Víctor Torres será senador por Canarias y seguirá aforado ante el Supremo\n📜 Constitución, art. 71.3: a diputados y senadores los juzga el Tribunal Supremo\n🔒 ¿Protección o privilegio?\n👉 Ojo: ser aforado no libra de nada. Ábalos lo era y el Supremo le condenó a 24 años\n¿Quitarías los aforamientos a los políticos? 👇\nFuentes: Libertad Digital, Constitución Española, Poder Judicial. Fotos: Wikimedia Commons.\n#españa #politica #aforados #noticias #actualidad #explicado",
+ "cover_text": [
+  "¿QUÉ ES ESTAR",
+  "AFORADO?",
+  "EN 1 MINUTO"
+ ],
+ "hora": "13:00"
+}

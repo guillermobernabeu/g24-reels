@@ -51,6 +51,10 @@ def build_story(s, intro=False):
                 line[k] = l[k]
         lines.append(line)
         card = l.get("card")
+        if card and card.get("image") and not os.path.exists(card["image"]):
+            # imagen aún no disponible: la tarjeta va sin foto (o se omite si solo era foto)
+            print(f"AVISO: falta {card['image']}, tarjeta sin foto")
+            card = None if card["type"] == "photo" else {k: v for k, v in card.items() if k not in ("image", "credit")}
         if card:
             cd = dict(card)
             cd["at"] = {"line": lid, "off": cd.pop("off", -0.1)}
@@ -74,7 +78,8 @@ def build(g):
     hook = dict(g["hook"]); hook.setdefault("id", "intro")
     stories = [build_story(hook, intro=True)] + [build_story(s) for s in g["stories"]]
     return {"name": g["name"], "tempo": g.get("tempo", 1.12), "brand_sub": "@geo24.news",
-            "template": "g24-v4", "stories": stories, "post": g.get("post", "")}
+            "template": "g24-v4", "stories": stories, "post": g.get("post", ""),
+            **{k: g[k] for k in ("cover_text", "hora") if k in g}}
 
 
 if __name__ == "__main__":

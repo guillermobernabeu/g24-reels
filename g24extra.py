@@ -192,7 +192,8 @@ def publish(spec_path, clip_ids):
                        "redes": ["tiktok", "instagram"], "fecha": hora, "texto": post,
                        "titulo_tiktok": titulo or post.split("\n")[0][:90], "estado": "pendiente"})
 
-    video(name, "reel", spec.get("post", ""), when(d0, HORARIO["reel"]))
+    hora_reel = (0, spec["hora"]) if spec.get("hora") else HORARIO["reel"]  # piezas extra: hora propia
+    video(name, "reel", spec.get("post", ""), when(d0, hora_reel))
     for i, cid in enumerate(clip_ids):
         cs = os.path.join(BASE, "specs", f"{name}_clip_{cid}.json")
         if os.path.exists(cs):

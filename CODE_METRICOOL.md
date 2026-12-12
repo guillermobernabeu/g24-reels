@@ -29,3 +29,7 @@ No generas vídeos ni gastas créditos de voz.
 
 ## Si algo falla
 Para, no reintentes en bucle, deja la pieza en `pendiente` y avisa al usuario de qué falló.
+
+## Piezas extra (tandas «es_»)
+Los manifiestos `cola/AAAA-MM-DD_es_*.json` son reels sueltos de las tandas que pide el usuario (sin clips ni carrusel).
+Se programan igual que un `reel`, a la `fecha` que traen (13:00 de Madrid), para no pisar el reel diario de las 20:30.

@@ -1,0 +1,24 @@
+{
+ "fecha_reel": "2026-12-16",
+ "zona": "Europe/Madrid",
+ "marca": "geo24news",
+ "blogId": 8661202,
+ "piezas": [
+  {
+   "id": "2026-12-16_es_psoe",
+   "tipo": "reel",
+   "archivo": "videos/2026-12-16_es_psoe.mp4",
+   "media": [
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/videos/2026-12-16_es_psoe.mp4"
+   ],
+   "redes": [
+    "tiktok",
+    "instagram"
+   ],
+   "fecha": "2026-12-16T13:00:00",
+   "texto": "¿Quién manda ahora en el PSOE? 🌹\n🇪🇸 Tras perder el 29N, Sánchez dimitió como secretario general y no recogió su escaño: «Desde hoy soy un militante más»\n🏛️ Ahora dirige una gestora, un equipo provisional presidido por Francina Armengol\n📅 Sin fecha para elegir nuevo líder; gana fuerza esperar a después de las elecciones de mayo\n¿Quién debería liderar ahora el PSOE? 👇\nFuentes: Infobae, El Debate, El Independiente, El Boletín. Fotos: Wikimedia Commons.\n#españa #politica #psoe #sanchez #noticias #explicado",
+   "titulo_tiktok": "¿Quién manda ahora en el PSOE? 🌹",
+   "estado": "pendiente"
+  }
+ ]
+}
