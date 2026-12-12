@@ -1,0 +1,24 @@
+{
+ "fecha_reel": "2026-12-19",
+ "zona": "Europe/Madrid",
+ "marca": "geo24news",
+ "blogId": 8661202,
+ "piezas": [
+  {
+   "id": "2026-12-19_es_funciones_fotos",
+   "tipo": "reel",
+   "archivo": "videos/2026-12-19_es_funciones_fotos.mp4",
+   "media": [
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/videos/2026-12-19_es_funciones_fotos.mp4"
+   ],
+   "redes": [
+    "tiktok",
+    "instagram"
+   ],
+   "fecha": "2026-12-19T13:00:00",
+   "texto": "¿Por qué Sánchez sigue siendo presidente si perdió las elecciones? 🇪🇸\n🗳️ El 29N ganó el PP, que con Vox suma mayoría absoluta\n🏛️ Hasta que haya nuevo presidente, el Gobierno sigue «en funciones»\n✅ Puede: gestionar el día a día\n❌ No puede: aprobar presupuestos ni enviar leyes nuevas (Ley del Gobierno, art. 21)\n📅 23 de diciembre: nuevas Cortes. Investidura de Feijóo, prevista para mediados de enero\n¿Debería haber un plazo máximo para estar en funciones? 👇\nFuentes: Ley 50/1997, BOE, Infobae. Fotos: Wikimedia Commons (créditos en el vídeo).\n#españa #politica #gobierno #feijoo #sanchez #explicado",
+   "titulo_tiktok": "¿Por qué Sánchez sigue siendo presidente si perdió las elecciones? 🇪🇸",
+   "estado": "pendiente"
+  }
+ ]
+}

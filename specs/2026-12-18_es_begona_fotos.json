@@ -1,0 +1,309 @@
+{
+ "name": "2026-12-18_es_begona_fotos",
+ "tempo": 1.1,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v4",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40.42,
+    1400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "La mujer de Pedro Sánchez se sentará ante un jurado popular. ¿De qué la acusan?",
+     "keys": [
+      "jurado",
+      "popular."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    -3,
+    1,
+    1.2
+   ]
+  },
+  {
+   "id": "acu",
+   "cam": [
+    -3.73,
+    40.45,
+    700
+   ],
+   "lines": [
+    {
+     "id": "acu1",
+     "text": "El juez la envió a juicio por tráfico de influencias y malversación.",
+     "keys": [
+      "tráfico",
+      "influencias",
+      "malversación."
+     ]
+    },
+    {
+     "id": "acu2",
+     "text": "Las acusaciones dicen que usó a una asesora de Moncloa, pagada con dinero público, para asuntos privados.",
+     "keys": [
+      "asesora",
+      "dinero",
+      "público,"
+     ]
+    },
+    {
+     "id": "acu3",
+     "text": "Y que se aprovechó de su posición con su cátedra en la Universidad Complutense.",
+     "keys": [
+      "cátedra",
+      "Complutense."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.73,
+      "lat": 40.45,
+      "label": "UNIVERSIDAD COMPLUTENSE",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "photo",
+      "image": "media/2026-12-18_es_begona_fotos/begona.jpg",
+      "credit": "Foto: Carlos Delgado, CC BY-SA 4.0",
+      "label": "BEGOÑA GÓMEZ",
+      "at": {
+       "line": "acu1",
+       "off": -0.1
+      }
+     },
+     {
+      "type": "photo",
+      "image": "media/2026-12-18_es_begona_fotos/moncloa.jpg",
+      "credit": "Foto: Luis García (Zaqarbal), CC BY-SA 3.0 es",
+      "label": "LA MONCLOA",
+      "at": {
+       "line": "acu2",
+       "off": -0.1
+      }
+     },
+     {
+      "type": "photo",
+      "image": "media/2026-12-18_es_begona_fotos/complutense.jpg",
+      "credit": "Foto: Wikimedia Commons",
+      "label": "UNIVERSIDAD COMPLUTENSE",
+      "at": {
+       "line": "acu3",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "fis",
+   "cam": [
+    -3.7,
+    40.42,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "fis1",
+     "text": "Ojo: la Fiscalía pide que la absuelvan. Y hasta que haya sentencia, es inocente.",
+     "keys": [
+      "Fiscalía",
+      "absuelvan.",
+      "inocente."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "PRESUNCIÓN DE INOCENCIA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "stat",
+      "title": "Presunción de inocencia",
+      "rows": [
+       [
+        "FISCALÍA",
+        "Pide la absolución"
+       ],
+       [
+        "SENTENCIA",
+        "Todavía no hay"
+       ]
+      ],
+      "at": {
+       "line": "fis1",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "jur",
+   "cam": [
+    -3.7,
+    40.42,
+    800
+   ],
+   "lines": [
+    {
+     "id": "jur1",
+     "text": "¿Y qué es un jurado? Nueve ciudadanos elegidos por sorteo deciden si es culpable o no.",
+     "keys": [
+      "9",
+      "sorteo",
+      "culpable"
+     ],
+     "caption": "¿Y qué es un jurado? 9 ciudadanos elegidos por sorteo deciden si es culpable o no."
+    },
+    {
+     "id": "jur2",
+     "text": "Para declararla culpable hacen falta siete votos de nueve.",
+     "keys": [
+      "7",
+      "9."
+     ],
+     "caption": "Para declararla culpable hacen falta 7 votos de 9."
+    },
+    {
+     "id": "jur3",
+     "text": "Lo presidirá el juez Ignacio de Torres. Y aún no hay fecha: podría tardar casi un año.",
+     "keys": [
+      "fecha:",
+      "año."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿QUÉ ES UN JURADO?",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "stat",
+      "title": "Así funciona un jurado",
+      "rows": [
+       [
+        "9",
+        "ciudadanos por sorteo"
+       ],
+       [
+        "7",
+        "votos para condenar"
+       ]
+      ],
+      "note": "Ley Orgánica del Tribunal del Jurado",
+      "at": {
+       "line": "jur1",
+       "off": -0.1
+      }
+     },
+     {
+      "type": "news",
+      "outlet": "El Español",
+      "kind": "paper",
+      "date": "12 DIC 2026",
+      "headline": "El juez Ignacio de Torres presidirá el juicio a Begoña",
+      "keys": [
+       "presidirá",
+       "juicio"
+      ],
+      "image": "media/2026-12-18_es_begona_fotos/audiencia.jpg",
+      "credit": "Foto: Wikimedia Commons",
+      "at": {
+       "line": "jur3",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: El Español",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40.0,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te gustaría ser jurado en un juicio así? Te leo en comentarios.",
+     "keys": [
+      "jurado",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿Y TÚ QUÉ CREES?"
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    3,
+    1,
+    0.9
+   ]
+  }
+ ],
+ "post": "Begoña Gómez irá a juicio con jurado popular: ¿de qué la acusan? ⚖️\n🇪🇸 Tráfico de influencias y malversación (auto de septiembre de 2026)\n🏛️ Las acusaciones: usar a una asesora de Moncloa para asuntos privados y su cátedra en la Complutense\n👉 La Fiscalía pide su absolución. Hasta que haya sentencia, es inocente\n👥 Jurado: 9 ciudadanos por sorteo; hacen falta 7 votos para condenar\n📅 Sin fecha todavía; lo presidirá el juez Ignacio de Torres\n¿Te gustaría ser jurado en un juicio así? 👇\nFuentes: El Español, auto de apertura de juicio oral, Ley del Jurado. Fotos: Wikimedia Commons (créditos en el vídeo).\n#españa #politica #begoñagomez #juicio #noticias #explicado",
+ "cover_text": [
+  "BEGOÑA GÓMEZ",
+  "A JUICIO",
+  "¿DE QUÉ LA ACUSAN?"
+ ],
+ "hora": "13:00"
+}

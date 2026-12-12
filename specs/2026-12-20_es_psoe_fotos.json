@@ -1,0 +1,249 @@
+{
+ "name": "2026-12-20_es_psoe_fotos",
+ "tempo": 1.1,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v4",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40.2,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El PSOE se ha quedado sin líder. ¿Quién manda ahora?",
+     "keys": [
+      "sin",
+      "líder."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    -4,
+    1,
+    1.2
+   ]
+  },
+  {
+   "id": "dim",
+   "cam": [
+    -3.72,
+    40.43,
+    700
+   ],
+   "lines": [
+    {
+     "id": "dim1",
+     "text": "Tras perder las elecciones, Sánchez dimitió como líder del partido y renunció a su escaño.",
+     "keys": [
+      "dimitió",
+      "escaño."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "FERRAZ · MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.716,
+      "lat": 40.428,
+      "label": "FERRAZ",
+      "sub": "Sede del PSOE",
+      "at": 0.5
+     }
+    ],
+    "quotes": [
+     {
+      "text": "Desde hoy soy un militante más",
+      "who": "Pedro Sánchez, 30 de noviembre",
+      "at": {
+       "line": "dim1",
+       "off": 1.2
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Infobae",
+      "kind": "paper",
+      "date": "30 NOV 2026",
+      "headline": "Pedro Sánchez dimite: deja la secretaría general del PSOE y no recogerá su acta de diputado",
+      "keys": [
+       "dimite",
+       "acta"
+      ],
+      "at": {
+       "line": "dim1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Infobae",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "ges",
+   "cam": [
+    -3.7,
+    40.42,
+    900
+   ],
+   "lines": [
+    {
+     "id": "ges1",
+     "text": "Ahora manda una gestora: un equipo provisional que dirige el partido hasta elegir nuevo líder.",
+     "keys": [
+      "gestora:",
+      "provisional"
+     ]
+    },
+    {
+     "id": "ges2",
+     "text": "La preside Francina Armengol, que ha sido presidenta del Congreso.",
+     "keys": [
+      "Armengol,",
+      "Congreso."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LA GESTORA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "photo",
+      "image": "media/2026-12-20_es_psoe_fotos/ferraz.jpg",
+      "credit": "Foto: Luis García (Zaqarbal), CC BY-SA 3.0",
+      "label": "FERRAZ, SEDE DEL PSOE",
+      "at": {
+       "line": "ges1",
+       "off": -0.1
+      }
+     },
+     {
+      "type": "photo",
+      "image": "media/2026-12-20_es_psoe_fotos/armengol.jpg",
+      "credit": "Foto: Govern de les Illes Balears, CC BY-SA 2.5",
+      "label": "FRANCINA ARMENGOL",
+      "at": {
+       "line": "ges2",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "cuando",
+   "cam": [
+    -3.7,
+    40.0,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "cuando1",
+     "text": "¿Y cuándo habrá nuevo líder? Aún no hay fecha.",
+     "keys": [
+      "nuevo",
+      "líder?",
+      "fecha."
+     ]
+    },
+    {
+     "id": "cuando2",
+     "text": "Y gana fuerza esperar hasta después de las elecciones de mayo.",
+     "keys": [
+      "después",
+      "mayo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿Y EL NUEVO LÍDER?",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40.0,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Quién debería liderar ahora el PSOE? Te leo en comentarios.",
+     "keys": [
+      "liderar",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿Y TÚ QUÉ CREES?"
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    3,
+    1,
+    0.9
+   ]
+  }
+ ],
+ "post": "¿Quién manda ahora en el PSOE? 🌹\n🇪🇸 Tras perder el 29N, Sánchez dimitió como secretario general y no recogió su escaño: «Desde hoy soy un militante más»\n🏛️ Ahora dirige una gestora, un equipo provisional presidido por Francina Armengol\n📅 Sin fecha para elegir nuevo líder; gana fuerza esperar a después de las elecciones de mayo\n¿Quién debería liderar ahora el PSOE? 👇\nFuentes: Infobae, El Debate, El Independiente, El Boletín. Fotos: Wikimedia Commons (créditos en el vídeo).\n#españa #politica #psoe #sanchez #noticias #explicado",
+ "cover_text": [
+  "¿QUIÉN MANDA",
+  "EN EL PSOE",
+  "AHORA?"
+ ],
+ "hora": "13:00"
+}
