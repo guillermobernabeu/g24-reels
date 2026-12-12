@@ -18,7 +18,14 @@
    "fecha": "2026-12-16T13:00:00",
    "texto": "¿Quién manda ahora en el PSOE? 🌹\n🇪🇸 Tras perder el 29N, Sánchez dimitió como secretario general y no recogió su escaño: «Desde hoy soy un militante más»\n🏛️ Ahora dirige una gestora, un equipo provisional presidido por Francina Armengol\n📅 Sin fecha para elegir nuevo líder; gana fuerza esperar a después de las elecciones de mayo\n¿Quién debería liderar ahora el PSOE? 👇\nFuentes: Infobae, El Debate, El Independiente, El Boletín. Fotos: Wikimedia Commons.\n#españa #politica #psoe #sanchez #noticias #explicado",
    "titulo_tiktok": "¿Quién manda ahora en el PSOE? 🌹",
-   "estado": "pendiente"
+   "estado": "programado",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8661202&openWithPostUuid=-6961382738303365197",
+   "fecha_programada": "2026-12-16T13:00:00",
+   "borrador": false,
+   "ia_declarada": {
+    "tiktok": true,
+    "instagram": true
+   }
   }
  ]
 }
