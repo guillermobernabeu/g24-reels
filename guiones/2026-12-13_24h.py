@@ -52,10 +52,9 @@ GUION = {
             ],
         },
         {
-            "id": "tru", "place": "Washington · Kiev", "cam": [-25, 45, 4200],
-            "countries": ["us", "ua"],
-            "arcs": [{"from": WASHINGTON, "to": KIEV, "at": 0.3, "dur": 1.4},
-                     {"from": KIEV, "to": MOSCU, "at": 2.6, "dur": 1.0}],
+            "id": "tru", "place": "Washington · EE. UU.", "focus": WASHINGTON, "zoom": 1500, "drift": [-3, 0.6, 1.12],
+            "countries": ["us"],
+            "pins": [{"lon": -77.04, "lat": 38.90, "label": "WASHINGTON", "sub": "Casa Blanca", "at": 0.6}],
             "lines": [
                 {"text": "Pero la llamada entre Trump y Zelenski fue tensa: según el Financial Times, Trump le pidió que vaya a Moscú a negociar con Putin.",
                  "keys": ["tensa:", "Moscú", "Putin."],
@@ -63,14 +62,20 @@ GUION = {
                           "headline": "Trump pidió a Zelenski ir a Moscú para negociar con Putin",
                           "keys": ["Moscú", "Putin"],
                           "image": "media/2026-12-13_24h/trump.jpg", "credit": "Casa Blanca. Foto: Harrison Keely, CC BY 4.0"}},
+            ],
+            "quotes": [{"text": "Hay que cerrar el acuerdo, firmarlo y terminarlo", "who": "Donald Trump, presidente de EE. UU.",
+                        "at": {"line": "tru1", "off": 3.6}, "y": 1180}],
+        },
+        {
+            "id": "pat", "place": "Kiev · Ucrania", "focus": "ua",
+            "countries": ["ua"], "enemy": ["ru"],
+            "lines": [
                 {"text": "Zelenski, en cambio, le volvió a pedir misiles Patriot, los que derriban misiles en el aire.",
                  "keys": ["Patriot,", "derriban"],
                  "card": {"type": "stat", "title": "Lo que pidió cada uno",
                           "rows": [["TRUMP", "que Zelenski vaya a Moscú"], ["ZELENSKI", "misiles Patriot"]],
                           "note": "Llamada de más de 50 minutos. Fuentes: Financial Times, Reuters"}},
             ],
-            "quotes": [{"text": "Hay que cerrar el acuerdo, firmarlo y terminarlo", "who": "Donald Trump, presidente de EE. UU.",
-                        "at": {"line": "tru1", "off": 3.6}, "y": 1180}],
         },
         {
             "id": "kyi", "place": "Kiev · Ucrania", "cam": [30.5, 50.4, 2600],
@@ -86,7 +91,7 @@ GUION = {
             ],
         },
         {
-            "id": "mos", "place": "Moscú · Rusia", "cam": [35, 54, 2600],
+            "id": "mos", "place": "Moscú · Rusia", "focus": MOSCU, "zoom": 2600,
             "countries": ["ua"], "enemy": ["ru"],
             "drones": [{"from": [33.0, 51.5], "to": MOSCU, "at": 0.3}],
             "pins": [{"lon": 37.62, "lat": 55.75, "label": "MOSCÚ", "at": 0.8}],
@@ -129,9 +134,9 @@ GUION = {
             ],
         },
         {
-            "id": "es", "place": "¿Y España?", "cam": [-40, 33, 4600],
+            "id": "es", "place": "¿Y España?", "focus": [-82.0, 30.5], "zoom": 1700, "drift": [-1.5, 1.2, 1.12],
             "countries": ["es", "us"],
-            "arcs": [{"from": MADRID, "to": MIAMI, "at": 0.5, "dur": 1.5}],
+            "pins": [{"lon": -80.19, "lat": 25.76, "label": "MIAMI", "sub": "Cumbre del G20", "at": 0.6}],
             "lines": [
                 {"text": "¿Y España? Carlos Cuerpo viaja hoy a Miami para representar a Sánchez en el ge veinte, la cumbre de las grandes economías, donde Zelenski no está invitado.",
                  "caption": "¿Y España? Carlos Cuerpo viaja hoy a Miami para representar a Sánchez en el G20, la cumbre de las grandes economías, donde Zelenski no está invitado.",

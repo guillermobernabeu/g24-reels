@@ -144,6 +144,7 @@ def carousel(spec_path):
             if c.get("type") == "stat":
                 extra = max(extra, 0.25 + 0.35 * (len(c["rows"]) - 1) + 0.5)
         t = min(evs) + extra if evs else s["t0"] + (s["t1"] - s["t0"]) * 0.7
+        t = max(t, s["t0"] + e3.FLY + 0.3)   # la cámara ya ha llegado al sitio del que se habla (nunca a mitad de vuelo)
         t = min(t, s["t1"] - 0.05)
         im = v.frame(t)
         l = s["lines"][0]

@@ -209,6 +209,54 @@ def text_box(img, text, keys, y, fs=54, maxw=W - 200):
 
 
 # ---------------- vídeo v4 ----------------
+def _in_ring(lon, lat, ring):
+    inside = False
+    for (x0, y0), (x1, y1) in zip(ring, ring[1:] + ring[:1]):
+        if (y0 > lat) != (y1 > lat) and lon < x0 + (lat - y0) * (x1 - x0) / (y1 - y0):
+            inside = not inside
+    return inside
+
+
+def land_at(lon, lat):
+    """¿Hay tierra (algún país) en ese punto? Admite 0,4º de margen para costas."""
+    for dl, dt in ((0, 0), (0.4, 0), (-0.4, 0), (0, 0.4), (0, -0.4)):
+        for code in e3.COUNTRIES:
+            if any(_in_ring(lon + dl, lat + dt, r) for r in e3.rings(code)):
+                return True
+    return False
+
+
+def unproject(x, y, cam):
+    lon0, lat0, R = cam
+    X, Y = (x - W / 2) / R, (H / 2 - y) / R
+    r2 = X * X + Y * Y
+    if r2 > 1:
+        return None
+    Z = math.sqrt(1 - r2)
+    p0 = math.radians(lat0)
+    lat = math.degrees(math.asin(max(-1, min(1, Z * math.sin(p0) + Y * math.cos(p0)))))
+    lon = (lon0 + math.degrees(math.atan2(X, Z * math.cos(p0) - Y * math.sin(p0))) + 180) % 360 - 180
+    return lon, lat
+
+
+def land_share(cam, x0=60, x1=W - 60, y0=220, y1=1100, n=9, m=8):
+    """Parte de tierra en la zona del globo que se ve por encima de las tarjetas (el espacio fuera del globo cuenta como mar)."""
+    hit = tot = 0
+    for i in range(n):
+        for j in range(m):
+            tot += 1
+            ll = unproject(x0 + (x1 - x0) * i / (n - 1), y0 + (y1 - y0) * j / (m - 1), cam)
+            if ll and any(_in_ring(ll[0], ll[1], r) for code in e3.COUNTRIES for r in e3.rings(code)):
+                hit += 1
+    return hit / tot
+
+
+def centre_of(code):
+    ring = max(e3.rings(code.upper()), key=len)
+    lons, lats = [a for a, b in ring], [b for a, b in ring]
+    return ((min(lons) + max(lons)) / 2, (min(lats) + max(lats)) / 2)
+
+
 class Video4(e3.Video):
     no_caps = False   # True -> sin subtítulos (fotogramas del carrusel)
 
@@ -345,6 +393,24 @@ class Video4(e3.Video):
             for a, b in zip(edges, edges[1:]):
                 if b - a > 6.5 and s.get("id") != "intro":
                     probs.append(f"{s.get('id')}: {b - a:.1f} s seguidos sin tarjeta nueva")
+        # REGLA FIJA: el globo enseña el sitio del que se habla, nunca el mar
+        for i, s in enumerate(self.spec["stories"]):
+            for c in (tuple(s["cam"]), self.drift_end(i)):
+                fr = land_share(c)
+                if fr < 0.35:
+                    probs.append(f"{s.get('id')}: el globo enseña sobre todo mar ({fr:.0%} de tierra en la zona visible); enfoca el sitio del que se habla (usa \"focus\")")
+                    break
+            foc = s.get("focus")
+            if foc is None:
+                own = [cc["code"] for cc in s.get("elements", {}).get("countries", []) if not cc.get("tint")]
+                foc = own[0] if own else None
+            if foc is not None:
+                pts = [tuple(foc)] if not isinstance(foc, str) else [centre_of(foc)]
+                for c in (tuple(s["cam"]), self.drift_end(i)):
+                    x, y = project(pts[0][0], pts[0][1], c, clamp=False)
+                    if not (40 <= x <= W - 40 and 200 <= y <= 1100):
+                        probs.append(f"{s.get('id')}: no se ve {foc if isinstance(foc, str) else 'el sitio'} en el globo; enfoca ese lugar")
+                        break
         imgs = [cd.get("image") for s in self.spec["stories"] for cd in s.get("elements", {}).get("cards", []) if cd.get("image")]
         for im in set(imgs):
             if not os.path.exists(os.path.join(e3.BASE, im)):

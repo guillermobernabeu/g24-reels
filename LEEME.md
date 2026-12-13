@@ -67,6 +67,9 @@ Gasto: unos 500 caracteres por vídeo.
 - **Cajón rojo y tarjetas, nunca juntos** (13-12-2026): la banda roja de cita y las tarjetas de noticia/dato no pueden
   superponerse jamás; se ve una cosa o la otra. `engine4.py` (función `overlays`) hace que cada pieza termine cuando empieza
   la siguiente y `check` avisa si una queda menos de 2 s. No cambies esto.
+- **El globo enseña el sitio del que se habla, nunca el mar** (13-12-2026): cada noticia lleva `"focus"` (país o `[lon, lat]`);
+  `g24v4.py` (`focus_cam`) calcula la cámara y deja el sitio en la zona libre sobre las tarjetas, y `engine4.py check`
+  (`land_share`) da error si se ve sobre todo mar o si el sitio no sale. Una noticia = un sitio; si hay dos lejanos, se separa.
 
 ## Plantilla v4 (11-12-2026): «Las últimas 24 horas», estilo Motion Media
 Formato base del canal desde el 11-12-2026. Lo fijo lo pone el motor; cada día solo cambia el guion.

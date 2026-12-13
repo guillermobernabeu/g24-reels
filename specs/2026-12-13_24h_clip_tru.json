@@ -14,9 +14,9 @@
   {
    "id": "tru",
    "cam": [
-    -25,
-    45,
-    4200
+    -77.04,
+    29.73,
+    1500
    ],
    "lines": [
     {
@@ -27,54 +27,24 @@
       "Moscú",
       "Putin."
      ]
-    },
-    {
-     "id": "tru2",
-     "text": "Zelenski, en cambio, le volvió a pedir misiles Patriot, los que derriban misiles en el aire.",
-     "keys": [
-      "Patriot,",
-      "derriban"
-     ]
     }
    ],
    "elements": {
-    "pill": "WASHINGTON · KIEV",
+    "pill": "WASHINGTON · EE. UU.",
     "countries": [
      {
       "code": "US",
       "flag": "us",
       "at": 0.5
-     },
-     {
-      "code": "UA",
-      "flag": "ua",
-      "at": 0.75
      }
     ],
-    "arcs": [
+    "pins": [
      {
-      "from": [
-       -77.04,
-       38.9
-      ],
-      "to": [
-       30.52,
-       50.45
-      ],
-      "at": 0.3,
-      "dur": 1.4
-     },
-     {
-      "from": [
-       30.52,
-       50.45
-      ],
-      "to": [
-       37.62,
-       55.75
-      ],
-      "at": 2.6,
-      "dur": 1.0
+      "lon": -77.04,
+      "lat": 38.9,
+      "label": "WASHINGTON",
+      "sub": "Casa Blanca",
+      "at": 0.6
      }
     ],
     "quotes": [
@@ -111,30 +81,20 @@
        20,
        20
       ]
-     },
-     {
-      "type": "stat",
-      "title": "Lo que pidió cada uno",
-      "rows": [
-       [
-        "TRUMP",
-        "que Zelenski vaya a Moscú"
-       ],
-       [
-        "ZELENSKI",
-        "misiles Patriot"
-       ]
-      ],
-      "note": "Llamada de más de 50 minutos. Fuentes: Financial Times, Reuters",
-      "at": {
-       "line": "tru2",
-       "off": -0.1
-      }
      }
     ]
    },
    "lead": 0.05,
-   "tail": 0.05
+   "tail": 0.05,
+   "drift": [
+    -3,
+    0.6,
+    1.12
+   ],
+   "focus": [
+    -77.04,
+    38.9
+   ]
   },
   {
    "id": "q",

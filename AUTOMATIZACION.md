@@ -25,6 +25,11 @@ y lo deja en Metricool **pendiente de revisión del usuario**. Léelas enteras a
   El motor lo garantiza (cada pieza sale antes de que entre la siguiente), pero coloca las citas para que la tarjeta
   anterior y la cita se vean al menos 2 s cada una (`off` de la cita ≥ 2,5 s después de la tarjeta). `check` avisa si no.
   Antes de renderizar, mira en `sheet`/`still` los momentos en que entra cada cita: si ves cajón rojo y tarjeta juntos, no se publica.
+- **El globo enseña siempre el sitio del que se habla, nunca el mar** (regla del usuario, 13-12-2026). En cada noticia usa
+  `"focus"` (código de país, `"us"`, o `[lon, lat]` de la ciudad) en vez de `cam`: el motor centra y encuadra ese lugar por
+  encima de las tarjetas. Si una noticia habla de dos sitios lejanos (Washington y Kiev), sepárala en dos noticias, una por sitio.
+  `check` da error si la zona visible del globo es casi toda mar o si el sitio enfocado no se ve. Si el centro cae en el mar
+  (ciudades de costa), ajusta `drift` para que el movimiento vaya hacia tierra.
 - Sin fotos salvo que el usuario haya dejado imágenes en `media/<nombre>/`.
 
 ## Pasos

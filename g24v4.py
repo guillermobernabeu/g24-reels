@@ -4,7 +4,10 @@ Un guion es un dict con:
   name   : "AAAA-MM-DD_24h"
   hook   : el gancho (segundos 0-3) -> {"cam", "drift"?, "arcs"?, "countries"?, "enemy"?, "lines": [...]}
   stories: 5-6 noticias del mismo hilo -> cada una:
-           {"id", "place", "cam": [lon, lat, R], "drift"?, "countries": ["pl"], "enemy": ["ru"],
+           {"id", "place", "focus": "us" | [lon, lat] (o "cam": [lon, lat, R]), "zoom"?, "drift"?,
+            "countries": ["pl"], "enemy": ["ru"],
+           REGLA FIJA: la cámara enseña el sitio del que se habla en esa noticia, nunca el mar.
+           Si una noticia habla de dos sitios lejanos (Washington y Kiev), sepárala en dos noticias.
             "pins"?, "arcs"?, "missiles"?, "drones"?, "people"?, "quotes"?, "flags"?,
             "lines": [{"text", "keys"?, "caption"?, "say"?, "card"?}]}
            card (aparece al empezar esa frase):
@@ -17,9 +20,33 @@ Un guion es un dict con:
 Lo fijo (portada, estilo, @geo24.news, música, sin cierre) lo pone el motor, no el guion.
 Uso: python3 g24v4.py guiones/X.py  -> specs/X.json
 """
-import json, os, runpy, sys
+import json, math, os, runpy, sys
 
 ENEMY_TINT = [165, 18, 18]
+_GEO = None
+UP = 240  # px: el sitio enfocado queda por encima del centro, en la zona libre sobre las tarjetas
+
+
+def focus_cam(focus, R=None):
+    """Cámara centrada en el sitio del que se habla (REGLA FIJA: el globo enseña ese lugar, nunca el mar).
+    focus: código ISO ("us") -> centro y zoom del país (su trozo más grande); o [lon, lat] de una ciudad."""
+    global _GEO
+    if isinstance(focus, str):
+        if _GEO is None:
+            _GEO = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "countries.json")))
+        g = _GEO[focus.upper()]
+        polys = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
+        ring = max((p[0] for p in polys), key=len)
+        lons, lats = [a for a, b in ring], [b for a, b in ring]
+        lo0, lo1, la0, la1 = min(lons), max(lons), min(lats), max(lats)
+        lon, lat = (lo0 + lo1) / 2, (la0 + la1) / 2
+        if R is None:
+            w = max(math.radians(lo1 - lo0) * math.cos(math.radians(lat)), 0.02)
+            h = max(math.radians(la1 - la0), 0.02)
+            R = max(900, min(4200, min(560 / w, 420 / h)))
+        return [round(lon, 2), round(lat - math.degrees(UP / R), 2), round(R)]
+    R = R or 2200
+    return [focus[0], round(focus[1] - math.degrees(UP / R), 2), R]
 
 
 def countries_el(s):
@@ -67,10 +94,13 @@ def build_story(s, intro=False):
             cards.append(cd)
     if cards:
         el["cards"] = cards
-    st = {"id": sid, "cam": s["cam"], "lines": lines, "elements": el,
+    cam = s.get("cam") or focus_cam(s["focus"], s.get("zoom"))
+    st = {"id": sid, "cam": cam, "lines": lines, "elements": el,
           "lead": s.get("lead", 0.05 if intro else 0.15), "tail": s.get("tail", 0.05)}
     if "drift" in s:
         st["drift"] = s["drift"]
+    if "focus" in s:
+        st["focus"] = s["focus"]
     return st
 
 
