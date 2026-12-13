@@ -64,6 +64,9 @@ Gasto: unos 500 caracteres por vídeo.
 - **Nombre del canal**: en el spec, `"brand": "<nombre>"` (por defecto G24, el nombre del canal).
 - **Logo**: G24, opción A (la G es el globo rojo + «24» blanco, en pastilla oscura). Sale solo arriba a la izquierda en todos los fotogramas (`assets/logo_g24.png`). Foto de perfil: `assets/logo_icono.png`. No lo cambies.
 - **Cuenta**: @geo24.news en TikTok (con punto). Desde la v4 no hay cierre de «Sígueme»: el @ va fijo bajo el logo.
+- **Cajón rojo y tarjetas, nunca juntos** (13-12-2026): la banda roja de cita y las tarjetas de noticia/dato no pueden
+  superponerse jamás; se ve una cosa o la otra. `engine4.py` (función `overlays`) hace que cada pieza termine cuando empieza
+  la siguiente y `check` avisa si una queda menos de 2 s. No cambies esto.
 
 ## Plantilla v4 (11-12-2026): «Las últimas 24 horas», estilo Motion Media
 Formato base del canal desde el 11-12-2026. Lo fijo lo pone el motor; cada día solo cambia el guion.

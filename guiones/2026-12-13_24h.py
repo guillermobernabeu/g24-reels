@@ -113,7 +113,7 @@ GUION = {
                           "image": "media/2026-12-13_24h/eu.jpg", "credit": "Consejo Europeo. Foto: Cbliu, CC BY-SA 4.0"}},
             ],
             "quotes": [{"text": "Esta es una ocasión para dar una oportunidad a la diplomacia",
-                        "who": "António Costa, presidente del Consejo Europeo", "at": {"line": "eu1", "off": 2.6}, "y": 1180}],
+                        "who": "António Costa, presidente del Consejo Europeo", "at": {"line": "eu1", "off": 3.4}, "y": 1180}],
         },
         {
             "id": "bel", "place": "Bélgica", "cam": [4.4, 50.6, 1300],

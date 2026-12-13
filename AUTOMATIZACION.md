@@ -21,6 +21,10 @@ y lo deja en Metricool **pendiente de revisión del usuario**. Léelas enteras a
   Cita el medio en la tarjeta. Nada de violencia explícita. Ninguna noticia ni vídeo repetido: revisa `guiones/` y `specs/` de días anteriores.
 - Puedes inspirarte en los temas de @motionmedialabs, pero el texto es propio y sale de las fuentes originales.
 - Una tarjeta o cita cada 3-4 s (que `check` no avise de huecos de más de 6,5 s salvo en el gancho).
+- **Cajón rojo (cita) y tarjeta de noticia NUNCA a la vez** (regla del usuario, 13-12-2026). En pantalla hay una cosa o la otra.
+  El motor lo garantiza (cada pieza sale antes de que entre la siguiente), pero coloca las citas para que la tarjeta
+  anterior y la cita se vean al menos 2 s cada una (`off` de la cita ≥ 2,5 s después de la tarjeta). `check` avisa si no.
+  Antes de renderizar, mira en `sheet`/`still` los momentos en que entra cada cita: si ves cajón rojo y tarjeta juntos, no se publica.
 - Sin fotos salvo que el usuario haya dejado imágenes en `media/<nombre>/`.
 
 ## Pasos

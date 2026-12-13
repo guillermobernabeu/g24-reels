@@ -216,6 +216,29 @@ class Video4(e3.Video):
     def cover_until(self):
         return self.spec.get("cover_until", COVER_UNTIL)
 
+    def overlays(self, s):
+        """Calendario de la zona inferior de una noticia: tarjetas y citas (cajón rojo).
+        REGLA FIJA: nunca se ven a la vez. Cada pieza dura hasta que empieza la siguiente:
+        una cita retira la tarjeta anterior (que termina de salir antes de que entre la cita)
+        y una tarjeta nueva retira la cita anterior."""
+        el = s.get("elements", {})
+        ev = [("card", cd, self.at(s, cd["at"])) for cd in el.get("cards", [])]
+        ev += [("quote", q, self.at(s, q["at"])) for q in el.get("quotes", [])]
+        ev.sort(key=lambda e: e[2])
+        out = []
+        for i, (kind, obj, a) in enumerate(ev):
+            nxt = ev[i + 1][2] if i + 1 < len(ev) else s["t1"]
+            if kind == "card":
+                dur = obj.get("dur", CARD_MAX)
+                if obj.get("reads"):
+                    dur = max(dur, self.lines[obj["reads"]]["_d"] + 0.5)
+                dur = min(dur, nxt - a - 0.3)          # sale del todo antes de la siguiente pieza
+                out.append((kind, obj, a, dur, a + dur + 0.3))
+            else:
+                end = min(nxt, self.at(s, obj["until"])) if "until" in obj else nxt
+                out.append((kind, obj, a, end - a, end))
+        return out
+
     def card_window(self, s, cards, t):
         """Tarjeta activa y su tiempo; cada una dura como mucho CARD_MAX (o lo que tarda en leerse)."""
         active = None
@@ -261,11 +284,13 @@ class Video4(e3.Video):
                 e3.flag_badge(img, fb["code"], fb["xy"], fb.get("w", 140))
         for pt in el.get("people", []):
             e3.person_tag(img, tuple(pt.get("xy", (W - 230, 720))), pt["name"], pt["role"], t - self.at(s, pt["at"]), pt.get("photo"))
-        for q in el.get("quotes", []):
-            qa = self.at(s, q["at"])
-            if t < self.at(s, q["until"]) if "until" in q else True:
-                e3.quote_bar(img, q["text"], q["who"], t - qa, q.get("y", 1010))
-        active, ct, dur = self.card_window(s, el.get("cards", []), t)
+        active, ct, dur = None, 0, 0
+        for kind, obj, a, d_, end in self.overlays(s):
+            if a <= t < end:
+                if kind == "quote":
+                    e3.quote_bar(img, obj["text"], obj["who"], t - a, obj.get("y", 1010))
+                else:
+                    active, ct, dur = obj, t - a, d_
         if active and ct < dur + 0.3:
             drop = ease((ct - dur) / 0.3) * 900 if ct > dur else 0
             if active["type"] == "news":
@@ -303,6 +328,16 @@ class Video4(e3.Video):
             for cd in cards:
                 if cd["type"] == "news" and len(wrap(d, cd["headline"], F(50, "Bold"), W - 128 - 80)) > 4:
                     probs.append(f"titular demasiado largo ({s.get('id')}): {cd['headline'][:50]}…")
+            # tarjeta y cajón rojo nunca a la vez: avisar si una cita deja una tarjeta casi sin tiempo
+            ov = self.overlays(s)
+            for kind, obj, a, d_, end in ov:
+                if kind == "card" and d_ < 2.0:
+                    probs.append(f"{s.get('id')}: una cita o tarjeta corta la tarjeta anterior a {max(d_, 0):.1f} s (mínimo 2 s): mueve la cita")
+                if kind == "quote" and d_ < 2.0:
+                    probs.append(f"{s.get('id')}: la cita solo se ve {max(d_, 0):.1f} s (mínimo 2 s): muévela")
+            for (k1, o1, a1, d1, e1), (k2, o2, a2, d2, e2) in zip(ov, ov[1:]):
+                if e1 > a2 + 1e-6:
+                    probs.append(f"{s.get('id')}: tarjeta y cita se solapan")
             # huecos sin tarjeta ni movimiento de más de 6 s
             el = s.get("elements", {})
             times = sorted([self.at(s, cd["at"]) for cd in cards] + [self.at(s, q["at"]) for q in el.get("quotes", [])])
