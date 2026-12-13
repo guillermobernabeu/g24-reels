@@ -99,7 +99,7 @@
      {
       "type": "photo",
       "image": "media/2026-12-17_es_aforados_fotos/torres.jpg",
-      "credit": "Foto: Emiliano García-Page Sánchez, CC BY-SA 2.0",
+      "credit": "Foto: archivo",
       "label": "ÁNGEL VÍCTOR TORRES",
       "at": {
        "line": "tor1",
@@ -117,7 +117,7 @@
        "aforado"
       ],
       "image": "media/2026-12-17_es_aforados_fotos/senado.jpg",
-      "credit": "Foto: Américo Toledano, CC BY-SA 4.0",
+      "credit": "Foto: archivo",
       "at": {
        "line": "tor2",
        "off": -0.1
@@ -181,7 +181,7 @@
      {
       "type": "photo",
       "image": "media/2026-12-17_es_aforados_fotos/supremo.jpg",
-      "credit": "Foto: Wikimedia Commons",
+      "credit": "Foto: archivo",
       "label": "TRIBUNAL SUPREMO",
       "at": {
        "line": "que1",
@@ -191,7 +191,7 @@
      {
       "type": "photo",
       "image": "media/2026-12-17_es_aforados_fotos/constitucion.jpg",
-      "credit": "Foto: miguelazo84, CC BY-SA 3.0",
+      "credit": "Foto: archivo",
       "label": "CONSTITUCIÓN, ART. 71.3",
       "at": {
        "line": "que2",
@@ -293,7 +293,7 @@
      {
       "type": "photo",
       "image": "media/2026-12-17_es_aforados_fotos/abalos.jpg",
-      "credit": "Foto: La Moncloa - Gobierno de España",
+      "credit": "Foto: archivo",
       "label": "JOSÉ LUIS ÁBALOS",
       "at": {
        "line": "ab1",
