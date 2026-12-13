@@ -79,7 +79,7 @@
      {
       "type": "photo",
       "image": "media/2026-12-19_es_funciones_fotos/feijoo.jpg",
-      "credit": "Foto: European People's Party, CC BY 2.0",
+      "credit": "Foto: archivo",
       "label": "ALBERTO NÚÑEZ FEIJÓO",
       "at": {
        "line": "el1",
@@ -89,7 +89,7 @@
      {
       "type": "photo",
       "image": "media/2026-12-19_es_funciones_fotos/sanchez.jpg",
-      "credit": "Foto: Pool Moncloa/Borja Puig de la Bellacasa",
+      "credit": "Foto: archivo",
       "label": "PEDRO SÁNCHEZ",
       "at": {
        "line": "el2",
@@ -140,7 +140,7 @@
      {
       "type": "photo",
       "image": "media/2026-12-19_es_funciones_fotos/consejo.jpg",
-      "credit": "Foto: Pool Moncloa/Borja Puig de la Bellacasa",
+      "credit": "Foto: archivo",
       "label": "CONSEJO DE MINISTROS",
       "at": {
        "line": "ley1",
@@ -224,7 +224,7 @@
      {
       "type": "photo",
       "image": "media/2026-12-19_es_funciones_fotos/rey.jpg",
-      "credit": "Foto: Palácio do Planalto, CC BY 2.0",
+      "credit": "Foto: archivo",
       "label": "FELIPE VI",
       "at": {
        "line": "cal1",
@@ -242,7 +242,7 @@
        "enero"
       ],
       "image": "media/2026-12-19_es_funciones_fotos/congreso.jpg",
-      "credit": "Foto: Barcex, CC BY-SA 3.0",
+      "credit": "Foto: archivo",
       "at": {
        "line": "cal2",
        "off": -0.1

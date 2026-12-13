@@ -94,7 +94,7 @@
      {
       "type": "photo",
       "image": "media/2026-12-18_es_begona_fotos/begona.jpg",
-      "credit": "Foto: Carlos Delgado, CC BY-SA 4.0",
+      "credit": "Foto: archivo",
       "label": "BEGOÑA GÓMEZ",
       "at": {
        "line": "acu1",
@@ -243,6 +243,16 @@
       }
      },
      {
+      "type": "photo",
+      "image": "media/2026-12-18_es_begona_fotos/juicio.jpg",
+      "credit": "Foto: archivo",
+      "label": "SALA DE JUICIO",
+      "at": {
+       "line": "jur2",
+       "off": -0.1
+      }
+     },
+     {
       "type": "news",
       "outlet": "El Español",
       "kind": "paper",
@@ -253,7 +263,7 @@
        "juicio"
       ],
       "image": "media/2026-12-18_es_begona_fotos/audiencia.jpg",
-      "credit": "Foto: Wikimedia Commons",
+      "credit": "Foto: archivo",
       "at": {
        "line": "jur3",
        "off": -0.1

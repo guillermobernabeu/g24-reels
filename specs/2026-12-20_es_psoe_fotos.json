@@ -86,25 +86,14 @@
     ],
     "cards": [
      {
-      "type": "news",
-      "outlet": "Infobae",
-      "kind": "paper",
-      "date": "30 NOV 2026",
-      "headline": "Pedro Sánchez dimite: deja la secretaría general del PSOE y no recogerá su acta de diputado",
-      "keys": [
-       "dimite",
-       "acta"
-      ],
+      "type": "photo",
+      "image": "media/2026-12-20_es_psoe_fotos/sanchez_ferraz.jpg",
+      "credit": "Foto: archivo",
+      "label": "PEDRO SÁNCHEZ, EN FERRAZ",
       "at": {
        "line": "dim1",
        "off": -0.1
-      },
-      "note": "Titular · fuente: Infobae",
-      "color": [
-       20,
-       20,
-       20
-      ]
+      }
      }
     ]
    },
@@ -204,6 +193,18 @@
       "code": "ES",
       "flag": "es",
       "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "photo",
+      "image": "media/2026-12-20_es_psoe_fotos/comite.jpg",
+      "credit": "Foto: archivo",
+      "label": "COMITÉ FEDERAL DEL PSOE",
+      "at": {
+       "line": "cuando1",
+       "off": -0.1
+      }
      }
     ]
    },
