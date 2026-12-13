@@ -1,0 +1,170 @@
+{
+ "name": "2026-12-13_24h_clip_tru",
+ "tempo": 1.1,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v4-clip",
+ "parent": "2026-12-13_24h",
+ "cover_until": 1.8,
+ "cover_text": [
+  "ÚLTIMA HORA",
+  "WASHINGTON",
+  ""
+ ],
+ "stories": [
+  {
+   "id": "tru",
+   "cam": [
+    -25,
+    45,
+    4200
+   ],
+   "lines": [
+    {
+     "id": "tru1",
+     "text": "Pero la llamada entre Trump y Zelenski fue tensa: según el Financial Times, Trump le pidió que vaya a Moscú a negociar con Putin.",
+     "keys": [
+      "tensa:",
+      "Moscú",
+      "Putin."
+     ]
+    },
+    {
+     "id": "tru2",
+     "text": "Zelenski, en cambio, le volvió a pedir misiles Patriot, los que derriban misiles en el aire.",
+     "keys": [
+      "Patriot,",
+      "derriban"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "WASHINGTON · KIEV",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.75
+     }
+    ],
+    "arcs": [
+     {
+      "from": [
+       -77.04,
+       38.9
+      ],
+      "to": [
+       30.52,
+       50.45
+      ],
+      "at": 0.3,
+      "dur": 1.4
+     },
+     {
+      "from": [
+       30.52,
+       50.45
+      ],
+      "to": [
+       37.62,
+       55.75
+      ],
+      "at": 2.6,
+      "dur": 1.0
+     }
+    ],
+    "quotes": [
+     {
+      "text": "Hay que cerrar el acuerdo, firmarlo y terminarlo",
+      "who": "Donald Trump, presidente de EE. UU.",
+      "at": {
+       "line": "tru1",
+       "off": 3.6
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Defense Post (vía FT)",
+      "kind": "paper",
+      "date": "13 DIC 2026",
+      "headline": "Trump pidió a Zelenski ir a Moscú para negociar con Putin",
+      "keys": [
+       "Moscú",
+       "Putin"
+      ],
+      "image": "media/2026-12-13_24h/trump.jpg",
+      "credit": "Casa Blanca. Foto: Harrison Keely, CC BY 4.0",
+      "at": {
+       "line": "tru1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Defense Post (vía FT) (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "stat",
+      "title": "Lo que pidió cada uno",
+      "rows": [
+       [
+        "TRUMP",
+        "que Zelenski vaya a Moscú"
+       ],
+       [
+        "ZELENSKI",
+        "misiles Patriot"
+       ]
+      ],
+      "note": "Llamada de más de 50 minutos. Fuentes: Financial Times, Reuters",
+      "at": {
+       "line": "tru2",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05
+  },
+  {
+   "id": "q",
+   "cam": [
+    20,
+    50,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Esta tregua es el principio de la paz o solo una pausa? Te leo en comentarios.",
+     "keys": [
+      "paz",
+      "pausa?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿Y TÚ QUÉ CREES?"
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    6,
+    1,
+    0.9
+   ]
+  }
+ ],
+ "post": "Trump pidió a Zelenski ir a Moscú para negociar con Putin 🌍\n¿Esta tregua es el principio de la paz o solo una pausa? 👇\nFuente: Defense Post (vía FT).\n#geopolitica #noticias #rusia #ucrania #europa #españa #tregua"
+}

@@ -1,0 +1,132 @@
+{
+ "name": "2026-12-13_24h_clip_mos",
+ "tempo": 1.1,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v4-clip",
+ "parent": "2026-12-13_24h",
+ "cover_until": 1.8,
+ "cover_text": [
+  "ÚLTIMA HORA",
+  "MOSCÚ",
+  ""
+ ],
+ "stories": [
+  {
+   "id": "mos",
+   "cam": [
+    35,
+    54,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "mos1",
+     "text": "Mientras tanto, más de seiscientos drones ucranianos volaron hacia Moscú en una sola noche, según su alcalde.",
+     "keys": [
+      "600",
+      "drones",
+      "Moscú"
+     ],
+     "caption": "Mientras tanto, más de 600 drones ucranianos volaron hacia Moscú en una sola noche, según su alcalde."
+    }
+   ],
+   "elements": {
+    "pill": "MOSCÚ · RUSIA",
+    "countries": [
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 37.62,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "at": 0.8
+     }
+    ],
+    "drones": [
+     {
+      "from": [
+       33.0,
+       51.5
+      ],
+      "to": [
+       37.62,
+       55.75
+      ],
+      "at": 0.3
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "TASS (medio estatal ruso)",
+      "kind": "agency",
+      "date": "12 DIC 2026",
+      "headline": "Más de 600 drones detectados volando hacia la región de Moscú desde el viernes",
+      "keys": [
+       "600",
+       "drones"
+      ],
+      "image": "media/2026-12-13_24h/mos.jpg",
+      "credit": "Moscú. Foto: Quintin Soloviev, CC BY 4.0",
+      "at": {
+       "line": "mos1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: TASS (medio estatal ruso) (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05
+  },
+  {
+   "id": "q",
+   "cam": [
+    20,
+    50,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Esta tregua es el principio de la paz o solo una pausa? Te leo en comentarios.",
+     "keys": [
+      "paz",
+      "pausa?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿Y TÚ QUÉ CREES?"
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    6,
+    1,
+    0.9
+   ]
+  }
+ ],
+ "post": "Más de 600 drones detectados volando hacia la región de Moscú desde el viernes 🌍\n¿Esta tregua es el principio de la paz o solo una pausa? 👇\nFuente: TASS (medio estatal ruso).\n#geopolitica #noticias #rusia #ucrania #europa #españa #tregua"
+}

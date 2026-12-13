@@ -1,0 +1,101 @@
+{
+ "fecha_reel": "2026-12-13",
+ "zona": "Europe/Madrid",
+ "marca": "geo24news",
+ "blogId": 8661202,
+ "piezas": [
+  {
+   "id": "2026-12-13_24h",
+   "tipo": "reel",
+   "archivo": "videos/2026-12-13_24h.mp4",
+   "media": [
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/videos/2026-12-13_24h.mp4"
+   ],
+   "redes": [
+    "tiktok",
+    "instagram"
+   ],
+   "fecha": "2026-12-13T20:30:00",
+   "texto": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍\n🕊️ Putin acepta dos treguas: del 31 de diciembre al 2 de enero y del 6 al 8 de enero\n🔁 El 15 y 16 de diciembre, el mayor canje de presos de la guerra: 3.404 (1.702 por bando)\n🇺🇸 Según el Financial Times, Trump pidió a Zelenski ir a Moscú a negociar con Putin. Zelenski pide misiles Patriot\n🇺🇦 Un coche bomba en Kiev mata a un general ucraniano. Kiev culpa a Rusia\n🇷🇺 Más de 600 drones ucranianos hacia Moscú en una sola noche, según su alcalde\n🇪🇺 Costa apoya la tregua e invita a Zelenski a Bruselas el jueves\n🇧🇪 Cae el Gobierno de Bélgica, el país que guarda la mayor parte del dinero ruso congelado en Europa\n🇪🇸 Carlos Cuerpo representa a España en el G20 de Miami, sin Zelenski\n¿Esta tregua es el principio de la paz o solo una pausa? 👇\nFuentes: Estrella Digital, La Opinión, Financial Times (vía The Defense Post), PBS NewsHour, TASS, El Horizonte, Euronews, El Debate. Fotos: Wikimedia Commons (créditos en el vídeo).\n#geopolitica #noticias #rusia #ucrania #europa #españa #tregua",
+   "titulo_tiktok": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍",
+   "estado": "programado",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8661202&openWithPostUuid=-2538901924986470339",
+   "fecha_programada": "2026-12-13T20:30:00",
+   "borrador": true,
+   "ia_declarada": {
+    "tiktok": true,
+    "instagram": false
+   }
+  },
+  {
+   "id": "2026-12-13_24h_clip_tre",
+   "tipo": "clip",
+   "archivo": "videos/2026-12-13_24h_clip_tre.mp4",
+   "media": [
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/videos/2026-12-13_24h_clip_tre.mp4"
+   ],
+   "redes": [
+    "tiktok",
+    "instagram"
+   ],
+   "fecha": "2026-12-14T09:00:00",
+   "texto": "Tregua navideña en Ucrania: Putin acepta las pausas, Zelenski las apoya y habrá canje de 3.404 presos 🌍\n¿Esta tregua es el principio de la paz o solo una pausa? 👇\nFuente: Estrella Digital.\n#geopolitica #noticias #rusia #ucrania #europa #españa #tregua",
+   "titulo_tiktok": "Tregua navideña en Ucrania: Putin acepta las pausas, Zelenski las apoya y habrá canje de 3",
+   "estado": "pendiente"
+  },
+  {
+   "id": "2026-12-13_24h_clip_tru",
+   "tipo": "clip",
+   "archivo": "videos/2026-12-13_24h_clip_tru.mp4",
+   "media": [
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/videos/2026-12-13_24h_clip_tru.mp4"
+   ],
+   "redes": [
+    "tiktok",
+    "instagram"
+   ],
+   "fecha": "2026-12-14T14:00:00",
+   "texto": "Trump pidió a Zelenski ir a Moscú para negociar con Putin 🌍\n¿Esta tregua es el principio de la paz o solo una pausa? 👇\nFuente: Defense Post (vía FT).\n#geopolitica #noticias #rusia #ucrania #europa #españa #tregua",
+   "titulo_tiktok": "Trump pidió a Zelenski ir a Moscú para negociar con Putin 🌍",
+   "estado": "pendiente"
+  },
+  {
+   "id": "2026-12-13_24h_clip_mos",
+   "tipo": "clip",
+   "archivo": "videos/2026-12-13_24h_clip_mos.mp4",
+   "media": [
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/videos/2026-12-13_24h_clip_mos.mp4"
+   ],
+   "redes": [
+    "tiktok",
+    "instagram"
+   ],
+   "fecha": "2026-12-15T09:00:00",
+   "texto": "Más de 600 drones detectados volando hacia la región de Moscú desde el viernes 🌍\n¿Esta tregua es el principio de la paz o solo una pausa? 👇\nFuente: TASS (medio estatal ruso).\n#geopolitica #noticias #rusia #ucrania #europa #españa #tregua",
+   "titulo_tiktok": "Más de 600 drones detectados volando hacia la región de Moscú desde el viernes 🌍",
+   "estado": "pendiente"
+  },
+  {
+   "id": "2026-12-13_24h_carrusel",
+   "tipo": "carrusel",
+   "archivo": "carruseles/2026-12-13_24h",
+   "media": [
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/carruseles/2026-12-13_24h/01.jpg",
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/carruseles/2026-12-13_24h/02.jpg",
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/carruseles/2026-12-13_24h/03.jpg",
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/carruseles/2026-12-13_24h/04.jpg",
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/carruseles/2026-12-13_24h/05.jpg",
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/carruseles/2026-12-13_24h/06.jpg",
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/carruseles/2026-12-13_24h/07.jpg",
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/carruseles/2026-12-13_24h/08.jpg",
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/carruseles/2026-12-13_24h/09.jpg"
+   ],
+   "redes": [
+    "instagram"
+   ],
+   "fecha": "2026-12-14T18:00:00",
+   "texto": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍\n🕊️ Putin acepta dos treguas: del 31 de diciembre al 2 de enero y del 6 al 8 de enero\n🔁 El 15 y 16 de diciembre, el mayor canje de presos de la guerra: 3.404 (1.702 por bando)\n🇺🇸 Según el Financial Times, Trump pidió a Zelenski ir a Moscú a negociar con Putin. Zelenski pide misiles Patriot\n🇺🇦 Un coche bomba en Kiev mata a un general ucraniano. Kiev culpa a Rusia\n🇷🇺 Más de 600 drones ucranianos hacia Moscú en una sola noche, según su alcalde\n🇪🇺 Costa apoya la tregua e invita a Zelenski a Bruselas el jueves\n🇧🇪 Cae el Gobierno de Bélgica, el país que guarda la mayor parte del dinero ruso congelado en Europa\n🇪🇸 Carlos Cuerpo representa a España en el G20 de Miami, sin Zelenski\n¿Esta tregua es el principio de la paz o solo una pausa? 👇\nFuentes: Estrella Digital, La Opinión, Financial Times (vía The Defense Post), PBS NewsHour, TASS, El Horizonte, Euronews, El Debate. Fotos: Wikimedia Commons (créditos en el vídeo).\n#geopolitica #noticias #rusia #ucrania #europa #españa #tregua",
+   "estado": "pendiente"
+  }
+ ]
+}
