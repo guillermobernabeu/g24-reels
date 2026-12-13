@@ -1,0 +1,703 @@
+{
+ "name": "2026-12-13_24h",
+ "tempo": 1.1,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v4",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    34,
+    50,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Putin acepta dos treguas por Navidad, y llega el mayor canje de prisioneros de toda la guerra.",
+     "keys": [
+      "treguas",
+      "Navidad,",
+      "prisioneros"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    -4,
+    1,
+    1.2
+   ]
+  },
+  {
+   "id": "tre",
+   "cam": [
+    34,
+    49,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "tre1",
+     "text": "Serán dos pausas de dos días en todo el frente: en Nochevieja y en la Navidad ortodoxa.",
+     "keys": [
+      "dos",
+      "Nochevieja",
+      "ortodoxa."
+     ]
+    },
+    {
+     "id": "tre2",
+     "text": "Y el quince y dieciséis de diciembre, mil setecientos dos presos de cada bando volverán a casa.",
+     "keys": [
+      "1.702",
+      "casa."
+     ],
+     "caption": "Y el 15 y 16 de diciembre, 1.702 presos de cada bando volverán a casa."
+    }
+   ],
+   "elements": {
+    "pill": "TREGUA · UCRANIA Y RUSIA",
+    "countries": [
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Estrella Digital",
+      "kind": "paper",
+      "date": "12 DIC 2026",
+      "headline": "Tregua navideña en Ucrania: Putin acepta las pausas, Zelenski las apoya y habrá canje de 3.404 presos",
+      "keys": [
+       "tregua",
+       "3.404"
+      ],
+      "image": "media/2026-12-13_24h/tre.jpg",
+      "credit": "Canje de 2024. Foto: Presidencia de Ucrania (CC0)",
+      "at": {
+       "line": "tre1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Estrella Digital",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "stat",
+      "title": "Lo que ha aceptado Putin",
+      "rows": [
+       [
+        "31 DIC-2 ENE",
+        "primera tregua"
+       ],
+       [
+        "6-8 ENE",
+        "segunda tregua"
+       ],
+       [
+        "3.404",
+        "presos canjeados"
+       ]
+      ],
+      "note": "Anuncio de Trump, confirmado por el Kremlin. 12 DIC 2026",
+      "at": {
+       "line": "tre2",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "tru",
+   "cam": [
+    -25,
+    45,
+    4200
+   ],
+   "lines": [
+    {
+     "id": "tru1",
+     "text": "Pero la llamada entre Trump y Zelenski fue tensa: según el Financial Times, Trump le pidió que vaya a Moscú a negociar con Putin.",
+     "keys": [
+      "tensa:",
+      "Moscú",
+      "Putin."
+     ]
+    },
+    {
+     "id": "tru2",
+     "text": "Zelenski, en cambio, le volvió a pedir misiles Patriot, los que derriban misiles en el aire.",
+     "keys": [
+      "Patriot,",
+      "derriban"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "WASHINGTON · KIEV",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.75
+     }
+    ],
+    "arcs": [
+     {
+      "from": [
+       -77.04,
+       38.9
+      ],
+      "to": [
+       30.52,
+       50.45
+      ],
+      "at": 0.3,
+      "dur": 1.4
+     },
+     {
+      "from": [
+       30.52,
+       50.45
+      ],
+      "to": [
+       37.62,
+       55.75
+      ],
+      "at": 2.6,
+      "dur": 1.0
+     }
+    ],
+    "quotes": [
+     {
+      "text": "Hay que cerrar el acuerdo, firmarlo y terminarlo",
+      "who": "Donald Trump, presidente de EE. UU.",
+      "at": {
+       "line": "tru1",
+       "off": 3.6
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Defense Post (vía FT)",
+      "kind": "paper",
+      "date": "13 DIC 2026",
+      "headline": "Trump pidió a Zelenski ir a Moscú para negociar con Putin",
+      "keys": [
+       "Moscú",
+       "Putin"
+      ],
+      "image": "media/2026-12-13_24h/trump.jpg",
+      "credit": "Casa Blanca. Foto: Harrison Keely, CC BY 4.0",
+      "at": {
+       "line": "tru1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Defense Post (vía FT) (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "stat",
+      "title": "Lo que pidió cada uno",
+      "rows": [
+       [
+        "TRUMP",
+        "que Zelenski vaya a Moscú"
+       ],
+       [
+        "ZELENSKI",
+        "misiles Patriot"
+       ]
+      ],
+      "note": "Llamada de más de 50 minutos. Fuentes: Financial Times, Reuters",
+      "at": {
+       "line": "tru2",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "kyi",
+   "cam": [
+    30.5,
+    50.4,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "kyi1",
+     "text": "Y esto llega justo después de un coche bomba en pleno Kiev que mató a un general ucraniano. Ucrania culpa a Rusia.",
+     "keys": [
+      "coche",
+      "bomba",
+      "general",
+      "Rusia."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "KIEV · UCRANIA",
+    "countries": [
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 30.52,
+      "lat": 50.45,
+      "label": "KIEV",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "PBS NewsHour",
+      "kind": "tv",
+      "date": "11 DIC 2026",
+      "headline": "Un coche bomba en Kiev mata a cuatro personas, entre ellas un alto mando militar",
+      "keys": [
+       "coche",
+       "bomba"
+      ],
+      "image": "media/2026-12-13_24h/kyiv.jpg",
+      "credit": "Kiev. Foto: Ayuntamiento de Kiev, CC BY 4.0",
+      "at": {
+       "line": "kyi1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: PBS NewsHour (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "mos",
+   "cam": [
+    35,
+    54,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "mos1",
+     "text": "Mientras tanto, más de seiscientos drones ucranianos volaron hacia Moscú en una sola noche, según su alcalde.",
+     "keys": [
+      "600",
+      "drones",
+      "Moscú"
+     ],
+     "caption": "Mientras tanto, más de 600 drones ucranianos volaron hacia Moscú en una sola noche, según su alcalde."
+    }
+   ],
+   "elements": {
+    "pill": "MOSCÚ · RUSIA",
+    "countries": [
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 37.62,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "at": 0.8
+     }
+    ],
+    "drones": [
+     {
+      "from": [
+       33.0,
+       51.5
+      ],
+      "to": [
+       37.62,
+       55.75
+      ],
+      "at": 0.3
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "TASS (medio estatal ruso)",
+      "kind": "agency",
+      "date": "12 DIC 2026",
+      "headline": "Más de 600 drones detectados volando hacia la región de Moscú desde el viernes",
+      "keys": [
+       "600",
+       "drones"
+      ],
+      "image": "media/2026-12-13_24h/mos.jpg",
+      "credit": "Moscú. Foto: Quintin Soloviev, CC BY 4.0",
+      "at": {
+       "line": "mos1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: TASS (medio estatal ruso) (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "eu",
+   "cam": [
+    12,
+    50,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "eu1",
+     "text": "Europa apoya la tregua, y António Costa, el presidente del Consejo Europeo, invita a Zelenski a Bruselas este jueves.",
+     "keys": [
+      "tregua,",
+      "Bruselas",
+      "jueves."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BRUSELAS · UE",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.75
+     }
+    ],
+    "arcs": [
+     {
+      "from": [
+       30.52,
+       50.45
+      ],
+      "to": [
+       4.35,
+       50.85
+      ],
+      "at": 0.5,
+      "dur": 1.3
+     }
+    ],
+    "quotes": [
+     {
+      "text": "Esta es una ocasión para dar una oportunidad a la diplomacia",
+      "who": "António Costa, presidente del Consejo Europeo",
+      "at": {
+       "line": "eu1",
+       "off": 2.6
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "El Horizonte",
+      "kind": "paper",
+      "date": "12 DIC 2026",
+      "headline": "Europa respalda posible tregua navideña entre Rusia y Ucrania",
+      "keys": [
+       "tregua"
+      ],
+      "image": "media/2026-12-13_24h/eu.jpg",
+      "credit": "Consejo Europeo. Foto: Cbliu, CC BY-SA 4.0",
+      "at": {
+       "line": "eu1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: El Horizonte",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "bel",
+   "cam": [
+    4.4,
+    50.6,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "bel1",
+     "text": "Y en Bélgica, el país que guarda la mayor parte del dinero ruso congelado en Europa, cae el Gobierno.",
+     "keys": [
+      "Bélgica,",
+      "dinero",
+      "ruso",
+      "Gobierno."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BÉLGICA",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 4.35,
+      "lat": 50.85,
+      "label": "BRUSELAS",
+      "sub": "Euroclear",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Euronews",
+      "kind": "tv",
+      "date": "12 DIC 2026",
+      "headline": "Bart De Wever dimite y el rey Felipe de Bélgica encarga un Gobierno en funciones",
+      "keys": [
+       "dimite"
+      ],
+      "image": "media/2026-12-13_24h/bel.jpg",
+      "credit": "Sede del primer ministro. Foto: Henxter, CC BY-SA 4.0",
+      "at": {
+       "line": "bel1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Euronews",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "es",
+   "cam": [
+    -40,
+    33,
+    4600
+   ],
+   "lines": [
+    {
+     "id": "es1",
+     "text": "¿Y España? Carlos Cuerpo viaja hoy a Miami para representar a Sánchez en el ge veinte, la cumbre de las grandes economías, donde Zelenski no está invitado.",
+     "keys": [
+      "España?",
+      "Miami",
+      "G20,",
+      "Zelenski"
+     ],
+     "caption": "¿Y España? Carlos Cuerpo viaja hoy a Miami para representar a Sánchez en el G20, la cumbre de las grandes economías, donde Zelenski no está invitado."
+    }
+   ],
+   "elements": {
+    "pill": "¿Y ESPAÑA?",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "arcs": [
+     {
+      "from": [
+       -3.7,
+       40.42
+      ],
+      "to": [
+       -80.19,
+       25.76
+      ],
+      "at": 0.5,
+      "dur": 1.5
+     }
+    ],
+    "quotes": [
+     {
+      "text": "Si termina la guerra, será el primero en ser invitado",
+      "who": "Donald Trump, sobre Zelenski y el G20",
+      "at": {
+       "line": "es1",
+       "off": 4.0
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "El Debate",
+      "kind": "paper",
+      "date": "12 DIC 2026",
+      "headline": "Cuerpo viaja a Miami para representar a Sánchez en la Cumbre de Líderes del G20",
+      "keys": [
+       "Miami",
+       "G20"
+      ],
+      "image": "media/2026-12-13_24h/es.jpg",
+      "credit": "Miami. Foto: Wilfredo Rodríguez (CC0)",
+      "at": {
+       "line": "es1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: El Debate",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "q",
+   "cam": [
+    20,
+    50,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Esta tregua es el principio de la paz o solo una pausa? Te leo en comentarios.",
+     "keys": [
+      "paz",
+      "pausa?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿Y TÚ QUÉ CREES?"
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    6,
+    1,
+    0.9
+   ]
+  }
+ ],
+ "post": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍\n🕊️ Putin acepta dos treguas: del 31 de diciembre al 2 de enero y del 6 al 8 de enero\n🔁 El 15 y 16 de diciembre, el mayor canje de presos de la guerra: 3.404 (1.702 por bando)\n🇺🇸 Según el Financial Times, Trump pidió a Zelenski ir a Moscú a negociar con Putin. Zelenski pide misiles Patriot\n🇺🇦 Un coche bomba en Kiev mata a un general ucraniano. Kiev culpa a Rusia\n🇷🇺 Más de 600 drones ucranianos hacia Moscú en una sola noche, según su alcalde\n🇪🇺 Costa apoya la tregua e invita a Zelenski a Bruselas el jueves\n🇧🇪 Cae el Gobierno de Bélgica, el país que guarda la mayor parte del dinero ruso congelado en Europa\n🇪🇸 Carlos Cuerpo representa a España en el G20 de Miami, sin Zelenski\n¿Esta tregua es el principio de la paz o solo una pausa? 👇\nFuentes: Estrella Digital, La Opinión, Financial Times (vía The Defense Post), PBS NewsHour, TASS, El Horizonte, Euronews, El Debate. Fotos: Wikimedia Commons (créditos en el vídeo).\n#geopolitica #noticias #rusia #ucrania #europa #españa #tregua"
+}

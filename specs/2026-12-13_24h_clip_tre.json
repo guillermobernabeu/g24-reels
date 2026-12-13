@@ -1,0 +1,142 @@
+{
+ "name": "2026-12-13_24h_clip_tre",
+ "tempo": 1.1,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v4-clip",
+ "parent": "2026-12-13_24h",
+ "cover_until": 1.8,
+ "cover_text": [
+  "ÚLTIMA HORA",
+  "TREGUA",
+  ""
+ ],
+ "stories": [
+  {
+   "id": "tre",
+   "cam": [
+    34,
+    49,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "tre1",
+     "text": "Serán dos pausas de dos días en todo el frente: en Nochevieja y en la Navidad ortodoxa.",
+     "keys": [
+      "dos",
+      "Nochevieja",
+      "ortodoxa."
+     ]
+    },
+    {
+     "id": "tre2",
+     "text": "Y el quince y dieciséis de diciembre, mil setecientos dos presos de cada bando volverán a casa.",
+     "keys": [
+      "1.702",
+      "casa."
+     ],
+     "caption": "Y el 15 y 16 de diciembre, 1.702 presos de cada bando volverán a casa."
+    }
+   ],
+   "elements": {
+    "pill": "TREGUA · UCRANIA Y RUSIA",
+    "countries": [
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Estrella Digital",
+      "kind": "paper",
+      "date": "12 DIC 2026",
+      "headline": "Tregua navideña en Ucrania: Putin acepta las pausas, Zelenski las apoya y habrá canje de 3.404 presos",
+      "keys": [
+       "tregua",
+       "3.404"
+      ],
+      "image": "media/2026-12-13_24h/tre.jpg",
+      "credit": "Canje de 2024. Foto: Presidencia de Ucrania (CC0)",
+      "at": {
+       "line": "tre1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Estrella Digital",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "stat",
+      "title": "Lo que ha aceptado Putin",
+      "rows": [
+       [
+        "31 DIC-2 ENE",
+        "primera tregua"
+       ],
+       [
+        "6-8 ENE",
+        "segunda tregua"
+       ],
+       [
+        "3.404",
+        "presos canjeados"
+       ]
+      ],
+      "note": "Anuncio de Trump, confirmado por el Kremlin. 12 DIC 2026",
+      "at": {
+       "line": "tre2",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05
+  },
+  {
+   "id": "q",
+   "cam": [
+    20,
+    50,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Esta tregua es el principio de la paz o solo una pausa? Te leo en comentarios.",
+     "keys": [
+      "paz",
+      "pausa?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿Y TÚ QUÉ CREES?"
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    6,
+    1,
+    0.9
+   ]
+  }
+ ],
+ "post": "Tregua navideña en Ucrania: Putin acepta las pausas, Zelenski las apoya y habrá canje de 3.404 presos 🌍\n¿Esta tregua es el principio de la paz o solo una pausa? 👇\nFuente: Estrella Digital.\n#geopolitica #noticias #rusia #ucrania #europa #españa #tregua"
+}
