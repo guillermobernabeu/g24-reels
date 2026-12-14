@@ -1,0 +1,591 @@
+{
+ "name": "2026-12-14_g20",
+ "tempo": 1.1,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v4",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    34,
+    52,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Putin entra por vídeo en el ge veinte, niega haber invadido Ucrania, y Europa le contesta a la cara.",
+     "keys": [
+      "Putin",
+      "invadido",
+      "cara."
+     ],
+     "caption": "Putin entra por vídeo en el G20, niega haber invadido Ucrania, y Europa le contesta a la cara."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    -4,
+    1,
+    1.2
+   ]
+  },
+  {
+   "id": "put",
+   "cam": [
+    37.62,
+    50.46,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "put1",
+     "text": "Desde Moscú, Putin dijo que las sanciones contra Rusia están hundiendo la industria de Europa.",
+     "keys": [
+      "sanciones",
+      "hundiendo",
+      "Europa."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MOSCÚ · RUSIA",
+    "countries": [
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 37.62,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "sub": "Kremlin",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "TIME",
+      "kind": "paper",
+      "date": "14 DIC 2026",
+      "headline": "Putin critica las sanciones europeas y niega la invasión de Ucrania en el G20",
+      "keys": [
+       "sanciones",
+       "niega"
+      ],
+      "image": "media/2026-12-14_g20/mos.jpg",
+      "credit": "Moscú. Foto: Quintin Soloviev, CC BY 4.0",
+      "at": {
+       "line": "put1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: TIME (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "focus": [
+    37.62,
+    55.75
+   ]
+  },
+  {
+   "id": "vdl",
+   "cam": [
+    -80.19,
+    17.67,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "vdl1",
+     "text": "Ursula von der Leyen, la presidenta de la Comisión Europea, le respondió sin rodeos.",
+     "keys": [
+      "von",
+      "der",
+      "Leyen,",
+      "rodeos."
+     ]
+    },
+    {
+     "id": "vdl2",
+     "text": "Y Macron fue claro: si quiere que le quiten las sanciones, que acabe la guerra.",
+     "keys": [
+      "Macron",
+      "sanciones,",
+      "guerra."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MIAMI · CUMBRE DEL G20",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -80.19,
+      "lat": 25.76,
+      "label": "MIAMI",
+      "sub": "Cumbre del G20",
+      "at": 0.6
+     }
+    ],
+    "quotes": [
+     {
+      "text": "Presidente Putin, usted eligió iniciar esta guerra",
+      "who": "Ursula von der Leyen, presidenta de la Comisión Europea",
+      "at": {
+       "line": "vdl1",
+       "off": 2.5
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Infobae",
+      "kind": "paper",
+      "date": "14 DIC 2026",
+      "headline": "Líderes occidentales responsabilizan a Putin en el G20 de bloquear la paz en Ucrania",
+      "keys": [
+       "Putin",
+       "paz"
+      ],
+      "image": "media/2026-12-14_g20/es.jpg",
+      "credit": "Miami. Foto: Wilfredo Rodríguez (CC0)",
+      "at": {
+       "line": "vdl1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Infobae",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "stat",
+      "title": "Lo que le dijeron a Putin",
+      "rows": [
+       [
+        "VON DER LEYEN",
+        "eligió esta guerra"
+       ],
+       [
+        "MACRON",
+        "sin paz, sanciones"
+       ],
+       [
+        "BURNHAM",
+        "acabe la guerra ahora"
+       ]
+      ],
+      "note": "Cumbre del G20 en Miami, 14 DIC 2026",
+      "at": {
+       "line": "vdl2",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    -1.5,
+    1.2,
+    1.12
+   ],
+   "focus": [
+    -80.19,
+    25.76
+   ]
+  },
+  {
+   "id": "zel",
+   "cam": [
+    31.13,
+    43.71,
+    2706
+   ],
+   "lines": [
+    {
+     "id": "zel1",
+     "text": "Zelenski, que no estaba invitado, pidió al ge veinte que no olvide quién es el agresor.",
+     "keys": [
+      "invitado,",
+      "agresor."
+     ],
+     "caption": "Zelenski, que no estaba invitado, pidió al G20 que no olvide quién es el agresor."
+    }
+   ],
+   "elements": {
+    "pill": "KIEV · UCRANIA",
+    "countries": [
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 30.52,
+      "lat": 50.45,
+      "label": "KIEV",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "La Nación",
+      "kind": "paper",
+      "date": "14 DIC 2026",
+      "headline": "El gran ausente del G20 se robó el protagonismo: los reclamos a Putin marcan el primer día de la cumbre",
+      "keys": [
+       "Putin"
+      ],
+      "at": {
+       "line": "zel1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: La Nación",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "focus": "ua"
+  },
+  {
+   "id": "tre",
+   "cam": [
+    34,
+    49,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "tre1",
+     "text": "Y esto llega justo cuando Rusia acepta una tercera tregua: parará los ataques en Nochebuena y Navidad.",
+     "keys": [
+      "tercera",
+      "tregua:",
+      "Navidad."
+     ]
+    },
+    {
+     "id": "tre2",
+     "text": "Con esta, ya son tres pausas hasta el ocho de enero.",
+     "keys": [
+      "tres",
+      "pausas"
+     ],
+     "caption": "Con esta, ya son tres pausas hasta el 8 de enero."
+    }
+   ],
+   "elements": {
+    "pill": "TREGUA · UCRANIA Y RUSIA",
+    "countries": [
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Reuters (US News)",
+      "kind": "agency",
+      "date": "14 DIC 2026",
+      "headline": "Rusia dice que respetará un alto el fuego en Ucrania por la Navidad occidental, el 24 y 25 de diciembre",
+      "keys": [
+       "alto",
+       "fuego"
+      ],
+      "at": {
+       "line": "tre1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Reuters (US News) (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "stat",
+      "title": "Las treguas de Navidad",
+      "rows": [
+       [
+        "24-25 DIC",
+        "Nochebuena y Navidad"
+       ],
+       [
+        "31 DIC-2 ENE",
+        "Año Nuevo"
+       ],
+       [
+        "6-8 ENE",
+        "Navidad ortodoxa"
+       ]
+      ],
+      "note": "Anunciadas por Trump, confirmadas por Rusia. 14 DIC 2026",
+      "at": {
+       "line": "tre2",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05
+  },
+  {
+   "id": "nuc",
+   "cam": [
+    -0.07,
+    44.19,
+    900
+   ],
+   "lines": [
+    {
+     "id": "nuc1",
+     "text": "Pero un día antes, Putin avisó en la tele rusa de que puede frenar un ataque de Europa incluso con armas nucleares.",
+     "keys": [
+      "Europa",
+      "nucleares."
+     ]
+    },
+    {
+     "id": "nuc2",
+     "text": "Y presumió de su nuevo misil Sarmat, capaz de llevar cabezas nucleares.",
+     "keys": [
+      "Sarmat,",
+      "nucleares."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "RUSIA",
+    "countries": [
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Brussels Signal",
+      "kind": "paper",
+      "date": "13 DIC 2026",
+      "headline": "Rusia está lista para repeler un ataque europeo con sus fuerzas estratégicas, dice Putin",
+      "keys": [
+       "ataque",
+       "europeo"
+      ],
+      "at": {
+       "line": "nuc1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Brussels Signal (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "stat",
+      "title": "Lo que dijo Putin en la tele rusa",
+      "rows": [
+       [
+        "EUROPA",
+        "podemos repeler un ataque"
+       ],
+       [
+        "ARMAS",
+        "incluidas las nucleares"
+       ],
+       [
+        "SARMAT",
+        "misil ya en servicio"
+       ]
+      ],
+      "note": "Entrevista en Vesti, 13 DIC 2026",
+      "at": {
+       "line": "nuc2",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "focus": "ru"
+  },
+  {
+   "id": "es",
+   "cam": [
+    -80.19,
+    17.67,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "es1",
+     "text": "¿Y España? Carlos Cuerpo, en nombre de Sánchez, estaba en la sala de Miami mientras Putin hablaba.",
+     "keys": [
+      "España?",
+      "Cuerpo,",
+      "Miami"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿Y ESPAÑA?",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Diario Crítico",
+      "kind": "paper",
+      "date": "14 DIC 2026",
+      "headline": "Trump reúne al G-20 en Miami entre tensiones comerciales y divisiones por la guerra en Ucrania",
+      "keys": [
+       "Miami",
+       "Ucrania"
+      ],
+      "at": {
+       "line": "es1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Diario Crítico",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    -1.5,
+    1.2,
+    1.12
+   ],
+   "focus": [
+    -80.19,
+    25.76
+   ]
+  },
+  {
+   "id": "q",
+   "cam": [
+    20,
+    50,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Crees que Putin respetará estas treguas? Te leo en comentarios.",
+     "keys": [
+      "treguas?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿Y TÚ QUÉ CREES?"
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    6,
+    1,
+    0.9
+   ]
+  }
+ ],
+ "post": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍\n🇷🇺 Putin interviene por vídeo en el G20 de Miami, carga contra las sanciones y niega haber invadido Ucrania\n🇪🇺 Von der Leyen le responde: «Presidente Putin, usted eligió iniciar esta guerra». Macron: sin fin de la guerra, no hay fin de sanciones\n🇺🇦 Zelenski, sin invitación, pide al G20 que no olvide quién es el agresor\n🕊️ Rusia acepta una tercera tregua: 24 y 25 de diciembre. Ya son tres pausas hasta el 8 de enero\n☢️ Un día antes, Putin dijo que puede frenar un ataque europeo incluso con armas nucleares\n🇪🇸 Carlos Cuerpo representó a España en la sala del G20\n¿Crees que Putin respetará estas treguas? 👇\nFuentes: TIME, Infobae, La Nación, Reuters, Brussels Signal, Diario Crítico. Fotos: Wikimedia Commons (créditos en el vídeo).\n#geopolitica #noticias #rusia #ucrania #europa #españa #g20"
+}

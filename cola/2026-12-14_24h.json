@@ -21,12 +21,12 @@
    "estado": "programado",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8661202&openWithPostUuid=1241395460159587134",
    "fecha_programada": "2026-12-14T22:30:00",
-   "borrador": true,
+   "borrador": false,
    "ia_declarada": {
     "tiktok": true,
     "instagram": false
    },
-   "nota": "20:30 ya había pasado al terminar (nueva cuenta de ElevenLabs); movido a las 22:30. Sin clips ni carrusel este día."
+   "nota": "20:30 ya había pasado al terminar (nueva cuenta de ElevenLabs); movido a las 22:30. Sin clips ni carrusel este día. 14-12 22:20: pasado de borrador a publicación automática a las 22:30 por petición del usuario."
   }
  ]
 }
