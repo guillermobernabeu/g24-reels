@@ -1,0 +1,32 @@
+{
+ "fecha_reel": "2026-12-14",
+ "zona": "Europe/Madrid",
+ "marca": "geo24news",
+ "blogId": 8661202,
+ "piezas": [
+  {
+   "id": "2026-12-14_24h",
+   "tipo": "reel",
+   "archivo": "videos/2026-12-14_24h.mp4",
+   "media": [
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/videos/2026-12-14_24h.mp4"
+   ],
+   "redes": [
+    "tiktok",
+    "instagram"
+   ],
+   "fecha": "2026-12-14T22:30:00",
+   "texto": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍\n🕊️ Rusia amplía la tregua: 24-26 de diciembre, 31 de diciembre-2 de enero y 6-8 de enero. Avisa de que responderá si Ucrania la rompe\n🚆 Otra noche de ataques: 123 drones rusos y un tren de cercanías alcanzado cerca de Dnipro\n🇷🇺 Drones ucranianos contra una fábrica de aviones militares en Taganrog\n🇬🇧 Inteligencia británica: Rusia no quiere guerra con la OTAN, pero en 2027 habrá más sabotajes y ciberataques en Europa. 120 misiles hipersónicos en 2026\n☢️ Putin: listo para defenderse de Europa «incluidas las fuerzas estratégicas». «¿Estáis completamente locos?»\n🇪🇺 La UE aprueba el paquete de sanciones número 22, por tres años, y veta la entrada a excombatientes rusos\n🇪🇸 España, con Italia y Francia, frena el veto a los visados de turista rusos\n¿Crees que Rusia respetará la tregua? 👇\nFuentes: The Moscow Times, Euronews, AP, Infobae, ANSA. Fotos: Wikimedia Commons (créditos en el vídeo).\n#geopolitica #noticias #rusia #ucrania #europa #españa #tregua",
+   "titulo_tiktok": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍",
+   "estado": "programado",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8661202&openWithPostUuid=1241395460159587134",
+   "fecha_programada": "2026-12-14T22:30:00",
+   "borrador": true,
+   "ia_declarada": {
+    "tiktok": true,
+    "instagram": false
+   },
+   "nota": "20:30 ya había pasado al terminar (nueva cuenta de ElevenLabs); movido a las 22:30. Sin clips ni carrusel este día."
+  }
+ ]
+}
