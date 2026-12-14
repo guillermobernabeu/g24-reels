@@ -1,0 +1,755 @@
+{
+ "name": "2026-12-14_24h",
+ "tempo": 1.1,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v4",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    34,
+    50,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Rusia amplía la tregua: también parará la guerra en Navidad. Pero avisa: si Ucrania dispara, responderá.",
+     "keys": [
+      "tregua:",
+      "Navidad.",
+      "responderá."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    -4,
+    1,
+    1.2
+   ]
+  },
+  {
+   "id": "tre",
+   "cam": [
+    31.13,
+    43.71,
+    2706
+   ],
+   "lines": [
+    {
+     "id": "tre1",
+     "text": "Serán tres pausas: en Navidad, en Nochevieja y en la Navidad ortodoxa, a principios de enero.",
+     "keys": [
+      "tres",
+      "Navidad,",
+      "Nochevieja"
+     ]
+    },
+    {
+     "id": "tre2",
+     "text": "Ni misiles, ni drones, ni cañonazos en todo el frente. Lo ha ordenado Putin.",
+     "keys": [
+      "misiles,",
+      "drones,",
+      "Putin."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "TREGUA · UCRANIA Y RUSIA",
+    "countries": [
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "quotes": [
+     {
+      "text": "Si Ucrania la rompe, daremos una respuesta adecuada",
+      "who": "Ministerio de Defensa de Rusia",
+      "at": {
+       "line": "tre2",
+       "off": 2.5
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "The Moscow Times",
+      "kind": "paper",
+      "date": "14 DIC 2026",
+      "headline": "Rusia amplía su tregua navideña en Ucrania para incluir el 25 de diciembre",
+      "keys": [
+       "tregua",
+       "25"
+      ],
+      "at": {
+       "line": "tre1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: The Moscow Times (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "stat",
+      "title": "Las tres treguas",
+      "rows": [
+       [
+        "24-26 DIC",
+        "Navidad"
+       ],
+       [
+        "31 DIC-2 ENE",
+        "Año Nuevo"
+       ],
+       [
+        "6-8 ENE",
+        "Navidad ortodoxa"
+       ]
+      ],
+      "note": "Ministerio de Defensa de Rusia. 14 DIC 2026",
+      "at": {
+       "line": "tre2",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.6,
+   "focus": "ua"
+  },
+  {
+   "id": "dni",
+   "cam": [
+    35.05,
+    43.17,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "dni1",
+     "text": "Y esto llega justo después de otra noche de ataques: ciento veintitrés drones rusos, y un ataque alcanzó un tren de cercanías cerca de Dnipro.",
+     "keys": [
+      "123",
+      "tren",
+      "Dnipro."
+     ],
+     "caption": "Y esto llega justo después de otra noche de ataques: 123 drones rusos, y un ataque alcanzó un tren de cercanías cerca de Dnipro."
+    }
+   ],
+   "elements": {
+    "pill": "DNIPRO · UCRANIA",
+    "countries": [
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 35.05,
+      "lat": 48.46,
+      "label": "DNIPRO",
+      "at": 0.8
+     }
+    ],
+    "drones": [
+     {
+      "from": [
+       39.5,
+       49.0
+      ],
+      "to": [
+       35.05,
+       48.46
+      ],
+      "at": 0.3
+     }
+    ],
+    "quotes": [
+     {
+      "text": "El enemigo ataca el transporte a propósito",
+      "who": "Oleksandr Pertsovski, jefe de los ferrocarriles de Ucrania",
+      "at": {
+       "line": "dni1",
+       "off": 4.4
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Euronews",
+      "kind": "tv",
+      "date": "14 DIC 2026",
+      "headline": "Rusia ataca trenes y hospitales en Ucrania; Ucrania golpea depósitos en Taganrog y Vorónezh",
+      "keys": [
+       "trenes",
+       "Taganrog"
+      ],
+      "image": "media/2026-12-14_24h/dni.jpg",
+      "credit": "Estación de Dnipro. Foto: Toss12, CC BY 4.0",
+      "at": {
+       "line": "dni1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Euronews (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "focus": [
+    35.05,
+    48.46
+   ]
+  },
+  {
+   "id": "tag",
+   "cam": [
+    38.9,
+    41.96,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "tag1",
+     "text": "Ucrania respondió con drones contra una fábrica de aviones militares en Taganrog, en el sur de Rusia.",
+     "keys": [
+      "drones",
+      "aviones",
+      "Taganrog,"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "TAGANROG · RUSIA",
+    "countries": [
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 38.9,
+      "lat": 47.22,
+      "label": "TAGANROG",
+      "sub": "Fábrica de aviones",
+      "at": 0.8
+     }
+    ],
+    "drones": [
+     {
+      "from": [
+       36.8,
+       48.6
+      ],
+      "to": [
+       38.9,
+       47.25
+      ],
+      "at": 0.3
+     }
+    ],
+    "cards": [
+     {
+      "type": "photo",
+      "image": "media/2026-12-14_24h/tag.jpg",
+      "credit": "Puerto de Taganrog. Foto: Alexxx1979, CC BY-SA 4.0",
+      "label": "TAGANROG · Ataque con drones a la fábrica Beriev (Euronews, 14 DIC)",
+      "at": {
+       "line": "tag1",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    -1.0,
+    1.2,
+    1.12
+   ],
+   "focus": [
+    38.9,
+    47.25
+   ]
+  },
+  {
+   "id": "uk",
+   "cam": [
+    -0.13,
+    46.21,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "uk1",
+     "text": "Mientras tanto, los espías británicos creen que Rusia no quiere una guerra con la OTAN, pero que el año que viene atacará más a Europa a escondidas: sabotajes y ciberataques.",
+     "keys": [
+      "no",
+      "OTAN,",
+      "sabotajes",
+      "ciberataques."
+     ]
+    },
+    {
+     "id": "uk2",
+     "text": "Y este año Rusia ya ha lanzado ciento veinte misiles hipersónicos, de los que vuelan a más de cinco veces la velocidad del sonido.",
+     "keys": [
+      "120",
+      "hipersónicos,"
+     ],
+     "caption": "Y este año Rusia ya ha lanzado 120 misiles hipersónicos, de los que vuelan a más de 5 veces la velocidad del sonido."
+    }
+   ],
+   "elements": {
+    "pill": "LONDRES · REINO UNIDO",
+    "countries": [
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.13,
+      "lat": 51.5,
+      "label": "LONDRES",
+      "at": 0.6
+     }
+    ],
+    "quotes": [
+     {
+      "text": "Rusia casi seguro no quiere una guerra con la OTAN",
+      "who": "Richard Knighton, jefe del Estado Mayor británico",
+      "at": {
+       "line": "uk1",
+       "off": 4.6
+      },
+      "y": 1180
+     },
+     {
+      "text": "Putin está intensificando la guerra",
+      "who": "Richard Knighton, jefe del Estado Mayor británico",
+      "at": {
+       "line": "uk2",
+       "off": 3.8
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "AP",
+      "kind": "agency",
+      "date": "14 DIC 2026",
+      "headline": "Rusia probablemente intensificará sus ataques a Ucrania y evitará la guerra con la OTAN, según la inteligencia británica",
+      "keys": [
+       "intensificará",
+       "OTAN"
+      ],
+      "at": {
+       "line": "uk1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: AP (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "stat",
+      "title": "Rusia en 2026, según Londres",
+      "rows": [
+       [
+        "120",
+        "misiles hipersónicos Zircon"
+       ],
+       [
+        "+42 %",
+        "misiles balísticos de corto alcance"
+       ]
+      ],
+      "note": "Richard Knighton, jefe del Estado Mayor británico. 14 DIC 2026",
+      "at": {
+       "line": "uk2",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "focus": [
+    -0.13,
+    51.5
+   ]
+  },
+  {
+   "id": "mos",
+   "cam": [
+    37.62,
+    50.46,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "mos1",
+     "text": "Y Putin dice que está listo para defenderse de Europa incluso con armas nucleares, pero que atacar a la OTAN sería de locos.",
+     "keys": [
+      "nucleares,",
+      "OTAN",
+      "locos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MOSCÚ · RUSIA",
+    "countries": [
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 37.62,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "at": 0.6
+     }
+    ],
+    "quotes": [
+     {
+      "text": "¿Estáis completamente locos?",
+      "who": "Vladímir Putin, sobre la idea de que Rusia ataque a la OTAN",
+      "at": {
+       "line": "mos1",
+       "off": 3.6
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Infobae",
+      "kind": "paper",
+      "date": "13 DIC 2026",
+      "headline": "Putin asegura que Rusia está preparada para repeler un posible ataque europeo incluso utilizando armas nucleares",
+      "keys": [
+       "armas",
+       "nucleares"
+      ],
+      "at": {
+       "line": "mos1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Infobae",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "focus": [
+    37.62,
+    55.75
+   ]
+  },
+  {
+   "id": "eu",
+   "cam": [
+    4.35,
+    44.6,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "eu1",
+     "text": "En Bruselas, la Unión Europea aprueba nuevas sanciones contra Rusia, y por primera vez durarán tres años.",
+     "keys": [
+      "sanciones",
+      "tres",
+      "años."
+     ]
+    },
+    {
+     "id": "eu2",
+     "text": "Y los rusos que han luchado en Ucrania ya no podrán entrar en Europa.",
+     "keys": [
+      "luchado",
+      "Europa."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BRUSELAS · UE",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 4.35,
+      "lat": 50.85,
+      "label": "BRUSELAS",
+      "sub": "Consejo de la UE",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "ANSA",
+      "kind": "agency",
+      "date": "14 DIC 2026",
+      "headline": "La UE aprueba nuevas sanciones a Rusia, por tres años",
+      "keys": [
+       "sanciones",
+       "tres"
+      ],
+      "image": "media/2026-12-14_24h/eu.jpg",
+      "credit": "Edificio Justus Lipsius. Foto: Szilas, CC BY-SA 4.0",
+      "at": {
+       "line": "eu1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: ANSA",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "stat",
+      "title": "Paquete de sanciones número 22",
+      "rows": [
+       [
+        "3 AÑOS",
+        "de duración, por primera vez"
+       ],
+       [
+        "PROHIBIDO",
+        "entrar a excombatientes rusos"
+       ]
+      ],
+      "note": "Ministros de Exteriores de la UE. 14 DIC 2026",
+      "at": {
+       "line": "eu2",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "focus": [
+    4.35,
+    50.85
+   ]
+  },
+  {
+   "id": "es",
+   "cam": [
+    -3.7,
+    33.54,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "es1",
+     "text": "¿Y España? Junto a Italia y Francia, frena la idea de prohibir los visados de turista a los rusos.",
+     "keys": [
+      "España?",
+      "Italia",
+      "Francia,",
+      "visados"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿Y ESPAÑA?",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.75
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "photo",
+      "image": "media/2026-12-14_24h/es.jpg",
+      "credit": "Ministerio de Asuntos Exteriores. Foto: Luis García (Zaqarbal), CC BY-SA 3.0",
+      "label": "España, Italia y Francia, reticentes a vetar los visados turísticos rusos (ANSA, 14 DIC)",
+      "at": {
+       "line": "es1",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    -1.0,
+    0.6,
+    1.1
+   ],
+   "focus": [
+    -3.7,
+    40.42
+   ]
+  },
+  {
+   "id": "q",
+   "cam": [
+    20,
+    50,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Crees que Rusia respetará la tregua? Te leo en comentarios.",
+     "keys": [
+      "respetará",
+      "tregua?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿Y TÚ QUÉ CREES?"
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    6,
+    1,
+    0.9
+   ]
+  }
+ ],
+ "post": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍\n🕊️ Rusia amplía la tregua: 24-26 de diciembre, 31 de diciembre-2 de enero y 6-8 de enero. Avisa de que responderá si Ucrania la rompe\n🚆 Otra noche de ataques: 123 drones rusos y un tren de cercanías alcanzado cerca de Dnipro\n🇷🇺 Drones ucranianos contra una fábrica de aviones militares en Taganrog\n🇬🇧 Inteligencia británica: Rusia no quiere guerra con la OTAN, pero en 2027 habrá más sabotajes y ciberataques en Europa. 120 misiles hipersónicos en 2026\n☢️ Putin: listo para defenderse de Europa «incluidas las fuerzas estratégicas». «¿Estáis completamente locos?»\n🇪🇺 La UE aprueba el paquete de sanciones número 22, por tres años, y veta la entrada a excombatientes rusos\n🇪🇸 España, con Italia y Francia, frena el veto a los visados de turista rusos\n¿Crees que Rusia respetará la tregua? 👇\nFuentes: The Moscow Times, Euronews, AP, Infobae, ANSA. Fotos: Wikimedia Commons (créditos en el vídeo).\n#geopolitica #noticias #rusia #ucrania #europa #españa #tregua"
+}
