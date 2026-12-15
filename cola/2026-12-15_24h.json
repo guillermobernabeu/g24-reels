@@ -1,0 +1,24 @@
+{
+ "fecha_reel": "2026-12-15",
+ "zona": "Europe/Madrid",
+ "marca": "geo24news",
+ "blogId": 8661202,
+ "piezas": [
+  {
+   "id": "2026-12-15_24h",
+   "tipo": "reel",
+   "archivo": "videos/2026-12-15_24h.mp4",
+   "media": [
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/videos/2026-12-15_24h.mp4"
+   ],
+   "redes": [
+    "tiktok",
+    "instagram"
+   ],
+   "fecha": "2026-12-15T20:30:00",
+   "texto": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍\n🇬🇧 Reino Unido acusa al servicio secreto ruso del primer ciberataque conocido contra su sector energético y sanciona a la unidad. Moscú lo niega\n✈️ Al menos 16 aviones militares de carga rusos llegan a Kaliningrado en 4 días. Lituania cree que es un relevo de tropas\n🇺🇦 Otra noche de ataques: 131 drones rusos y cortes de luz en 8 regiones de Ucrania\n🔁 Bielorrusia acoge el 15 y 16 de diciembre el mayor canje de presos de la guerra: 1.702 por bando, según Trump\n🛢️ Irán dice que 8 petroleros han chocado con minas junto a Ormuz desde el lunes. Sin confirmar; EE. UU. ya desmintió un anuncio parecido el domingo\n🇪🇸 España, fuera de la foto de líderes del G20: Sánchez no fue y solo posaron presidentes y primeros ministros\n¿Crees que los ciberataques son ya una forma de guerra? 👇\nFuentes: Euronews, Ukrinform, Censor.net, Demócrata, EFE (vía Infobae), Al Arabiya, The Objective. Fotos: Wikimedia Commons (créditos en el vídeo).\n#geopolitica #noticias #rusia #reinounido #ucrania #europa #españa",
+   "titulo_tiktok": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍",
+   "estado": "pendiente"
+  }
+ ]
+}
