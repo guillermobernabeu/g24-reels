@@ -11,18 +11,22 @@ No generas vídeos ni gastas créditos de voz.
    - Si `fecha` ya ha pasado, no la programes: muévela al siguiente hueco libre del calendario (ver abajo) y anótalo.
    - Comprueba en `getScheduledPosts` que no hay ya un post con el mismo vídeo (evita duplicados).
 3. Programa con el conector de Metricool: marca `geo24news`, `blogId` 8661202, zona `Europe/Madrid`.
-   - Primero `createScheduledPostForReview` (revisión del usuario). Si el plan no permite revisión,
-     `createScheduledPost` con `"draft": true`. **Nunca publiques sin revisión** salvo que el usuario lo diga.
+   - `createScheduledPost` con `"autoPublish": true` y `"draft": false`: **se publica solo**, sin borrador ni revisión
+     (lo decidió el usuario el 15-12-2026). Si encuentras en el planificador una pieza G24 en borrador, pásala a autoPublish.
+   - Si Metricool responde «You have reached your Metricool account limit» (plan gratuito: 20 publicaciones al mes),
+     para, no reintentes y avisa al usuario.
    - `publicationDate` = {`dateTime`: `fecha`, `timezone`: `Europe/Madrid`}; `text` = `texto`; `media` = `media`.
    - Según `tipo`:
      - `reel` y `clip`: `providers` = tiktok + instagram; `tiktokData` = {"title": `titulo_tiktok`, "isAigc": true};
        `instagramData` = {"type": "REEL", "showReelOnFeed": true, "isAiGenerated": false}.
      - `carrusel`: `providers` = instagram; `instagramData` = {"type": "POST"}; `media` = todas las imágenes en orden.
 4. Escribe en la pieza `"estado": "programado"`, `"plannerUrl"` y la fecha final. Commit («cola: programado AAAA-MM-DD») y push.
-5. Resume al usuario: qué se ha programado, cuándo, y el enlace al planificador para aprobar.
+5. Resume al usuario: qué se ha programado y cuándo sale (no tiene que aprobar nada).
 
 ## Calendario (Madrid)
-- Reel «Las últimas 24 horas»: 20:30 del día D.
+- Horas punta (Metricool, dic-2026): 10:00 en laborables es la mejor hora en Instagram y TikTok; antes de programar
+  consulta `getBestTimeToPostByNetwork` y usa la hora punta libre más próxima.
+- Reel «Las últimas 24 horas»: 20:30 del día D (si ya ha pasado, la siguiente hora punta libre).
 - Clips de una noticia: D+1 09:00, D+1 14:00, D+2 09:00, D+2 14:00, D+3 09:00.
 - Carrusel: D+1 18:00.
 - Como mucho 4 publicaciones al día por red. Si un hueco está ocupado, el siguiente libre de esta lista: 09:00, 14:00, 18:00, 20:30, 22:30.

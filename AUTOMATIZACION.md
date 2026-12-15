@@ -1,7 +1,7 @@
 # G24 — Vídeo diario automático (plantilla v4)
 
 Instrucciones para la tarea programada que crea cada día el vídeo «Las últimas 24 horas en geopolítica»
-y lo deja en Metricool **pendiente de revisión del usuario**. Léelas enteras antes de empezar.
+y lo programa en Metricool para que **se publique solo** (autoPublish, sin borrador ni revisión; decidido por el usuario el 15-12-2026). Léelas enteras antes de empezar.
 
 ## Datos fijos
 - Repositorio: `guillermobernabeu/g24-reels`, rama `plantilla-v4`. Motor: `engine4.py` + `g24v4.py` (ver LEEME.md, sección v4).
@@ -48,9 +48,7 @@ y lo deja en Metricool **pendiente de revisión del usuario**. Léelas enteras a
 7. Copia el MP4 a `videos/<nombre>.mp4`, haz commit del guion, el spec y el vídeo en `plantilla-v4` y push.
    URL pública: `https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/videos/<nombre>.mp4`.
 8. Metricool, para las 20:30 de hoy (Madrid):
-   - Primero `createScheduledPostForReview` con `reviewers="guillermobernab15@gmail.com"`, `approvalSystem="any"`.
-   - Si responde que el plan no permite revisión: `createScheduledPost` con `"draft": true` (queda en borrador en el
-     planificador y el usuario lo programa al revisarlo). No lo publiques sin revisión.
+   - `createScheduledPost` con `"autoPublish": true` y `"draft": false`. Nunca borrador ni revisión.
    - `info`: `text` = `python3 engine4.py specs/<nombre>.json post`; `media` = [URL pública];
      `providers` = tiktok e instagram; `tiktokData` = {"title": primera línea del post, "isAigc": true};
      `instagramData` = {"type": "REEL", "showReelOnFeed": true, "isAiGenerated": false}.
@@ -83,8 +81,9 @@ python3 g24extra.py specs/<nombre>.json carousel               # -> v3/<nombre>/
 python3 g24extra.py specs/<nombre>.json publish kal est ger    # videos/, carruseles/, voz/ y cola/<nombre>.json
 ```
 Después: commit de guion, specs, `videos/`, `carruseles/`, `voz/` y `cola/` en `plantilla-v4` y push.
-**No programes en Metricool desde aquí**: lo hace Claude Code en el ordenador del usuario leyendo `cola/` (ver
-`CODE_METRICOOL.md`). Avisa al usuario con el titular, las piezas generadas y que Code ya puede programarlas.
+**Programa tú mismo la cola en Metricool** con el conector, siguiendo `CODE_METRICOOL.md` (publicación automática,
+sin borrador, en horas punta). Si Metricool da «You have reached your Metricool account limit» (plan gratuito, 20
+publicaciones/mes), para y avisa al usuario. Avisa con el titular, las piezas y a qué hora sale cada una.
 
 Red: los audios se descargan de `elevenlabsusercontent.com` y las imágenes de Wikimedia. Hace falta el entorno
 cloud «g24-reels» (permite esos dominios). Las URLs firmadas caducan: si caducan, pide otras con
