@@ -1,0 +1,764 @@
+{
+ "name": "2026-12-16_24h_v5",
+ "tempo": 1.1,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v5",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    18,
+    49,
+    1250
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Espías europeos sabotean a Rusia en secreto para ayudar a Ucrania, según un diario holandés.",
+     "keys": [
+      "Espías",
+      "sabotean",
+      "secreto"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "NL",
+      "flag": "nl",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    6,
+    2,
+    1.2
+   ],
+   "media": [
+    {
+     "image": "media/2026-12-16_24h/nl.jpg",
+     "label": "La Haya, Países Bajos",
+     "src": "WIKIMEDIA COMMONS"
+    },
+    {
+     "faces": [
+      {
+       "name": "Vladimir Putin",
+       "role": "Presidente de Rusia",
+       "flag": "ru"
+      },
+      {
+       "name": "Volodímir Zelenski",
+       "role": "Presidente de Ucrania",
+       "flag": "ua"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nl",
+   "cam": [
+    4.31,
+    50.1,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "nl1",
+     "text": "La red se llama Legoland. Sus hackers atacan los sistemas que Rusia usa en la guerra.",
+     "keys": [
+      "Legoland.",
+      "hackers",
+      "guerra."
+     ]
+    },
+    {
+     "id": "nl2",
+     "text": "La mayoría de los ministros holandeses ni lo sabía. Y su Gobierno responde: no estamos en guerra con Rusia.",
+     "keys": [
+      "ministros",
+      "no",
+      "guerra"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LA HAYA · PAÍSES BAJOS",
+    "countries": [
+     {
+      "code": "NL",
+      "flag": "nl",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 4.31,
+      "lat": 52.08,
+      "label": "LA HAYA",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "The Moscow Times",
+      "kind": "paper",
+      "date": "15 DIC 2026",
+      "headline": "Agencias de espionaje europeas lanzan ciberataques encubiertos contra Rusia, según De Volkskrant",
+      "keys": [
+       "ciberataques",
+       "encubiertos"
+      ],
+      "image": "media/2026-12-16_24h/nl.jpg",
+      "credit": "La Haya. Foto: Txllxt TxllxT, CC BY-SA 4.0",
+      "at": {
+       "line": "nl1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: The Moscow Times (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "stat",
+      "title": "La red secreta «Legoland»",
+      "rows": [
+       [
+        "2024",
+        "nace de un grupo liderado por Londres"
+       ],
+       [
+        "2.º",
+        "puesto probable de Países Bajos"
+       ]
+      ],
+      "note": "De Volkskrant, vía DutchNews.nl. 15 DIC 2026",
+      "at": {
+       "line": "nl2",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    1.5,
+    -0.5,
+    1.1
+   ],
+   "focus": [
+    4.31,
+    52.08
+   ],
+   "media": [
+    {
+     "image": "media/2026-12-16_24h/nl.jpg",
+     "label": "La Haya",
+     "src": "WIKIMEDIA COMMONS"
+    },
+    {
+     "clip": "media/clips/kremlin.mp4",
+     "ss": 1,
+     "label": "Kremlin, Moscú",
+     "src": "KREMLIN.RU"
+    },
+    {
+     "faces": [
+      {
+       "name": "Mark Rutte",
+       "role": "Secretario general de la OTAN",
+       "flag": "nl"
+      },
+      {
+       "name": "Vladimir Putin",
+       "role": "Presidente de Rusia",
+       "flag": "ru"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fi",
+   "cam": [
+    29.0,
+    63.26,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "fi1",
+     "text": "Y los vecinos de Rusia se protegen: Finlandia pondrá un sistema contra drones en su frontera.",
+     "keys": [
+      "Finlandia",
+      "drones",
+      "frontera."
+     ]
+    },
+    {
+     "id": "fi2",
+     "text": "Son mil trescientos cuarenta kilómetros. Solo la primera fase cuesta setenta y seis millones de euros.",
+     "keys": [
+      "1.340",
+      "76",
+      "millones"
+     ],
+     "caption": "Son 1.340 kilómetros. Solo la primera fase cuesta 76 millones de euros."
+    }
+   ],
+   "elements": {
+    "pill": "FRONTERA DE FINLANDIA CON RUSIA",
+    "countries": [
+     {
+      "code": "FI",
+      "flag": "fi",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Euronews",
+      "kind": "tv",
+      "date": "16 DIC 2026",
+      "headline": "Finlandia reforzará su defensa contra drones con un nuevo sistema en la frontera con Rusia",
+      "keys": [
+       "drones",
+       "frontera"
+      ],
+      "image": "media/2026-12-16_24h/fi.jpg",
+      "credit": "Frontera entre Finlandia y Rusia. Foto: Fanny Schertzer, CC BY-SA 3.0",
+      "at": {
+       "line": "fi1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Euronews (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "stat",
+      "title": "La frontera de Finlandia con Rusia",
+      "rows": [
+       [
+        "1.340",
+        "kilómetros"
+       ],
+       [
+        "76 M€",
+        "primera fase del sistema"
+       ]
+      ],
+      "note": "Guardia de Fronteras de Finlandia, vía Euronews. 16 DIC 2026",
+      "at": {
+       "line": "fi2",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "focus": [
+    29.0,
+    65.5
+   ],
+   "media": [
+    {
+     "image": "media/2026-12-16_24h/fi.jpg",
+     "label": "Frontera Finlandia-Rusia",
+     "src": "WIKIMEDIA COMMONS"
+    },
+    {
+     "clip": "media/clips/drone.mp4",
+     "ss": 3,
+     "label": "Drones",
+     "src": "ARCHIVO"
+    }
+   ]
+  },
+  {
+   "id": "kie",
+   "cam": [
+    30.52,
+    48.21,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "kie1",
+     "text": "Mientras tanto, misiles rusos matan a siete personas en Kiev.",
+     "keys": [
+      "misiles",
+      "7",
+      "Kiev."
+     ],
+     "caption": "Mientras tanto, misiles rusos matan a 7 personas en Kiev."
+    },
+    {
+     "id": "kie2",
+     "text": "Y Zelenski hace una oferta: dejará de ser presidente si Putin para la guerra.",
+     "keys": [
+      "Zelenski",
+      "dejará",
+      "Putin"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "KIEV · UCRANIA",
+    "countries": [
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 30.52,
+      "lat": 50.45,
+      "label": "KIEV",
+      "at": 0.6
+     }
+    ],
+    "quotes": [
+     {
+      "text": "Si el precio soy yo, estoy listo desde ayer",
+      "who": "Volodímir Zelenski, presidente de Ucrania",
+      "at": {
+       "line": "kie2",
+       "off": 2.6
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "stat",
+      "title": "El ataque a Kiev",
+      "rows": [
+       [
+        "7",
+        "muertos"
+       ],
+       [
+        "20",
+        "heridos, 4 de ellos niños"
+       ]
+      ],
+      "note": "Administración militar de Kiev, vía Kyiv Post. 16 DIC 2026",
+      "at": {
+       "line": "kie1",
+       "off": -0.1
+      }
+     },
+     {
+      "type": "news",
+      "outlet": "RBC-Ukraine",
+      "kind": "agency",
+      "date": "15 DIC 2026",
+      "headline": "Zelenski dice que dejará el cargo si Putin pone fin a la guerra contra Ucrania",
+      "keys": [
+       "dejará",
+       "cargo"
+      ],
+      "image": "media/2026-12-16_24h/kie.jpg",
+      "credit": "Kiev. Foto: spoilt.exile, CC BY-SA 2.0",
+      "at": {
+       "line": "kie2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: RBC-Ukraine (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 1.2,
+   "focus": [
+    30.52,
+    50.45
+   ],
+   "media": [
+    {
+     "clip": "media/clips/kyiv.mp4",
+     "ss": 0,
+     "label": "Kiev",
+     "src": "ARCHIVO"
+    },
+    {
+     "clip": "media/clips/patriot.mp4",
+     "ss": 1,
+     "label": "Defensa antiaérea",
+     "src": "EJÉRCITO DE EE. UU."
+    },
+    {
+     "faces": [
+      {
+       "name": "Volodímir Zelenski",
+       "role": "Presidente de Ucrania",
+       "flag": "ua",
+       "quote": "Si el precio soy yo, estoy listo"
+      },
+      {
+       "name": "Vladimir Putin",
+       "role": "Presidente de Rusia",
+       "flag": "ru"
+      }
+     ]
+    },
+    {
+     "clip": "media/clips/zel.mp4",
+     "ss": 2,
+     "label": "Volodímir Zelenski",
+     "src": "PRESIDENCIA DE UCRANIA · ARCHIVO"
+    }
+   ]
+  },
+  {
+   "id": "gut",
+   "cam": [
+    31.0,
+    50.12,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "gut1",
+     "text": "Aun así, hoy sigue el mayor canje de presos de la guerra: tres mil cuatrocientos cuatro vuelven a casa, según Estados Unidos.",
+     "keys": [
+      "canje",
+      "3.404",
+      "casa,"
+     ],
+     "caption": "Aun así, hoy sigue el mayor canje de presos de la guerra: 3.404 vuelven a casa, según Estados Unidos."
+    }
+   ],
+   "elements": {
+    "pill": "FRONTERA DE BIELORRUSIA",
+    "countries": [
+     {
+      "code": "BY",
+      "flag": "by",
+      "at": 0.5
+     },
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.75
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 31.0,
+      "lat": 52.1,
+      "label": "NOVAYA GUTA",
+      "sub": "Canje de presos",
+      "at": 0.6
+     }
+    ],
+    "quotes": [
+     {
+      "text": "Hoy es un gran avance",
+      "who": "Jared Kushner, enviado de Estados Unidos",
+      "at": {
+       "line": "gut1",
+       "off": 4.2
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Reuters (vía Yahoo)",
+      "kind": "agency",
+      "date": "16 DIC 2026",
+      "headline": "Ucrania y Rusia comienzan el segundo día del mayor canje de prisioneros",
+      "keys": [
+       "mayor",
+       "canje"
+      ],
+      "at": {
+       "line": "gut1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Reuters (vía Yahoo) (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "focus": [
+    31.0,
+    52.1
+   ],
+   "media": [
+    {
+     "faces": [
+      {
+       "name": "Volodímir Zelenski",
+       "role": "Presidente de Ucrania",
+       "flag": "ua"
+      },
+      {
+       "name": "Vladimir Putin",
+       "role": "Presidente de Rusia",
+       "flag": "ru"
+      },
+      {
+       "name": "Donald Trump",
+       "role": "Media en el canje",
+       "flag": "us"
+      }
+     ]
+    },
+    {
+     "clip": "media/clips/putin2.mp4",
+     "ss": 2,
+     "label": "Vladimir Putin",
+     "src": "KREMLIN.RU"
+    }
+   ]
+  },
+  {
+   "id": "es",
+   "cam": [
+    46.0,
+    8.79,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "es1",
+     "text": "¿Y España? Compra de urgencia sistemas para detectar drones, para sus barcos militares en el Índico.",
+     "keys": [
+      "España?",
+      "urgencia",
+      "drones,"
+     ]
+    },
+    {
+     "id": "es2",
+     "text": "Allí, hace dos semanas, una fragata española abordó un petrolero sospechoso de ayudar a Rusia a esquivar las sanciones.",
+     "keys": [
+      "fragata",
+      "petrolero",
+      "sanciones."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿Y ESPAÑA?",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "SO",
+      "flag": "so",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 47.0,
+      "lat": 11.6,
+      "label": "GOLFO DE ADÉN",
+      "sub": "Barcos españoles",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Estrella Digital",
+      "kind": "paper",
+      "date": "15 DIC 2026",
+      "headline": "Defensa recurre a la vía de emergencia para proteger de los drones a los buques de la Armada desplegados en Atalanta",
+      "keys": [
+       "emergencia",
+       "drones"
+      ],
+      "image": "media/2026-12-16_24h/es.jpg",
+      "credit": "Fragata Santa María. Foto de archivo: Marina de EE. UU.",
+      "at": {
+       "line": "es1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Estrella Digital",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "stat",
+      "title": "La Armada en el Índico",
+      "rows": [
+       [
+        "590.000 €",
+        "dos detectores de drones"
+       ],
+       [
+        "1 DIC",
+        "aborda un petrolero sospechoso"
+       ]
+      ],
+      "note": "Estrella Digital, 15 DIC, y El Español, 2 DIC 2026",
+      "at": {
+       "line": "es2",
+       "off": 0.5
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    -1.5,
+    -1.0,
+    1.1
+   ],
+   "focus": [
+    46.0,
+    11.5
+   ],
+   "media": [
+    {
+     "image": "media/2026-12-16_24h/es.jpg",
+     "label": "Fragata Santa María",
+     "src": "ARCHIVO"
+    },
+    {
+     "faces": [
+      {
+       "name": "Pedro Sánchez",
+       "role": "Presidente del Gobierno",
+       "flag": "es"
+      }
+     ]
+    },
+    {
+     "clip": "media/clips/drone.mp4",
+     "ss": 8,
+     "label": "Drones",
+     "src": "ARCHIVO"
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "cam": [
+    20,
+    50,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Debe Europa atacar a Rusia por internet? Te leo en comentarios.",
+     "keys": [
+      "Europa",
+      "internet?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿Y TÚ QUÉ CREES?"
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    6,
+    1,
+    0.9
+   ],
+   "media": [
+    {
+     "faces": [
+      {
+       "name": "Vladimir Putin",
+       "role": "Presidente de Rusia",
+       "flag": "ru"
+      },
+      {
+       "name": "Volodímir Zelenski",
+       "role": "Presidente de Ucrania",
+       "flag": "ua"
+      },
+      {
+       "name": "Mark Rutte",
+       "role": "Secretario general de la OTAN",
+       "flag": "nl"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "post": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍\n🇳🇱 Una red secreta de espías europeos, «Legoland», sabotea sistemas que Rusia usa en la guerra, a petición de Ucrania, según De Volkskrant. Países Bajos dice que no está en guerra con Rusia\n🇫🇮 Finlandia pondrá un sistema antidrones en su frontera con Rusia: 1.340 km y 76 millones de euros solo en la primera fase\n🇺🇦 Misiles rusos matan a 7 personas en Kiev. Zelenski ofrece dejar el cargo si Putin para la guerra\n🔁 Segundo día del mayor canje de presos de la guerra: 3.404 vuelven a casa, según EE. UU.\n🇪🇸 España compra de urgencia detectores de drones para sus buques en el Índico, donde el 1 de diciembre abordó un petrolero sospechoso de pertenecer a la «flota fantasma» rusa\n¿Debe Europa atacar a Rusia por internet? 👇\nFuentes: De Volkskrant (vía The Moscow Times y DutchNews), Euronews, Kyiv Post, RBC-Ukraine, Reuters, Estrella Digital, El Español. Fotos: Wikimedia Commons (créditos en el vídeo).\n#geopolitica #noticias #rusia #ucrania #europa #finlandia #españa"
+}
