@@ -63,22 +63,41 @@ Ejemplo completo: `guiones/2026-12-16_24h_v5.py`.
 8. Publicación: ver «Publicar en TikTok» abajo (la hace la tarea de las 20:25). Nada de Metricool.
 9. Avisa al usuario: titular del día, duración y que sale a las 20:30. Envía también el MP4.
 
-## Publicar en TikTok (20:30, desde el Chrome del usuario)
-1. `select_browser` → el Chrome del Mac («Browser 1»). `tabs_context_mcp`, abre una pestaña nueva en
-   `https://www.tiktok.com/tiktokstudio/upload`.
-2. Sube el vídeo con `javascript_tool` (el MP4 se baja de GitHub, que permite CORS):
+## Publicar en TikTok (programado a las 20:30, desde el Chrome del usuario)
+Probado y usado el 16-12-2026. TikTok Studio permite programar: se sube en cuanto el vídeo está listo y TikTok lo publica
+solo a las 20:30. No hace falta otra tarea a esa hora.
+1. `select_browser` con el Chrome del Mac (deviceId `5dcf1e02-fb86-48e0-8d0c-3374a9e49930`), `tabs_context_mcp`.
+   Abre dos pestañas: A = `https://www.tiktok.com/robots.txt` y B = `https://www.tiktok.com/tiktokstudio/upload`.
+2. En A, baja el MP4 de GitHub **a trozos** (descargado entero desde tiktok.com falla; a trozos de 2 MB funciona) y guárdalo
+   en IndexedDB (mismo origen que Studio). `TOTAL` = tamaño exacto en bytes (`stat -c %s videos/<nombre>.mp4`):
    ```js
-   const r = await fetch('https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/videos/<nombre>.mp4');
-   const f = new File([await r.blob()], '<nombre>.mp4', {type: 'video/mp4'});
-   const inp = document.querySelector('input[type=file]'); const dt = new DataTransfer(); dt.items.add(f);
-   inp.files = dt.files; inp.dispatchEvent(new Event('change', {bubbles: true}));
+   const u='https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/videos/<nombre>.mp4', C=2000000, total=TOTAL, parts=[];
+   for (let a=0;a<total;a+=C){let ok=false;for(let k=0;k<4&&!ok;k++){try{const r=await fetch(u,{headers:{Range:`bytes=${a}-${Math.min(a+C,total)-1}`}});parts.push(await r.arrayBuffer());ok=true}catch(e){}} if(!ok) throw new Error('chunk '+a)}
+   const blob=new Blob(parts,{type:'video/mp4'});
+   const db=await new Promise((res,rej)=>{const q=indexedDB.open('g24up',1);q.onupgradeneeded=()=>q.result.createObjectStore('f');q.onsuccess=()=>res(q.result);q.onerror=()=>rej(q.error)});
+   await new Promise((res,rej)=>{const t=db.transaction('f','readwrite');t.objectStore('f').put(blob,'video');t.oncomplete=res;t.onerror=()=>rej(t.error)});
+   'ok '+blob.size
    ```
-3. Espera a que termine de subir. Descripción = `python3 engine5.py specs/<nombre>.json post` (TikTok admite 4.000
-   caracteres). Marca «contenido generado por IA» si aparece la opción. Pulsa «Publicar».
-4. Comprueba en `https://www.tiktok.com/tiktokstudio/content` que aparece y apunta el enlace.
-5. Si TikTok pide iniciar sesión, un captcha o cualquier verificación, para y avisa al usuario (no lo hagas tú).
-Instagram: aún sin vía automática (no hay conector y Chrome no sube vídeos a instagram.com de forma fiable). El usuario lo
-sube a mano si quiere.
+3. En B, mete el archivo en el selector:
+   ```js
+   const db=await new Promise((res,rej)=>{const q=indexedDB.open('g24up',1);q.onsuccess=()=>res(q.result);q.onerror=()=>rej(q.error)});
+   const blob=await new Promise((res,rej)=>{const q=db.transaction('f').objectStore('f').get('video');q.onsuccess=()=>res(q.result);q.onerror=()=>rej(q.error)});
+   const inp=document.querySelector('input[type=file]'); const dt=new DataTransfer(); dt.items.add(new File([blob],'<nombre>.mp4',{type:'video/mp4'}));
+   inp.files=dt.files; inp.dispatchEvent(new Event('change',{bubbles:true}));
+   ```
+   Si sale «¿Quieres activar las revisiones automáticas…?», pulsa «Cancelar».
+4. Descripción (= `python3 engine5.py specs/<nombre>.json post`): pégala con un evento `paste`
+   (`ed=document.querySelector('[contenteditable="true"]'); ed.focus(); document.execCommand('selectAll');` y
+   `ed.dispatchEvent(new ClipboardEvent('paste',{clipboardData:dt,bubbles:true,cancelable:true}))` con `dt.setData('text/plain', post)`).
+   TikTok deja delante el nombre del archivo: clic en el texto, `cmd+Up` y `Delete` tantas veces como letras tenga `<nombre>`.
+   Comprueba con `ed.innerText` que empieza por «Las últimas 24 horas…».
+5. «Mostrar más» → activa «Contenido generado por IA» → «Activar» (la voz es sintética).
+6. «Cuándo publicar» → «Programación» → «Permitir». Fecha de hoy y hora 20:30 (zona «(GMT+1) Hora local» = Madrid;
+   la hora se elige en dos columnas: clic en 20 y en 30, desplazando la columna si hace falta). Comprueba que pone 20:30.
+7. Pulsa «Programar». Te lleva a Publicaciones: la fila nueva debe poner «16 dic, 20:30 (GMT+1) Madrid» (con la fecha de hoy).
+8. Si TikTok pide iniciar sesión, un captcha o una verificación, o Chrome no está conectado, para y avisa al usuario
+   (no lo hagas tú). Cierra la pestaña A al terminar.
+Instagram: aún sin vía automática (no hay conector). El usuario lo sube a mano si quiere.
 
 ## Sistema de producción (desde el 11-12-2026): una locución, muchas piezas
 Sustituye a los pasos 7-9 de arriba. La voz (ElevenLabs, plan gratuito: 10.000 caracteres al mes) es lo único que gasta
