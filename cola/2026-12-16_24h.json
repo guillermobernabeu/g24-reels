@@ -1,0 +1,24 @@
+{
+ "fecha_reel": "2026-12-16",
+ "zona": "Europe/Madrid",
+ "marca": "geo24news",
+ "blogId": 8661202,
+ "piezas": [
+  {
+   "id": "2026-12-16_24h",
+   "tipo": "reel",
+   "archivo": "videos/2026-12-16_24h.mp4",
+   "media": [
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/videos/2026-12-16_24h.mp4"
+   ],
+   "redes": [
+    "tiktok",
+    "instagram"
+   ],
+   "fecha": "2026-12-16T20:30:00",
+   "texto": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍\n🇳🇱 Una red secreta de espías europeos, «Legoland», sabotea sistemas que Rusia usa en la guerra, a petición de Ucrania, según De Volkskrant. Países Bajos dice que no está en guerra con Rusia\n🇫🇮 Finlandia pondrá un sistema antidrones en su frontera con Rusia: 1.340 km y 76 millones de euros solo en la primera fase\n🇺🇦 Misiles rusos matan a 7 personas en Kiev. Zelenski ofrece dejar el cargo si Putin para la guerra\n🔁 Segundo día del mayor canje de presos de la guerra: 3.404 vuelven a casa, según EE. UU.\n🇪🇸 España compra de urgencia detectores de drones para sus buques en el Índico, donde el 1 de diciembre abordó un petrolero sospechoso de pertenecer a la «flota fantasma» rusa\n¿Debe Europa atacar a Rusia por internet? 👇\nFuentes: De Volkskrant (vía The Moscow Times y DutchNews), Euronews, Kyiv Post, RBC-Ukraine, Reuters, Estrella Digital, El Español. Fotos: Wikimedia Commons (créditos en el vídeo).\n#geopolitica #noticias #rusia #ucrania #europa #finlandia #españa",
+   "titulo_tiktok": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍",
+   "estado": "pendiente"
+  }
+ ]
+}
