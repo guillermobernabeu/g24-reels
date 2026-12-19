@@ -1,0 +1,32 @@
+{
+ "fecha_reel": "2026-12-19",
+ "zona": "Europe/Madrid",
+ "marca": "geo24news",
+ "blogId": 8661202,
+ "piezas": [
+  {
+   "id": "2026-12-19_24h",
+   "tipo": "reel",
+   "archivo": "videos/2026-12-19_24h.mp4",
+   "media": [
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/videos/2026-12-19_24h.mp4"
+   ],
+   "redes": [
+    "tiktok",
+    "instagram"
+   ],
+   "fecha": "2026-12-19T20:30:00",
+   "texto": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍\n🇷🇺 Putin ordena preparar cuarteles para sus tropas junto a las fronteras de la OTAN. Su ministro de Defensa dice que la OTAN se prepara para una guerra con Rusia «hacia 2030»\n🇫🇮 Junto a Finlandia, Rusia amplía al menos 8 bases con sitio para 11.000 soldados, y anuncia más de 560 maniobras para 2027\n🇷🇴 Rumanía dice que frenó varios sabotajes dirigidos desde Rusia, uno contra una base con tropas de la OTAN\n🇪🇪 Los países del Báltico: más de la mitad de los ataques encubiertos rusos en Europa este año fueron en su región\n🇺🇦 Ucrania vuelve a atacar el puente de Crimea. Aun así, habrá treguas: 24-26 de diciembre, Año Nuevo y 6-8 de enero\n🇪🇸 El Real Instituto Elcano señala a Rusia como la principal amenaza militar para Europa. España gasta el 2,1 % del PIB en defensa; la OTAN pide el 5 % en 2035\n¿Se prepara Rusia para defenderse, o para algo más? 👇\nFuentes: Meduza, The Moscow Times, Novaya Gazeta Europe, Al Jazeera, ERR News, CBS News, El Español. Imágenes: Wikimedia Commons (créditos en el vídeo).\n#geopolitica #noticias #rusia #otan #europa #finlandia #ucrania #españa",
+   "titulo_tiktok": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍",
+   "estado": "programado",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8661202&openWithPostUuid=3167291347176410703",
+   "fecha_programada": "2026-12-19T20:30:00",
+   "borrador": true,
+   "ia_declarada": {
+    "tiktok": true,
+    "instagram": true
+   },
+   "nota": "En borrador: la tarea programada pide revisión del usuario antes de publicar (el flujo de aprobación de Metricool no está disponible en el plan gratuito). Sin clips ni carrusel este día."
+  }
+ ]
+}
