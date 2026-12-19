@@ -1,0 +1,816 @@
+{
+ "name": "2026-12-19_24h",
+ "tempo": 1.1,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v5",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    30,
+    57,
+    1250
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Putin ordena preparar cuarteles para sus soldados junto a las fronteras de la OTAN.",
+     "keys": [
+      "cuarteles",
+      "fronteras",
+      "OTAN."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "FI",
+      "flag": "fi",
+      "at": 0.5
+     },
+     {
+      "code": "EE",
+      "flag": "ee",
+      "at": 0.75
+     },
+     {
+      "code": "LV",
+      "flag": "lv",
+      "at": 1.0
+     },
+     {
+      "code": "LT",
+      "flag": "lt",
+      "at": 1.25
+     },
+     {
+      "code": "PL",
+      "flag": "pl",
+      "at": 1.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    4,
+    1,
+    1.2
+   ],
+   "media": [
+    {
+     "clip": "media/clips/putin2.mp4",
+     "ss": 1,
+     "label": "Putin con la cúpula militar · archivo",
+     "src": "KREMLIN.RU"
+    },
+    {
+     "faces": [
+      {
+       "name": "Vladimir Putin",
+       "role": "Presidente de Rusia",
+       "flag": "ru"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mos",
+   "cam": [
+    37.62,
+    53.51,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "mos1",
+     "text": "Lo dijo el jueves ante sus generales: es su respuesta a que Finlandia y Suecia entraran en la OTAN.",
+     "keys": [
+      "generales:",
+      "Finlandia",
+      "Suecia"
+     ]
+    },
+    {
+     "id": "mos2",
+     "text": "Y su ministro de Defensa va más allá: dice que la OTAN se prepara para una guerra con Rusia hacia el año dos mil treinta.",
+     "keys": [
+      "ministro",
+      "guerra",
+      "2030."
+     ],
+     "caption": "Y su ministro de Defensa va más allá: dice que la OTAN se prepara para una guerra con Rusia hacia el año 2030."
+    }
+   ],
+   "elements": {
+    "pill": "MOSCÚ · RUSIA",
+    "countries": [
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 37.62,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "at": 0.6
+     }
+    ],
+    "quotes": [
+     {
+      "text": "No tiene nada que ver con ninguna agresividad de Rusia",
+      "who": "Vladimir Putin, presidente de Rusia",
+      "at": {
+       "line": "mos1",
+       "off": 3.0
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Meduza",
+      "kind": "paper",
+      "date": "17 DIC 2026",
+      "headline": "Putin: «Nos vemos obligados a desplegar tropas donde afrontamos amenazas»",
+      "keys": [
+       "desplegar",
+       "tropas"
+      ],
+      "at": {
+       "line": "mos1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Meduza (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "news",
+      "outlet": "Novaya Gazeta Europe",
+      "kind": "paper",
+      "date": "17 DIC 2026",
+      "headline": "El ministro de Defensa ruso afirma que la OTAN se prepara para una guerra con Rusia «hacia 2030»",
+      "keys": [
+       "guerra",
+       "2030"
+      ],
+      "at": {
+       "line": "mos2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Novaya Gazeta Europe (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "focus": [
+    37.62,
+    55.75
+   ],
+   "media": [
+    {
+     "clip": "media/clips/kremlin.mp4",
+     "ss": 1,
+     "label": "Kremlin, Moscú",
+     "src": "KREMLIN.RU"
+    },
+    {
+     "faces": [
+      {
+       "name": "Vladimir Putin",
+       "role": "Presidente de Rusia",
+       "flag": "ru"
+      }
+     ]
+    },
+    {
+     "clip": "media/clips/putin2.mp4",
+     "ss": 8,
+     "label": "Vladimir Putin · archivo",
+     "src": "KREMLIN.RU"
+    }
+   ]
+  },
+  {
+   "id": "fi",
+   "cam": [
+    31.5,
+    61.66,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "fi1",
+     "text": "Junto a Finlandia, Rusia ya amplía al menos ocho bases, con sitio para once mil soldados.",
+     "keys": [
+      "8",
+      "bases,",
+      "11.000"
+     ],
+     "caption": "Junto a Finlandia, Rusia ya amplía al menos 8 bases, con sitio para 11.000 soldados."
+    }
+   ],
+   "elements": {
+    "pill": "FRONTERA DE RUSIA CON FINLANDIA",
+    "countries": [
+     {
+      "code": "FI",
+      "flag": "fi",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "stat",
+      "title": "Rusia, junto a Finlandia",
+      "rows": [
+       [
+        "8",
+        "bases militares ampliándose"
+       ],
+       [
+        "11.000",
+        "soldados de capacidad"
+       ],
+       [
+        "560",
+        "maniobras anunciadas para 2027"
+       ]
+      ],
+      "note": "The Moscow Times (con datos de Reuters) y Novaya Gazeta Europe. 17 DIC 2026",
+      "at": {
+       "line": "fi1",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "focus": [
+    31.5,
+    64.0
+   ],
+   "media": [
+    {
+     "faces": [
+      {
+       "name": "Vladimir Putin",
+       "role": "Presidente de Rusia",
+       "flag": "ru",
+       "quote": "Obligados a desplegar tropas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ro",
+   "cam": [
+    28.49,
+    42.12,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "ro1",
+     "text": "Mientras tanto, Rumanía dice que ha frenado varios sabotajes dirigidos desde Rusia.",
+     "keys": [
+      "Rumanía",
+      "sabotajes",
+      "Rusia."
+     ]
+    },
+    {
+     "id": "ro2",
+     "text": "Uno de los objetivos, una base con tropas de la OTAN. Captaban a gente por Telegram y pagaban con criptomonedas.",
+     "keys": [
+      "base",
+      "OTAN.",
+      "Telegram"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "RUMANÍA",
+    "countries": [
+     {
+      "code": "RO",
+      "flag": "ro",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 28.49,
+      "lat": 44.36,
+      "label": "MIHAIL KOGĂLNICEANU",
+      "sub": "Base con tropas de la OTAN",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Al Jazeera",
+      "kind": "tv",
+      "date": "18 DIC 2026",
+      "headline": "Rumanía dice que frustró varios intentos de sabotaje vinculados a Rusia",
+      "keys": [
+       "sabotaje",
+       "Rusia"
+      ],
+      "image": "media/2026-12-19_24h/ro.jpg",
+      "credit": "Base aérea Mihail Kogălniceanu. Foto: Fuerza Aérea de EE. UU., dominio público",
+      "at": {
+       "line": "ro1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Al Jazeera (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "stat",
+      "title": "Los sabotajes frustrados",
+      "rows": [
+       [
+        "1",
+        "base aérea con tropas de la OTAN"
+       ],
+       [
+        "3",
+        "condados con objetivos de energía"
+       ]
+      ],
+      "note": "Ministerio de Defensa de Rumanía, vía Al Jazeera. 18 DIC 2026",
+      "at": {
+       "line": "ro2",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    -1.5,
+    0.5,
+    1.1
+   ],
+   "focus": [
+    28.49,
+    44.36
+   ],
+   "media": [
+    {
+     "image": "media/2026-12-19_24h/ro.jpg",
+     "label": "Base aérea Mihail Kogălniceanu",
+     "src": "FUERZA AÉREA DE EE. UU."
+    },
+    {
+     "clip": "media/clips/patriot.mp4",
+     "ss": 1,
+     "label": "Defensa aérea aliada · archivo",
+     "src": "EJÉRCITO DE EE. UU."
+    }
+   ]
+  },
+  {
+   "id": "ee",
+   "cam": [
+    24.75,
+    57.29,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "ee1",
+     "text": "Y los países del mar Báltico avisan: más de la mitad de los sabotajes y ataques encubiertos de Rusia en Europa este año fueron en su zona.",
+     "keys": [
+      "Báltico",
+      "mitad",
+      "sabotajes"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "TALLIN · ESTONIA",
+    "countries": [
+     {
+      "code": "EE",
+      "flag": "ee",
+      "at": 0.5
+     },
+     {
+      "code": "LV",
+      "flag": "lv",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 24.75,
+      "lat": 59.44,
+      "label": "TALLIN",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "ERR News",
+      "kind": "tv",
+      "date": "18 DIC 2026",
+      "headline": "Los ministros del mar Báltico piden compartir información más rápido para frenar los sabotajes rusos",
+      "keys": [
+       "sabotajes",
+       "rusos"
+      ],
+      "image": "media/2026-12-19_24h/ee.jpg",
+      "credit": "Tallin. Foto: Ivar Leidus, CC BY-SA 3.0 EE",
+      "at": {
+       "line": "ee1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: ERR News (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    1.0,
+    -0.6,
+    1.1
+   ],
+   "focus": [
+    24.75,
+    59.44
+   ],
+   "media": [
+    {
+     "image": "media/2026-12-19_24h/ee.jpg",
+     "label": "Tallin, Estonia",
+     "src": "WIKIMEDIA COMMONS"
+    }
+   ]
+  },
+  {
+   "id": "cr",
+   "cam": [
+    34.6,
+    43.06,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "cr1",
+     "text": "En la guerra, Ucrania vuelve a atacar el puente que une Rusia con Crimea. El tráfico se corta durante horas.",
+     "keys": [
+      "Ucrania",
+      "puente",
+      "Crimea."
+     ]
+    },
+    {
+     "id": "cr2",
+     "text": "Aun así, habrá tregua: del veinticuatro al veintiséis de diciembre, en Año Nuevo y en la Navidad ortodoxa.",
+     "keys": [
+      "tregua:",
+      "24",
+      "26"
+     ],
+     "caption": "Aun así, habrá tregua: del 24 al 26 de diciembre, en Año Nuevo y en la Navidad ortodoxa."
+    }
+   ],
+   "elements": {
+    "pill": "PUENTE DE CRIMEA",
+    "countries": [
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 36.5,
+      "lat": 45.3,
+      "label": "PUENTE DE CRIMEA",
+      "at": 0.6
+     }
+    ],
+    "quotes": [
+     {
+      "text": "Hay tres oportunidades de entrar en un alto el fuego y quedarse en él",
+      "who": "Volodímir Zelenski, presidente de Ucrania",
+      "at": {
+       "line": "cr2",
+       "off": 3.2
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "CBS News",
+      "kind": "tv",
+      "date": "18 DIC 2026",
+      "headline": "Ucrania vuelve a atacar el puente que une Rusia con Crimea, según el gobernador puesto por Moscú",
+      "keys": [
+       "puente",
+       "Crimea"
+      ],
+      "at": {
+       "line": "cr1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: CBS News (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "stat",
+      "title": "Las treguas de las fiestas",
+      "rows": [
+       [
+        "24-26 DIC",
+        "Navidad"
+       ],
+       [
+        "1 ENE",
+        "Año Nuevo"
+       ],
+       [
+        "6-8 ENE",
+        "Navidad ortodoxa"
+       ]
+      ],
+      "note": "CBS News. 18 DIC 2026",
+      "at": {
+       "line": "cr2",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 1.2,
+   "drift": [
+    -1.0,
+    0.5,
+    1.1
+   ],
+   "focus": [
+    34.6,
+    45.3
+   ],
+   "media": [
+    {
+     "clip": "media/clips/kerch.mp4",
+     "ss": 0,
+     "label": "Puente de Crimea · archivo",
+     "src": "KREMLIN.RU"
+    },
+    {
+     "faces": [
+      {
+       "name": "Volodímir Zelenski",
+       "role": "Presidente de Ucrania",
+       "flag": "ua"
+      },
+      {
+       "name": "Vladimir Putin",
+       "role": "Presidente de Rusia",
+       "flag": "ru"
+      }
+     ]
+    },
+    {
+     "clip": "media/clips/zel.mp4",
+     "ss": 2,
+     "label": "Volodímir Zelenski · archivo",
+     "src": "PRESIDENCIA DE UCRANIA"
+    }
+   ]
+  },
+  {
+   "id": "es",
+   "cam": [
+    -3.7,
+    37.71,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "es1",
+     "text": "¿Y España? Un informe del Real Instituto Elcano señala a Rusia como la principal amenaza militar para Europa.",
+     "keys": [
+      "España?",
+      "Rusia",
+      "amenaza"
+     ]
+    },
+    {
+     "id": "es2",
+     "text": "España gasta en defensa el dos coma uno por ciento de su economía. La OTAN pide el cinco para dos mil treinta y cinco.",
+     "keys": [
+      "2,1",
+      "5",
+      "2035."
+     ],
+     "caption": "España gasta en defensa el 2,1 % de su economía. La OTAN pide el 5 % para 2035."
+    }
+   ],
+   "elements": {
+    "pill": "¿Y ESPAÑA?",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "El Español",
+      "kind": "paper",
+      "date": "18 DIC 2026",
+      "headline": "España afronta 2027 entre la presión de la OTAN, el desafío ruso y el avance del eje Washington-Jerusalén-Rabat",
+      "keys": [
+       "OTAN",
+       "ruso"
+      ],
+      "at": {
+       "line": "es1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: El Español",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "stat",
+      "title": "España y el gasto en defensa",
+      "rows": [
+       [
+        "2,1 %",
+        "del PIB, unos 35.000 M€"
+       ],
+       [
+        "5 %",
+        "objetivo de la OTAN en 2035"
+       ]
+      ],
+      "note": "Real Instituto Elcano, vía El Español. 18 DIC 2026",
+      "at": {
+       "line": "es2",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "focus": [
+    -3.7,
+    40.42
+   ],
+   "media": [
+    {
+     "faces": [
+      {
+       "name": "Mark Rutte",
+       "role": "Secretario general de la OTAN",
+       "flag": "nl"
+      }
+     ]
+    },
+    {
+     "clip": "media/clips/brussels.mp4",
+     "ss": 2,
+     "label": "Bruselas · archivo",
+     "src": "COMISIÓN EUROPEA"
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "cam": [
+    25,
+    55,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Se prepara Rusia para defenderse, o para algo más? Te leo en comentarios.",
+     "keys": [
+      "defenderse,",
+      "más?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿Y TÚ QUÉ CREES?"
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    5,
+    1,
+    0.9
+   ],
+   "media": [
+    {
+     "faces": [
+      {
+       "name": "Vladimir Putin",
+       "role": "Presidente de Rusia",
+       "flag": "ru"
+      },
+      {
+       "name": "Mark Rutte",
+       "role": "Secretario general de la OTAN",
+       "flag": "nl"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "post": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍\n🇷🇺 Putin ordena preparar cuarteles para sus tropas junto a las fronteras de la OTAN. Su ministro de Defensa dice que la OTAN se prepara para una guerra con Rusia «hacia 2030»\n🇫🇮 Junto a Finlandia, Rusia amplía al menos 8 bases con sitio para 11.000 soldados, y anuncia más de 560 maniobras para 2027\n🇷🇴 Rumanía dice que frenó varios sabotajes dirigidos desde Rusia, uno contra una base con tropas de la OTAN\n🇪🇪 Los países del Báltico: más de la mitad de los ataques encubiertos rusos en Europa este año fueron en su región\n🇺🇦 Ucrania vuelve a atacar el puente de Crimea. Aun así, habrá treguas: 24-26 de diciembre, Año Nuevo y 6-8 de enero\n🇪🇸 El Real Instituto Elcano señala a Rusia como la principal amenaza militar para Europa. España gasta el 2,1 % del PIB en defensa; la OTAN pide el 5 % en 2035\n¿Se prepara Rusia para defenderse, o para algo más? 👇\nFuentes: Meduza, The Moscow Times, Novaya Gazeta Europe, Al Jazeera, ERR News, CBS News, El Español. Imágenes: Wikimedia Commons (créditos en el vídeo).\n#geopolitica #noticias #rusia #otan #europa #finlandia #ucrania #españa"
+}
