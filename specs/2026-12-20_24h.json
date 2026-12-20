@@ -1,0 +1,761 @@
+{
+ "name": "2026-12-20_24h",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v5",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    28,
+    47,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Drones lanzados desde Crimea atacan tres barcos frente a Rumanía, un país de la OTAN.",
+     "keys": [
+      "Drones",
+      "barcos",
+      "OTAN."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "RO",
+      "flag": "ro",
+      "at": 0.5
+     },
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.75
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    -2,
+    1,
+    1.2
+   ],
+   "media": [
+    {
+     "clip": "media/clips/drone.mp4",
+     "ss": 1,
+     "label": "Jersón tras un ataque con drones, 2023 · archivo",
+     "src": "WIKIMEDIA COMMONS"
+    },
+    {
+     "faces": [
+      {
+       "name": "Nicușor Dan",
+       "role": "Presidente de Rumanía",
+       "flag": "ro",
+       "photo": "media/people/nicusor_dan.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sul",
+   "cam": [
+    29.55,
+    43.01,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "sul1",
+     "text": "Fue el viernes, junto a Sulina, la puerta del río Danubio al mar Negro. Un capitán sigue desaparecido.",
+     "keys": [
+      "Sulina,",
+      "Danubio",
+      "desaparecido."
+     ]
+    },
+    {
+     "id": "sul2",
+     "text": "El presidente rumano lo tiene claro: detrás está Rusia, sin duda.",
+     "keys": [
+      "presidente",
+      "Rusia,",
+      "duda."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SULINA · RUMANÍA",
+    "countries": [
+     {
+      "code": "RO",
+      "flag": "ro",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 29.65,
+      "lat": 45.16,
+      "label": "SULINA",
+      "sub": "Entrada del Danubio al mar Negro",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Kyiv Post",
+      "kind": "paper",
+      "date": "19 DIC 2026",
+      "headline": "Rumanía convoca una reunión de seguridad tras el ataque con drones a tres barcos cerca de Sulina",
+      "keys": [
+       "drones",
+       "Sulina"
+      ],
+      "at": {
+       "line": "sul1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Kyiv Post (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "news",
+      "outlet": "UNN (con Reuters)",
+      "kind": "agency",
+      "date": "19 DIC 2026",
+      "headline": "El presidente de Rumanía: Rusia está «sin duda» detrás del ataque a tres barcos",
+      "keys": [
+       "Rusia",
+       "sin duda"
+      ],
+      "at": {
+       "line": "sul2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: UNN (con Reuters) (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    -1.5,
+    0.3,
+    1.1
+   ],
+   "focus": [
+    29.55,
+    45.16
+   ],
+   "media": [
+    {
+     "faces": [
+      {
+       "name": "Nicușor Dan",
+       "role": "Presidente de Rumanía",
+       "flag": "ro",
+       "photo": "media/people/nicusor_dan.jpg"
+      }
+     ]
+    },
+    {
+     "clip": "media/clips/drone.mp4",
+     "ss": 6,
+     "label": "Jersón tras un ataque con drones, 2023 · archivo",
+     "src": "WIKIMEDIA COMMONS"
+    }
+   ]
+  },
+  {
+   "id": "f16",
+   "cam": [
+    28.2,
+    42.16,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "f161",
+     "text": "Y al día siguiente, cazas rumanos derriban un dron que se había metido en su cielo.",
+     "keys": [
+      "cazas",
+      "derriban",
+      "dron"
+     ]
+    },
+    {
+     "id": "f162",
+     "text": "Desde octubre ya son dieciocho los barcos atacados frente a Rumanía y Bulgaria.",
+     "keys": [
+      "octubre",
+      "18",
+      "barcos"
+     ],
+     "caption": "Desde octubre ya son 18 los barcos atacados frente a Rumanía y Bulgaria."
+    }
+   ],
+   "elements": {
+    "pill": "RUMANÍA",
+    "countries": [
+     {
+      "code": "RO",
+      "flag": "ro",
+      "at": 0.5
+     }
+    ],
+    "quotes": [
+     {
+      "text": "La OTAN seguirá al lado de Rumanía",
+      "who": "Allison Hart, portavoz de la OTAN",
+      "at": {
+       "line": "f161",
+       "off": 1.0
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Kyiv Post",
+      "kind": "paper",
+      "date": "20 DIC 2026",
+      "headline": "Cazas F-16 rumanos derriban un dron sobre el mar Negro",
+      "keys": [
+       "derriban",
+       "dron"
+      ],
+      "image": "media/2026-12-20_24h/f16.jpg",
+      "credit": "F-16 rumano. Foto: Fuerza Aérea de EE. UU., dominio público",
+      "at": {
+       "line": "f161",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Kyiv Post (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "stat",
+      "title": "La guerra llega a la costa de la OTAN",
+      "rows": [
+       [
+        "3",
+        "barcos atacados el 18 de diciembre"
+       ],
+       [
+        "18",
+        "barcos atacados desde octubre"
+       ],
+       [
+        "1",
+        "dron derribado el 19 de diciembre"
+       ]
+      ],
+      "note": "Reuters, vía UNN y Kyiv Post. 19-20 DIC 2026",
+      "at": {
+       "line": "f162",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    -1.5,
+    0.5,
+    1.1
+   ],
+   "focus": [
+    28.2,
+    44.4
+   ],
+   "media": [
+    {
+     "image": "media/2026-12-20_24h/f16.jpg",
+     "label": "F-16 de la Fuerza Aérea rumana",
+     "src": "FUERZA AÉREA DE EE. UU."
+    },
+    {
+     "clip": "media/clips/patriot.mp4",
+     "ss": 1,
+     "label": "Defensa aérea aliada · archivo",
+     "src": "EJÉRCITO DE EE. UU."
+    },
+    {
+     "faces": [
+      {
+       "name": "Mark Rutte",
+       "role": "Secretario general de la OTAN",
+       "flag": "nl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ber",
+   "cam": [
+    13.4,
+    50.28,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "ber1",
+     "text": "Mientras tanto, ocho países, entre ellos Alemania y Reino Unido, piden parar los ataques en el mar Negro para que salga el grano.",
+     "keys": [
+      "ocho",
+      "mar Negro",
+      "grano."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BERLÍN · ALEMANIA",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 13.4,
+      "lat": 52.52,
+      "label": "BERLÍN",
+      "at": 0.6
+     }
+    ],
+    "quotes": [
+     {
+      "text": "Primero, que se lo exija a Gran Bretaña",
+      "who": "María Zajárova, portavoz de Exteriores de Rusia",
+      "at": {
+       "line": "ber1",
+       "off": 4.6
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "AP",
+      "kind": "agency",
+      "date": "18 DIC 2026",
+      "headline": "Ocho países piden un alto el fuego inmediato en el mar Negro para exportar grano",
+      "keys": [
+       "alto el fuego",
+       "grano"
+      ],
+      "at": {
+       "line": "ber1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: AP (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "focus": [
+    13.4,
+    52.52
+   ],
+   "media": [
+    {
+     "clip": "media/clips/brussels.mp4",
+     "ss": 2,
+     "label": "Diplomacia europea · archivo",
+     "src": "COMISIÓN EUROPEA"
+    },
+    {
+     "faces": [
+      {
+       "name": "María Zajárova",
+       "role": "Portavoz de Exteriores de Rusia",
+       "flag": "ru",
+       "photo": "media/people/maria_zajarova.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rs",
+   "cam": [
+    20.26,
+    42.5,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "rs1",
+     "text": "Y en Serbia, Estados Unidos cree que el espionaje militar ruso está detrás de la explosión de una fábrica de explosivos que mató al menos a catorce personas.",
+     "keys": [
+      "Serbia,",
+      "ruso",
+      "fábrica"
+     ],
+     "caption": "Y en Serbia, Estados Unidos cree que el espionaje militar ruso está detrás de la explosión de una fábrica de explosivos que mató al menos a 14 personas."
+    },
+    {
+     "id": "rs2",
+     "text": "Rusia lo niega. Serbia pide una investigación internacional.",
+     "keys": [
+      "niega.",
+      "investigación",
+      "internacional."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BARIČ · SERBIA",
+    "countries": [
+     {
+      "code": "RS",
+      "flag": "rs",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 20.26,
+      "lat": 44.65,
+      "label": "BARIČ",
+      "sub": "Fábrica de explosivos Prva Iskra",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "AFP",
+      "kind": "agency",
+      "date": "19 DIC 2026",
+      "headline": "EE. UU. cree que Rusia estuvo detrás de la explosión en una fábrica de explosivos de Serbia, según The New York Times",
+      "keys": [
+       "Rusia",
+       "explosión"
+      ],
+      "at": {
+       "line": "rs1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: AFP (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "stat",
+      "title": "La explosión de Barič",
+      "rows": [
+       [
+        "12 DIC",
+        "explota la fábrica Prva Iskra"
+       ],
+       [
+        "14+",
+        "muertos"
+       ],
+       [
+        "GRU",
+        "espionaje militar ruso, según EE. UU."
+       ]
+      ],
+      "note": "AFP y The Independent, con datos de The New York Times. 19-20 DIC 2026",
+      "at": {
+       "line": "rs2",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "focus": [
+    20.26,
+    44.65
+   ],
+   "media": [
+    {
+     "faces": [
+      {
+       "name": "María Zajárova",
+       "role": "Portavoz de Exteriores de Rusia",
+       "flag": "ru",
+       "photo": "media/people/maria_zajarova.jpg"
+      },
+      {
+       "name": "Vladimir Putin",
+       "role": "Presidente de Rusia",
+       "flag": "ru"
+      }
+     ]
+    },
+    {
+     "clip": "media/clips/kremlin.mp4",
+     "ss": 3,
+     "label": "Kremlin, Moscú · archivo",
+     "src": "KREMLIN.RU"
+    }
+   ]
+  },
+  {
+   "id": "mos",
+   "cam": [
+    37.62,
+    53.51,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "mos1",
+     "text": "Y Putin vuelve a hacer más grande su ejército. Es la quinta vez este año.",
+     "keys": [
+      "Putin",
+      "ejército.",
+      "5.ª"
+     ],
+     "caption": "Y Putin vuelve a hacer más grande su ejército. Es la 5.ª vez este año."
+    }
+   ],
+   "elements": {
+    "pill": "MOSCÚ · RUSIA",
+    "countries": [
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 37.62,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "stat",
+      "title": "El ejército de Putin",
+      "rows": [
+       [
+        "1.552.700",
+        "militares en plantilla"
+       ],
+       [
+        "5",
+        "ampliaciones por decreto en 2026"
+       ]
+      ],
+      "note": "Kyiv Independent. 18 DIC 2026",
+      "at": {
+       "line": "mos1",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "focus": [
+    37.62,
+    55.75
+   ],
+   "media": [
+    {
+     "clip": "media/clips/putin2.mp4",
+     "ss": 4,
+     "label": "Putin con la cúpula militar · archivo",
+     "src": "KREMLIN.RU"
+    },
+    {
+     "faces": [
+      {
+       "name": "Vladimir Putin",
+       "role": "Presidente de Rusia",
+       "flag": "ru"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es",
+   "cam": [
+    -3.7,
+    37.71,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "es1",
+     "text": "¿Y España? Renfe confirma un ciberataque con robo de datos de sus clientes, el segundo desde septiembre. No se sabe quién está detrás.",
+     "keys": [
+      "España?",
+      "ciberataque",
+      "segundo"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿Y ESPAÑA?",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "EFE",
+      "kind": "agency",
+      "date": "18 DIC 2026",
+      "headline": "Renfe sufrió un ciberataque y confirma el robo de datos de usuarios",
+      "keys": [
+       "ciberataque",
+       "datos"
+      ],
+      "at": {
+       "line": "es1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: EFE",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "focus": [
+    -3.7,
+    40.42
+   ],
+   "media": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    25,
+    50,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Está Rusia probando hasta dónde aguanta la OTAN? Te leo en comentarios.",
+     "keys": [
+      "Rusia",
+      "OTAN?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿Y TÚ QUÉ CREES?"
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    5,
+    1,
+    0.9
+   ],
+   "media": [
+    {
+     "faces": [
+      {
+       "name": "Vladimir Putin",
+       "role": "Presidente de Rusia",
+       "flag": "ru"
+      },
+      {
+       "name": "Mark Rutte",
+       "role": "Secretario general de la OTAN",
+       "flag": "nl"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "post": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍\n🇷🇴 Drones lanzados desde Crimea atacan tres barcos junto a Sulina, frente a Rumanía. Un capitán sigue desaparecido. El presidente rumano: Rusia está «sin duda» detrás\n🇷🇴 Al día siguiente, cazas F-16 rumanos derriban un dron que entró en su espacio aéreo. Ya son 18 barcos atacados frente a Rumanía y Bulgaria desde octubre\n🇩🇪 Ocho países, entre ellos Alemania y Reino Unido, piden un alto el fuego en el mar Negro para exportar grano. Moscú responde que Londres se lo exija a sí mismo\n🇷🇸 EE. UU. cree que el espionaje militar ruso está detrás de la explosión que mató al menos a 14 personas en una fábrica de explosivos de Serbia (según The New York Times). Rusia lo niega\n🇷🇺 Putin amplía por quinta vez este año el tamaño de su ejército: 1.552.700 militares\n🇪🇸 Renfe confirma un ciberataque con robo de datos de clientes, el segundo desde septiembre. No se sabe quién está detrás\n¿Está Rusia probando hasta dónde aguanta la OTAN? 👇\nFuentes: Kyiv Post, Reuters (vía UNN), AP, AFP, The Independent, Kyiv Independent, EFE. Imágenes: Wikimedia Commons (créditos en el vídeo).\n#geopolitica #noticias #rusia #otan #rumania #serbia #europa #españa"
+}
