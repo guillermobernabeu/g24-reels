@@ -1,0 +1,32 @@
+{
+ "fecha_reel": "2026-12-20",
+ "zona": "Europe/Madrid",
+ "marca": "geo24news",
+ "blogId": 8661202,
+ "piezas": [
+  {
+   "id": "2026-12-20_24h",
+   "tipo": "reel",
+   "archivo": "videos/2026-12-20_24h.mp4",
+   "media": [
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/videos/2026-12-20_24h.mp4"
+   ],
+   "redes": [
+    "tiktok",
+    "instagram"
+   ],
+   "fecha": "2026-12-20T20:30:00",
+   "texto": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍\n🇷🇴 Drones lanzados desde Crimea atacan tres barcos junto a Sulina, frente a Rumanía. Un capitán sigue desaparecido. El presidente rumano: Rusia está «sin duda» detrás\n🇷🇴 Al día siguiente, cazas F-16 rumanos derriban un dron que entró en su espacio aéreo. Ya son 18 barcos atacados frente a Rumanía y Bulgaria desde octubre\n🇩🇪 Ocho países, entre ellos Alemania y Reino Unido, piden un alto el fuego en el mar Negro para exportar grano. Moscú responde que Londres se lo exija a sí mismo\n🇷🇸 EE. UU. cree que el espionaje militar ruso está detrás de la explosión que mató al menos a 14 personas en una fábrica de explosivos de Serbia (según The New York Times). Rusia lo niega\n🇷🇺 Putin amplía por quinta vez este año el tamaño de su ejército: 1.552.700 militares\n🇪🇸 Renfe confirma un ciberataque con robo de datos de clientes, el segundo desde septiembre. No se sabe quién está detrás\n¿Está Rusia probando hasta dónde aguanta la OTAN? 👇\nFuentes: Kyiv Post, Reuters (vía UNN), AP, AFP, The Independent, Kyiv Independent, EFE. Imágenes: Wikimedia Commons (créditos en el vídeo).\n#geopolitica #noticias #rusia #otan #rumania #serbia #europa #españa",
+   "titulo_tiktok": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍",
+   "estado": "programado",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8661202&openWithPostUuid=-630844971393987960",
+   "fecha_programada": "2026-12-20T20:30:00",
+   "borrador": true,
+   "ia_declarada": {
+    "tiktok": true,
+    "instagram": true
+   },
+   "nota": "En borrador: la tarea programada pide revisión del usuario antes de publicar (el flujo de aprobación de Metricool no está disponible en el plan gratuito). Sin clips ni carrusel este día."
+  }
+ ]
+}
