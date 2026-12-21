@@ -1,0 +1,782 @@
+{
+ "name": "2026-12-21_24h",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v5",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    36,
+    46,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Más de doscientos drones y misiles contra el puente que une Rusia con Crimea. Segundo ataque en tres días.",
+     "keys": [
+      "200",
+      "puente",
+      "Crimea."
+     ],
+     "caption": "Más de 200 drones y misiles contra el puente que une Rusia con Crimea. Segundo ataque en 3 días."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    -2,
+    1,
+    1.2
+   ],
+   "media": [
+    {
+     "clip": "media/clips/kerch.mp4",
+     "ss": 0,
+     "label": "Puente de Crimea · archivo",
+     "src": "KREMLIN.RU"
+    },
+    {
+     "faces": [
+      {
+       "name": "Volodímir Zelenski",
+       "role": "Presidente de Ucrania",
+       "flag": "ua",
+       "photo": "media/people/volodimir_zelenski.jpg"
+      },
+      {
+       "name": "Vladimir Putin",
+       "role": "Presidente de Rusia",
+       "flag": "ru"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ker",
+   "cam": [
+    36.51,
+    43.07,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "ker1",
+     "text": "Ucrania dice que la vía del tren ha quedado inservible. Los trenes a Crimea, parados.",
+     "keys": [
+      "tren",
+      "inservible.",
+      "parados."
+     ]
+    },
+    {
+     "id": "ker2",
+     "text": "En noviembre, otro ataque ya derrumbó parte del puente.",
+     "keys": [
+      "noviembre,",
+      "derrumbó",
+      "puente."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "PUENTE DE CRIMEA",
+    "countries": [
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 36.51,
+      "lat": 45.31,
+      "label": "PUENTE DE CRIMEA",
+      "sub": "19 km entre Rusia y Crimea",
+      "at": 0.6
+     }
+    ],
+    "quotes": [
+     {
+      "text": "El enemigo ha vuelto a atacar el puente",
+      "who": "Serguéi Aksiónov, jefe de Crimea nombrado por Moscú",
+      "at": {
+       "line": "ker1",
+       "off": 3.2
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Euronews",
+      "kind": "tv",
+      "date": "20 DIC 2026",
+      "headline": "Ucrania lanza un nuevo ataque contra el puente de Crimea, según Rusia",
+      "keys": [
+       "nuevo ataque",
+       "Crimea"
+      ],
+      "at": {
+       "line": "ker1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Euronews (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    -1.0,
+    0.5,
+    1.1
+   ],
+   "focus": [
+    36.51,
+    45.31
+   ],
+   "media": [
+    {
+     "clip": "media/clips/kerch.mp4",
+     "ss": 8,
+     "label": "Puente de Crimea · archivo",
+     "src": "KREMLIN.RU"
+    },
+    {
+     "faces": [
+      {
+       "name": "Vladimir Putin",
+       "role": "Presidente de Rusia",
+       "flag": "ru"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zap",
+   "cam": [
+    35.14,
+    45.6,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "zap1",
+     "text": "Rusia sigue golpeando Ucrania. En Zaporiyia, más de cuarenta mil familias se quedan sin luz.",
+     "keys": [
+      "Zaporiyia,",
+      "40.000",
+      "luz."
+     ],
+     "caption": "Rusia sigue golpeando Ucrania. En Zaporiyia, más de 40.000 familias se quedan sin luz."
+    }
+   ],
+   "elements": {
+    "pill": "ZAPORIYIA · UCRANIA",
+    "countries": [
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 35.14,
+      "lat": 47.84,
+      "label": "ZAPORIYIA",
+      "at": 0.6
+     }
+    ],
+    "quotes": [
+     {
+      "text": "Zaporiyia sufre ataques así todos los días",
+      "who": "Volodímir Zelenski, presidente de Ucrania",
+      "at": {
+       "line": "zap1",
+       "off": 3.6
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "stat",
+      "title": "Un día de ataques rusos",
+      "rows": [
+       [
+        "4",
+        "muertos"
+       ],
+       [
+        "65",
+        "heridos"
+       ],
+       [
+        "40.000+",
+        "familias sin luz en Zaporiyia"
+       ]
+      ],
+      "note": "Zelenski, vía Euronews. 20 DIC 2026",
+      "at": {
+       "line": "zap1",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    -1.0,
+    0.5,
+    1.1
+   ],
+   "focus": [
+    35.14,
+    47.84
+   ],
+   "media": [
+    {
+     "image": "media/2026-12-21_24h/zap.jpg",
+     "label": "Zaporiyia · archivo",
+     "src": "ALEXEY TOLMACHOV · CC BY-SA"
+    },
+    {
+     "faces": [
+      {
+       "name": "Volodímir Zelenski",
+       "role": "Presidente de Ucrania",
+       "flag": "ua",
+       "photo": "media/people/volodimir_zelenski.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kie",
+   "cam": [
+    30.52,
+    48.21,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "kie1",
+     "text": "En solo una semana, unos dos mil doscientos drones. Zelenski pide a sus aliados más defensas antiaéreas.",
+     "keys": [
+      "semana,",
+      "2.200",
+      "antiaéreas."
+     ],
+     "caption": "En solo una semana, unos 2.200 drones. Zelenski pide a sus aliados más defensas antiaéreas."
+    }
+   ],
+   "elements": {
+    "pill": "KIEV · UCRANIA",
+    "countries": [
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 30.52,
+      "lat": 50.45,
+      "label": "KIEV",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "stat",
+      "title": "Una semana de ataques rusos",
+      "rows": [
+       [
+        "2.200",
+        "drones de ataque"
+       ],
+       [
+        "1.000+",
+        "bombas lanzadas desde aviones"
+       ],
+       [
+        "25",
+        "misiles"
+       ]
+      ],
+      "note": "Zelenski, vía Euronews. 20 DIC 2026",
+      "at": {
+       "line": "kie1",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "focus": [
+    30.52,
+    50.45
+   ],
+   "media": [
+    {
+     "clip": "media/clips/kyiv.mp4",
+     "ss": 0,
+     "label": "Kiev tras un ataque ruso, 1 dic 2026",
+     "src": "ARCHIVO"
+    },
+    {
+     "clip": "media/clips/patriot.mp4",
+     "ss": 1,
+     "label": "Defensa antiaérea · archivo",
+     "src": "EJÉRCITO DE EE. UU."
+    }
+   ]
+  },
+  {
+   "id": "don",
+   "cam": [
+    37.81,
+    46.75,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "don1",
+     "text": "Mientras tanto, Ucrania dice haber recuperado cien kilómetros cuadrados en el Donbás, la región que Putin más quiere.",
+     "keys": [
+      "recuperado",
+      "Donbás,",
+      "Putin"
+     ],
+     "caption": "Mientras tanto, Ucrania dice haber recuperado 100 km² en el Donbás, la región que Putin más quiere."
+    },
+    {
+     "id": "don2",
+     "text": "Así frena el avance ruso hacia ciudades como Kramatorsk.",
+     "keys": [
+      "frena",
+      "ruso",
+      "Kramatorsk."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "DONBÁS · UCRANIA",
+    "countries": [
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 37.81,
+      "lat": 48.99,
+      "label": "LYMAN",
+      "sub": "Frente del Donbás",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Kyiv Independent",
+      "kind": "paper",
+      "date": "21 DIC 2026",
+      "headline": "Ucrania recupera otros 100 km² en el Donbás, según su ejército",
+      "keys": [
+       "recupera",
+       "Donbás"
+      ],
+      "at": {
+       "line": "don1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Kyiv Independent (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "stat",
+      "title": "La contraofensiva en el Donbás",
+      "rows": [
+       [
+        "100 km²",
+        "recuperados en la última fase"
+       ],
+       [
+        "400 km²",
+        "en toda la operación"
+       ]
+      ],
+      "note": "Kyiv Independent. 21 DIC 2026",
+      "at": {
+       "line": "don2",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "focus": [
+    37.81,
+    48.99
+   ],
+   "media": [
+    {
+     "faces": [
+      {
+       "name": "Vladimir Putin",
+       "role": "Presidente de Rusia",
+       "flag": "ru"
+      }
+     ]
+    },
+    {
+     "clip": "media/clips/zel.mp4",
+     "ss": 2,
+     "label": "Volodímir Zelenski · archivo",
+     "src": "PRESIDENCIA DE UCRANIA"
+    }
+   ]
+  },
+  {
+   "id": "ota",
+   "cam": [
+    4.35,
+    48.61,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "ota1",
+     "text": "Y la OTAN se prepara para un dos mil veintisiete más tenso, con más maniobras cerca de Rusia.",
+     "keys": [
+      "OTAN",
+      "2027",
+      "maniobras"
+     ],
+     "caption": "Y la OTAN se prepara para un 2027 más tenso, con más maniobras cerca de Rusia."
+    },
+    {
+     "id": "ota2",
+     "text": "Aunque un alto mando de la OTAN dice que no ve señales de que Rusia vaya a atacar.",
+     "keys": [
+      "OTAN",
+      "señales",
+      "atacar."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BRUSELAS · OTAN",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 4.35,
+      "lat": 50.85,
+      "label": "BRUSELAS",
+      "sub": "Sede de la OTAN",
+      "at": 0.6
+     }
+    ],
+    "quotes": [
+     {
+      "text": "No estamos en guerra, pero tampoco en paz",
+      "who": "Mark Rutte, secretario general de la OTAN",
+      "at": {
+       "line": "ota1",
+       "off": 3.4
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Infobae (con AP)",
+      "kind": "paper",
+      "date": "21 DIC 2026",
+      "headline": "La OTAN se prepara para un 2027 de mayor tensión con Rusia",
+      "keys": [
+       "2027",
+       "tensión"
+      ],
+      "at": {
+       "line": "ota1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Infobae (con AP)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "news",
+      "outlet": "AP (vía Infobae)",
+      "kind": "agency",
+      "date": "21 DIC 2026",
+      "headline": "Un alto mando de la OTAN: «No hemos detectado indicios de que Rusia esté a punto de atacar»",
+      "keys": [
+       "indicios",
+       "atacar"
+      ],
+      "at": {
+       "line": "ota2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: AP (vía Infobae)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "focus": [
+    4.35,
+    50.85
+   ],
+   "media": [
+    {
+     "faces": [
+      {
+       "name": "Mark Rutte",
+       "role": "Secretario general de la OTAN",
+       "flag": "nl"
+      }
+     ]
+    },
+    {
+     "clip": "media/clips/brussels.mp4",
+     "ss": 2,
+     "label": "Bruselas · archivo",
+     "src": "COMISIÓN EUROPEA"
+    }
+   ]
+  },
+  {
+   "id": "es",
+   "cam": [
+    45.03,
+    10.22,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "es1",
+     "text": "¿Y España? Una fragata española aborda en el golfo de Adén un petrolero sin bandera de la flota fantasma, los barcos con los que Rusia esquiva las sanciones. Es el segundo en quince días.",
+     "keys": [
+      "España?",
+      "petrolero",
+      "segundo"
+     ],
+     "caption": "¿Y España? Una fragata española aborda en el golfo de Adén un petrolero sin bandera de la flota fantasma, los barcos con los que Rusia esquiva las sanciones. Es el segundo en 15 días."
+    }
+   ],
+   "elements": {
+    "pill": "¿Y ESPAÑA?",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 45.03,
+      "lat": 12.8,
+      "label": "GOLFO DE ADÉN",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Estrella Digital",
+      "kind": "paper",
+      "date": "18 DIC 2026",
+      "headline": "La Armada estrecha el cerco a la flota fantasma rusa con un segundo abordaje a un petrolero en 15 días",
+      "keys": [
+       "flota fantasma",
+       "segundo abordaje"
+      ],
+      "image": "media/2026-12-21_24h/fragata.jpg",
+      "credit": "Fragata Santa María. Foto: Marina de EE. UU., dominio público",
+      "at": {
+       "line": "es1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Estrella Digital",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    -1.0,
+    0.8,
+    1.1
+   ],
+   "focus": [
+    45.03,
+    12.8
+   ],
+   "media": [
+    {
+     "image": "media/2026-12-21_24h/fragata.jpg",
+     "label": "Fragata Santa María (F-81) · archivo",
+     "src": "MARINA DE EE. UU."
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "cam": [
+    25,
+    50,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Será dos mil veintisiete el año más tenso entre Europa y Rusia? Te leo en comentarios.",
+     "keys": [
+      "2027",
+      "Rusia?",
+      "comentarios."
+     ],
+     "caption": "¿Será 2027 el año más tenso entre Europa y Rusia? Te leo en comentarios."
+    }
+   ],
+   "elements": {
+    "pill": "¿Y TÚ QUÉ CREES?"
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    5,
+    1,
+    0.9
+   ],
+   "media": [
+    {
+     "faces": [
+      {
+       "name": "Vladimir Putin",
+       "role": "Presidente de Rusia",
+       "flag": "ru"
+      },
+      {
+       "name": "Mark Rutte",
+       "role": "Secretario general de la OTAN",
+       "flag": "nl"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "post": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍\n🌉 Ucrania vuelve a atacar el puente de Crimea con más de 200 drones y misiles (según Rusia): segundo ataque en tres días. Kiev dice que la vía del tren ha quedado inservible\n🇺🇦 Rusia sigue golpeando Ucrania: 4 muertos, 65 heridos y más de 40.000 familias sin luz en Zaporiyia. En una semana, unos 2.200 drones de ataque, más de 1.000 bombas aéreas y 25 misiles\n🇺🇦 Ucrania dice haber recuperado otros 100 km² en el Donbás, la región que Moscú quiere conquistar entera\n🇧🇪 La OTAN se prepara para un 2027 de más tensión con Rusia. Rutte: «No estamos en guerra, pero tampoco estamos en paz»\n🇪🇸 La fragata Santa María aborda en el golfo de Adén un petrolero sin bandera de la «flota fantasma» rusa, el segundo en 15 días\n¿Será 2027 el año más tenso entre Europa y Rusia? 👇\nFuentes: Euronews, La Razón, Kyiv Independent, Infobae (con AP), Estrella Digital. Imágenes: Wikimedia Commons (créditos en el vídeo).\n#geopolitica #noticias #rusia #ucrania #otan #crimea #europa #españa"
+}
