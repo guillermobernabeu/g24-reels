@@ -1,0 +1,32 @@
+{
+ "fecha_reel": "2026-12-21",
+ "zona": "Europe/Madrid",
+ "marca": "geo24news",
+ "blogId": 8661202,
+ "piezas": [
+  {
+   "id": "2026-12-21_24h",
+   "tipo": "reel",
+   "archivo": "videos/2026-12-21_24h.mp4",
+   "media": [
+    "https://raw.githubusercontent.com/guillermobernabeu/g24-reels/plantilla-v4/videos/2026-12-21_24h.mp4"
+   ],
+   "redes": [
+    "tiktok",
+    "instagram"
+   ],
+   "fecha": "2026-12-21T20:30:00",
+   "texto": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍\n🌉 Ucrania vuelve a atacar el puente de Crimea con más de 200 drones y misiles (según Rusia): segundo ataque en tres días. Kiev dice que la vía del tren ha quedado inservible\n🇺🇦 Rusia sigue golpeando Ucrania: 4 muertos, 65 heridos y más de 40.000 familias sin luz en Zaporiyia. En una semana, unos 2.200 drones de ataque, más de 1.000 bombas aéreas y 25 misiles\n🇺🇦 Ucrania dice haber recuperado otros 100 km² en el Donbás, la región que Moscú quiere conquistar entera\n🇧🇪 La OTAN se prepara para un 2027 de más tensión con Rusia. Rutte: «No estamos en guerra, pero tampoco estamos en paz»\n🇪🇸 La fragata Santa María aborda en el golfo de Adén un petrolero sin bandera de la «flota fantasma» rusa, el segundo en 15 días\n¿Será 2027 el año más tenso entre Europa y Rusia? 👇\nFuentes: Euronews, La Razón, Kyiv Independent, Infobae (con AP), Estrella Digital. Imágenes: Wikimedia Commons (créditos en el vídeo).\n#geopolitica #noticias #rusia #ucrania #otan #crimea #europa #españa",
+   "titulo_tiktok": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍",
+   "estado": "programado",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8661202&openWithPostUuid=8572192273931454442",
+   "fecha_programada": "2026-12-21T20:30:00",
+   "borrador": true,
+   "ia_declarada": {
+    "tiktok": true,
+    "instagram": true
+   },
+   "nota": "En borrador: la tarea programada pide revisión del usuario antes de publicar. Ojo: el post del 21-12 a las 10:00 dio «You have reached your Metricool account limit». Sin clips ni carrusel este día."
+  }
+ ]
+}
