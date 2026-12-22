@@ -134,3 +134,10 @@ cloud «g24-reels» (permite esos dominios). Las URLs firmadas caducan: si caduc
 
 ## Si algo falla
 Para en el paso que falle, no gastes más créditos y cuenta al usuario qué ha pasado y qué falta.
+
+## En pruebas: motor v6 y voz propia (22-12-2026)
+Aún NO se usa en la diaria; falta el visto bueno del usuario.
+- `engine6.py`: v5 con mapa en 3D, país en relieve, misiles, fronteras animadas y efectos de sonido. Opciones del spec en su cabecera;
+  ejemplo en `tools/make_v6_prueba.py`. Necesita `pip install numba opencv-python-headless`. Un vídeo de 20 s tarda unos 2 min con 4 partes.
+- `tools/voz_propia.py`: locuta con una voz creada para G24, sin ElevenLabs. Unos 5 s de cálculo por segundo de audio.
+  No lances dos locuciones ni un render a la vez: se frenan mucho entre sí. Con esta voz, `"tempo": 1.2`.

@@ -1,0 +1,379 @@
+{
+ "name": "prueba_v6_voz_g24",
+ "template": "g24-v6",
+ "tempo": 1.2,
+ "brand_sub": "@geo24.news",
+ "cover": false,
+ "start_cam": [
+  5,
+  30,
+  640,
+  0,
+  -30
+ ],
+ "start_dur": 1.9,
+ "stories": [
+  {
+   "id": "fi",
+   "cam": [
+    28.0,
+    63.2,
+    1900,
+    40,
+    14
+   ],
+   "lines": [
+    {
+     "id": "fi1",
+     "text": "Y los vecinos de Rusia se protegen: Finlandia pondrá un sistema contra drones en su frontera.",
+     "keys": [
+      "Finlandia",
+      "drones",
+      "frontera."
+     ]
+    },
+    {
+     "id": "fi2",
+     "text": "Son mil trescientos cuarenta kilómetros. Solo la primera fase cuesta setenta y seis millones de euros.",
+     "keys": [
+      "1.340",
+      "76",
+      "millones"
+     ],
+     "caption": "Son 1.340 kilómetros. Solo la primera fase cuesta 76 millones de euros."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "FI",
+      "flag": "fi",
+      "at": 0.5,
+      "label_at": [
+       25.5,
+       62.6
+      ]
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Euronews",
+      "kind": "tv",
+      "date": "16 DIC 2026",
+      "headline": "Finlandia reforzará su defensa contra drones con un nuevo sistema en la frontera con Rusia",
+      "keys": [
+       "drones",
+       "frontera"
+      ],
+      "image": "media/2026-12-16_24h/fi.jpg",
+      "credit": "Frontera entre Finlandia y Rusia. Foto: Fanny Schertzer, CC BY-SA 3.0",
+      "at": 1.8,
+      "note": "Titular · fuente: Euronews (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     },
+     {
+      "type": "stat",
+      "title": "La frontera de Finlandia con Rusia",
+      "rows": [
+       [
+        "1.340",
+        "kilómetros"
+       ],
+       [
+        "76 M€",
+        "primera fase del sistema"
+       ]
+      ],
+      "note": "Guardia de Fronteras de Finlandia, vía Euronews. 16 DIC 2026",
+      "at": {
+       "line": "fi2",
+       "off": -0.1
+      }
+     }
+    ],
+    "borders": [
+     {
+      "a": "FI",
+      "b": "RU",
+      "at": {
+       "line": "fi2",
+       "off": -0.1
+      },
+      "dur": 2.2
+     }
+    ]
+   },
+   "lead": 0.5,
+   "tail": 0.05,
+   "focus": [
+    29.0,
+    65.5
+   ],
+   "media": [
+    {
+     "image": "media/2026-12-16_24h/fi.jpg",
+     "label": "Frontera Finlandia-Rusia",
+     "src": "WIKIMEDIA COMMONS"
+    },
+    {
+     "clip": "media/clips/drone.mp4",
+     "ss": 3,
+     "label": "Drones",
+     "src": "ARCHIVO"
+    }
+   ],
+   "shots": [
+    {
+     "at": {
+      "line": "fi2",
+      "off": -0.5
+     },
+     "cam": [
+      29.4,
+      64.0,
+      2900,
+      50,
+      32
+     ],
+     "dur": 1.8
+    }
+   ],
+   "media_at": 2.1
+  },
+  {
+   "id": "kie",
+   "cam": [
+    31.6,
+    48.9,
+    2100,
+    42,
+    -14
+   ],
+   "lines": [
+    {
+     "id": "kie1",
+     "text": "Mientras tanto, misiles rusos matan a siete personas en Kiev.",
+     "keys": [
+      "misiles",
+      "7",
+      "Kiev."
+     ],
+     "caption": "Mientras tanto, misiles rusos matan a 7 personas en Kiev."
+    },
+    {
+     "id": "kie2",
+     "text": "Y Zelenski hace una oferta: dejará de ser presidente si Putin para la guerra.",
+     "keys": [
+      "Zelenski",
+      "dejará",
+      "Putin"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.5,
+      "label_at": [
+       31.5,
+       47.9
+      ]
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 30.52,
+      "lat": 50.45,
+      "label": "KIEV",
+      "at": 0.9
+     }
+    ],
+    "quotes": [
+     {
+      "text": "Si el precio soy yo, estoy listo desde ayer",
+      "who": "Volodímir Zelenski, presidente de Ucrania",
+      "at": {
+       "line": "kie2",
+       "off": 2.6
+      },
+      "y": 1180
+     }
+    ],
+    "cards": [
+     {
+      "type": "stat",
+      "title": "El ataque a Kiev",
+      "rows": [
+       [
+        "7",
+        "muertos"
+       ],
+       [
+        "20",
+        "heridos, 4 de ellos niños"
+       ]
+      ],
+      "note": "Administración militar de Kiev, vía Kyiv Post. 16 DIC 2026",
+      "at": {
+       "line": "kie1",
+       "off": -0.1
+      }
+     },
+     {
+      "type": "news",
+      "outlet": "RBC-Ukraine",
+      "kind": "agency",
+      "date": "15 DIC 2026",
+      "headline": "Zelenski dice que dejará el cargo si Putin pone fin a la guerra contra Ucrania",
+      "keys": [
+       "dejará",
+       "cargo"
+      ],
+      "image": "media/2026-12-16_24h/kie.jpg",
+      "credit": "Kiev. Foto: spoilt.exile, CC BY-SA 2.0",
+      "at": {
+       "line": "kie2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: RBC-Ukraine (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ],
+    "missiles": [
+     {
+      "from": [
+       41.5,
+       52.5
+      ],
+      "to": [
+       30.52,
+       50.45
+      ],
+      "at": {
+       "line": "kie1",
+       "off": 0.55
+      },
+      "dur": 1.15
+     },
+     {
+      "from": [
+       38.5,
+       47.0
+      ],
+      "to": [
+       30.9,
+       50.2
+      ],
+      "at": {
+       "line": "kie1",
+       "off": 0.95
+      },
+      "dur": 1.15
+     },
+     {
+      "from": [
+       36.0,
+       53.8
+      ],
+      "to": [
+       30.2,
+       50.7
+      ],
+      "at": {
+       "line": "kie1",
+       "off": 1.4
+      },
+      "dur": 1.0
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.6,
+   "focus": [
+    30.52,
+    50.45
+   ],
+   "media": [
+    {
+     "clip": "media/clips/kyiv.mp4",
+     "ss": 0,
+     "label": "Kiev",
+     "src": "ARCHIVO"
+    },
+    {
+     "clip": "media/clips/patriot.mp4",
+     "ss": 1,
+     "label": "Defensa antiaérea",
+     "src": "EJÉRCITO DE EE. UU."
+    },
+    {
+     "faces": [
+      {
+       "name": "Volodímir Zelenski",
+       "role": "Presidente de Ucrania",
+       "flag": "ua",
+       "quote": "Si el precio soy yo, estoy listo"
+      },
+      {
+       "name": "Vladimir Putin",
+       "role": "Presidente de Rusia",
+       "flag": "ru"
+      }
+     ]
+    },
+    {
+     "clip": "media/clips/zel.mp4",
+     "ss": 2,
+     "label": "Volodímir Zelenski",
+     "src": "PRESIDENCIA DE UCRANIA · ARCHIVO"
+    }
+   ],
+   "shots": [
+    {
+     "at": {
+      "line": "kie2",
+      "off": -0.2
+     },
+     "cam": [
+      31.2,
+      49.2,
+      3000,
+      34,
+      6
+     ],
+     "dur": 1.8
+    }
+   ]
+  }
+ ],
+ "post": ""
+}
