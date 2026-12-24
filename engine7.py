@@ -22,6 +22,7 @@ SCENE_H = 506
 e5.MW, e5.MX0 = 840, (W - 840) // 2      # ventana algo más grande que en v5
 WIPE = 0.34
 CAST_H = 500                 # alto del muñeco que asoma tras el titular
+OTAN = [c for c in e5.NATO if c not in ("AT", "IE", "CY", "MT", "UA", "MD")] + ["TR"]
 SIDES = {"izq": 262, "der": W - 262, "centro": W // 2}
 
 
@@ -210,7 +211,7 @@ class Video7(e5.Video5):
         tl = t - s["t0"]
         el = s.get("elements", {})
         if s.get("bloc_all"):
-            e5.bloc_layer(img, c, e5.NATO[:-2], e5.BLUE, 0.42 * min(1, tl / 0.5))
+            e5.bloc_layer(img, c, OTAN, e5.BLUE, 0.42 * min(1, tl / 0.5))
         i = st.index(s)
         before = {x["code"] for x in st[i - 1].get("elements", {}).get("countries", [])} if i else set()
         for cc in el.get("countries", []):                    # si ya estaba pintado en la noticia anterior, sigue pintado

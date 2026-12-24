@@ -63,6 +63,6 @@ GUION = {
     ],
     "post": "⛽ El 1 de enero, llenar el depósito de gasolina te costará unos 3 € más.\n\n"
             "• La rebaja de la gasolina baja de 20 a 15 céntimos por litro\n• La del diésel sigue en 20\n• Dura hasta el 31 de enero y el Congreso tiene que votarla\n\n"
-            "¿Quitarías la ayuda o la dejarías todo el año? 👇\n\nFuentes: BOE (RDL 49/2026), Motorpasión, Roams. Cálculo: 50 litros, con IVA. Caricaturas y animaciones: G24.\n"
+            "¿Quitarías la ayuda o la dejarías todo el año? 👇\n\nFuentes: BOE (RDL 49/2026), Motorpasión, Roams. Cálculo: 50 litros, con IVA. Caricaturas y animaciones: G24. Fotos (Wikimedia Commons): Spanish Coches (CC BY 2.0), Skaja Lee (CC BY-SA 2.0).\n"
             "#gasolina #españa #diesel #economia #explicado #g24",
 }

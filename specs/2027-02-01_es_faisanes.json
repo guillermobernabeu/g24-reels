@@ -51,7 +51,19 @@
     0,
     1.2
    ],
-   "media": [],
+   "media": [
+    {
+     "scene": "pase",
+     "a": "marino_fr",
+     "b": "marino_es",
+     "na": "Francia",
+     "nb": "España",
+     "obj": "isla",
+     "fondo": "rio",
+     "label": "1 de febrero",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
    "cast": []
   },
   {
@@ -122,7 +134,22 @@
     0,
     1.08
    ],
-   "media": [],
+   "media": [
+    {
+     "image": "media/extra/faisanes1.jpg",
+     "label": "Isla de los Faisanes",
+     "src": "WIKIMEDIA COMMONS"
+    },
+    {
+     "scene": "campo",
+     "at": {
+      "line": "don1",
+      "word": "más"
+     },
+     "label": "Comparada con un campo",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
    "cast": []
   },
   {
@@ -207,11 +234,30 @@
    ],
    "media": [
     {
+     "scene": "pergamino",
+     "titulo": "PAZ DE LOS PIRINEOS",
+     "sub": "7 de noviembre de 1659",
+     "flags": [
+      "es",
+      "fr"
+     ],
+     "sellos": [
+      {
+       "text": "PAZ",
+       "t": 2.6,
+       "color": "verde"
+      }
+     ],
+     "label": "La paz de 1659",
+     "src": "ANIMACIÓN G24"
+    },
+    {
      "scene": "reyes",
      "a": "felipe_iv",
      "b": "luis_xiv",
      "na": "Felipe IV",
      "nb": "Luis XIV",
+     "boda": "María Teresa",
      "at": {
       "line": "paz2",
       "off": 0
@@ -389,7 +435,13 @@
     0,
     0.94
    ],
-   "media": [],
+   "media": [
+    {
+     "scene": "desierta",
+     "label": "Isla de los Faisanes",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
    "cast": [
     {
      "who": "marino_es",
@@ -412,23 +464,22 @@
    ]
   }
  ],
- "post": "🏝️ Hoy, 1 de febrero, esta isla pasa de Francia a España. En agosto volverá a Francia.\n\n• Isla de los Faisanes, entre Irún y Hendaya\n• Aquí se firmó la Paz de los Pirineos en 1659\n• España la cuida de febrero a julio; Francia, de agosto a enero\n• No vive nadie\n\n¿Qué otro sitio compartirías así? 👇\n\nFuentes: El Orden Mundial, 3Cat, Muy Interesante. Caricaturas y animaciones: G24.\n#isladelosfaisanes #irun #hendaya #curiosidades #españa #francia #g24",
+ "post": "🏝️ Hoy, 1 de febrero, esta isla pasa de Francia a España. En agosto volverá a Francia.\n\n• Isla de los Faisanes, entre Irún y Hendaya\n• Aquí se firmó la Paz de los Pirineos en 1659\n• España la cuida de febrero a julio; Francia, de agosto a enero\n• No vive nadie\n\n¿Qué otro sitio compartirías así? 👇\n\nFuentes: El Orden Mundial, 3Cat, Muy Interesante. Caricaturas y animaciones: G24. Fotos (Wikimedia Commons): Zarateman (CC0).\n#isladelosfaisanes #irun #hendaya #curiosidades #españa #francia #g24",
  "cover_text": [
   "ESTA ISLA CAMBIA DE PAÍS",
   "CADA 6 MESES",
-  "ESPAÑA ⇄ FRANCIA"
+  "ESPAÑA Y FRANCIA"
  ],
  "cover_cast": [
   {
    "who": "marino_es",
-   "x": 320,
-   "gest": "senala"
+   "x": 310,
+   "gest": "explica"
   },
   {
    "who": "marino_fr",
-   "x": 760,
-   "gest": "senala_izq"
+   "x": 770,
+   "gest": "saluda"
   }
- ],
- "voz": "lucia"
+ ]
 }

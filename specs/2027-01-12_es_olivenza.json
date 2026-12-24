@@ -52,7 +52,13 @@
     0,
     1.2
    ],
-   "media": [],
+   "media": [
+    {
+     "image": "media/extra/olivenza1.jpg",
+     "label": "Olivenza, Badajoz",
+     "src": "WIKIMEDIA COMMONS"
+    }
+   ],
    "cast": []
   },
   {
@@ -131,7 +137,22 @@
     0,
     1.08
    ],
-   "media": [],
+   "media": [
+    {
+     "image": "media/extra/olivenza2.jpg",
+     "label": "Olivenza",
+     "src": "WIKIMEDIA COMMONS"
+    },
+    {
+     "scene": "iglesia",
+     "at": {
+      "line": "por2",
+      "off": 0
+     },
+     "label": "Su iglesia, a la portuguesa",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
    "cast": []
   },
   {
@@ -229,6 +250,11 @@
     1.08
    ],
    "media": [
+    {
+     "image": "media/extra/ajuda.jpg",
+     "label": "Puente de Ajuda, en la frontera",
+     "src": "WIKIMEDIA COMMONS"
+    },
     {
      "scene": "naranjas",
      "at": {
@@ -328,7 +354,26 @@
     16.37,
     48.2
    ],
-   "media": [],
+   "media": [
+    {
+     "scene": "pergamino",
+     "titulo": "CONGRESO DE VIENA",
+     "sub": "Artículo 105 · 1815",
+     "sellos": [
+      {
+       "text": "FIRMADO",
+       "t": 4.5,
+       "color": "verde"
+      },
+      {
+       "text": "SIN DEVOLVER",
+       "t": 5.5
+      }
+     ],
+     "label": "El acuerdo de 1815",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
    "cast": []
   },
   {
@@ -410,7 +455,22 @@
     0,
     1.08
    ],
-   "media": [],
+   "media": [
+    {
+     "image": "media/extra/olivenza4.jpg",
+     "label": "Olivenza",
+     "src": "WIKIMEDIA COMMONS"
+    },
+    {
+     "image": "media/extra/olivenza2.jpg",
+     "label": "Olivenza",
+     "src": "WIKIMEDIA COMMONS",
+     "at": {
+      "line": "mel3",
+      "off": 0
+     }
+    }
+   ],
    "cast": [
     {
      "who": "nuno_melo",
@@ -513,7 +573,13 @@
     0,
     0.94
    ],
-   "media": [],
+   "media": [
+    {
+     "image": "media/extra/olivenza1.jpg",
+     "label": "Olivenza, Badajoz",
+     "src": "WIKIMEDIA COMMONS"
+    }
+   ],
    "cast": [
     {
      "who": "nuno_melo",
@@ -536,7 +602,7 @@
    ]
   }
  ],
- "post": "🇪🇸🇵🇹 Olivenza está en Badajoz… y Portugal lleva más de 200 años diciendo que es suya.\n\n• Fue portuguesa de 1297 a 1801\n• España la ganó en la Guerra de las Naranjas\n• En 1815, el Congreso de Viena pidió devolverla\n• En 2024 lo resucitó el ministro Nuno Melo, que luego aclaró que hablaba por su partido\n\n¿La dejarías como está? 👇\n\nFuentes: Tratado de Badajoz, Congreso de Viena (art. 105), prensa. Caricaturas y animaciones: G24.\n#olivenza #portugal #españa #historia #badajoz #g24",
+ "post": "🇪🇸🇵🇹 Olivenza está en Badajoz… y Portugal lleva más de 200 años diciendo que es suya.\n\n• Fue portuguesa de 1297 a 1801\n• España la ganó en la Guerra de las Naranjas\n• En 1815, el Congreso de Viena pidió devolverla\n• En 2024 lo resucitó el ministro Nuno Melo, que luego aclaró que hablaba por su partido\n\n¿La dejarías como está? 👇\n\nFuentes: Tratado de Badajoz, Congreso de Viena (art. 105), prensa. Caricaturas y animaciones: G24. Fotos (Wikimedia Commons): Arturo López Gallego (CC BY-SA 3.0 es), Axel Cotón Gutiérrez (CC BY-SA 4.0), João Coutinho (CC BY-SA 4.0).\n#olivenza #portugal #españa #historia #badajoz #g24",
  "cover_text": [
   "PORTUGAL DICE QUE ES SUYA",
   "OLIVENZA",
@@ -554,6 +620,5 @@
    "x": 750,
    "gest": "duda"
   }
- ],
- "voz": "lucia"
+ ]
 }

@@ -3,8 +3,13 @@
 surtidor  conductora + surtidor con contador      {"from", "to", "unit", "gest", "mouth"}
 pase      a le lanza un objeto a b (y vuelta)     {"a", "b", "na", "nb", "obj": "bidon|isla|naranja", "fondo": "congreso|rio"}
 playa     dos personajes en el agua, con olas     {"a", "b", "na", "nb"}
-bombas    3 paracaídas a tierra y 1 al mar        {}
+bombas    3 paracaídas a tierra y 1 al mar; luego la nube {"nube": segundo}
 barco     pescador en su barca y la bomba abajo   {}
+valla     zona vallada con la señal de radiactividad {}
+pergamino documento con sellos                    {"titulo", "sub", "flags", "sellos"}
+iglesia   iglesia manuelina con torre              {"text"}
+campo     la isla sobre un campo de fútbol        {}
+desierta  la isla sin nadie                       {}
 reyes     dos reyes con la isla y el tratado      {"a", "b", "na", "nb"}
 naranjas  Godoy y las naranjas para la reina      {}
 Los fondos fijos se pintan una sola vez.
@@ -140,6 +145,22 @@ def put(img, kind, x, y, size, ang=0):
     img.paste(o, (round(x - o.width / 2), round(y - o.height / 2)), o)
 
 
+def trebol(img, x, y, r):
+    """Señal de radiactividad."""
+    if r < 3:
+        return
+    def f(d, s):
+        c = 60 * s
+        q = 54 * s
+        d.ellipse((c - q, c - q, c + q, c + q), fill=(250, 204, 40), outline=INK, width=6 * s)
+        for a in (-120, 0, 120):
+            d.pieslice((c - 42 * s, c - 42 * s, c + 42 * s, c + 42 * s), a - 120, a - 60, fill=INK)
+        d.ellipse((c - 15 * s, c - 15 * s, c + 15 * s, c + 15 * s), fill=(250, 204, 40))
+        d.ellipse((c - 9 * s, c - 9 * s, c + 9 * s, c + 9 * s), fill=INK)
+    im = S(120, 120, f).resize((int(r * 2.2), int(r * 2.2)), Image.LANCZOS)
+    img.paste(im, (round(x - im.width / 2), round(y - im.height / 2)), im)
+
+
 # ---------------- escenas ----------------
 def surtidor(it, t, w, h):
     im = bg("gas", w, h).copy()
@@ -254,8 +275,22 @@ def bombas(it, t, w, h):
             n = str(i + 1)
             d.ellipse((xx + 20, y - 58, xx + 62, y - 16), fill=RED, outline=INK, width=4)
             d.text((xx + 41 - tw(d, n, F(28, "Black")) / 2, y - 55), n, font=F(28, "Black"), fill=(255, 255, 255))
+    tr = t - it.get("nube", 4.3)                              # dos se rompen: plutonio
+    if tr > 0:
+        lay = Image.new("RGBA", (w, h))
+        d = ImageDraw.Draw(lay)
+        for x, y in ((w * .34, g - 38), (w * .52, g - 44)):
+            for i in range(9):
+                a = (tr * .35 + i / 9) % 1
+                r = (16 + 46 * a) * min(1, tr / .5)
+                xx, yy = x + math.sin(i * 2.4 + tr) * 62 * a, y - 10 - 92 * a
+                d.ellipse((xx - r, yy - r, xx + r, yy + r), fill=(196, 214, 60, int(150 * (1 - a))))
+        im.paste(lay, (0, 0), lay)
+        q = mu.spring(tr - .2)
+        if tr > .2:
+            trebol(im, w * .43, g - 128, 40 * q)
     k = ease((t - 2.4) / .3)
-    tag(im, w * .30, 22, "3 en tierra", k)
+    tag(im, w * .40, 22, "3 en tierra", k)
     tag(im, w * .84, 22, "1 en el mar", ease((t - 3.0) / .3))
     return im
 
@@ -288,6 +323,216 @@ def barco(it, t, w, h):
     return im
 
 
+def valla(it, t, w, h):
+    """Terreno vallado con la señal y el pescador al lado."""
+    im = bg("sol", w, h).copy()
+    d = ImageDraw.Draw(im)
+    g = h * .62
+    d.polygon([(0, g), (w * .22, g - 70), (w * .5, g - 16), (w * .74, g - 84), (w, g - 20), (w, h), (0, h)], fill=(176, 130, 84), outline=INK)
+    d.rectangle((0, g + 40, w, h), fill=(158, 112, 70))
+    for i in range(6):                                        # matorrales
+        x = 40 + i * 156
+        d.ellipse((x, g + 30 + (i % 2) * 26, x + 60, g + 62 + (i % 2) * 26), fill=(120, 128, 70), outline=INK, width=3)
+    top, bot = h * .42, h * .93
+    for x in range(-20, w + 40, 26):                          # malla
+        d.line((x, top, x + (bot - top) * .5, bot), fill=(92, 96, 108), width=2)
+        d.line((x, top, x - (bot - top) * .5, bot), fill=(92, 96, 108), width=2)
+    for y in (top, bot):
+        d.line((0, y, w, y), fill=INK, width=6)
+    for x in range(30, w, 190):
+        d.rectangle((x - 7, top - 22, x + 7, h), fill=(150, 154, 166), outline=INK, width=4)
+    k = mu.spring(t - .25)
+    if t > .25:
+        cx, cy = w * .66, h * .60 + (1 - k) * 60
+        d.rounded_rectangle((cx - 150, cy - 88, cx + 150, cy + 104), 14, fill=(250, 250, 246), outline=INK, width=6)
+        trebol(im, cx, cy - 22, 48 * k)
+        f = F(30, "Black")
+        d.text((cx - tw(d, "ZONA VALLADA", f) / 2, cy + 48), "ZONA VALLADA", font=f, fill=(20, 16, 24))
+    mu.draw(im, "pescador", w * .20, h, h * .9, t + .3, gest="senala" if t > .8 else "duda", seed=1)
+    return im
+
+
+def sello(img, text, x, y, k, col, ang=-12, fs=54):
+    """Sello de tinta que cae con golpe."""
+    if k <= 0:
+        return
+    f = F(fs, "Black")
+    d0 = ImageDraw.Draw(img)
+    w = int(tw(d0, text, f)) + 56
+    lay = Image.new("RGBA", (w, fs + 44))
+    d = ImageDraw.Draw(lay)
+    d.rounded_rectangle((4, 4, w - 5, fs + 39), 14, fill=(255, 255, 255, 60), outline=col + (255,), width=8)
+    d.text((28, 12), text, font=f, fill=col + (255,))
+    z = 1 + 1.4 * (1 - ease(k)) ** 2
+    lay = lay.resize((int(w * z), int((fs + 44) * z)), Image.BILINEAR).rotate(ang, Image.BICUBIC, expand=True)
+    a = min(1, k * 2)
+    lay.putalpha(lay.getchannel("A").point(lambda v: int(v * a)))
+    img.paste(lay, (round(x - lay.width / 2), round(y - lay.height / 2)), lay)
+
+
+def pergamino(it, t, w, h):
+    """Documento con título y renglones; sellos {"sellos": [{"text", "t", "color": "rojo|verde"}]}."""
+    im = grad(w, h, (92, 60, 44), (58, 36, 28)).copy()
+    k = mu.spring(t + .12)
+    pw, ph = 620, h - 40
+    x, y = (w - pw) / 2, 20 + (1 - k) * h * .5
+
+    def f(d, s):
+        d.rounded_rectangle((8 * s, 14 * s, (pw - 8) * s, (ph - 14) * s), 10 * s, fill=(246, 228, 188), outline=INK, width=6 * s)
+        for yy in (4, ph - 36):
+            d.rounded_rectangle((0, yy * s, pw * s, (yy + 32) * s), 15 * s, fill=(226, 200, 150), outline=INK, width=6 * s)
+    l = S(pw, int(ph), f)
+    im.paste(l, (round(x), round(y)), l)
+    d = ImageDraw.Draw(im)
+    yy = y + 56
+    for i, (txt, fs) in enumerate(((it.get("titulo", ""), 44), (it.get("sub", ""), 28))):
+        fo = F(fs, "Black")
+        d.text((w / 2 - tw(d, txt, fo) / 2, yy), txt, font=fo, fill=(70, 34, 22))
+        yy += fs + 18
+    for i in range(6):                                        # renglones que se escriben
+        kk = ease((t - .3 - i * .22) / .5)
+        if kk > 0:
+            d.line((x + 70, yy + 22 + i * 34, x + 70 + (pw - 140 - (i % 3) * 50) * kk, yy + 22 + i * 34), fill=(150, 112, 78), width=7)
+    for i, fl in enumerate(it.get("flags", [])):
+        import engine3 as e3
+        b = e3.flag(fl).resize((112, 76))
+        bx = int(x + 60 + i * (pw - 232))
+        d.rectangle((bx - 4, y + ph - 134, bx + 115, y + ph - 51), fill=INK)
+        im.paste(b, (bx, int(y + ph - 130)))
+    for i, q in enumerate(it.get("sellos", [])):
+        sello(im, q["text"], w / 2 + (-60 if i % 2 == 0 else 70), y + ph * (.52 + .22 * (i % 2)), (t - q["t"]) / .22, (190, 26, 34) if q.get("color") != "verde" else (28, 122, 62), -10 if i % 2 == 0 else 7)
+    return im
+
+
+@functools.lru_cache(None)
+def _iglesia(w, h):
+    def f(d, s):
+        O = dict(outline=INK, width=6 * s)
+        W, W2, G = (246, 244, 238), (226, 222, 212), (214, 196, 160)
+        P = lambda *q: [(x * s, y * s) for x, y in q]
+        d.rectangle((0, 440 * s, w * s, h * s), fill=(206, 184, 150))
+        d.line((0, 440 * s, w * s, 440 * s), fill=INK, width=6 * s)
+        d.rectangle((250 * s, 190 * s, 610 * s, 440 * s), fill=W, **O)            # nave
+        for i in range(8):                                                        # almenas y pináculos retorcidos
+            x = 256 + i * 48
+            d.polygon(P((x, 190), (x + 6, 150), (x + 11, 128), (x + 16, 150), (x + 22, 190)), fill=G, outline=INK, width=5 * s)
+            d.line(P((x + 3, 174), (x + 19, 162)), fill=INK, width=3 * s)
+        d.rectangle((120 * s, 120 * s, 250 * s, 440 * s), fill=W2, **O)           # torre
+        d.polygon(P((112, 120), (185, 36), (258, 120)), fill=(192, 92, 62), outline=INK, width=6 * s)
+        d.rectangle((160 * s, 150 * s, 210 * s, 226 * s), fill=(74, 60, 60), **O)
+        d.ellipse((168 * s, 172 * s, 202 * s, 214 * s), fill=(226, 172, 62), outline=INK, width=4 * s)
+        for r, c in ((86, G), (66, W), (50, (112, 60, 40))):                      # portada
+            d.pieslice(((430 - r) * s, (330 - r) * s, (430 + r) * s, (330 + r) * s), 180, 360, fill=c, outline=INK, width=5 * s)
+            d.rectangle(((430 - r) * s, 330 * s, (430 + r) * s, 440 * s), fill=c)
+            for q in (-r, r):
+                d.line(P((430 + q, 330), (430 + q, 440)), fill=INK, width=5 * s)
+        d.line(P((430, 282), (430, 440)), fill=INK, width=4 * s)
+        for cx in (346, 514):                                                     # columnas retorcidas
+            d.rectangle(((cx - 13) * s, 236 * s, (cx + 13) * s, 440 * s), fill=G, outline=INK, width=5 * s)
+            for y in range(250, 440, 20):
+                d.line(P((cx - 12, y), (cx + 12, y - 14)), fill=INK, width=4 * s)
+        for x in (286, 560):
+            d.ellipse(((x - 18) * s, 262 * s, (x + 18) * s, 298 * s), fill=(98, 168, 214), outline=INK, width=5 * s)
+    return S(w, h, f)
+
+
+def iglesia(it, t, w, h):
+    """Iglesia blanca de estilo manuelino: torre, portada y columnas retorcidas."""
+    im = grad(w, h, (118, 190, 236), (214, 236, 248)).copy()
+    d = ImageDraw.Draw(im)
+    d.ellipse((680, 40, 770, 130), fill=(255, 218, 108))
+    for i in range(2):
+        x = (t * 16 + i * 380) % (w + 260) - 180
+        for dx, r in ((0, 26), (34, 36), (74, 28)):
+            d.ellipse((x + dx - r, 92 + i * 60 - r, x + dx + r, 92 + i * 60 + r), fill=(255, 255, 255))
+    k = min(1, mu.spring(t + .1))
+    l = _iglesia(w, h)
+    im.paste(l, (40, round((1 - k) * h * .4)), l)
+    tag(im, 470, 26, it.get("text", "Estilo manuelino"), ease((t - .8) / .3))
+    return im
+
+
+@functools.lru_cache(None)
+def _campo(w, h):
+    im = grad(w, h, (72, 146, 70), (58, 126, 60))
+
+    def f(d, s):
+        for i in range(0, 10, 2):
+            d.rectangle(((40 + i * 76) * s, 36 * s, (116 + i * 76) * s, (h - 36) * s), fill=(82, 158, 78))
+        L = dict(outline=(255, 255, 255), width=6 * s)
+        d.rectangle((40 * s, 36 * s, (w - 40) * s, (h - 36) * s), **L)
+        d.line((w / 2 * s, 36 * s, w / 2 * s, (h - 36) * s), fill=(255, 255, 255), width=6 * s)
+        d.ellipse(((w / 2 - 66) * s, (h / 2 - 66) * s, (w / 2 + 66) * s, (h / 2 + 66) * s), **L)
+        for a, b in ((40, 160), (w - 160, w - 40)):
+            d.rectangle((a * s, (h / 2 - 120) * s, b * s, (h / 2 + 120) * s), **L)
+    im.paste(l := S(w, h, f), (0, 0), l)
+    return im
+
+
+def campo(it, t, w, h):
+    """La isla, colocada sobre un campo de fútbol para comparar."""
+    im = _campo(w, h).copy()
+    k = mu.spring(t - .15)
+    if t > .15:
+        def f(d, s):
+            p = [(20, 70), (90, 26), (230, 14), (390, 24), (500, 60), (536, 96), (470, 140), (330, 160), (160, 154), (60, 122)]
+            q = [(x * s, y * s) for x, y in p]
+            d.polygon(q, fill=(222, 196, 130), outline=INK, width=7 * s)
+            d.polygon([((278 + (x - 278) * .92) * s, (88 + (y - 88) * .84) * s) for x, y in p], fill=(98, 170, 88))
+            for i in range(17):
+                x, y, r = 80 + (i * 83) % 400, 54 + (i * 37) % 74, 18 + i % 4 * 4
+                d.ellipse(((x - r) * s, (y - r) * s, (x + r) * s, (y + r) * s), fill=(52, 132, 66) if i % 2 else (68, 150, 78), outline=INK, width=4 * s)
+        l = _isla_plana(f)
+        z = max(.02, k)
+        l = l.resize((int(l.width * z), int(l.height * z)), Image.BILINEAR)
+        im.paste(l, (round(w / 2 - l.width / 2), round(h / 2 - l.height / 2 + (1 - min(k, 1)) * -160)), l)
+    tag(im, w / 2, h * .70, "Isla de los Faisanes", ease((t - .7) / .3))
+    tag(im, w * .82, 16, "Campo de fútbol", ease((t - .3) / .3))
+    return im
+
+
+_ip = []
+
+
+def _isla_plana(f):
+    if not _ip:
+        _ip.append(S(556, 176, f))
+    return _ip[0]
+
+
+def desierta(it, t, w, h):
+    """La isla vista desde el río: árboles, el monumento y nadie."""
+    im = bg("rio", w, h).copy()
+    waves(im, h * .66, t, (66, 142, 186, 255), 5)
+    b = 3 * math.sin(t * 1.6)
+
+    def f(d, s):
+        d.ellipse((20 * s, 230 * s, 660 * s, 350 * s), fill=(222, 196, 130), outline=INK, width=7 * s)
+        d.ellipse((44 * s, 222 * s, 636 * s, 322 * s), fill=(98, 170, 88), outline=INK, width=6 * s)
+        for x, y, r in ((110, 150, 58), (190, 110, 74), (520, 116, 76), (600, 164, 52), (440, 160, 48)):
+            d.rectangle(((x - 9) * s, y * s, (x + 9) * s, 268 * s), fill=(112, 74, 44), outline=INK, width=5 * s)
+            d.ellipse(((x - r) * s, (y - r) * s, (x + r) * s, (y + r) * s), fill=(56, 138, 70), outline=INK, width=6 * s)
+        d.rectangle((292 * s, 236 * s, 372 * s, 268 * s), fill=(196, 196, 204), outline=INK, width=5 * s)
+        d.polygon([(306 * s, 236 * s), (314 * s, 110 * s), (350 * s, 110 * s), (358 * s, 236 * s)], fill=(222, 222, 230), outline=INK, width=6 * s)
+        d.line((320 * s, 150 * s, 344 * s, 150 * s), fill=INK, width=4 * s)
+        d.line((319 * s, 168 * s, 345 * s, 168 * s), fill=INK, width=4 * s)
+    if "isla" not in _des:
+        _des["isla"] = S(680, 360, f)
+    l = _des["isla"]
+    im.paste(l, (round(w / 2 - 340), round(h * .16 + b)), l)
+    waves(im, h * .86, t, (52, 126, 172, 235), 6, 1.8, 160, 1)
+    d = ImageDraw.Draw(im)
+    for i in range(3):                                        # pájaros
+        x, y = (t * 70 + i * 90) % (w + 120) - 60, 60 + i * 24 + 8 * math.sin(t * 3 + i)
+        v = 10 * math.sin(t * 9 + i)
+        d.line([(x - 18, y - v), (x, y), (x + 18, y - v)], fill=INK, width=5, joint="curve")
+    tag(im, w * .5, h - 56, "0 habitantes", ease((t - .7) / .3))
+    return im
+
+
+_des = {}
+
+
 def reyes(it, t, w, h):
     im = bg("rio", w, h).copy()
     waves(im, h * .72, t, (66, 142, 186, 255), 5)
@@ -295,17 +540,17 @@ def reyes(it, t, w, h):
     mu.draw(im, it["b"], w * .765, h, h * .93, t + .15, gest="senala_izq" if t % 4 > 2.2 else "quieto", seed=2)
     put(im, "isla", w / 2, h * .74 + 5 * math.sin(t * 2), 190)
     k = mu.spring(t - .5)
-    if t > .5:                                                # corazón: la boda
-        cx, cy, r = w / 2, h * .28 + 6 * math.sin(t * 3), 30 * k * (1 + .08 * math.sin(t * 7))
-        if r > 2:
-            def f(d, s):
-                q = r * s
-                c = 60 * s
-                d.ellipse((c - 1.0 * q, c - .9 * q, c + .05 * q, c + .15 * q), fill=RED)
-                d.ellipse((c - .05 * q, c - .9 * q, c + 1.0 * q, c + .15 * q), fill=RED)
-                d.polygon([(c - .93 * q, c - .1 * q), (c + .93 * q, c - .1 * q), (c, c + 1.05 * q)], fill=RED)
-            l = S(120, 120, f)
-            im.paste(l, (round(cx - 60), round(cy - 60)), l)
+    if t > .5:                                                # anillos: la boda de la hija de Felipe IV
+        def f(d, s):
+            for cx, cy in ((62, 74), (108, 74)):
+                d.ellipse(((cx - 36) * s, (cy - 36) * s, (cx + 36) * s, (cy + 36) * s), outline=INK, width=20 * s)
+                d.ellipse(((cx - 33) * s, (cy - 33) * s, (cx + 33) * s, (cy + 33) * s), outline=(250, 196, 60), width=13 * s)
+            d.polygon([(x * s, y * s) for x, y in ((90, 18), (126, 18), (134, 28), (108, 48), (82, 28))], fill=(150, 220, 246), outline=INK, width=4 * s)
+        l = S(170, 120, f)
+        z = max(.02, k)
+        l = l.resize((int(170 * z), int(120 * z)), Image.BILINEAR)
+        im.paste(l, (round(w / 2 - l.width / 2), round(h * .22 + 6 * math.sin(t * 3) - l.height / 2)), l)
+    tag(im, w / 2, h * .37, it.get("boda"), ease((t - .9) / .3))
     tag(im, w * .235, h - 56, it.get("na"), ease((t - .4) / .3))
     tag(im, w * .765, h - 56, it.get("nb"), ease((t - .6) / .3))
     return im
@@ -334,7 +579,7 @@ def naranjas(it, t, w, h):
     return im
 
 
-SC = {f.__name__: f for f in (surtidor, pase, playa, bombas, barco, reyes, naranjas)}
+SC = {f.__name__: f for f in (surtidor, pase, playa, bombas, barco, valla, iglesia, pergamino, campo, desierta, reyes, naranjas)}
 
 
 def scene(it, t, w, h):

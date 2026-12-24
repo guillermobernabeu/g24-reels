@@ -47,7 +47,14 @@
     0,
     1.2
    ],
-   "media": [],
+   "media": [
+    {
+     "clip": "media/clips/b52_repostaje.mp4",
+     "ss": 4.6,
+     "label": "Bombardero B-52",
+     "src": "FUERZA AÉREA DE EE. UU."
+    }
+   ],
    "cast": []
   },
   {
@@ -121,7 +128,20 @@
     0,
     1.08
    ],
-   "media": [],
+   "media": [
+    {
+     "clip": "media/clips/b52_repostaje.mp4",
+     "ss": 0,
+     "label": "Así reposta un B-52 (hoy)",
+     "src": "FUERZA AÉREA DE EE. UU."
+    },
+    {
+     "clip": "media/clips/b52_repostaje.mp4",
+     "ss": 7.4,
+     "label": "B-52 (imagen actual)",
+     "src": "FUERZA AÉREA DE EE. UU."
+    }
+   ],
    "cast": []
   },
   {
@@ -283,6 +303,11 @@
      "scene": "barco",
      "label": "Francisco Simó, pescador",
      "src": "ANIMACIÓN G24"
+    },
+    {
+     "image": "media/extra/palomares_bomba2.jpg",
+     "label": "La bomba, sacada del mar",
+     "src": "MARINA DE EE. UU."
     }
    ],
    "cast": []
@@ -459,11 +484,17 @@
     0,
     1.06
    ],
-   "media": [],
+   "media": [
+    {
+     "scene": "valla",
+     "label": "Palomares hoy",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
    "cast": []
   }
  ],
- "post": "☢️ 17 de enero de 1966: cuatro bombas nucleares caen sobre Palomares, un pueblo de Almería.\n\n• Tres en tierra y una en el mar. No hubo explosión nuclear\n• Dos soltaron plutonio\n• La del mar apareció casi 3 meses después, gracias a un pescador\n• Fraga se bañó allí para decir que era seguro\n• Parte de la tierra sigue contaminada y vallada\n\n¿Quién debería pagar la limpieza? 👇\n\nFuentes: Brookings, COPE, prensa. Caricaturas y animaciones: G24.\n#palomares #almeria #historia #españa #fraga #g24",
+ "post": "☢️ 17 de enero de 1966: cuatro bombas nucleares caen sobre Palomares, un pueblo de Almería.\n\n• Tres en tierra y una en el mar. No hubo explosión nuclear\n• Dos soltaron plutonio\n• La del mar apareció casi 3 meses después, gracias a un pescador\n• Fraga se bañó allí para decir que era seguro\n• Parte de la tierra sigue contaminada y vallada\n\n¿Quién debería pagar la limpieza? 👇\n\nFuentes: Brookings, COPE, prensa. Caricaturas y animaciones: G24. Fotos (Wikimedia Commons): U.S. Navy, Courtesy of the Natural Resources Defense Council.\n#palomares #almeria #historia #españa #fraga #g24",
  "cover_text": [
   "ALMERÍA, 17 ENERO 1966",
   "4 BOMBAS",
@@ -476,6 +507,5 @@
    "gest": "brazos",
    "mouth": "o"
   }
- ],
- "voz": "lucia"
+ ]
 }

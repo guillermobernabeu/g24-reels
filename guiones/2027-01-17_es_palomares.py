@@ -15,13 +15,13 @@ GUION = {
     "cover_cast": [{"who": "pescador", "x": 540, "gest": "brazos", "mouth": "o"}],
     "hook": {"cam": [-2.4, 37.7, 3400], "drift": [0, 0, 1.2], "countries": ["es"],
              "pins": [{"lon": PAL[0], "lat": PAL[1], "label": "PALOMARES", "at": 0.5}],
-             "media": [{"image": "IMG_BOMBA", "label": "Una de las bombas, recuperada", "src": "MARINA DE EE. UU."}],
+             "media": [{"clip": "media/clips/b52_repostaje.mp4", "ss": 4.6, "label": "Bombardero B-52", "src": "FUERZA AÉREA DE EE. UU."}],
              "lines": [{"text": "Hace sesenta y un años cayeron cuatro bombas nucleares sobre un pueblo de Almería.", "caption": "Hace 61 años cayeron 4 bombas nucleares sobre un pueblo de Almería.",
                         "keys": ["4", "bombas", "nucleares"]}]},
     "stories": [
         {"id": "avi", "place": "Palomares", "cam": [-2.0, 37.5, 4200], "drift": [0, 0, 1.08], "countries": ["es"],
          "pins": [{"lon": PAL[0], "lat": PAL[1], "label": "PALOMARES", "at": 0.1}],
-         "media": [{"clip": "CLIP_B52", "ss": 0, "label": "Un B-52 repostando en vuelo", "src": "FUERZA AÉREA DE EE. UU."}, {"image": "IMG_B52", "label": "Bombardero B-52", "src": "WIKIMEDIA COMMONS"}],
+         "media": [{"clip": "media/clips/b52_repostaje.mp4", "ss": 0, "label": "Así reposta un B-52 (hoy)", "src": "FUERZA AÉREA DE EE. UU."}, {"clip": "media/clips/b52_repostaje.mp4", "ss": 7.4, "label": "B-52 (imagen actual)", "src": "FUERZA AÉREA DE EE. UU."}],
          "lines": [
              {"text": "Dos aviones militares de Estados Unidos chocaron cuando uno le daba combustible al otro en pleno vuelo.", "keys": ["chocaron", "vuelo."],
               "card": title("Dos aviones chocan en el aire", "Fuentes: Brookings · archivo", "17 ENE 1966")},
@@ -35,7 +35,7 @@ GUION = {
              {"text": "Pero dos se rompieron y soltaron plutonio, que es radiactivo.", "caption": "Pero 2 se rompieron y soltaron plutonio, que es radiactivo.", "keys": ["plutonio,", "radiactivo."]}]},
         {"id": "pes", "place": "Mar de Almería", "cam": [-1.95, 37.35, 5000], "drift": [0, 0, 1.06], "countries": ["es"],
          "pins": [{"lon": PAL[0], "lat": PAL[1], "label": "PALOMARES", "at": 0.1}],
-         "media": [{"scene": "barco", "label": "Francisco Simó, pescador", "src": "ANIMACIÓN G24"}, {"image": "IMG_BOMBA2", "label": "La bomba, sacada del mar", "src": "MARINA DE EE. UU."}],
+         "media": [{"scene": "barco", "label": "Francisco Simó, pescador", "src": "ANIMACIÓN G24"}, {"image": "media/extra/palomares_bomba2.jpg", "label": "La bomba, sacada del mar", "src": "MARINA DE EE. UU."}],
          "lines": [
              {"text": "La del mar tardó casi tres meses en aparecer.", "caption": "La del mar tardó casi 3 meses en aparecer.", "keys": ["3", "meses"], "card": title("El pescador que vio caer la bomba", "Fuentes: Brookings · archivo", "1966")},
              {"text": "La encontraron gracias a un pescador que la vio caer. Desde entonces, todos lo llaman Paco el de la Bomba.", "keys": ["pescador", "Paco", "Bomba."]}]},
@@ -48,7 +48,7 @@ GUION = {
              {"text": "Y con él, el embajador de Estados Unidos.", "keys": ["embajador"]}]},
         {"id": "hoy", "place": "Palomares hoy", "cam": [-1.95, 37.4, 5200], "drift": [0, 0, 1.06], "countries": ["es"],
          "pins": [{"lon": PAL[0], "lat": PAL[1], "label": "PALOMARES", "at": 0.1}],
-         "media": [{"image": "IMG_PAL", "label": "Palomares", "src": "WIKIMEDIA COMMONS"}],
+         "media": [{"scene": "valla", "label": "Palomares hoy", "src": "ANIMACIÓN G24"}],
          "lines": [
              {"text": "Estados Unidos se llevó parte de la tierra. Pero la otra sigue ahí, contaminada y vallada.", "keys": ["sigue", "ahí,", "vallada."],
               "card": title("La tierra contaminada sigue allí", "Cifras aproximadas · Fuente: prensa", "HOY")},
@@ -57,5 +57,5 @@ GUION = {
     ],
     "post": "☢️ 17 de enero de 1966: cuatro bombas nucleares caen sobre Palomares, un pueblo de Almería.\n\n• Tres en tierra y una en el mar. No hubo explosión nuclear\n• Dos soltaron plutonio\n"
             "• La del mar apareció casi 3 meses después, gracias a un pescador\n• Fraga se bañó allí para decir que era seguro\n• Parte de la tierra sigue contaminada y vallada\n\n¿Quién debería pagar la limpieza? 👇\n\n"
-            "Fuentes: Brookings, COPE, prensa. Caricaturas y animaciones: G24.\n#palomares #almeria #historia #españa #fraga #g24",
+            "Fuentes: Brookings, COPE, prensa. Caricaturas y animaciones: G24. Fotos (Wikimedia Commons): U.S. Navy, Courtesy of the Natural Resources Defense Council.\n#palomares #almeria #historia #españa #fraga #g24",
 }

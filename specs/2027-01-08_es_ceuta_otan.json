@@ -52,7 +52,13 @@
     0,
     1.12
    ],
-   "media": [],
+   "media": [
+    {
+     "image": "media/extra/ceuta.jpg",
+     "label": "Ceuta",
+     "src": "WIKIMEDIA COMMONS"
+    }
+   ],
    "cast": []
   },
   {
@@ -115,9 +121,15 @@
    "media": [
     {
      "clip": "media/clips/brussels.mp4",
-     "ss": 1,
-     "label": "Bruselas, sede de la OTAN",
+     "ss": 10.4,
+     "label": "Bruselas",
      "src": "COMISIÓN EUROPEA"
+    },
+    {
+     "clip": "media/clips/otan_frio.mp4",
+     "ss": 15.5,
+     "label": "Maniobras en Noruega, 2026",
+     "src": "FUERZA AÉREA DE EE. UU."
     }
    ],
    "cast": [],
@@ -148,14 +160,6 @@
       "Canarias",
       "entra,"
      ]
-    },
-    {
-     "id": "sei3",
-     "text": "Ceuta y Melilla están en África, y el tratado no las nombra.",
-     "keys": [
-      "África,",
-      "nombra."
-     ]
     }
    ],
    "elements": {
@@ -168,24 +172,6 @@
      }
     ],
     "pins": [
-     {
-      "lon": -5.32,
-      "lat": 35.89,
-      "label": "CEUTA",
-      "at": {
-       "line": "sei3",
-       "off": 0.0
-      }
-     },
-     {
-      "lon": -2.94,
-      "lat": 35.29,
-      "label": "MELILLA",
-      "at": {
-       "line": "sei3",
-       "off": 0.4
-      }
-     },
      {
       "lon": -15.6,
       "lat": 28.1,
@@ -214,7 +200,71 @@
        20
       ],
       "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "image": "media/extra/melilla.jpg",
+     "label": "Melilla",
+     "src": "WIKIMEDIA COMMONS"
+    },
+    {
+     "image": "media/extra/ceuta.jpg",
+     "label": "Ceuta",
+     "src": "WIKIMEDIA COMMONS"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "afr",
+   "cam": [
+    -4.2,
+    35.8,
+    5200
+   ],
+   "lines": [
+    {
+     "id": "afr1",
+     "text": "Ceuta y Melilla están en África, y el tratado no las nombra.",
+     "keys": [
+      "África,",
+      "nombra."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CEUTA Y MELILLA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.32,
+      "lat": 35.89,
+      "label": "CEUTA",
+      "at": 0.2
      },
+     {
+      "lon": -2.94,
+      "lat": 35.29,
+      "label": "MELILLA",
+      "at": 0.5
+     }
+    ],
+    "cards": [
      {
       "type": "stat",
       "title": "¿Las cubre el tratado?",
@@ -234,7 +284,7 @@
       ],
       "note": "Artículo 6 del Tratado",
       "at": {
-       "line": "sei3",
+       "line": "afr1",
        "off": -0.1
       }
      }
@@ -315,7 +365,18 @@
     0,
     1.1
    ],
-   "media": [],
+   "media": [
+    {
+     "image": "media/extra/cumbre_madrid.jpg",
+     "label": "Cumbre de Madrid, 2022",
+     "src": "LA MONCLOA"
+    },
+    {
+     "image": "media/extra/cumbre_madrid2.jpg",
+     "label": "Cumbre de Madrid, 2022",
+     "src": "LA MONCLOA"
+    }
+   ],
    "cast": [
     {
      "who": "jens_stoltenberg",
@@ -409,7 +470,19 @@
     0,
     1.08
    ],
-   "media": [],
+   "media": [
+    {
+     "image": "media/extra/legion.jpg",
+     "label": "La Legión, octubre de 2026",
+     "src": "WIKIMEDIA COMMONS",
+     "focus_y": 0.12
+    },
+    {
+     "image": "media/extra/melilla.jpg",
+     "label": "Melilla",
+     "src": "WIKIMEDIA COMMONS"
+    }
+   ],
    "cast": [
     {
      "who": "marino_es",
@@ -417,7 +490,7 @@
       "line": "def1",
       "word": "España"
      },
-     "side": "der",
+     "side": "izq",
      "gest": "explica"
     }
    ]
@@ -477,7 +550,13 @@
     0,
     0.94
    ],
-   "media": [],
+   "media": [
+    {
+     "image": "media/extra/ceuta.jpg",
+     "label": "¿Tú qué opinas?",
+     "src": "WIKIMEDIA COMMONS"
+    }
+   ],
    "cast": [
     {
      "who": "jens_stoltenberg",
@@ -494,7 +573,7 @@
    ]
   }
  ],
- "post": "🇪🇸 Si atacan Ceuta o Melilla, ¿nos defiende la OTAN?\n\n• El artículo 6 del tratado no las nombra: están en África\n• Canarias sí entra, por ser islas al norte del Trópico de Cáncer\n• Stoltenberg, en 2022: es «una decisión política» de los aliados\n• Algunos expertos creen que sí estarían cubiertas\n\n¿Debería ponerlo por escrito? 👇\n\nFuentes: Tratado del Atlántico Norte, COPE, The Objective, The Conversation. Caricaturas y animaciones: G24.\n#ceuta #melilla #otan #españa #geopolitica #g24",
+ "post": "🇪🇸 Si atacan Ceuta o Melilla, ¿nos defiende la OTAN?\n\n• El artículo 6 del tratado no las nombra: están en África\n• Canarias sí entra, por ser islas al norte del Trópico de Cáncer\n• Stoltenberg, en 2022: es «una decisión política» de los aliados\n• Algunos expertos creen que sí estarían cubiertas\n\n¿Debería ponerlo por escrito? 👇\n\nFuentes: Tratado del Atlántico Norte, COPE, The Objective, The Conversation. Caricaturas y animaciones: G24. Fotos (Wikimedia Commons): Mario Sánchez Bueno (CC BY-SA 2.0), JJ Merelo (CC BY-SA 2.0), La Moncloa, Javier Perez Montes (CC BY-SA 4.0).\n#ceuta #melilla #otan #españa #geopolitica #g24",
  "cover_text": [
   "SI ATACAN",
   "CEUTA",
@@ -507,6 +586,5 @@
    "gest": "duda",
    "mouth": "o"
   }
- ],
- "voz": "lucia"
+ ]
 }
