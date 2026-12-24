@@ -221,7 +221,7 @@ class Video7(e5.Video5):
         for ar in el.get("arcs", []):
             e4.arc4(img, ar["from"], ar["to"], c, t - self.at(s, ar.get("at", 0.3)), ar.get("dur", 1.2), ar.get("lift", 0.22))
         for p in el.get("pins", []):
-            ta = t - self.at(s, p.get("at", 0.9))
+            ta = t - max(self.at(s, p.get("at", 0.9)), self.cover_until - 0.1 if s is st[0] and self.spec.get("cover", True) else 0)   # nunca detrás del texto de portada
             if ta > 0:
                 e3.pin(img, e5.project5(p["lon"], p["lat"], c), p["label"], p.get("sub"), ta)
         cover_on = t < self.cover_until and self.spec.get("cover", True)
