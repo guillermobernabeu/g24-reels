@@ -28,7 +28,7 @@ GUION = {
              {"text": "Murieron siete militares. En el pueblo, ningún vecino.", "caption": "Murieron 7 militares. En el pueblo, ningún vecino.", "keys": ["7", "ningún"]}]},
         {"id": "bom", "place": "Palomares", "cam": [-1.9, 37.4, 5200], "drift": [0, 0, 1.06], "countries": ["es"],
          "pins": [{"lon": PAL[0], "lat": PAL[1], "label": "PALOMARES", "at": 0.1}],
-         "media": [{"scene": "bombas", "label": "Dónde cayeron", "src": "ANIMACIÓN G24"}],
+         "media": [{"scene": "bombas", "nube": 5.9, "label": "Dónde cayeron", "src": "ANIMACIÓN G24"}],
          "lines": [
              {"text": "Tres bombas cayeron en tierra y una en el mar. Ninguna hizo explosión nuclear.", "caption": "3 bombas cayeron en tierra y 1 en el mar. Ninguna hizo explosión nuclear.",
               "keys": ["3", "1", "Ninguna"], "card": title("Tres en tierra y una en el mar", "Fuentes: Brookings · archivo")},

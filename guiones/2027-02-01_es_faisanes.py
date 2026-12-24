@@ -35,7 +35,7 @@ GUION = {
               "caption": "Un año después, el rey Felipe IV entregó aquí a su hija para casarla con Luis XIV, el rey de Francia.", "keys": ["Felipe", "IV", "Luis", "XIV,"]}]},
         {"id": "tur", "place": "Seis meses cada uno", "cam": [-1.75, 43.35, 5200], "drift": [0, 0, 1.08], "countries": ["es", "fr"],
          "pins": [{"lon": ISL[0], "lat": ISL[1], "label": "ISLA DE LOS FAISANES", "at": 0.1}],
-         "media": [{"scene": "pase", "a": "marino_fr", "b": "marino_es", "na": "Francia", "nb": "España", "obj": "isla", "fondo": "rio", "label": "El traspaso", "src": "ANIMACIÓN G24"}],
+         "media": [{"image": "media/extra/faisanes1.jpg", "label": "Isla de los Faisanes", "src": "WIKIMEDIA COMMONS"}, {"scene": "pase", "at": {"line": "tur2", "off": 0}, "a": "marino_fr", "b": "marino_es", "na": "Francia", "nb": "España", "obj": "isla", "fondo": "rio", "label": "El traspaso", "src": "ANIMACIÓN G24"}],
          "lines": [
              {"text": "La isla es de los dos países a la vez, y se turnan para cuidarla.", "keys": ["dos", "turnan"], "card": title("Seis meses tú, seis meses yo", "Fuente: Tratado de Bayona, 1856")},
              {"text": "España, de febrero a julio. Francia, de agosto a enero. Y el relevo lo hacen marinos de los dos países.", "keys": ["febrero", "julio.", "agosto", "enero."]}]},

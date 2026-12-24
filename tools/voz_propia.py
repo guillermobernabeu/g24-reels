@@ -8,14 +8,15 @@ Qwen3-TTS (Apache 2.0) la repite en cada frase y Whisper comprueba que se entien
   ~/.voz-g24/bin/python tools/voz_propia.py specs/X.json fi1 kie2   # regraba solo esas
 
 Deja los mp3 en v3/X/voz/ y en voz/X/ (para el commit) y pone "tempo": 1.0 en el spec: Lucía ya habla rápido.
-Las frases que ya están en voz/X/ no se repiten. Sale con error si alguna frase no se entiende tras 3 intentos.
+Las frases que ya están en voz/X/ no se repiten. Sale con error si alguna frase no se entiende tras 6 intentos, o si acaba cortada (voz aún sonando al final).
 No la ejecutes a la vez que un render: se frenan mucho entre sí.
 """
 import difflib, json, os, re, shutil, subprocess, sys, tempfile, time, unicodedata
 
 os.environ.setdefault("HF_HUB_DISABLE_XET", "1")
 B = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VOZ, LOTE, INTENTOS, MINIMO = "lucia", 6, 3, 0.80
+sys.path.insert(0, B)
+VOZ, LOTE, INTENTOS, MINIMO = "lucia", 6, 6, 0.80
 
 UNI = "cero uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciseis diecisiete dieciocho diecinueve veinte".split()
 UNI += ["veintiuno", "veintidos", "veintitres", "veinticuatro", "veinticinco", "veintiseis", "veintisiete", "veintiocho", "veintinueve"]
@@ -53,6 +54,7 @@ def main(path, only):
     import numpy as np
     import soundfile as sf
     import torch
+    from voz_corte import final_cortado
     from faster_whisper import WhisperModel
     from qwen_tts import Qwen3TTSModel
     spec = json.load(open(path))
@@ -78,7 +80,9 @@ def main(path, only):
             t0 = time.time()
             torch.manual_seed(24 + n + (int(t0) if only else 0))      # al regrabar a mano tiene que salir otra toma
             wavs, sr = tts.generate_voice_clone(text=[texts[i] for i in ids], language=["Spanish"] * len(ids),
-                                                voice_clone_prompt=voice * len(ids))
+                                                voice_clone_prompt=voice * len(ids),
+                                                # tope: ~12,5 códigos por segundo; sin él, una toma que no termina frena el lote varios minutos
+                                                max_new_tokens=60 + int(1.6 * max(len(texts[i]) for i in ids)))
             for i, w in zip(ids, wavs):
                 with tempfile.NamedTemporaryFile(suffix=".wav") as f:
                     sf.write(f.name, w, sr)
@@ -87,11 +91,13 @@ def main(path, only):
                     segs, _ = asr.transcribe(np.frombuffer(raw, np.float32), language="es")
                     heard = " ".join(s.text.strip() for s in segs)
                     ok = parecido(texts[i], heard)
-                    if ok >= MINIMO:
+                    fin = parecido(texts[i].split()[-1], (heard.split() or [""])[-1]) >= 0.75
+                    corte = final_cortado(np.asarray(w, np.float32), sr)
+                    if ok >= MINIMO and fin and not corte:
                         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", f.name, "-b:a", "192k", f"{keep}/{i}.mp3"], check=True)
                     else:
                         fail.append(i)
-                print(f"{i}: {len(w) / sr:.1f} s, se entiende {ok:.0%}" + ("" if ok >= 0.93 else f" | oído: {heard}"), flush=True)
+                print(f"{i}: {len(w) / sr:.1f} s, se entiende {ok:.0%}" + (" | FINAL CORTADO, se regraba" if corte else "") + ("" if ok >= 0.93 and fin else f" | oído: {heard}"), flush=True)
             print(f"  lote en {time.time() - t0:.0f} s", flush=True)
         todo = fail
         if not todo:
@@ -102,7 +108,7 @@ def main(path, only):
     spec["voz"], spec["tempo"] = VOZ, 1.0
     json.dump(spec, open(path, "w"), ensure_ascii=False, indent=1)
     if todo:
-        sys.exit(f"NO SE ENTIENDEN tras {INTENTOS} intentos: {', '.join(todo)}. Reescribe esas frases y vuelve a ejecutar.")
+        sys.exit(f"NO SE ENTIENDEN O ACABAN CORTADAS tras {INTENTOS} intentos: {', '.join(todo)}. Reescribe esas frases y vuelve a ejecutar.")
     print("VOZ COMPLETA")
 
 

@@ -220,6 +220,7 @@
    "media": [
     {
      "scene": "bombas",
+     "nube": 5.9,
      "label": "Dónde cayeron",
      "src": "ANIMACIÓN G24"
     }

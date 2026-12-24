@@ -40,7 +40,7 @@ GUION = {
              {"text": "Ganó España y se quedó con Olivenza.", "keys": ["Ganó", "Olivenza."]}]},
         {"id": "vie", "place": "Viena", "focus": [16.37, 48.2], "zoom": 1800, "drift": [0, 0, 1.08], "countries": ["at"],
          "pins": [{"lon": 16.37, "lat": 48.2, "label": "VIENA", "at": 0.5}],
-         "media": [{"scene": "pergamino", "titulo": "CONGRESO DE VIENA", "sub": "Artículo 105 · 1815", "sellos": [{"text": "FIRMADO", "t": 4.5, "color": "verde"}, {"text": "SIN DEVOLVER", "t": 5.5}], "label": "El acuerdo de 1815", "src": "ANIMACIÓN G24"}],
+         "media": [{"scene": "pergamino", "titulo": "CONGRESO DE VIENA", "sub": "Artículo 105 · 1815", "sellos": [{"text": "FIRMADO", "t": 5.6, "color": "verde"}, {"text": "SIN DEVOLVER", "t": 7.1}], "label": "El acuerdo de 1815", "src": "ANIMACIÓN G24"}],
          "lines": [
              {"text": "Años después, en el Congreso de Viena, las potencias de Europa pidieron que la devolviera.", "keys": ["Viena,", "devolviera."],
               "card": title("Europa pidió devolverla", "Fuente: Congreso de Viena, artículo 105", "1815")},
@@ -58,7 +58,7 @@ GUION = {
         {"id": "q", "place": "Olivenza", "cam": [-7.1, 38.85, 4200], "drift": [0, 0, 0.94], "countries": ["es", "pt"],
          "pins": [{"lon": OLI[0], "lat": OLI[1], "label": "OLIVENZA", "at": 0.1}],
          "cast": [{"who": "nuno_melo", "at": {"line": "q2", "off": -0.2}, "side": "izq", "gest": "senala"}, {"who": "manuel_godoy", "at": {"line": "q2", "off": 0.1}, "side": "der", "gest": "senala_izq"}],
-         "media": [{"image": "media/extra/olivenza1.jpg", "label": "Olivenza, Badajoz", "src": "WIKIMEDIA COMMONS"}],
+         "media": [{"image": "media/extra/olivenza1.jpg", "label": "Olivenza, Badajoz", "src": "WIKIMEDIA COMMONS"}, {"image": "media/extra/olivenza4.jpg", "label": "Olivenza", "src": "WIKIMEDIA COMMONS", "at": {"line": "q2", "off": 0}}],
          "lines": [{"text": "Hoy allí se vive tranquilo, y más de mil vecinos han pedido también el pasaporte portugués.", "caption": "Hoy allí se vive tranquilo, y más de 1.000 vecinos han pedido también el pasaporte portugués.", "keys": ["1.000", "pasaporte"],
                     "card": title("¿La dejamos como está?", "Fuente: EscapadaRural")},
                    {"text": "¿Tú la dejarías como está o preguntarías a los vecinos? Te leo en comentarios.", "keys": ["dejarías", "preguntarías", "comentarios."]}]},

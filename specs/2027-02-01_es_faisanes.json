@@ -347,7 +347,16 @@
    ],
    "media": [
     {
+     "image": "media/extra/faisanes1.jpg",
+     "label": "Isla de los Faisanes",
+     "src": "WIKIMEDIA COMMONS"
+    },
+    {
      "scene": "pase",
+     "at": {
+      "line": "tur2",
+      "off": 0
+     },
      "a": "marino_fr",
      "b": "marino_es",
      "na": "Francia",

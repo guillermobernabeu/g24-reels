@@ -797,7 +797,10 @@ class Video:
             whoosh[i:i + L] += (x / np.abs(x).max() * np.sin(np.pi * np.arange(L) / L) ** 2)[:n - i]
         music = 0.10 * music + 0.16 * kick + 0.22 * whoosh
         music *= np.clip(np.minimum(t / 0.6, (self.total - t) / 1.2), 0, 1)
-        env = np.convolve(np.abs(voice), np.ones(int(0.25 * SR)) / int(0.25 * SR), mode="same")
+        k = int(0.25 * SR)                                # media móvil con suma acumulada (la convolución tardaba más de un minuto)
+        c = np.concatenate([[0.0], np.cumsum(np.abs(voice), dtype=np.float64)])
+        i = np.arange(len(voice)) + (k - 1) // 2 + 1
+        env = (c[np.clip(i, 0, len(voice))] - c[np.clip(i - k, 0, len(voice))]) / k
         mix = voice * 0.9 + music * (1 - 0.45 * np.clip(env / 0.05, 0, 1))
         mix /= np.abs(mix).max() / 0.9
         p = os.path.join(self.dir, "mix.wav")

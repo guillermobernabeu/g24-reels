@@ -16,8 +16,11 @@ import engine4 as e4
 import engine5 as e5
 import escenas
 import munecos as mu
+import voz_corte
 from engine3 import W, H, FPS, F, RED, tw, ease, wrap
 
+e3.trim_silence = voz_corte.recorta     # el recorte antiguo se comía el final de las palabras de Lucía
+e3.GAP = 0.10
 SCENE_H = 506
 e5.MW, e5.MX0 = 840, (W - 840) // 2      # ventana algo más grande que en v5
 WIPE = 0.34

@@ -362,12 +362,12 @@
      "sellos": [
       {
        "text": "FIRMADO",
-       "t": 4.5,
+       "t": 5.6,
        "color": "verde"
       },
       {
        "text": "SIN DEVOLVER",
-       "t": 5.5
+       "t": 7.1
       }
      ],
      "label": "El acuerdo de 1815",
@@ -578,6 +578,15 @@
      "image": "media/extra/olivenza1.jpg",
      "label": "Olivenza, Badajoz",
      "src": "WIKIMEDIA COMMONS"
+    },
+    {
+     "image": "media/extra/olivenza4.jpg",
+     "label": "Olivenza",
+     "src": "WIKIMEDIA COMMONS",
+     "at": {
+      "line": "q2",
+      "off": 0
+     }
     }
    ],
    "cast": [

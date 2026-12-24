@@ -36,6 +36,9 @@ def mirror(s):
 
 # ---------------- cabeza ----------------
 def face_pts(c):
+    if c.get("contorno"):                   # contorno propio: mitad derecha, de la frente a la barbilla
+        h = c["contorno"]
+        return [(450, h[0][1] - 24)] + [(450 + x, y) for x, y in h] + [(450, c["cara"][4])] + [(450 - x, y) for x, y in reversed(h)]
     tw, cw, jw, qw, ch = c["cara"]          # semianchos: sien, pómulo, mandíbula, barbilla; y de la barbilla
     half = [(tw * 0.62, 172), (tw * 0.95, 240), (tw, 320), (cw, 420), (jw, 505), (qw, ch - 14)]
     return [(450, 150)] + [(450 + x, y) for x, y in half] + [(450, ch)] + [(450 - x, y) for x, y in reversed(half)]
@@ -88,6 +91,9 @@ def eyes(c, closed=False):
 
 
 def brows(c):
+    if c.get("cejas_d"):                    # cejas rellenas con forma propia (lado derecho)
+        d, col = c["cejas_d"]
+        return mirror(P(d, col, w=6))
     ex, ey, rx, ry, _ = c.get("ojos", (68, 345, 36, 30, 0.2))
     g, tilt, col = c.get("cejas", (20, 6, "#3a2a22"))   # grosor, inclinación (+ = hacia dentro abajo), color
     y = ey - ry - 26
@@ -98,7 +104,11 @@ def brows(c):
 
 def mouth(c, k):
     y, w = c.get("boca", (515, 62))
-    lip = c.get("labio", "#b8574f")
+    if k == "s" and c.get("labios"):        # boca cerrada con labios y comisuras marcadas
+        lip = c["labios"]
+        s = P(f"M{450 - w},{y - 4} Q{450 - w * 0.45},{y + 5} {450 - 13},{y - 2} Q450,{y + 3} {450 + 13},{y - 2} Q{450 + w * 0.45},{y + 5} {450 + w},{y - 4} Q{450 + w * 0.5},{y + 27} 450,{y + 28} Q{450 - w * 0.5},{y + 27} {450 - w},{y - 4}Z", lip, w=5, stroke=dark(lip, 0.6))
+        s += P(f"M{450 - w - 4},{y - 9} Q{450 - w * 0.5},{y + 12} 450,{y + 11} Q{450 + w * 0.5},{y + 12} {450 + w + 4},{y - 9}", w=8)
+        return s + mirror(P(f"M{450 + w - 2},{y - 18} q12,8 8,20", w=6))
     if k == "s":
         s = P(f"M{450 - w},{y - 6} Q450,{y + 34} {450 + w},{y - 6}", w=9) + P(f"M{450 - w - 8},{y - 16} q0,12 12,16", w=7) + P(f"M{450 + w + 8},{y - 16} q0,12 -12,16", w=7)
         return s + P(f"M{450 - w * 0.4},{y + 32} q{w * 0.4},9 {w * 0.8},0", stroke=dark(c["piel"], 0.7), w=5)
