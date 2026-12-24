@@ -780,6 +780,11 @@ class Video:
         voice = voice[:int(self.total * SR)]
         n = len(voice)
         voice /= np.abs(voice).max()
+        w = int(0.12 * SR)                            # sube un poco las sílabas flojas (finales de frase) para que la música no las tape
+        c = np.cumsum(np.concatenate([np.zeros(w // 2), voice.astype(np.float64) ** 2, np.zeros(w - w // 2)]))
+        lev = np.sqrt(np.maximum(c[w:] - c[:-w], 0)[:n] / w)
+        voice = (voice * np.where(lev > 0.003, np.clip((0.12 / np.maximum(lev, 1e-4)) ** 0.4, 1, 2), 1)).astype(np.float32)
+        voice /= np.abs(voice).max()
         t = np.arange(n) / SR
         rng = np.random.default_rng(3)
         pad = sum(np.sin(2 * np.pi * f * t + 0.5 * np.sin(2 * np.pi * 0.13 * t * (j + 1))) for j, f in enumerate([110, 130.8, 164.8])) / 3
@@ -828,13 +833,15 @@ class Video:
         return out
 
 
-def trim_silence(a, sr, thr=0.012, keep=0.07):
-    """Recorta silencios al principio y al final, y acorta pausas internas largas."""
+def trim_silence(a, sr, thr=0.0012, keep=0.11):
+    """Recorta silencios al principio y al final, y acorta pausas internas largas.
+
+    El umbral es bajo a propósito: Lucía baja la voz al final de cada frase y con 0.012 se perdía la última palabra."""
     env = np.convolve(np.abs(a), np.ones(int(0.01 * sr)) / int(0.01 * sr), mode="same")
     loud = env > thr
     if not loud.any():
         return a
-    i0 = max(0, np.argmax(loud) - int(0.02 * sr)); i1 = min(len(a), len(a) - np.argmax(loud[::-1]) + int(0.04 * sr))
+    i0 = max(0, np.argmax(loud) - int(0.02 * sr)); i1 = min(len(a), len(a) - np.argmax(loud[::-1]) + int(0.12 * sr))
     a, loud = a[i0:i1], loud[i0:i1]
     out, i, maxgap = [], 0, int(keep * sr)
     while i < len(a):
