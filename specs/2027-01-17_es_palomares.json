@@ -1,0 +1,481 @@
+{
+ "name": "2027-01-17_es_palomares",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -2.4,
+    37.7,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Hace sesenta y un años cayeron cuatro bombas nucleares sobre un pueblo de Almería.",
+     "keys": [
+      "4",
+      "bombas",
+      "nucleares"
+     ],
+     "caption": "Hace 61 años cayeron 4 bombas nucleares sobre un pueblo de Almería."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.8,
+      "lat": 37.25,
+      "label": "PALOMARES",
+      "at": 0.5
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.2
+   ],
+   "media": [],
+   "cast": []
+  },
+  {
+   "id": "avi",
+   "cam": [
+    -2.0,
+    37.5,
+    4200
+   ],
+   "lines": [
+    {
+     "id": "avi1",
+     "text": "Dos aviones militares de Estados Unidos chocaron cuando uno le daba combustible al otro en pleno vuelo.",
+     "keys": [
+      "chocaron",
+      "vuelo."
+     ]
+    },
+    {
+     "id": "avi2",
+     "text": "Murieron siete militares. En el pueblo, ningún vecino.",
+     "keys": [
+      "7",
+      "ningún"
+     ],
+     "caption": "Murieron 7 militares. En el pueblo, ningún vecino."
+    }
+   ],
+   "elements": {
+    "pill": "PALOMARES",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.8,
+      "lat": 37.25,
+      "label": "PALOMARES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "17 ENE 1966",
+      "headline": "Dos aviones chocan en el aire",
+      "note5": "Fuentes: Brookings · archivo",
+      "at": {
+       "line": "avi1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [],
+   "cast": []
+  },
+  {
+   "id": "bom",
+   "cam": [
+    -1.9,
+    37.4,
+    5200
+   ],
+   "lines": [
+    {
+     "id": "bom1",
+     "text": "Tres bombas cayeron en tierra y una en el mar. Ninguna hizo explosión nuclear.",
+     "keys": [
+      "3",
+      "1",
+      "Ninguna"
+     ],
+     "caption": "3 bombas cayeron en tierra y 1 en el mar. Ninguna hizo explosión nuclear."
+    },
+    {
+     "id": "bom2",
+     "text": "Pero dos se rompieron y soltaron plutonio, que es radiactivo.",
+     "keys": [
+      "plutonio,",
+      "radiactivo."
+     ],
+     "caption": "Pero 2 se rompieron y soltaron plutonio, que es radiactivo."
+    }
+   ],
+   "elements": {
+    "pill": "PALOMARES",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.8,
+      "lat": 37.25,
+      "label": "PALOMARES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "Tres en tierra y una en el mar",
+      "note5": "Fuentes: Brookings · archivo",
+      "at": {
+       "line": "bom1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.06
+   ],
+   "media": [
+    {
+     "scene": "bombas",
+     "label": "Dónde cayeron",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pes",
+   "cam": [
+    -1.95,
+    37.35,
+    5000
+   ],
+   "lines": [
+    {
+     "id": "pes1",
+     "text": "La del mar tardó casi tres meses en aparecer.",
+     "keys": [
+      "3",
+      "meses"
+     ],
+     "caption": "La del mar tardó casi 3 meses en aparecer."
+    },
+    {
+     "id": "pes2",
+     "text": "La encontraron gracias a un pescador que la vio caer. Desde entonces, todos lo llaman Paco el de la Bomba.",
+     "keys": [
+      "pescador",
+      "Paco",
+      "Bomba."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MAR DE ALMERÍA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.8,
+      "lat": 37.25,
+      "label": "PALOMARES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1966",
+      "headline": "El pescador que vio caer la bomba",
+      "note5": "Fuentes: Brookings · archivo",
+      "at": {
+       "line": "pes1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.06
+   ],
+   "media": [
+    {
+     "scene": "barco",
+     "label": "Francisco Simó, pescador",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ban",
+   "cam": [
+    -1.9,
+    37.4,
+    4600
+   ],
+   "lines": [
+    {
+     "id": "ban1",
+     "text": "Para demostrar que el agua era segura, el ministro Manuel Fraga se bañó allí delante de las cámaras.",
+     "keys": [
+      "Fraga",
+      "bañó"
+     ]
+    },
+    {
+     "id": "ban2",
+     "text": "Y con él, el embajador de Estados Unidos.",
+     "keys": [
+      "embajador"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "PLAYA DE PALOMARES",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.8,
+      "lat": 37.25,
+      "label": "PALOMARES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MAR 1966",
+      "headline": "El baño más famoso de España",
+      "note5": "Fuente: COPE · archivo",
+      "at": {
+       "line": "ban1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.06
+   ],
+   "media": [
+    {
+     "scene": "playa",
+     "a": "manuel_fraga",
+     "b": "embajador_duke",
+     "na": "Manuel Fraga",
+     "nb": "Embajador Duke",
+     "label": "Marzo de 1966",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    -1.95,
+    37.4,
+    5200
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Estados Unidos se llevó parte de la tierra. Pero la otra sigue ahí, contaminada y vallada.",
+     "keys": [
+      "sigue",
+      "ahí,",
+      "vallada."
+     ]
+    },
+    {
+     "id": "hoy2",
+     "text": "¿Quién debería pagar la limpieza, España o Estados Unidos? Te leo en comentarios.",
+     "keys": [
+      "pagar",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "PALOMARES HOY",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.8,
+      "lat": 37.25,
+      "label": "PALOMARES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "La tierra contaminada sigue allí",
+      "note5": "Cifras aproximadas · Fuente: prensa",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "stat",
+      "title": "Lo que queda por limpiar",
+      "rows": [
+       [
+        "TIERRA",
+        "unos 50.000 m³"
+       ],
+       [
+        "VALLADO",
+        "unas 40 hectáreas"
+       ]
+      ],
+      "note": "Cifras aproximadas",
+      "at": {
+       "line": "hoy2",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.06
+   ],
+   "media": [],
+   "cast": []
+  }
+ ],
+ "post": "☢️ 17 de enero de 1966: cuatro bombas nucleares caen sobre Palomares, un pueblo de Almería.\n\n• Tres en tierra y una en el mar. No hubo explosión nuclear\n• Dos soltaron plutonio\n• La del mar apareció casi 3 meses después, gracias a un pescador\n• Fraga se bañó allí para decir que era seguro\n• Parte de la tierra sigue contaminada y vallada\n\n¿Quién debería pagar la limpieza? 👇\n\nFuentes: Brookings, COPE, prensa. Caricaturas y animaciones: G24.\n#palomares #almeria #historia #españa #fraga #g24",
+ "cover_text": [
+  "ALMERÍA, 17 ENERO 1966",
+  "4 BOMBAS",
+  "NUCLEARES SOBRE UN PUEBLO"
+ ],
+ "cover_cast": [
+  {
+   "who": "pescador",
+   "x": 540,
+   "gest": "brazos",
+   "mouth": "o"
+  }
+ ],
+ "voz": "lucia"
+}

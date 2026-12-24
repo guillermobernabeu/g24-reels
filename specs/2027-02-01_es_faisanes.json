@@ -1,0 +1,434 @@
+{
+ "name": "2027-02-01_es_faisanes",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -1.2,
+    43.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Hoy, una isla pasa de manos francesas a españolas. Y en agosto volverá a ser de Francia.",
+     "keys": [
+      "isla",
+      "españolas.",
+      "agosto"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.7655,
+      "lat": 43.3427,
+      "label": "ISLA DE LOS FAISANES",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.2
+   ],
+   "media": [],
+   "cast": []
+  },
+  {
+   "id": "don",
+   "cam": [
+    -1.75,
+    43.35,
+    6000
+   ],
+   "lines": [
+    {
+     "id": "don1",
+     "text": "Es la isla de los Faisanes. Está en un río, entre Irún y Hendaya, y es más pequeña que un campo de fútbol.",
+     "keys": [
+      "Faisanes.",
+      "campo",
+      "fútbol."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "IRÚN Y HENDAYA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.7655,
+      "lat": 43.3427,
+      "label": "ISLA DE LOS FAISANES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "Una isla mínima entre dos países",
+      "note5": "Fuentes: El Orden Mundial · 3Cat",
+      "at": {
+       "line": "don1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [],
+   "cast": []
+  },
+  {
+   "id": "paz",
+   "cam": [
+    -1.4,
+    43.6,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "paz1",
+     "text": "En mil seiscientos cincuenta y nueve, España y Francia firmaron aquí la paz, después de veinticuatro años de guerra.",
+     "keys": [
+      "1659,",
+      "paz,",
+      "24"
+     ],
+     "caption": "En 1659, España y Francia firmaron aquí la paz, después de 24 años de guerra."
+    },
+    {
+     "id": "paz2",
+     "text": "Un año después, el rey Felipe Cuarto entregó aquí a su hija para casarla con Luis Catorce, el rey de Francia.",
+     "keys": [
+      "Felipe",
+      "IV",
+      "Luis",
+      "XIV,"
+     ],
+     "caption": "Un año después, el rey Felipe IV entregó aquí a su hija para casarla con Luis XIV, el rey de Francia."
+    }
+   ],
+   "elements": {
+    "pill": "1659",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.7655,
+      "lat": 43.3427,
+      "label": "ISLA DE LOS FAISANES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1659",
+      "headline": "Aquí se firmó la paz con Francia",
+      "note5": "Fuente: Paz de los Pirineos",
+      "at": {
+       "line": "paz1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "reyes",
+     "a": "felipe_iv",
+     "b": "luis_xiv",
+     "na": "Felipe IV",
+     "nb": "Luis XIV",
+     "at": {
+      "line": "paz2",
+      "off": 0
+     },
+     "label": "Junio de 1660",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "tur",
+   "cam": [
+    -1.75,
+    43.35,
+    5200
+   ],
+   "lines": [
+    {
+     "id": "tur1",
+     "text": "La isla es de los dos países a la vez, y se turnan para cuidarla.",
+     "keys": [
+      "dos",
+      "turnan"
+     ]
+    },
+    {
+     "id": "tur2",
+     "text": "España, de febrero a julio. Francia, de agosto a enero. Y el relevo lo hacen marinos de los dos países.",
+     "keys": [
+      "febrero",
+      "julio.",
+      "agosto",
+      "enero."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SEIS MESES CADA UNO",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.7655,
+      "lat": 43.3427,
+      "label": "ISLA DE LOS FAISANES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "Seis meses tú, seis meses yo",
+      "note5": "Fuente: Tratado de Bayona, 1856",
+      "at": {
+       "line": "tur1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pase",
+     "a": "marino_fr",
+     "b": "marino_es",
+     "na": "Francia",
+     "nb": "España",
+     "obj": "isla",
+     "fondo": "rio",
+     "label": "El traspaso",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -1.6,
+    43.4,
+    4200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "Allí no vive nadie. Solo hay árboles y un monumento que recuerda la paz.",
+     "keys": [
+      "nadie.",
+      "monumento"
+     ]
+    },
+    {
+     "id": "q2",
+     "text": "¿Qué otro sitio compartirías así? Te leo en comentarios.",
+     "keys": [
+      "compartirías",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ISLA DE LOS FAISANES",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.7655,
+      "lat": 43.3427,
+      "label": "ISLA DE LOS FAISANES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Quién vive en la isla? Nadie",
+      "note5": "Fuente: Muy Interesante",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.94
+   ],
+   "media": [],
+   "cast": [
+    {
+     "who": "marino_es",
+     "at": {
+      "line": "q2",
+      "off": -0.1
+     },
+     "side": "der",
+     "gest": "saluda"
+    },
+    {
+     "who": "marino_fr",
+     "at": {
+      "line": "q2",
+      "off": 0.2
+     },
+     "side": "izq",
+     "gest": "explica"
+    }
+   ]
+  }
+ ],
+ "post": "🏝️ Hoy, 1 de febrero, esta isla pasa de Francia a España. En agosto volverá a Francia.\n\n• Isla de los Faisanes, entre Irún y Hendaya\n• Aquí se firmó la Paz de los Pirineos en 1659\n• España la cuida de febrero a julio; Francia, de agosto a enero\n• No vive nadie\n\n¿Qué otro sitio compartirías así? 👇\n\nFuentes: El Orden Mundial, 3Cat, Muy Interesante. Caricaturas y animaciones: G24.\n#isladelosfaisanes #irun #hendaya #curiosidades #españa #francia #g24",
+ "cover_text": [
+  "ESTA ISLA CAMBIA DE PAÍS",
+  "CADA 6 MESES",
+  "ESPAÑA ⇄ FRANCIA"
+ ],
+ "cover_cast": [
+  {
+   "who": "marino_es",
+   "x": 320,
+   "gest": "senala"
+  },
+  {
+   "who": "marino_fr",
+   "x": 760,
+   "gest": "senala_izq"
+  }
+ ],
+ "voz": "lucia"
+}

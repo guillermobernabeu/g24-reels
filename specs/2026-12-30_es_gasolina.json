@@ -1,0 +1,514 @@
+{
+ "name": "2026-12-30_es_gasolina",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40.2,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El uno de enero, llenar el depósito te va a costar más. ¿Cuánto? Te lo explico.",
+     "keys": [
+      "costar",
+      "más.",
+      "¿Cuánto?"
+     ],
+     "caption": "El 1 de enero, llenar el depósito te va a costar más. ¿Cuánto? Te lo explico."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "surtidor",
+     "from": 0,
+     "to": 50,
+     "unit": "LITROS",
+     "gest": "duda",
+     "label": "Gasolina en enero",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "des",
+   "cam": [
+    -3.7,
+    40.0,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "des1",
+     "text": "Hasta ahora, el Estado te quitaba veinte céntimos de impuestos por cada litro.",
+     "keys": [
+      "20",
+      "céntimos"
+     ],
+     "caption": "Hasta ahora, el Estado te quitaba 20 céntimos de impuestos por cada litro."
+    },
+    {
+     "id": "des2",
+     "text": "Pero el Gobierno en funciones de Pedro Sánchez ha recortado la ayuda a la gasolina: en enero serán quince.",
+     "keys": [
+      "recortado",
+      "15."
+     ],
+     "caption": "Pero el Gobierno en funciones de Pedro Sánchez ha recortado la ayuda a la gasolina: en enero serán 15."
+    },
+    {
+     "id": "des3",
+     "text": "El diésel se queda igual, con veinte.",
+     "keys": [
+      "diésel",
+      "igual,"
+     ],
+     "caption": "El diésel se queda igual, con 20."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ENE 2027",
+      "headline": "En enero baja la ayuda a la gasolina",
+      "note5": "Fuentes: BOE, RDL 49/2026 · Motorpasión",
+      "at": {
+       "line": "des1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "stat",
+      "title": "Rebaja por litro",
+      "rows": [
+       [
+        "GASOLINA",
+        "de 20 a 15 cént."
+       ],
+       [
+        "DIÉSEL",
+        "sigue en 20 cént."
+       ]
+      ],
+      "note": "Hasta el 31 de enero de 2027",
+      "at": {
+       "line": "des3",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "image": "media/extra/gasolinera2.jpg",
+     "label": "Gasolinera en España",
+     "src": "WIKIMEDIA COMMONS"
+    },
+    {
+     "image": "media/2026-12-19_es_funciones_fotos/consejo.jpg",
+     "label": "Consejo de Ministros",
+     "src": "LA MONCLOA · ARCHIVO"
+    }
+   ],
+   "cast": [
+    {
+     "who": "pedro_sanchez",
+     "at": {
+      "line": "des2",
+      "word": "Pedro"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Pedro Sánchez",
+     "role": "Presidente en funciones"
+    }
+   ]
+  },
+  {
+   "id": "dep",
+   "cam": [
+    -3.7,
+    40.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "dep1",
+     "text": "Haz la cuenta: en un depósito de cincuenta litros son unos tres euros más, con el IVA.",
+     "keys": [
+      "50",
+      "3",
+      "euros"
+     ],
+     "caption": "Haz la cuenta: en un depósito de 50 litros son unos 3 euros más, con el IVA.",
+     "say": "Haz la cuenta: en un depósito de cincuenta litros son unos tres euros más, con el iva."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "Tres euros más cada vez que llenas",
+      "note5": "Cálculo G24: 5 cént. x 50 litros + IVA",
+      "at": {
+       "line": "dep1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.06
+   ],
+   "media": [
+    {
+     "scene": "surtidor",
+     "from": 0,
+     "to": 3,
+     "unit": "€ MÁS POR DEPÓSITO",
+     "gest": "brazos",
+     "mouth": "o",
+     "label": "Depósito de 50 litros",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "orm",
+   "cam": [
+    55.2,
+    25.22,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "orm1",
+     "text": "¿Y por qué había una ayuda? Por la guerra de Irán, que en marzo disparó el precio del petróleo.",
+     "keys": [
+      "guerra",
+      "Irán,",
+      "petróleo."
+     ]
+    },
+    {
+     "id": "orm2",
+     "text": "Por el estrecho de Ormuz pasaba casi una quinta parte del petróleo del mundo.",
+     "keys": [
+      "Ormuz",
+      "quinta",
+      "parte"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTRECHO DE ORMUZ",
+    "countries": [
+     {
+      "code": "IR",
+      "flag": "ir",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 56.4,
+      "lat": 26.6,
+      "label": "ORMUZ",
+      "at": {
+       "line": "orm2",
+       "off": 0.4
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MAR 2026",
+      "headline": "La culpa la tuvo la guerra de Irán",
+      "note5": "Fuentes: BOE, RDL 7/2026 · EIA",
+      "at": {
+       "line": "orm1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0.6,
+    0,
+    1.08
+   ],
+   "focus": [
+    55.2,
+    27.2
+   ],
+   "media": [
+    {
+     "clip": "media/clips/ormuz_lanchas.mp4",
+     "ss": 2,
+     "label": "Estrecho de Ormuz, 2021",
+     "src": "MARINA DE EE. UU. · ARCHIVO"
+    },
+    {
+     "clip": "media/clips/petroleros.mp4",
+     "ss": 7,
+     "label": "Petroleros",
+     "src": "GUARDIA COSTERA DE EE. UU. · ARCHIVO"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fei",
+   "cam": [
+    -3.7,
+    40.3,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "fei1",
+     "text": "Ojo: esta rebaja acaba el treinta y uno de enero, y el Congreso todavía tiene que votarla.",
+     "keys": [
+      "31",
+      "enero,",
+      "votarla."
+     ],
+     "caption": "Ojo: esta rebaja acaba el 31 de enero, y el Congreso todavía tiene que votarla."
+    },
+    {
+     "id": "fei2",
+     "text": "Después, la patata caliente será para el próximo Gobierno, que seguramente presidirá Alberto Núñez Feijóo.",
+     "keys": [
+      "patata",
+      "caliente",
+      "Feijóo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "La ayuda caduca el 31 de enero",
+      "note5": "Fuentes: BOE · Infobae",
+      "at": {
+       "line": "fei1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.1
+   ],
+   "media": [
+    {
+     "image": "media/2026-12-19_es_funciones_fotos/congreso.jpg",
+     "label": "Congreso de los Diputados",
+     "src": "WIKIMEDIA COMMONS"
+    },
+    {
+     "scene": "pase",
+     "a": "pedro_sanchez",
+     "b": "alberto_nunez_feijoo",
+     "na": "Sánchez",
+     "nb": "Feijóo",
+     "obj": "bidon",
+     "fondo": "congreso",
+     "at": {
+      "line": "fei2",
+      "off": 0
+     },
+     "label": "La patata caliente",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40.0,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú quitarías la ayuda o la dejarías todo el año? Te leo en comentarios.",
+     "keys": [
+      "quitarías",
+      "dejarías",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Quitarla o dejarla todo el año?",
+      "note5": "Te leo en comentarios",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.94
+   ],
+   "media": [
+    {
+     "image": "media/extra/gasolinera1.jpg",
+     "label": "¿Y tú qué harías?",
+     "src": "WIKIMEDIA COMMONS"
+    }
+   ],
+   "cast": [
+    {
+     "who": "conductora",
+     "at": 0.2,
+     "side": "der",
+     "gest": "saluda"
+    }
+   ]
+  }
+ ],
+ "post": "⛽ El 1 de enero, llenar el depósito de gasolina te costará unos 3 € más.\n\n• La rebaja de la gasolina baja de 20 a 15 céntimos por litro\n• La del diésel sigue en 20\n• Dura hasta el 31 de enero y el Congreso tiene que votarla\n\n¿Quitarías la ayuda o la dejarías todo el año? 👇\n\nFuentes: BOE (RDL 49/2026), Motorpasión, Roams. Cálculo: 50 litros, con IVA. Caricaturas y animaciones: G24.\n#gasolina #españa #diesel #economia #explicado #g24",
+ "cover_text": [
+  "DESDE EL 1 DE ENERO",
+  "GASOLINA",
+  "¿CUÁNTO MÁS PAGARÁS?"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "duda",
+   "mouth": "o"
+  }
+ ]
+}

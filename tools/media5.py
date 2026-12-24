@@ -11,7 +11,7 @@ Licencias válidas: dominio público, CC BY, CC BY-SA (kremlin.ru, president.gov
 import hashlib, os, subprocess, sys, time, urllib.parse
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-UA = "G24-reels/1.0 (proyecto personal)"
+UA = "media-fetch/1.0"
 U = "https://upload.wikimedia.org/wikipedia/commons/"
 
 

@@ -1,0 +1,559 @@
+{
+ "name": "2027-01-12_es_olivenza",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -7.1,
+    38.9,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Hay un pueblo de Badajoz que Portugal lleva más de doscientos años reclamando.",
+     "keys": [
+      "Portugal",
+      "200",
+      "reclamando."
+     ],
+     "caption": "Hay un pueblo de Badajoz que Portugal lleva más de 200 años reclamando."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -7.1,
+      "lat": 38.69,
+      "label": "OLIVENZA",
+      "at": 0.5
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.2
+   ],
+   "media": [],
+   "cast": []
+  },
+  {
+   "id": "por",
+   "cam": [
+    -7.1,
+    38.8,
+    5000
+   ],
+   "lines": [
+    {
+     "id": "por1",
+     "text": "Se llama Olivenza, y fue portuguesa durante cinco siglos.",
+     "keys": [
+      "Olivenza,",
+      "5",
+      "siglos."
+     ],
+     "caption": "Se llama Olivenza, y fue portuguesa durante 5 siglos."
+    },
+    {
+     "id": "por2",
+     "text": "Por eso su iglesia es de estilo portugués.",
+     "keys": [
+      "portugués."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "OLIVENZA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -7.1,
+      "lat": 38.69,
+      "label": "OLIVENZA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1297-1801",
+      "headline": "Olivenza fue de Portugal cinco siglos",
+      "note5": "Fuente: Tratado de Alcañices, 1297",
+      "at": {
+       "line": "por1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [],
+   "cast": []
+  },
+  {
+   "id": "gue",
+   "cam": [
+    -7.0,
+    39.1,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "gue1",
+     "text": "En mil ochocientos uno, España invadió Portugal. Mandaba el ejército Manuel Godoy.",
+     "keys": [
+      "1801,",
+      "invadió",
+      "Godoy."
+     ],
+     "caption": "En 1801, España invadió Portugal. Mandaba el ejército Manuel Godoy."
+    },
+    {
+     "id": "gue2",
+     "text": "Cuentan que le mandó unas naranjas a la reina, y por eso se llama la Guerra de las Naranjas.",
+     "keys": [
+      "naranjas",
+      "Naranjas."
+     ]
+    },
+    {
+     "id": "gue3",
+     "text": "Ganó España y se quedó con Olivenza.",
+     "keys": [
+      "Ganó",
+      "Olivenza."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GUERRA DE LAS NARANJAS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "arcs": [
+     {
+      "from": [
+       -6.4,
+       39.0
+      ],
+      "to": [
+       -7.6,
+       39.1
+      ],
+      "at": {
+       "line": "gue1",
+       "off": 0.8
+      },
+      "lift": 0.18
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1801",
+      "headline": "1801: la Guerra de las Naranjas",
+      "note5": "Fuente: Tratado de Badajoz, 1801",
+      "at": {
+       "line": "gue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "naranjas",
+     "at": {
+      "line": "gue2",
+      "off": 0
+     },
+     "label": "1801",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": [
+    {
+     "who": "manuel_godoy",
+     "at": {
+      "line": "gue1",
+      "word": "Manuel"
+     },
+     "side": "der",
+     "gest": "saluda",
+     "hold": "naranja",
+     "name": "Manuel Godoy",
+     "role": "Mandaba el ejército español"
+    }
+   ]
+  },
+  {
+   "id": "vie",
+   "cam": [
+    16.37,
+    45.34,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "vie1",
+     "text": "Años después, en el Congreso de Viena, las potencias de Europa pidieron que la devolviera.",
+     "keys": [
+      "Viena,",
+      "devolviera."
+     ]
+    },
+    {
+     "id": "vie2",
+     "text": "España firmó. Pero nunca la devolvió.",
+     "keys": [
+      "firmó.",
+      "nunca"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "VIENA",
+    "countries": [
+     {
+      "code": "AT",
+      "flag": "at",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 16.37,
+      "lat": 48.2,
+      "label": "VIENA",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1815",
+      "headline": "Europa pidió devolverla",
+      "note5": "Fuente: Congreso de Viena, artículo 105",
+      "at": {
+       "line": "vie1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "focus": [
+    16.37,
+    48.2
+   ],
+   "media": [],
+   "cast": []
+  },
+  {
+   "id": "mel",
+   "cam": [
+    -7.6,
+    38.9,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "mel1",
+     "text": "En dos mil veinticuatro, el ministro de Defensa portugués, Nuno Melo, soltó esto:",
+     "keys": [
+      "2024,",
+      "Nuno",
+      "Melo,"
+     ],
+     "caption": "En 2024, el ministro de Defensa portugués, Nuno Melo, soltó esto:"
+    },
+    {
+     "id": "mel2",
+     "text": "Olivenza es portuguesa, naturalmente.",
+     "keys": [
+      "portuguesa,"
+     ]
+    },
+    {
+     "id": "mel3",
+     "text": "Luego aclaró que hablaba como jefe de su partido, no por el Gobierno.",
+     "keys": [
+      "partido,",
+      "no"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "PORTUGAL",
+    "countries": [
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -7.1,
+      "lat": 38.69,
+      "label": "OLIVENZA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SEP 2024",
+      "headline": "Un ministro portugués reabre el lío",
+      "note5": "Fuentes: prensa portuguesa y española",
+      "at": {
+       "line": "mel1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [],
+   "cast": [
+    {
+     "who": "nuno_melo",
+     "at": {
+      "line": "mel1",
+      "word": "Nuno"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Nuno Melo",
+     "role": "Ministro de Defensa de Portugal",
+     "talk": {
+      "line": "mel2"
+     },
+     "bubble": {
+      "text": "Olivenza es portuguesa, naturalmente",
+      "at": {
+       "line": "mel2",
+       "off": 0.0
+      },
+      "dur": 3.4
+     }
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "cam": [
+    -7.1,
+    38.85,
+    4200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "Hoy allí se vive tranquilo, y más de mil vecinos han pedido también el pasaporte portugués.",
+     "keys": [
+      "1.000",
+      "pasaporte"
+     ],
+     "caption": "Hoy allí se vive tranquilo, y más de 1.000 vecinos han pedido también el pasaporte portugués."
+    },
+    {
+     "id": "q2",
+     "text": "¿Tú la dejarías como está o preguntarías a los vecinos? Te leo en comentarios.",
+     "keys": [
+      "dejarías",
+      "preguntarías",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "OLIVENZA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -7.1,
+      "lat": 38.69,
+      "label": "OLIVENZA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La dejamos como está?",
+      "note5": "Fuente: EscapadaRural",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.94
+   ],
+   "media": [],
+   "cast": [
+    {
+     "who": "nuno_melo",
+     "at": {
+      "line": "q2",
+      "off": -0.2
+     },
+     "side": "izq",
+     "gest": "senala"
+    },
+    {
+     "who": "manuel_godoy",
+     "at": {
+      "line": "q2",
+      "off": 0.1
+     },
+     "side": "der",
+     "gest": "senala_izq"
+    }
+   ]
+  }
+ ],
+ "post": "🇪🇸🇵🇹 Olivenza está en Badajoz… y Portugal lleva más de 200 años diciendo que es suya.\n\n• Fue portuguesa de 1297 a 1801\n• España la ganó en la Guerra de las Naranjas\n• En 1815, el Congreso de Viena pidió devolverla\n• En 2024 lo resucitó el ministro Nuno Melo, que luego aclaró que hablaba por su partido\n\n¿La dejarías como está? 👇\n\nFuentes: Tratado de Badajoz, Congreso de Viena (art. 105), prensa. Caricaturas y animaciones: G24.\n#olivenza #portugal #españa #historia #badajoz #g24",
+ "cover_text": [
+  "PORTUGAL DICE QUE ES SUYA",
+  "OLIVENZA",
+  "¿ESPAÑA O PORTUGAL?"
+ ],
+ "cover_cast": [
+  {
+   "who": "nuno_melo",
+   "x": 330,
+   "gest": "explica",
+   "talk": true
+  },
+  {
+   "who": "manuel_godoy",
+   "x": 750,
+   "gest": "duda"
+  }
+ ],
+ "voz": "lucia"
+}
