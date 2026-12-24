@@ -26,7 +26,7 @@ Necesita ffmpeg y la fuente Inter en `/usr/share/fonts/opentype/inter/` (si falt
 ```bash
 python3 specs.py                               # escribe specs/*.json
 python3 engine3.py specs/X.json lines          # textos a locutar (id + texto)
-# -> genera cada línea con ElevenLabs y guárdala en v3/<name>/voz/<id>.mp3 (ver «Voz»)
+# -> genera la voz con tools/voz_propia.py: v3/<name>/voz/<id>.mp3 (ver «Voz»)
 python3 engine3.py specs/X.json audio          # usa voz/*.mp3 (o Kokoro si falta alguno) + música, saca la duración
 python3 engine3.py specs/X.json still 3 9 15   # fotogramas de prueba -> v3/X/contact.jpg (mirarlo)
 python3 engine3.py specs/X.json part 0 2 & python3 engine3.py specs/X.json part 1 2 & wait
@@ -50,13 +50,9 @@ Por defecto: Kokoro `em_alex`, velocidad 1.2 (función `Video.tts()` de engine3.
 - **Qwen3-TTS** (voz C): `v_qw/bin/pip install qwen-tts`; `Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice", device_map="cpu").generate_custom_voice(text=..., language="Spanish", speaker="ryan")`. Es lenta en CPU y habla despacio: subir el ritmo con `atempo` de ffmpeg.
 Ejecuta la voz en su venv como subproceso que escribe los .wav, y deja el motor en el Python del sistema.
 
-## Voz: ElevenLabs, Rodrigo (la elegida por el usuario)
-Conector ElevenLabs de Claude. Voz **Rodrigo – Spanish Entertainment Host**, voice_id `Ol36Ik3IUXEnXKMyM7Sr`, modelo `eleven_v4`.
-1. `engine3.py spec lines` da los textos (campo `say` si existe; números en letras).
-2. Para cada línea: `creative_generate_speech(prompt=texto, voice_id=..., model_id="eleven_v4", generations_count=1)`. Lanza todas las líneas en el mismo turno (llamadas en paralelo) y reutiliza el mismo flow_id. Nunca repitas una llamada para reintentar: cobra otra vez.
-3. `creative_get_generations(flow_id, ids)` (hasta 4 por llamada) hasta que estén `completed`; descarga `preview_url` con curl a `v3/<name>/voz/<id>.mp3` (desde el entorno funciona).
-4. `engine3.py spec audio`. Si el ritmo es lento, pon `"tempo": 1.08` en el spec (aplica atempo).
-Gasto: unos 500 caracteres por vídeo.
+## Voz: Lucía, la voz propia de G24 (elegida por el usuario el 24-12-2026)
+Se genera en la propia sesión, sin ElevenLabs ni créditos: `bash tools/instalar_voz.sh` y luego
+`~/.voz-g24/bin/python tools/voz_propia.py specs/X.json`. Detalles en `tools/voz_propia.py` y AUTOMATIZACION.md.
 
 ## Reglas del usuario (7-12-2026)
 - **Lenguaje sencillo**: frases cortas que entienda cualquiera de 15 años. Nada de tecnicismos ni siglas sin explicar (no «JMIC», «Kh-101», «propulsión nuclear» sin más: «un misil de crucero ruso», «un submarino que no necesita salir a repostar»). Si un término es imprescindible, explícalo en 3-4 palabras.
@@ -81,7 +77,7 @@ Formato base del canal desde el 11-12-2026. Lo fijo lo pone el motor; cada día 
 - Flujo diario:
 ```bash
 python3 g24v4.py guiones/X.py                 # -> specs/X.json
-python3 engine4.py specs/X.json lines         # textos para ElevenLabs (Rodrigo, eleven_v4, 1 toma)
+python3 engine4.py specs/X.json lines         # textos que se van a locutar (voz: tools/voz_propia.py)
 # mp3 en v3/X/voz/<id>.mp3 (el plan gratuito limita las generaciones por minuto: ir en tandas de ~12)
 python3 engine4.py specs/X.json audio
 python3 engine4.py specs/X.json check         # avisos: titulares largos, huecos sin tarjeta, imágenes repetidas

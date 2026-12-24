@@ -107,7 +107,7 @@ def build_story(s, intro=False):
 def build(g):
     hook = dict(g["hook"]); hook.setdefault("id", "intro")
     stories = [build_story(hook, intro=True)] + [build_story(s) for s in g["stories"]]
-    return {"name": g["name"], "tempo": g.get("tempo", 1.12), "brand_sub": "@geo24.news",
+    return {"name": g["name"], "tempo": g.get("tempo", 1.0), "brand_sub": "@geo24.news",
             "template": "g24-v4", "stories": stories, "post": g.get("post", ""),
             **{k: g[k] for k in ("cover_text", "hora") if k in g}}
 

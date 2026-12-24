@@ -13,7 +13,8 @@ Ejemplo completo: `guiones/2026-12-16_24h_v5.py`.
 ## Datos fijos
 - Repositorio: `guillermobernabeu/g24-reels`, rama `plantilla-v4`. Motor: `engine4.py` + `g24v4.py` (ver LEEME.md, sección v4).
 - Zona horaria: Europe/Madrid. Nombre del vídeo: `AAAA-MM-DD_24h` (fecha del día de publicación).
-- Voz: ElevenLabs, Rodrigo, voice_id `Ol36Ik3IUXEnXKMyM7Sr`, modelo `eleven_v4`, `generations_count=1`.
+- Voz: **Lucía**, la voz propia de G24 (elegida por el usuario el 24-12-2026), con `tools/voz_propia.py`. Sin ElevenLabs, sin créditos
+  y sin límite de caracteres. Si falla, no uses ElevenLabs ni otra voz: para y avisa.
 - Redes: TikTok (@geo24.news) e Instagram (@geo24news). **Nada de Metricool** (plan gratuito agotado; decidido 15-16 dic).
 - Publicación: 20:30 hora de Madrid del mismo día, en TikTok desde el Chrome del usuario (ver «Publicar en TikTok»).
 
@@ -50,10 +51,11 @@ Ejemplo completo: `guiones/2026-12-16_24h_v5.py`.
 2. Busca y comprueba las noticias. Escribe `guiones/<nombre>.py` copiando la forma de `guiones/2026-12-11_24h.py`
    (cabecera con las fuentes y su fecha).
 3. `python3 g24v4.py guiones/<nombre>.py` → `python3 engine4.py specs/<nombre>.json check` hasta que no haya avisos importantes.
-4. Voz: `python3 engine4.py specs/<nombre>.json lines`. Crea un flow de ElevenLabs (`creative_create_flow`) y genera cada línea
-   una sola vez, **en tandas de 12 como máximo por minuto** (el plan gratuito corta a partir de ~14 por minuto).
-   Si una llamada falla por límite, espera 60 s y lanza solo las que fallaron. Nunca repitas una que funcionó.
-   Descarga cada `preview_url` con curl a `v3/<nombre>/voz/<id>.mp3`. Si ElevenLabs dice que no quedan créditos, para y avisa.
+4. Voz de Lucía: `bash tools/instalar_voz.sh` (unos 2-3 min, una vez por sesión; puede ir en segundo plano mientras buscas noticias)
+   y `~/.voz-g24/bin/python tools/voz_propia.py specs/<nombre>.json` (otros 2-3 min para un reel; no lo lances a la vez que un render).
+   Deja los mp3 en `v3/<nombre>/voz/` y `voz/<nombre>/`, comprueba que cada frase se entiende y regraba sola las que fallan.
+   Tiene que acabar en «VOZ COMPLETA». Para otra toma de una frase: el mismo comando con su id detrás. En el guion no pongas
+   `"tempo"` (Lucía va a 1.0, los guiones viejos llevan 1.1); si rehaces el spec después de locutar, vuelve a ejecutar voz_propia.py.
 5. `python3 engine4.py specs/<nombre>.json audio` → `sheet 12` → mira `v3/<nombre>/sheet.jpg` (textos sin cortar, nada tapado).
 6. Render: `export G24_CRF=24` (la compresión se aplica al renderizar las partes, no en `final`), luego
    `python3 engine4.py specs/<nombre>.json part 0 2 & python3 engine4.py specs/<nombre>.json part 1 2 & wait` y
@@ -100,13 +102,11 @@ solo a las 20:30. No hace falta otra tarea a esa hora.
 Instagram: aún sin vía automática (no hay conector). El usuario lo sube a mano si quiere.
 
 ## Sistema de producción (desde el 11-12-2026): una locución, muchas piezas
-Sustituye a los pasos 7-9 de arriba. La voz (ElevenLabs, plan gratuito: 10.000 caracteres al mes) es lo único que gasta
-créditos; el render es gratis. Cada locución tiene que dar el máximo de publicaciones.
+Sustituye a los pasos 7-9 de arriba. Nada gasta créditos: la voz (Lucía) y el render se hacen en la propia sesión.
 
-Ahorro de voz:
-- Guion de ~60 s (unos 1.100 caracteres). Antes de locutar, cuenta los caracteres de `lines` y compáralos con lo que queda
-  (`account_get_usage`). Si no llega, para y avisa.
-- Nunca relocutes una frase que ya existe: los mp3 de cada día se guardan en `voz/<nombre>/`.
+Voz:
+- Guion de ~60 s (unos 1.100 caracteres), por duración del vídeo; ya no hay límite de caracteres.
+- Nunca relocutes una frase que ya existe: los mp3 de cada día se guardan en `voz/<nombre>/` y voz_propia.py los reutiliza.
 
 Paso de imágenes (entre el guion y el render):
 - Para cada tarjeta, busca una imagen real de la noticia solo de uso libre (gobierno de EE. UU., Wikimedia Commons, CC BY con
@@ -116,7 +116,7 @@ Paso de imágenes (entre el guion y el render):
 - Las que no consigas, pídeselas al usuario en un solo mensaje: noticia, qué imagen, nombre de archivo y carpeta.
   Si no llegan a tiempo, la tarjeta va sin foto (animación del mapa) y el vídeo no se retrasa.
 
-Piezas extra (0 caracteres de voz):
+Piezas extra (reutilizan la voz del reel):
 ```bash
 python3 g24extra.py specs/<nombre>.json clips kal est ger      # 3 noticias más fuertes -> specs/<nombre>_clip_<id>.json
 python3 g24extra.py specs/<nombre>_clip_kal.json render        # -> v3/<nombre>_clip_kal.mp4 (15-25 s); igual con los demás
@@ -128,9 +128,8 @@ Después: commit de guion, specs, `videos/`, `carruseles/`, `voz/` y `cola/` en 
 Las piezas extra ya no van a Metricool (16-12-2026). Se publican en TikTok desde Chrome igual que el reel, en horas punta
 (10:00 de Madrid en laborables), solo si el usuario lo pide.
 
-Red: los audios se descargan de `elevenlabsusercontent.com` y las imágenes de Wikimedia. Hace falta el entorno
-cloud «g24-reels» (permite esos dominios). Las URLs firmadas caducan: si caducan, pide otras con
-`creative_get_flow_run_status` (gratis), nunca regeneres la voz.
+Red: los modelos de voz se descargan de `huggingface.co` y `us.aws.cdn.hf.co`, y las imágenes de Wikimedia. Hace falta el
+entorno cloud «g24-reels», que permite esos dominios.
 
 ## Si algo falla
-Para en el paso que falle, no gastes más créditos y cuenta al usuario qué ha pasado y qué falta.
+Para en el paso que falle y cuenta al usuario qué ha pasado y qué falta.
