@@ -1,0 +1,524 @@
+{
+ "name": "extra_nombres",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Con Franco no podías llamar Jordi a tu hijo. Estaba prohibido.",
+     "keys": [
+      "Franco",
+      "Jordi",
+      "hijo.",
+      "prohibido."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "ESPAÑA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "registro",
+     "label": "Registro Civil",
+     "src": "ANIMACIÓN G24",
+     "who": "censor",
+     "pares": [
+      [
+       "Jordi",
+       "Jorge"
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ord",
+   "cam": [
+    -3.7,
+    39.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "ord1",
+     "text": "En mil novecientos treinta y ocho, una orden dijo que los niños españoles solo podían tener nombre en castellano.",
+     "keys": [
+      "1938,",
+      "orden",
+      "niños",
+      "castellano."
+     ],
+     "caption": "En 1938, una orden dijo que los niños españoles solo podían tener nombre en castellano."
+    },
+    {
+     "id": "ord2",
+     "text": "Así que Jordi pasaba a ser Jorge, y Josep, José.",
+     "keys": [
+      "Jordi",
+      "Jorge,",
+      "Josep,",
+      "José."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "18 MAYO 1938",
+      "headline": "Solo en castellano",
+      "note5": "Fuente: Deia",
+      "at": {
+       "line": "ord1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Francisco Franco",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940"
+    },
+    {
+     "scene": "registro",
+     "label": "Lo que se apuntaba",
+     "src": "ANIMACIÓN G24",
+     "pares": [
+      [
+       "Jordi",
+       "Jorge"
+      ],
+      [
+       "Josep",
+       "José"
+      ],
+      [
+       "Miren",
+       "María"
+      ]
+     ],
+     "at": {
+      "line": "ord2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "bor",
+   "cam": [
+    -2.2,
+    40,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "bor1",
+     "text": "Un año después fueron a por los que ya estaban apuntados. Esas inscripciones dejaban de valer.",
+     "keys": [
+      "año",
+      "apuntados.",
+      "inscripciones",
+      "valer."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.39,
+      "label": "BARCELONA",
+      "at": 0.1
+     },
+     {
+      "lon": -2.93,
+      "lat": 43.26,
+      "label": "BILBAO",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1939",
+      "headline": "También los ya inscritos",
+      "note5": "Fuente: Deia",
+      "at": {
+       "line": "bor1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "registro",
+     "label": "Año 1939",
+     "src": "ANIMACIÓN G24",
+     "who": "censor",
+     "pares": [
+      [
+       "Miren",
+       "María"
+      ],
+      [
+       "Josep",
+       "José"
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cas",
+   "cam": [
+    -3.7,
+    39.4,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "cas1",
+     "text": "Y mucha gente vivió con dos nombres: uno en los papeles, y otro en casa.",
+     "keys": [
+      "dos",
+      "nombres:",
+      "papeles,",
+      "casa."
+     ],
+     "caption": "Y mucha gente vivió con 2 nombres: uno en los papeles, y otro en casa."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA DICTADURA",
+      "headline": "Dos nombres",
+      "note5": "Fuente: Ara Balears",
+      "at": {
+       "line": "cas1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "En casa y en los papeles",
+     "src": "ANIMACIÓN G24",
+     "a": "pensionista",
+     "b": "camarera",
+     "na": "En el DNI: Jorge",
+     "nb": "En casa: Jordi"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ley",
+   "cam": [
+    -3.7,
+    39.4,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "ley1",
+     "text": "Se acabó en mil novecientos setenta y siete. Una ley permitió los nombres en catalán, en vasco y en gallego.",
+     "keys": [
+      "1977.",
+      "ley",
+      "catalán,",
+      "gallego."
+     ],
+     "caption": "Se acabó en 1977. Una ley permitió los nombres en catalán, en vasco y en gallego."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1977",
+      "headline": "Vuelven los nombres",
+      "note5": "Fuente: BOE",
+      "at": {
+       "line": "ley1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "registro",
+     "label": "La ley de 1977",
+     "src": "ANIMACIÓN G24",
+     "ok": true,
+     "pares": [
+      [
+       "Jordi",
+       ""
+      ],
+      [
+       "Ainhoa",
+       ""
+      ],
+      [
+       "Xoán",
+       ""
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conoces a alguien con dos nombres? Te leo en comentarios.",
+     "keys": [
+      "alguien",
+      "nombres?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Y en tu familia?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "registro",
+     "label": "¿Y en tu familia?",
+     "src": "ANIMACIÓN G24",
+     "who": "censor",
+     "pares": [
+      [
+       "Jordi",
+       "Jorge"
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "✍️ Con Franco no podías llamar Jordi a tu hijo. Estaba prohibido.\n\n• El 18 de mayo de 1938, una orden limitó los nombres de los niños españoles al castellano\n• En 1939 se dejaron sin valor las inscripciones que ya estaban en otra lengua\n• En 1977 una ley permitió de nuevo los nombres en catalán, vasco y gallego\n\n¿Conoces a alguien con dos nombres? 👇\n\nFuentes: Deia, Ara Balears, BOE. Caricaturas y animaciones: G24.\n#nombres #franco #historia #españa #g24",
+ "cover_text": [
+  "ESPAÑA, 1938",
+  "JORDI, PROHIBIDO",
+  "NI JOSEP, NI MIREN"
+ ],
+ "cover_cast": [
+  {
+   "who": "censor",
+   "x": 540,
+   "gest": "senala"
+  }
+ ]
+}

@@ -1,0 +1,417 @@
+{
+ "name": "extra_haskell",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -80,
+    41,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En esta biblioteca coges un libro en Canadá, y lo lees en Estados Unidos.",
+     "keys": [
+      "biblioteca",
+      "libro",
+      "Canadá,",
+      "Estados"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -72.1,
+      "lat": 45.0,
+      "label": "LA BIBLIOTECA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "biblioteca",
+     "label": "Biblioteca Haskell",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "lin",
+   "cam": [
+    -78,
+    42,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "lin1",
+     "text": "La raya negra del suelo es la frontera. La construyeron así aposta, para los vecinos de los dos países.",
+     "keys": [
+      "raya",
+      "frontera.",
+      "aposta,",
+      "2"
+     ],
+     "caption": "La raya negra del suelo es la frontera. La construyeron así aposta, para los vecinos de los 2 países."
+    }
+   ],
+   "elements": {
+    "pill": "LA FRONTERA",
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -72.1,
+      "lat": 45.0,
+      "label": "LA BIBLIOTECA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1904",
+      "headline": "Construida en la raya",
+      "note5": "Fuente: Atlas Obscura",
+      "at": {
+       "line": "lin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "biblioteca",
+     "label": "La línea del suelo",
+     "src": "ANIMACIÓN G24",
+     "text": "La línea es la frontera"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ope",
+   "cam": [
+    -78,
+    42,
+    1400
+   ],
+   "lines": [
+    {
+     "id": "ope1",
+     "text": "Arriba hay un teatro. El público se sienta en Estados Unidos, y el cantante actúa en Canadá.",
+     "keys": [
+      "teatro.",
+      "público",
+      "cantante",
+      "Canadá."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LA FRONTERA",
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -72.1,
+      "lat": 45.0,
+      "label": "LA BIBLIOTECA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "400 BUTACAS",
+      "headline": "Un teatro, dos países",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "ope1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "opera",
+     "label": "El teatro de arriba",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cie",
+   "cam": [
+    -84,
+    40,
+    1100
+   ],
+   "lines": [
+    {
+     "id": "cie1",
+     "text": "Pero la puerta está en Estados Unidos. Y en dos mil veinticinco, dejaron de permitir el paso libre a los canadienses.",
+     "keys": [
+      "puerta",
+      "2025,",
+      "paso",
+      "canadienses."
+     ],
+     "caption": "Pero la puerta está en Estados Unidos. Y en 2025, dejaron de permitir el paso libre a los canadienses."
+    },
+    {
+     "id": "cie2",
+     "text": "¿La solución? Han abierto otra puerta, en el lado de Canadá.",
+     "keys": [
+      "solución?",
+      "otra",
+      "puerta,",
+      "Canadá."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -72.1,
+      "lat": 45.0,
+      "label": "LA BIBLIOTECA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2025",
+      "headline": "Se acabó pasar sin más",
+      "note5": "Fuente: Vermont Public",
+      "at": {
+       "line": "cie1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "biblioteca",
+     "label": "Marzo de 2025",
+     "src": "ANIMACIÓN G24",
+     "cierre": true,
+     "text": "La puerta está en EE. UU."
+    },
+    {
+     "scene": "periodico",
+     "label": "La solución",
+     "src": "ANIMACIÓN G24",
+     "titulo": "PUERTA NUEVA",
+     "sello": "2026",
+     "sello_t": 1.4,
+     "tachar": false,
+     "at": {
+      "line": "cie2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -80,
+    41,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conoces otro edificio en dos países? Te leo en comentarios.",
+     "keys": [
+      "edificio",
+      "países?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LA FRONTERA",
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -72.1,
+      "lat": 45.0,
+      "label": "LA BIBLIOTECA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Conoces otro?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.95
+   ],
+   "media": [
+    {
+     "scene": "biblioteca",
+     "label": "¿La conocías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "📚 En esta biblioteca coges un libro en Canadá y lo lees en Estados Unidos.\n\n• La Haskell se construyó a propósito sobre la frontera y abrió en 1904\n• Una raya negra en el suelo marca el límite\n• En su teatro, el escenario está en Canadá y casi todo el público en Estados Unidos\n• En 2025 EE. UU. restringió la entrada a los canadienses, y en 2026 abrió otra puerta en el lado de Canadá\n\n¿Conoces otro edificio en dos países? 👇\n\nFuentes: Atlas Obscura, Wikipedia, Vermont Public, Global News. Caricaturas y animaciones: G24.\n#biblioteca #canada #eeuu #fronteras #g24",
+ "cover_text": [
+  "CANADÁ Y EE. UU.",
+  "UNA BIBLIOTECA",
+  "CON LA FRONTERA DENTRO"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

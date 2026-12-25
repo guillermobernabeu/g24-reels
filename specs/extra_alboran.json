@@ -1,0 +1,421 @@
+{
+ "name": "extra_alboran",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.4,
+    38,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En esta isla española no hay vecinos. Solo viven unos militares.",
+     "keys": [
+      "isla",
+      "española",
+      "vecinos.",
+      "militares."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.03,
+      "lat": 35.94,
+      "label": "ALBORÁN",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "alboran",
+     "label": "Isla de Alborán",
+     "src": "ANIMACIÓN G24",
+     "guardia": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "don",
+   "cam": [
+    -3.4,
+    37.9,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "don1",
+     "text": "Es Alborán, y está a medio camino entre Almería y Marruecos. Mide unos seiscientos metros.",
+     "keys": [
+      "Alborán,",
+      "Almería",
+      "Marruecos.",
+      "600"
+     ],
+     "caption": "Es Alborán, y está a medio camino entre Almería y Marruecos. Mide unos 600 metros."
+    }
+   ],
+   "elements": {
+    "pill": "MAR DE ALBORÁN",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.03,
+      "lat": 35.94,
+      "label": "ALBORÁN",
+      "at": 0.1
+     },
+     {
+      "lon": -2.46,
+      "lat": 36.84,
+      "label": "ALMERÍA",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "600 METROS",
+      "headline": "Un trozo de Almería",
+      "note5": "Fuente: Armada",
+      "at": {
+       "line": "don1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "alboran",
+     "label": "Un trozo de Almería",
+     "src": "ANIMACIÓN G24",
+     "text": "600 metros de largo"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "sov",
+   "cam": [
+    -3.4,
+    37.9,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "sov1",
+     "text": "En los años sesenta, unos pescadores soviéticos intentaron instalarse allí, más de una vez.",
+     "keys": [
+      "60,",
+      "pescadores",
+      "soviéticos",
+      "instalarse"
+     ],
+     "caption": "En los años 60, unos pescadores soviéticos intentaron instalarse allí, más de una vez."
+    },
+    {
+     "id": "sov2",
+     "text": "Y la España de Franco mandó soldados a vigilar la isla.",
+     "keys": [
+      "Franco",
+      "soldados",
+      "isla."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MAR DE ALBORÁN",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.03,
+      "lat": 35.94,
+      "label": "ALBORÁN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS 60",
+      "headline": "Llegan los soviéticos",
+      "note5": "Fuente: REEI",
+      "at": {
+       "line": "sov1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "alboran",
+     "label": "Años sesenta",
+     "src": "ANIMACIÓN G24",
+     "barco": "su"
+    },
+    {
+     "scene": "atril",
+     "label": "Francisco Franco",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "at": {
+      "line": "sov2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    -3.4,
+    37.9,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Hoy hay un faro, un puerto, un cementerio pequeño, y unos once militares, que se turnan.",
+     "keys": [
+      "faro,",
+      "cementerio",
+      "11",
+      "turnan."
+     ],
+     "caption": "Hoy hay un faro, un puerto, un cementerio pequeño, y unos 11 militares, que se turnan."
+    }
+   ],
+   "elements": {
+    "pill": "ALBORÁN",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.03,
+      "lat": 35.94,
+      "label": "ALBORÁN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Un faro y once militares",
+      "note5": "Fuente: El Independiente",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "La vida en la isla",
+     "src": "ANIMACIÓN G24",
+     "who": "soldado_es",
+     "titulo": "ALBORÁN",
+     "filas": [
+      [
+       "Un faro",
+       0.4
+      ],
+      [
+       "Un puerto",
+       0.9
+      ],
+      [
+       "Un cementerio",
+       1.4
+      ],
+      [
+       "Once militares",
+       2.6
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.4,
+    38,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Aguantarías un mes allí? Te leo en comentarios.",
+     "keys": [
+      "mes",
+      "allí?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ALBORÁN",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.03,
+      "lat": 35.94,
+      "label": "ALBORÁN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Aguantarías un mes?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "alboran",
+     "label": "¿Aguantarías?",
+     "src": "ANIMACIÓN G24",
+     "guardia": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏝️ En esta isla española no hay vecinos. Solo viven unos militares.\n\n• Alborán es de Almería y mide unos 600 metros de largo\n• En los años 60, pescadores soviéticos intentaron instalarse allí, y España envió un destacamento\n• Hoy hay un faro, un puerto, un cementerio pequeño y unos once militares que se turnan\n\n¿Aguantarías un mes allí? 👇\n\nFuentes: Armada, REEI, El Independiente. Caricaturas y animaciones: G24.\n#alboran #almeria #islas #armada #g24",
+ "cover_text": [
+  "ALBORÁN",
+  "LA ISLA ESPAÑOLA",
+  "DONDE SOLO HAY MILITARES"
+ ],
+ "cover_cast": [
+  {
+   "who": "soldado_es",
+   "x": 540,
+   "gest": "saluda"
+  }
+ ]
+}
