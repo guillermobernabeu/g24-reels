@@ -131,7 +131,13 @@
     0,
     1.08
    ],
-   "media": [],
+   "media": [
+    {
+     "scene": "estacion",
+     "label": "Estación de Hendaya, 1940",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
    "cast": []
   },
   {
@@ -371,9 +377,24 @@
    ],
    "media": [
     {
+     "scene": "duo",
+     "label": "Hitler se lo cuenta a Mussolini",
+     "src": "ANIMACIÓN G24",
+     "a": "adolf_hitler",
+     "b": "benito_mussolini",
+     "na": "Hitler",
+     "nb": "Mussolini",
+     "fondo": "vagon"
+    },
+    {
      "scene": "muelas",
      "label": "Lo que contó Hitler",
-     "src": "ANIMACIÓN G24"
+     "src": "ANIMACIÓN G24",
+     "at": {
+      "line": "mue1",
+      "off": 0.0,
+      "word": "prefería"
+     }
     }
    ],
    "cast": [
@@ -613,5 +634,6 @@
    "x": 770,
    "gest": "duda"
   }
- ]
+ ],
+ "voz": "lucia"
 }

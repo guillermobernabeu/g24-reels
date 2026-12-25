@@ -1,0 +1,572 @@
+{
+ "name": "extra_baarle",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    4.9,
+    51.6,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En este pueblo, la frontera pasa por dentro de las casas. Y tu país depende de dónde esté tu puerta.",
+     "keys": [
+      "frontera",
+      "casas.",
+      "país",
+      "puerta."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "NL",
+      "flag": "nl",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 4.93,
+      "lat": 51.44,
+      "label": "BAARLE",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.2
+   ],
+   "media": [
+    {
+     "scene": "raya",
+     "label": "Una casa, dos países",
+     "src": "ANIMACIÓN G24",
+     "mueve": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "don",
+   "cam": [
+    4.93,
+    51.4,
+    4200
+   ],
+   "lines": [
+    {
+     "id": "don1",
+     "text": "Se llama Baarle. Está en Países Bajos, pero dentro hay veintidós trozos de Bélgica.",
+     "keys": [
+      "Baarle.",
+      "Bajos,",
+      "22",
+      "Bélgica."
+     ],
+     "caption": "Se llama Baarle. Está en Países Bajos, pero dentro hay 22 trozos de Bélgica."
+    },
+    {
+     "id": "don2",
+     "text": "Y dentro de esos trozos hay otros siete que vuelven a ser de Países Bajos.",
+     "keys": [
+      "dentro",
+      "7",
+      "Bajos."
+     ],
+     "caption": "Y dentro de esos trozos hay otros 7 que vuelven a ser de Países Bajos."
+    }
+   ],
+   "elements": {
+    "pill": "BAARLE",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "NL",
+      "flag": "nl",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 4.93,
+      "lat": 51.44,
+      "label": "BAARLE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "22 trozos de Bélgica en Países Bajos",
+      "note5": "Fuentes: Wikipedia · Atlas Obscura",
+      "at": {
+       "line": "don1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "parches",
+     "label": "Croquis de Baarle",
+     "src": "ANIMACIÓN G24",
+     "text": "22 trozos belgas"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "his",
+   "cam": [
+    4.9,
+    51.3,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "his1",
+     "text": "La culpa es de dos nobles de la Edad Media, que se repartieron las tierras campo a campo.",
+     "keys": [
+      "nobles",
+      "Media,",
+      "campo"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BAARLE",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "NL",
+      "flag": "nl",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 4.93,
+      "lat": 51.44,
+      "label": "BAARLE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "Un reparto de la Edad Media",
+      "note5": "Fuente: Big Think",
+      "at": {
+       "line": "his1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Los pactos medievales",
+     "src": "ANIMACIÓN G24",
+     "titulo": "REPARTO DE TIERRAS",
+     "sub": "Breda y Brabante, Edad Media",
+     "flags": [
+      "nl",
+      "be"
+     ],
+     "sellos": [
+      {
+       "text": "A TROZOS",
+       "t": 2.2
+      }
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pue",
+   "cam": [
+    4.93,
+    51.4,
+    4600
+   ],
+   "lines": [
+    {
+     "id": "pue1",
+     "text": "Si la raya parte tu casa, manda la puerta principal. Donde esté la puerta, pagas los impuestos.",
+     "keys": [
+      "raya",
+      "puerta",
+      "impuestos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BAARLE",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "NL",
+      "flag": "nl",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 4.93,
+      "lat": 51.44,
+      "label": "BAARLE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "Manda la puerta de la calle",
+      "note5": "Fuentes: Wikipedia · Atlas Obscura",
+      "at": {
+       "line": "pue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "raya",
+     "label": "La regla de la puerta",
+     "src": "ANIMACIÓN G24",
+     "mueve": true,
+     "text": "Manda la puerta"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "vir",
+   "cam": [
+    4.93,
+    51.3,
+    3800
+   ],
+   "lines": [
+    {
+     "id": "vir1",
+     "text": "En la pandemia fue un lío. En el lado belga las tiendas de ropa cerraban, y en el otro seguían abiertas.",
+     "keys": [
+      "pandemia",
+      "belga",
+      "cerraban,",
+      "abiertas."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BAARLE",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "NL",
+      "flag": "nl",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 4.93,
+      "lat": 51.44,
+      "label": "BAARLE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MAR 2020",
+      "headline": "La pandemia, a dos velocidades",
+      "note5": "Fuentes: VRT · NBC News",
+      "at": {
+       "line": "vir1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tienda",
+     "label": "Una tienda, dos leyes",
+     "src": "ANIMACIÓN G24",
+     "text": "Dos países, dos leyes"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "gue",
+   "cam": [
+    4.8,
+    51.1,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "gue1",
+     "text": "Y en la Primera Guerra Mundial, Alemania no pudo ocupar estos trozos de Bélgica. Tenía que cruzar un país neutral.",
+     "keys": [
+      "Primera",
+      "Alemania",
+      "Bélgica.",
+      "neutral."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BÉLGICA",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "NL",
+      "flag": "nl",
+      "at": 0.75
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 4.93,
+      "lat": 51.44,
+      "label": "BAARLE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1914 – 1918",
+      "headline": "El trozo que Alemania no ocupó",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "gue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "parches",
+     "label": "La isla belga",
+     "src": "ANIMACIÓN G24",
+     "text": "Sin ocupar"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    4.9,
+    51.6,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "Y tú, ¿en qué lado pondrías la puerta? Te leo en comentarios.",
+     "keys": [
+      "lado",
+      "puerta?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BAARLE",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "NL",
+      "flag": "nl",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 4.93,
+      "lat": 51.44,
+      "label": "BAARLE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿En qué lado pondrías la puerta?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "raya",
+     "label": "Una casa, dos países",
+     "src": "ANIMACIÓN G24",
+     "mueve": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚪 En Baarle, la frontera pasa por dentro de las casas. Y tu país depende de dónde esté tu puerta.\n\n• 22 trozos de Bélgica dentro de Países Bajos\n• Y dentro de ellos, 7 trozos que vuelven a ser de Países Bajos\n• Viene de un reparto de tierras de la Edad Media\n• En la pandemia, un lado cerraba y el otro no\n\n¿En qué lado pondrías la puerta? 👇\n\nFuentes: Wikipedia, Atlas Obscura, Big Think, VRT, NBC News. Animaciones: G24.\n#baarle #fronteras #belgica #paisesbajos #curiosidades #g24",
+ "cover_text": [
+  "UN PUEBLO, DOS PAÍSES",
+  "TU PUERTA",
+  "DECIDE TU PAÍS"
+ ],
+ "cover_cast": []
+}

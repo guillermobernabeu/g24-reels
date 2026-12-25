@@ -25,7 +25,7 @@ GUION = {
                L("Pidió Gibraltar, el Marruecos francés, comida, gasolina y armas.", ["Gibraltar,", "Marruecos", "armas."])],
               [who("adolf_hitler", at("ped1", "Hitler"), "Adolf Hitler", "Dictador de Alemania", "der", "explica", at("ped2")), who("franco_1940", at("ped1", "Franco"), "Francisco Franco", "Dictador de España", "izq", "explica", at("ped2"))]),
         story("mue", "Hendaya", [2, 45.5, 1500], ["de", "it"], [],
-              [sc("muelas", "Lo que contó Hitler")],
+              [sc("duo", "Hitler se lo cuenta a Mussolini", a="adolf_hitler", b="benito_mussolini", na="Hitler", nb="Mussolini", fondo="vagon"), sc("muelas", "Lo que contó Hitler", at("mue1", "prefería"))],
               [L("A Hitler le pareció demasiado. Días después le dijo a Mussolini que prefería que le sacaran tres o cuatro muelas antes que repetir aquella charla.", ["Hitler", "Mussolini", "3", "4", "muelas"],
                  "A Hitler le pareció demasiado. Días después le dijo a Mussolini que prefería que le sacaran 3 o 4 muelas antes que repetir aquella charla.", title("«Antes, que me saquen las muelas»", "Frase atribuida, según Ciano", "OCT 1940"))],
               [who("adolf_hitler", at("mue1", "Hitler"), "Adolf Hitler", "Dictador de Alemania", "izq", "duda"), who("benito_mussolini", at("mue1", "Mussolini"), "Benito Mussolini", "Dictador de Italia", "der", "explica")]),

@@ -1,0 +1,477 @@
+{
+ "name": "extra_pantanos",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.5,
+    40.2,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Seguro que lo has oído. Los pantanos los hizo Franco. Pues la idea no fue suya.",
+     "keys": [
+      "pantanos",
+      "Franco.",
+      "idea",
+      "suya."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": []
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.2
+   ],
+   "media": [
+    {
+     "scene": "presa",
+     "label": "Una inauguración",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ori",
+   "cam": [
+    -3.7,
+    40.2,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "ori1",
+     "text": "El primer gran plan de pantanos es de mil novecientos dos. Franco tenía nueve años.",
+     "keys": [
+      "primer",
+      "1902.",
+      "Franco",
+      "9"
+     ],
+     "caption": "El primer gran plan de pantanos es de 1902. Franco tenía 9 años."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1902",
+      "headline": "El primer plan ya es de 1902",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "ori1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "planos",
+     "label": "El primer plan",
+     "src": "ANIMACIÓN G24",
+     "titulo": "PLAN DE 1902",
+     "sub": "Canales de riego y pantanos",
+     "n": 5
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rep",
+   "cam": [
+    -2.5,
+    39.8,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "rep1",
+     "text": "En mil novecientos treinta y tres, la República hizo otro mucho mayor, para llevar agua a las tierras secas.",
+     "keys": [
+      "1933,",
+      "República",
+      "agua",
+      "secas."
+     ],
+     "caption": "En 1933, la República hizo otro mucho mayor, para llevar agua a las tierras secas."
+    },
+    {
+     "id": "rep2",
+     "text": "Pero llegó la guerra y todo se paró.",
+     "keys": [
+      "guerra",
+      "paró."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1933",
+      "headline": "La República diseña el gran plan",
+      "note5": "Fuentes: Público · Univ. de València",
+      "at": {
+       "line": "rep1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "planos",
+     "label": "El plan de la República",
+     "src": "ANIMACIÓN G24",
+     "titulo": "PLAN DE 1933",
+     "sub": "Obras hidráulicas",
+     "n": 8,
+     "text": "Segunda República"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fra",
+   "cam": [
+    -4.2,
+    40.2,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "fra1",
+     "text": "En mil novecientos cuarenta, Franco sacó su propio plan. Y copiaba buena parte de los anteriores.",
+     "keys": [
+      "1940,",
+      "Franco",
+      "anteriores."
+     ],
+     "caption": "En 1940, Franco sacó su propio plan. Y copiaba buena parte de los anteriores."
+    },
+    {
+     "id": "fra2",
+     "text": "Eso sí, es verdad que con él se construyeron muchos. Y salía inaugurándolos en el cine y en la tele.",
+     "keys": [
+      "verdad",
+      "muchos.",
+      "cine",
+      "tele."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1940",
+      "headline": "Franco rescata los planes viejos",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "fra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "planos",
+     "label": "El plan de 1940",
+     "src": "ANIMACIÓN G24",
+     "titulo": "PLAN DE 1940",
+     "sub": "Obras públicas",
+     "n": 8,
+     "who": "franco_1940"
+    },
+    {
+     "scene": "presa",
+     "label": "Franco inaugura",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "at": {
+      "line": "fra2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "franco_1940",
+     "at": {
+      "line": "fra1",
+      "off": 0.0,
+      "word": "Franco"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Francisco Franco",
+     "role": "Dictador de España",
+     "until": {
+      "line": "fra2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "ver",
+   "cam": [
+    -3.7,
+    40.2,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "ver1",
+     "text": "Así que ni los inventó Franco, ni los hizo todos. Muchos ya estaban dibujados.",
+     "keys": [
+      "inventó",
+      "Franco,",
+      "todos.",
+      "dibujados."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿VERDAD O MITO?",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "Ni los inventó ni los hizo todos",
+      "note5": "G24",
+      "at": {
+       "line": "ver1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El resumen",
+     "src": "ANIMACIÓN G24",
+     "titulo": "LOS PANTANOS",
+     "sub": "¿Quién los hizo?",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "MEDIO MITO",
+       "t": 1.8
+      }
+     ]
+    }
+   ],
+   "cast": [
+    {
+     "who": "franco_mayor",
+     "at": {
+      "line": "ver1",
+      "off": 0.0,
+      "word": "Franco"
+     },
+     "side": "der",
+     "gest": "duda",
+     "name": "Francisco Franco",
+     "role": "Dictador de España"
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.0,
+    41,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿A ti también te lo habían contado? Te leo en comentarios.",
+     "keys": [
+      "contado?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te lo habían contado?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "presa",
+     "label": "Un embalse",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "💧 «Los pantanos los hizo Franco». ¿Verdad o mito? Medio mito.\n\n• 1902: primer gran plan de pantanos de España\n• 1933: la República diseña otro mucho mayor\n• La guerra lo para todo\n• 1940: Franco saca su plan, con buena parte de lo anterior, y construye muchos\n\n¿A ti también te lo habían contado? 👇\n\nFuentes: Público, Universitat de València. Caricaturas y animaciones: G24.\n#franco #pantanos #historia #españa #mitos #g24",
+ "cover_text": [
+  "¿VERDAD O MITO?",
+  "LOS PANTANOS",
+  "DE FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_mayor",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

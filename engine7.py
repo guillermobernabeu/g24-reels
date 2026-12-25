@@ -16,6 +16,7 @@ import engine4 as e4
 import engine5 as e5
 import escenas
 import escenas2  # noqa: F401  (registra más escenas)
+import escenas3  # noqa: F401
 import munecos as mu
 import voz_corte
 from engine3 import W, H, FPS, F, RED, tw, ease, wrap

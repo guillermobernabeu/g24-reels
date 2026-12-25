@@ -1,0 +1,481 @@
+{
+ "name": "extra_exhumacion",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.9,
+    40.4,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Franco pasó cuarenta y cuatro años en una tumba que, según dicen, él no eligió. Y salió de allí en helicóptero.",
+     "keys": [
+      "Franco",
+      "44",
+      "tumba",
+      "helicóptero."
+     ],
+     "caption": "Franco pasó 44 años en una tumba que, según dicen, él no eligió. Y salió de allí en helicóptero."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.155,
+      "lat": 40.642,
+      "label": "EL VALLE",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.2
+   ],
+   "media": [
+    {
+     "scene": "valle",
+     "label": "El Valle, 24 de octubre de 2019",
+     "src": "ANIMACIÓN G24",
+     "heli": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ent",
+   "cam": [
+    -4.1,
+    40.6,
+    4600
+   ],
+   "lines": [
+    {
+     "id": "ent1",
+     "text": "Cuando murió, en mil novecientos setenta y cinco, lo enterraron en el Valle de los Caídos.",
+     "keys": [
+      "murió,",
+      "1975,",
+      "Valle",
+      "Caídos."
+     ],
+     "caption": "Cuando murió, en 1975, lo enterraron en el Valle de los Caídos."
+    },
+    {
+     "id": "ent2",
+     "text": "Lo decidió el Gobierno, con Juan Carlos al frente. La familia dijo que le daba igual el sitio.",
+     "keys": [
+      "Gobierno,",
+      "Juan",
+      "Carlos",
+      "igual"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "VALLE DE LOS CAÍDOS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.155,
+      "lat": 40.642,
+      "label": "EL VALLE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "NOV 1975",
+      "headline": "Quién eligió la tumba de Franco",
+      "note5": "Fuentes: Wikipedia · BBC Mundo",
+      "at": {
+       "line": "ent1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "valle",
+     "label": "Valle de los Caídos",
+     "src": "ANIMACIÓN G24",
+     "text": "Noviembre de 1975"
+    },
+    {
+     "scene": "atril",
+     "label": "Juan Carlos, 1975",
+     "src": "ANIMACIÓN G24",
+     "who": "juan_carlos",
+     "fondo": "es",
+     "at": {
+      "line": "ent2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "juan_carlos",
+     "at": {
+      "line": "ent2",
+      "off": 0.0,
+      "word": "Juan"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Juan Carlos I",
+     "role": "Jefe del Estado en 1975"
+    }
+   ]
+  },
+  {
+   "id": "pol",
+   "cam": [
+    -3.7,
+    40.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "pol1",
+     "text": "En dos mil dieciocho, Pedro Sánchez decidió sacarlo. Decía que un dictador no podía tener un monumento.",
+     "keys": [
+      "2018,",
+      "Sánchez",
+      "dictador",
+      "monumento."
+     ],
+     "caption": "En 2018, Pedro Sánchez decidió sacarlo. Decía que un dictador no podía tener un monumento."
+    },
+    {
+     "id": "pol2",
+     "text": "Los nietos fueron a los tribunales, y perdieron.",
+     "keys": [
+      "nietos",
+      "tribunales,",
+      "perdieron."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2018 – 2019",
+      "headline": "El Gobierno quiere sacarlo de allí",
+      "note5": "Fuentes: BBC Mundo · El Independiente",
+      "at": {
+       "line": "pol1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Pedro Sánchez, 2018",
+     "src": "ANIMACIÓN G24",
+     "who": "pedro_sanchez",
+     "fondo": "es"
+    },
+    {
+     "scene": "pergamino",
+     "label": "El Tribunal Supremo",
+     "src": "ANIMACIÓN G24",
+     "titulo": "TRIBUNAL SUPREMO",
+     "sub": "Septiembre de 2019",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "ADELANTE",
+       "t": 1.6,
+       "color": "verde"
+      }
+     ],
+     "at": {
+      "line": "pol2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "pedro_sanchez",
+     "at": {
+      "line": "pol1",
+      "off": 0.0,
+      "word": "Pedro"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Pedro Sánchez",
+     "role": "Presidente del Gobierno",
+     "until": {
+      "line": "pol2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "dia",
+   "cam": [
+    -3.95,
+    40.58,
+    5200
+   ],
+   "lines": [
+    {
+     "id": "dia1",
+     "text": "La losa pesaba tonelada y media. La familia sacó la caja a hombros y un helicóptero la llevó a El Pardo.",
+     "keys": [
+      "losa",
+      "tonelada",
+      "familia",
+      "Pardo."
+     ]
+    },
+    {
+     "id": "dia2",
+     "text": "Según el Gobierno, costó unos sesenta y tres mil euros.",
+     "keys": [
+      "Gobierno,",
+      "63.000",
+      "euros."
+     ],
+     "caption": "Según el Gobierno, costó unos 63.000 euros."
+    }
+   ],
+   "elements": {
+    "pill": "EL PARDO, MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.155,
+      "lat": 40.642,
+      "label": "EL VALLE",
+      "at": 0.1
+     },
+     {
+      "lon": -3.79,
+      "lat": 40.53,
+      "label": "EL PARDO",
+      "at": 1.2
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "24 OCT 2019",
+      "headline": "Del Valle a El Pardo en helicóptero",
+      "note5": "Fuentes: AP · The Objective",
+      "at": {
+       "line": "dia1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "valle",
+     "label": "El traslado",
+     "src": "ANIMACIÓN G24",
+     "text": "24 de octubre de 2019",
+     "heli": true
+    },
+    {
+     "scene": "periodico",
+     "label": "La factura",
+     "src": "ANIMACIÓN G24",
+     "titulo": "63.000 EUROS",
+     "sello": "FACTURA",
+     "tachar": false,
+     "sello_t": 1.0,
+     "at": {
+      "line": "dia2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40.4,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Había que moverlo o dejarlo donde estaba? Te leo en comentarios.",
+     "keys": [
+      "moverlo",
+      "dejarlo",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.79,
+      "lat": 40.53,
+      "label": "EL PARDO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Moverlo o dejarlo?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "valle",
+     "label": "El Valle, hoy",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚁 Franco pasó 44 años en el Valle de los Caídos. Y salió de allí en helicóptero.\n\n• 1975: el Gobierno decide enterrarlo en el Valle; la familia no puso pegas\n• 2018: el Gobierno de Pedro Sánchez decide sacarlo\n• 2019: los nietos recurren y el Tribunal Supremo da el visto bueno\n• 24 de octubre de 2019: traslado a El Pardo. Costó unos 63.000 euros, según el Gobierno\n\n¿Había que moverlo o dejarlo? 👇\n\nFuentes: AP, BBC Mundo, El Independiente, The Objective, Wikipedia. Caricaturas y animaciones: G24.\n#franco #valledeloscaidos #historia #españa #g24",
+ "cover_text": [
+  "24 DE OCTUBRE DE 2019",
+  "FRANCO CAMBIA",
+  "DE TUMBA"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_mayor",
+   "x": 310,
+   "gest": "duda"
+  },
+  {
+   "who": "pedro_sanchez",
+   "x": 770,
+   "gest": "explica"
+  }
+ ]
+}
