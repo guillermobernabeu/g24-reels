@@ -1,0 +1,587 @@
+{
+ "name": "extra_bomba_franco",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40.2,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Franco tuvo un plan secreto para que España fabricara su propia bomba atómica.",
+     "keys": [
+      "secreto",
+      "bomba",
+      "atómica."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": []
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.2
+   ],
+   "media": [
+    {
+     "scene": "pizarra",
+     "label": "Proyecto secreto",
+     "src": "ANIMACIÓN G24",
+     "who": "guillermo_velarde"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pro",
+   "cam": [
+    -3.7,
+    40.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "pro1",
+     "text": "Se llamaba Proyecto Islero, como el toro que mató a Manolete. Empezó en mil novecientos sesenta y tres.",
+     "keys": [
+      "Islero,",
+      "toro",
+      "1963."
+     ],
+     "caption": "Se llamaba Proyecto Islero, como el toro que mató a Manolete. Empezó en 1963."
+    },
+    {
+     "id": "pro2",
+     "text": "Se lo encargaron a un físico militar: Guillermo Velarde.",
+     "keys": [
+      "físico",
+      "Guillermo",
+      "Velarde."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1963",
+      "headline": "Proyecto Islero, el plan secreto",
+      "note5": "Fuentes: Asclepio (CSIC) · Defensa",
+      "at": {
+       "line": "pro1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El plan de 1963",
+     "src": "ANIMACIÓN G24",
+     "titulo": "PROYECTO ISLERO",
+     "sub": "España, 1963",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "SECRETO",
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "scene": "pizarra",
+     "label": "Velarde, físico y militar",
+     "src": "ANIMACIÓN G24",
+     "who": "guillermo_velarde",
+     "at": {
+      "line": "pro2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "guillermo_velarde",
+     "at": {
+      "line": "pro2",
+      "off": 0.0,
+      "word": "Guillermo"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Guillermo Velarde",
+     "role": "Físico y militar"
+    }
+   ]
+  },
+  {
+   "id": "pal",
+   "cam": [
+    -2.2,
+    38.0,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "pal1",
+     "text": "En mil novecientos sesenta y seis, a Estados Unidos se le cayeron cuatro bombas nucleares en Palomares.",
+     "keys": [
+      "1966,",
+      "4",
+      "Palomares."
+     ],
+     "caption": "En 1966, a Estados Unidos se le cayeron 4 bombas nucleares en Palomares."
+    },
+    {
+     "id": "pal2",
+     "text": "Velarde estudió los restos. Según él, ahí encontró la clave de la bomba de hidrógeno.",
+     "keys": [
+      "restos.",
+      "clave",
+      "hidrógeno."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "PALOMARES, ALMERÍA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.8,
+      "lat": 37.25,
+      "label": "PALOMARES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1966",
+      "headline": "La pista cayó del cielo",
+      "note5": "Fuentes: Asclepio (CSIC) · Defensa",
+      "at": {
+       "line": "pal1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "bombas",
+     "label": "Palomares, 1966",
+     "src": "ANIMACIÓN G24",
+     "nube": 30
+    },
+    {
+     "image": "media/extra/palomares_bomba2.jpg",
+     "label": "Una de aquellas bombas",
+     "src": "MARINA DE EE. UU.",
+     "at": {
+      "line": "pal2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "guillermo_velarde",
+     "at": {
+      "line": "pal2",
+      "off": 0.0
+     },
+     "side": "izq",
+     "gest": "senala",
+     "name": "Guillermo Velarde",
+     "role": "Físico y militar"
+    }
+   ]
+  },
+  {
+   "id": "fre",
+   "cam": [
+    -3.7,
+    40.4,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "fre1",
+     "text": "Pero Franco aplazó el plan. Temía que otro castigo económico hundiera a España.",
+     "keys": [
+      "Franco",
+      "aplazó",
+      "castigo"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1966",
+      "headline": "Franco lo frena por miedo al castigo",
+      "note5": "Según las memorias de Velarde",
+      "at": {
+       "line": "fre1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "La orden de Franco",
+     "src": "ANIMACIÓN G24",
+     "titulo": "PROYECTO ISLERO",
+     "sub": "1966",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "SECRETO",
+       "t": -1
+      },
+      {
+       "text": "APLAZADO",
+       "t": 1.3
+      }
+     ]
+    }
+   ],
+   "cast": [
+    {
+     "who": "franco_mayor",
+     "at": {
+      "line": "fre1",
+      "off": 0.0,
+      "word": "Franco"
+     },
+     "side": "der",
+     "gest": "duda",
+     "name": "Francisco Franco",
+     "role": "Dictador de España"
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "cam": [
+    0.2,
+    41.0,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "La idea volvió en los setenta. El plutonio saldría de una central nuclear de Tarragona.",
+     "keys": [
+      "volvió",
+      "plutonio",
+      "Tarragona."
+     ],
+     "caption": "La idea volvió en los 70. El plutonio saldría de una central nuclear de Tarragona."
+    },
+    {
+     "id": "fin2",
+     "text": "Pero Estados Unidos presionó para pararla.",
+     "keys": [
+      "Estados",
+      "Unidos",
+      "pararla."
+     ]
+    },
+    {
+     "id": "fin3",
+     "text": "Y en mil novecientos ochenta y siete, España se sumó al tratado que le prohíbe tener armas nucleares.",
+     "keys": [
+      "1987,",
+      "prohíbe"
+     ],
+     "caption": "Y en 1987, España se sumó al tratado que le prohíbe tener armas nucleares."
+    }
+   ],
+   "elements": {
+    "pill": "TARRAGONA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 0.87,
+      "lat": 40.95,
+      "label": "VANDELLÓS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1987",
+      "headline": "La bomba que nunca se fabricó",
+      "note5": "Fuentes: Valencia Plaza · BOE",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "central",
+     "label": "El plutonio saldría de Vandellós",
+     "src": "ANIMACIÓN G24"
+    },
+    {
+     "scene": "periodico",
+     "label": "Estados Unidos dice no",
+     "src": "ANIMACIÓN G24",
+     "titulo": "EE. UU. PRESIONA",
+     "sello": "SIN BOMBA",
+     "tachar": false,
+     "sello_t": 0.9,
+     "at": {
+      "line": "fin2",
+      "off": 0.0
+     }
+    },
+    {
+     "scene": "pergamino",
+     "label": "El final del plan",
+     "src": "ANIMACIÓN G24",
+     "titulo": "NO PROLIFERACIÓN",
+     "sub": "Tratado nuclear",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "SÍ, SIN BOMBA",
+       "t": 2.2,
+       "color": "verde"
+      }
+     ],
+     "at": {
+      "line": "fin3",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40.2,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Debería España tener la bomba atómica? Te leo en comentarios.",
+     "keys": [
+      "España",
+      "bomba",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿España con bomba atómica?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.94
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "¿Bomba sí o no?",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_mayor",
+     "b": "guillermo_velarde",
+     "na": "Franco",
+     "nb": "Velarde",
+     "obj": "bomba"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "☢️ Franco tuvo un plan secreto para que España fabricara su propia bomba atómica.\n\n• Proyecto Islero, 1963\n• Lo dirigió Guillermo Velarde, físico y militar\n• Estudió los restos de las bombas de Palomares\n• Franco lo aplazó en 1966 por miedo a las sanciones\n• En 1987, España se sumó al tratado de no proliferación\n\n¿Debería España tener la bomba? 👇\n\nFuentes: Asclepio (CSIC), Ministerio de Defensa, Valencia Plaza, BOE. Caricaturas y animaciones: G24. Foto (Wikimedia Commons): U.S. Navy.\n#franco #historia #españa #bombaatomica #palomares #g24",
+ "cover_text": [
+  "EL PLAN SECRETO",
+  "LA BOMBA ATÓMICA",
+  "DE FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_mayor",
+   "x": 330,
+   "gest": "quieto"
+  },
+  {
+   "who": "guillermo_velarde",
+   "x": 770,
+   "gest": "explica"
+  }
+ ],
+ "voz": "lucia"
+}

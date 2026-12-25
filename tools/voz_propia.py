@@ -91,7 +91,7 @@ def main(path, only):
                     segs, _ = asr.transcribe(np.frombuffer(raw, np.float32), language="es")
                     heard = " ".join(s.text.strip() for s in segs)
                     ok = parecido(texts[i], heard)
-                    fin = parecido(texts[i].split()[-1], (heard.split() or [""])[-1]) >= 0.75
+                    fin = parecido(limpio(texts[i]).split()[-1], (limpio(heard).split() or [""])[-1]) >= 0.75   # «1963» se compara como «…tres»
                     corte = final_cortado(np.asarray(w, np.float32), sr)
                     if ok >= MINIMO and fin and not corte:
                         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", f.name, "-b:a", "192k", f"{keep}/{i}.mp3"], check=True)

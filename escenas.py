@@ -352,7 +352,7 @@ def valla(it, t, w, h):
     return im
 
 
-def sello(img, text, x, y, k, col, ang=-12, fs=54):
+def sello(img, text, x, y, k, col, ang=-12, fs=54, fondo=60):
     """Sello de tinta que cae con golpe."""
     if k <= 0:
         return
@@ -361,7 +361,7 @@ def sello(img, text, x, y, k, col, ang=-12, fs=54):
     w = int(tw(d0, text, f)) + 56
     lay = Image.new("RGBA", (w, fs + 44))
     d = ImageDraw.Draw(lay)
-    d.rounded_rectangle((4, 4, w - 5, fs + 39), 14, fill=(255, 255, 255, 60), outline=col + (255,), width=8)
+    d.rounded_rectangle((4, 4, w - 5, fs + 39), 14, fill=(255, 255, 255, fondo), outline=col + (255,), width=8)
     d.text((28, 12), text, font=f, fill=col + (255,))
     z = 1 + 1.4 * (1 - ease(k)) ** 2
     lay = lay.resize((int(w * z), int((fs + 44) * z)), Image.BILINEAR).rotate(ang, Image.BICUBIC, expand=True)

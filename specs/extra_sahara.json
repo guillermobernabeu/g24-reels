@@ -1,0 +1,598 @@
+{
+ "name": "extra_sahara",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -11,
+    29.5,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Hace cincuenta y un años, este desierto era una provincia de España.",
+     "keys": [
+      "51",
+      "desierto",
+      "España."
+     ],
+     "caption": "Hace 51 años, este desierto era una provincia de España."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "EH",
+      "flag": "eh",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -13.2,
+      "lat": 27.15,
+      "label": "EL AAIÚN",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.2
+   ],
+   "media": [],
+   "cast": []
+  },
+  {
+   "id": "ter",
+   "cam": [
+    -13,
+    25.5,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "ter1",
+     "text": "Era el Sáhara español, un territorio más grande que media España.",
+     "keys": [
+      "Sáhara",
+      "media",
+      "España."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SÁHARA ESPAÑOL",
+    "countries": [
+     {
+      "code": "EH",
+      "flag": "eh",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -13.2,
+      "lat": 27.15,
+      "label": "EL AAIÚN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1975",
+      "headline": "Una provincia española en el desierto",
+      "note5": "Fuente: Universidad de La Laguna",
+      "at": {
+       "line": "ter1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "caravana",
+     "label": "El Sáhara español",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rey",
+   "cam": [
+    -9,
+    30.5,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "rey1",
+     "text": "En noviembre de mil novecientos setenta y cinco, Franco se estaba muriendo. Y el rey de Marruecos, Hassan Segundo, aprovechó el momento.",
+     "keys": [
+      "1975,",
+      "Franco",
+      "Hassan",
+      "II,"
+     ],
+     "caption": "En noviembre de 1975, Franco se estaba muriendo. Y el rey de Marruecos, Hassan II, aprovechó el momento."
+    },
+    {
+     "id": "rey2",
+     "text": "Reunió a unas trescientas cincuenta mil personas para entrar andando en el Sáhara. Fue la Marcha Verde.",
+     "keys": [
+      "350.000",
+      "andando",
+      "Verde."
+     ],
+     "caption": "Reunió a unas 350.000 personas para entrar andando en el Sáhara. Fue la Marcha Verde."
+    }
+   ],
+   "elements": {
+    "pill": "MARRUECOS",
+    "countries": [
+     {
+      "code": "EH",
+      "flag": "eh",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.84,
+      "lat": 34.02,
+      "label": "RABAT",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "6 NOV 1975",
+      "headline": "Hassan II lanza la Marcha Verde",
+      "note5": "Fuentes: El Orden Mundial · El Debate",
+      "at": {
+       "line": "rey1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cama",
+     "label": "Franco, enfermo",
+     "src": "ANIMACIÓN G24"
+    },
+    {
+     "scene": "marcha",
+     "label": "La Marcha Verde",
+     "src": "ANIMACIÓN G24",
+     "at": {
+      "line": "rey2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "hassan_ii",
+     "at": {
+      "line": "rey1",
+      "off": 0.0,
+      "word": "Hassan"
+     },
+     "side": "der",
+     "gest": "senala",
+     "name": "Hassan II",
+     "role": "Rey de Marruecos"
+    }
+   ]
+  },
+  {
+   "id": "jua",
+   "cam": [
+    -12,
+    28.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "jua1",
+     "text": "Días antes, el príncipe Juan Carlos había volado allí para dar ánimos a los soldados españoles.",
+     "keys": [
+      "Juan",
+      "Carlos",
+      "soldados"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "EL AAIÚN",
+    "countries": [
+     {
+      "code": "EH",
+      "flag": "eh",
+      "at": 0.5
+     },
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -13.2,
+      "lat": 27.15,
+      "label": "EL AAIÚN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2 NOV 1975",
+      "headline": "El príncipe visita a las tropas",
+      "note5": "Fuentes: El Debate · El Independiente",
+      "at": {
+       "line": "jua1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [],
+   "cast": [
+    {
+     "who": "juan_carlos",
+     "at": {
+      "line": "jua1",
+      "off": 0.0,
+      "word": "Juan"
+     },
+     "side": "der",
+     "gest": "saluda",
+     "name": "Juan Carlos de Borbón",
+     "role": "Príncipe en 1975"
+    }
+   ]
+  },
+  {
+   "id": "acu",
+   "cam": [
+    -8,
+    33.5,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "acu1",
+     "text": "Pero España acabó pactando. El catorce de noviembre dejó el territorio en manos de Marruecos y Mauritania.",
+     "keys": [
+      "pactando.",
+      "14",
+      "Marruecos",
+      "Mauritania."
+     ],
+     "caption": "Pero España acabó pactando. El 14 de noviembre dejó el territorio en manos de Marruecos y Mauritania."
+    },
+    {
+     "id": "acu2",
+     "text": "Franco murió seis días después. Y en febrero se fueron los últimos soldados.",
+     "keys": [
+      "6",
+      "febrero",
+      "últimos"
+     ],
+     "caption": "Franco murió 6 días después. Y en febrero se fueron los últimos soldados."
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     },
+     {
+      "code": "MR",
+      "flag": "mr",
+      "at": 1.0
+     },
+     {
+      "code": "EH",
+      "flag": "eh",
+      "at": 1.25
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "14 NOV 1975",
+      "headline": "España entrega el Sáhara",
+      "note5": "Fuentes: Defensa · El Debate",
+      "at": {
+       "line": "acu1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Los Acuerdos de Madrid",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ACUERDOS DE MADRID",
+     "sub": "14 de noviembre de 1975",
+     "flags": [
+      "es",
+      "ma"
+     ],
+     "sellos": [
+      {
+       "text": "FIRMADO",
+       "t": 2.0
+      }
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    -12.5,
+    26.5,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Medio siglo después, sigue sin resolverse. A los saharauis les prometieron un referéndum que nunca se ha hecho.",
+     "keys": [
+      "Medio",
+      "referéndum",
+      "nunca"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SÁHARA OCCIDENTAL",
+    "countries": [
+     {
+      "code": "EH",
+      "flag": "eh",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -13.2,
+      "lat": 27.15,
+      "label": "EL AAIÚN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "El referéndum que nunca llegó",
+      "note5": "Fuentes: Univ. de Cádiz · ONU",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -9,
+    31,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Hizo bien España en irse así? Te leo en comentarios.",
+     "keys": [
+      "España",
+      "irse",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SÁHARA OCCIDENTAL",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "EH",
+      "flag": "eh",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -13.2,
+      "lat": 27.15,
+      "label": "EL AAIÚN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Hizo bien España?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "caravana",
+     "label": "Sáhara Occidental",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏜️ Hace 51 años, este desierto era una provincia de España.\n\n• 6 de noviembre de 1975: Marruecos lanza la Marcha Verde con unas 350.000 personas\n• 14 de noviembre: España firma los Acuerdos de Madrid\n• Febrero de 1976: se van los últimos soldados\n• El referéndum prometido a los saharauis nunca se ha hecho\n\n¿Hizo bien España en irse así? 👇\n\nFuentes: El Orden Mundial, El Debate, Ministerio de Defensa, Universidad de La Laguna. Caricaturas y animaciones: G24. Fotos (Wikimedia Commons): @CRED@.\n#sahara #marchaverde #marruecos #españa #historia #g24",
+ "cover_text": [
+  "NOVIEMBRE DE 1975",
+  "ASÍ PERDIÓ ESPAÑA",
+  "EL SÁHARA"
+ ],
+ "cover_cast": [
+  {
+   "who": "hassan_ii",
+   "x": 310,
+   "gest": "explica"
+  },
+  {
+   "who": "juan_carlos",
+   "x": 770,
+   "gest": "duda"
+  }
+ ]
+}

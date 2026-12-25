@@ -1,0 +1,660 @@
+{
+ "name": "extra_perejil",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -5.2,
+    36.0,
+    4200
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "España mandó helicópteros y soldados para recuperar una isla donde no vive nadie.",
+     "keys": [
+      "helicópteros",
+      "isla",
+      "nadie."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.418,
+      "lat": 35.914,
+      "label": "PEREJIL",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.2
+   ],
+   "media": [
+    {
+     "scene": "islote",
+     "label": "Isla de Perejil",
+     "src": "ANIMACIÓN G24",
+     "fase": "espana"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "isl",
+   "cam": [
+    -5.4,
+    35.95,
+    9000
+   ],
+   "lines": [
+    {
+     "id": "isl1",
+     "text": "Se llama Perejil. Está a unos doscientos metros de la costa de Marruecos y muy cerca de Ceuta.",
+     "keys": [
+      "Perejil.",
+      "200",
+      "Ceuta."
+     ],
+     "caption": "Se llama Perejil. Está a unos 200 metros de la costa de Marruecos y muy cerca de Ceuta."
+    }
+   ],
+   "elements": {
+    "pill": "ESTRECHO DE GIBRALTAR",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.418,
+      "lat": 35.914,
+      "label": "PEREJIL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "Una roca sin agua, sin casas y sin vecinos",
+      "note5": "Fuentes: Público · El Faro de Ceuta",
+      "at": {
+       "line": "isl1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [],
+   "cast": []
+  },
+  {
+   "id": "oct",
+   "cam": [
+    -5.41,
+    35.93,
+    8000
+   ],
+   "lines": [
+    {
+     "id": "oct1",
+     "text": "En julio de dos mil dos, un grupo de gendarmes marroquíes desembarcó y puso su bandera.",
+     "keys": [
+      "2002,",
+      "marroquíes",
+      "bandera."
+     ],
+     "caption": "En julio de 2002, un grupo de gendarmes marroquíes desembarcó y puso su bandera."
+    }
+   ],
+   "elements": {
+    "pill": "ISLA DE PEREJIL",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.418,
+      "lat": 35.914,
+      "label": "PEREJIL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUL 2002",
+      "headline": "Marruecos planta su bandera",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "oct1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "islote",
+     "label": "11 de julio de 2002",
+     "src": "ANIMACIÓN G24",
+     "fase": "marruecos"
+    }
+   ],
+   "cast": [
+    {
+     "who": "gendarme_ma",
+     "at": {
+      "line": "oct1",
+      "off": 0.0,
+      "word": "gendarmes"
+     },
+     "side": "der",
+     "gest": "saluda",
+     "name": "Gendarme",
+     "role": "Marruecos"
+    }
+   ]
+  },
+  {
+   "id": "ope",
+   "cam": [
+    -5.6,
+    36.0,
+    6500
+   ],
+   "lines": [
+    {
+     "id": "ope1",
+     "text": "El presidente José María Aznar ordenó recuperarla.",
+     "keys": [
+      "Aznar",
+      "recuperarla."
+     ]
+    },
+    {
+     "id": "ope2",
+     "text": "Al amanecer, veintiocho militares bajaron de los helicópteros y la tomaron sin disparar un tiro.",
+     "keys": [
+      "28",
+      "sin",
+      "tiro."
+     ],
+     "caption": "Al amanecer, 28 militares bajaron de los helicópteros y la tomaron sin disparar un tiro."
+    }
+   ],
+   "elements": {
+    "pill": "ISLA DE PEREJIL",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.418,
+      "lat": 35.914,
+      "label": "PEREJIL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "17 JUL 2002",
+      "headline": "La operación empezó al amanecer",
+      "note5": "Fuentes: Público · El Debate",
+      "at": {
+       "line": "ope1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "La orden",
+     "src": "ANIMACIÓN G24",
+     "a": "jose_maria_aznar",
+     "b": "soldado_es",
+     "na": "Aznar",
+     "nb": "Ejército",
+     "fondo": "mar"
+    },
+    {
+     "scene": "islote",
+     "label": "17 de julio de 2002",
+     "src": "ANIMACIÓN G24",
+     "fase": "espana",
+     "at": {
+      "line": "ope2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "jose_maria_aznar",
+     "at": {
+      "line": "ope1",
+      "off": 0.0,
+      "word": "José"
+     },
+     "side": "izq",
+     "gest": "explica",
+     "name": "José María Aznar",
+     "role": "Presidente en 2002",
+     "until": {
+      "line": "ope2",
+      "off": 0.0
+     }
+    },
+    {
+     "who": "soldado_es",
+     "at": {
+      "line": "ope2",
+      "off": 0.0,
+      "word": "militares"
+     },
+     "side": "der",
+     "gest": "senala",
+     "name": "Operaciones Especiales",
+     "role": "Ejército de Tierra"
+    }
+   ]
+  },
+  {
+   "id": "tri",
+   "cam": [
+    -3.7,
+    40.0,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "tri1",
+     "text": "El ministro de Defensa, Federico Trillo, lo contó con una frase que se hizo famosa: al alba.",
+     "keys": [
+      "Trillo,",
+      "famosa:",
+      "alba."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUL 2002",
+      "headline": "La frase que todos recuerdan",
+      "note5": "Fuentes: Público · El Debate",
+      "at": {
+       "line": "tri1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Federico Trillo",
+     "src": "ANIMACIÓN G24",
+     "who": "federico_trillo",
+     "fondo": "es"
+    }
+   ],
+   "cast": [
+    {
+     "who": "federico_trillo",
+     "at": {
+      "line": "tri1",
+      "off": 0.0,
+      "word": "Federico"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Federico Trillo",
+     "role": "Ministro de Defensa en 2002",
+     "bubble": {
+      "text": "Al alba…",
+      "at": {
+       "line": "tri1",
+       "off": 0.0,
+       "word": "alba"
+      },
+      "dur": 2.5
+     }
+    }
+   ]
+  },
+  {
+   "id": "pow",
+   "cam": [
+    -5.5,
+    36.4,
+    4600
+   ],
+   "lines": [
+    {
+     "id": "pow1",
+     "text": "Al final medió Estados Unidos. Colin Powell consiguió un trato: todos fuera.",
+     "keys": [
+      "Powell",
+      "todos",
+      "fuera."
+     ]
+    },
+    {
+     "id": "pow2",
+     "text": "Y así sigue la isla. Sin soldados y sin banderas.",
+     "keys": [
+      "Sin",
+      "soldados",
+      "banderas."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "WASHINGTON",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.418,
+      "lat": 35.914,
+      "label": "PEREJIL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "20 JUL 2002",
+      "headline": "El trato: todos fuera",
+      "note5": "Fuentes: Público · Wikipedia",
+      "at": {
+       "line": "pow1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "El acuerdo",
+     "src": "ANIMACIÓN G24",
+     "a": "gendarme_ma",
+     "b": "soldado_es",
+     "na": "Marruecos",
+     "nb": "España",
+     "fondo": "mar",
+     "obj": "isla"
+    },
+    {
+     "scene": "islote",
+     "label": "Así quedó",
+     "src": "ANIMACIÓN G24",
+     "fase": "vacio",
+     "at": {
+      "line": "pow2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "colin_powell",
+     "at": {
+      "line": "pow1",
+      "off": 0.0,
+      "word": "Colin"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Colin Powell",
+     "role": "Secretario de Estado de EE. UU."
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "cam": [
+    -5.4,
+    35.95,
+    6000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Hizo bien España en mandar soldados? Te leo en comentarios.",
+     "keys": [
+      "España",
+      "soldados?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ISLA DE PEREJIL",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.418,
+      "lat": 35.914,
+      "label": "PEREJIL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Mereció la pena?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [],
+   "cast": []
+  }
+ ],
+ "post": "🏝️ En 2002, España mandó helicópteros y 28 militares para recuperar una isla donde no vive nadie.\n\n• Perejil está a unos 200 metros de Marruecos\n• Gendarmes marroquíes pusieron allí su bandera\n• España la recuperó sin disparar un tiro\n• EE. UU. medió y la isla volvió a quedar vacía\n\n¿Hizo bien España? 👇\n\nFuentes: Público, El Faro de Ceuta, El Debate. Caricaturas y animaciones: G24. Fotos (Wikimedia Commons): @CRED@.\n#perejil #marruecos #españa #ceuta #historia #g24",
+ "cover_text": [
+  "ESPAÑA Y MARRUECOS, 2002",
+  "28 MILITARES",
+  "PARA UNA ISLA VACÍA"
+ ],
+ "cover_cast": [
+  {
+   "who": "soldado_es",
+   "x": 310,
+   "gest": "explica"
+  },
+  {
+   "who": "gendarme_ma",
+   "x": 770,
+   "gest": "duda"
+  }
+ ],
+ "voz": "lucia"
+}

@@ -62,6 +62,39 @@ def cap_navy(col="#ffffff", badge="#e8c25a"):
             + P("M296,300 Q450,262 604,300 Q590,346 450,330 Q310,346 296,300Z", "#12121a") + E(450, 214, 26, 30, badge) + P("M450,196 L450,232 M436,216 L464,216", w=6))
 
 
+def tunica(c, col, tie="#3a3a34", shirt=None, extra=""):
+    """Guerrera militar lisa, sin insignias políticas: hombreras, bolsillos y botones."""
+    s = suit(c, col, tie, shirt or dark(col, 1.25))
+    s += mirror(P("M250,668 L336,640 L344,662 L262,696Z", dark(col, 0.8)) + P("M330,800 L404,800 L400,872 L334,872Z M330,800 L367,826 L404,800", dark(col, 0.92), w=7))
+    return s + "".join(E(450, y, 9, 9, "#d8b04a", w=5) for y in (985, 1055)) + extra
+
+
+def medallas(x=536, y=776, n=3):
+    cols = ("#c8102e", "#e8c25a", "#2b5fb0", "#3a8a4a")
+    return "".join(f'<rect x="{x + i * 26}" y="{y}" width="26" height="16" fill="{cols[i % 4]}" stroke="{INK}" stroke-width="4"/>' for i in range(n))
+
+
+def boina(col, badge="#e8c25a"):
+    return P("M296,268 Q262,190 330,140 Q440,84 566,132 Q672,176 640,250 Q622,280 590,262 Q450,214 296,268Z", col) + P("M300,262 Q450,212 598,262 L596,288 Q450,240 304,290Z", dark(col, 0.6)) + E(352, 212, 16, 20, badge, w=5)
+
+
+def gorra_plato(col, badge="#e8c25a", visera="#15151c"):
+    return (P("M270,232 Q262,150 450,120 Q638,150 630,232 Q450,190 270,232Z", col) + P("M288,238 Q450,196 612,238 L606,292 Q450,252 294,292Z", dark(col, 0.72))
+            + P("M298,292 Q450,254 602,292 Q590,338 450,324 Q310,338 298,292Z", visera) + E(450, 184, 24, 24, badge))
+
+
+def camuflaje(c):
+    s = suit(c, "#6f7a4c", None, "#4a5236")
+    for x, y, r in ((300, 780, 34), (360, 930, 40), (560, 820, 36), (610, 980, 42), (290, 1040, 36), (520, 1050, 30), (400, 1060, 24)):
+        s += E(x, y, r, r * 0.6, "#47502f" if x % 3 else "#a3925f", "none", 0)
+    return s
+
+
+def bigote(col, w=40, y0=500, h=20):
+    """Bigote recortado de semiancho w."""
+    return P(f"M{450 - w},{y0 + h} Q{450 - w * 0.7},{y0 - 2} 450,{y0} Q{450 + w * 0.7},{y0 - 2} {450 + w},{y0 + h} Q450,{y0 + h - 7} {450 - w},{y0 + h}Z", col, w=5)
+
+
 CAST = {
     "pedro_sanchez": dict(      # cara larga y angulosa, cejas rectas y bajas, ojos hundidos, pelo hacia atrás con canas en los lados
         piel="#dfa679", cara=(124, 126, 112, 60, 622), contorno=[(66, 172), (106, 212), (120, 290), (121, 372), (125, 424), (114, 492), (99, 546), (66, 602), (34, 621)],
@@ -158,4 +191,115 @@ CAST = {
         pelo=mirror(P("M318,390 Q310,330 320,290 L340,290 Q334,340 338,386Z", "#b8823f", w=6)) + cap_navy(), arrugas="",
         delante=mirror(P("M452,506 Q486,492 520,514 Q490,522 452,516Z", "#b8823f", w=6)),
         torso=lambda c: navy_coat(c) + f'<rect x="352" y="786" width="12" height="22" fill="#1c3f94"/><rect x="364" y="786" width="11" height="22" fill="#fff"/><rect x="375" y="786" width="11" height="22" fill="#d8232f"/><rect x="352" y="786" width="34" height="22" fill="none" stroke="{INK}" stroke-width="5"/>', manga="#1f2a4a"),
+
+    # ---- historia de España y del siglo XX ----
+    "franco_mayor": dict(       # años 60: calvo, pelo blanco a los lados, bigote fino, mejillas caídas
+        piel="#ecc0a0", cara=(130, 140, 142, 84, 590), ojos=(58, 358, 28, 20, 0.32), cejas=(11, 4, "#8f8a86"), nariz=(37, 470, 104), boca=(536, 40),
+        arrugas=lines(80, 462, 560, 22) + mirror(P("M480,392 q26,18 50,2 M484,406 q22,14 42,4", stroke="SH", w=5) + P("M404,586 Q392,604 396,624", stroke="SH", w=5)) + P("M390,250 Q450,240 510,250 M398,274 Q450,266 502,274", stroke="SH", w=5),
+        pelo=mirror(hair([(312, 400), (292, 330), (298, 254), (322, 222), (336, 260), (326, 320), (328, 384)], "#d8d4cf")), delante=bigote("#9a948f", 40, 500, 16),
+        torso=lambda c: tunica(c, "#6d6a45", extra=medallas(530, 770, 3)), manga="#6d6a45", puno="#5a5738"),
+
+    "franco_1940": dict(        # 47 años: cara redonda, entradas, pelo negro hacia atrás, bigote corto
+        piel="#e8b792", cara=(136, 154, 144, 74, 574), ojos=(60, 354, 32, 25, 0.16), cejas=(15, 0, "#241d1c"), nariz=(35, 464, 96), boca=(530, 42),
+        arrugas=lines(92, 456, 536),
+        pelo=mirror(P("M306,372 Q292,300 306,236 L336,226 Q324,300 330,370Z", "#241d1c", w=6)) + hair([(312, 262), (318, 190), (370, 138), (450, 122), (530, 138), (582, 190), (588, 262), (556, 206), (500, 184), (450, 200), (400, 184), (344, 206)], "#241d1c", "M362,170 Q430,136 520,152"),
+        delante=bigote("#241d1c", 44, 494, 18),
+        torso=lambda c: tunica(c, "#7c7650", extra=medallas(536, 772, 2) + P("M262,700 L640,1100", stroke="#a3242f", w=26, extra='opacity="0"')), manga="#7c7650", puno="#645f3f"),
+
+    "guillermo_velarde": dict(  # físico y general del Aire
+        piel="#ecbd99", cara=(130, 134, 118, 54, 590), ojos=(62, 356, 28, 22, 0.2), cejas=(14, 0, "#4a4442"), nariz=(34, 470, 106), boca=(528, 50),
+        gafas=glasses(62, 358, 46, 36, "#2a2a30"), arrugas=lines(80, 460, 540) + P("M398,262 Q450,254 502,262", stroke="SH", w=5),
+        pelo=hair([(314, 350), (304, 256), (330, 170), (400, 122), (500, 116), (566, 160), (594, 250), (586, 350), (570, 280), (530, 210), (440, 196), (370, 214), (334, 280)], "#4a4442", "M352,196 Q430,138 530,154"),
+        torso=lambda c: suit(c, "#e9ecef", "#2f4f8f", "#cfe0f5", P("M536,790 L600,790 L596,860 L540,860Z", "#dfe3e8", w=6) + P("M556,770 L556,810 M576,774 L576,810", stroke="#c8102e", w=8)), manga="#e9ecef", puno="#cfe0f5"),
+
+    "jose_maria_aznar": dict(   # bigote ancho, pelo oscuro con raya, cejas marcadas
+        piel="#e6b48e", cara=(128, 136, 122, 58, 584), ojos=(60, 356, 28, 20, 0.28), cejas=(17, 3, "#2a2120"), nariz=(33, 460, 98), boca=(532, 50),
+        arrugas=lines(86, 452, 544),
+        pelo=hair([(310, 372), (296, 262), (320, 166), (392, 110), (500, 104), (576, 152), (604, 250), (592, 372), (576, 286), (556, 222), (500, 190), (420, 202), (372, 186), (338, 240), (328, 300)], "#2f2625", "M352,190 Q420,132 540,148 M380,172 Q450,140 556,176"),
+        delante=P("M380,522 Q392,480 450,484 Q508,480 520,522 Q486,512 450,512 Q414,512 380,522Z", "#2a2120", w=6),
+        torso=lambda c: suit(c, "#2b3350", "#2f5fae", pin=pin("#c8102e", "#ffc400")), manga="#2b3350"),
+
+    "federico_trillo": dict(    # cara ancha, pelo canoso hacia atrás, gafas finas
+        piel="#edbb98", cara=(138, 152, 140, 74, 584), ojos=(62, 356, 28, 21, 0.24), cejas=(14, 0, "#5a5250"), nariz=(37, 464, 96), boca=(524, 56),
+        gafas=glasses(62, 358, 44, 32, "#8a6a3a"), arrugas=lines(92, 454, 538),
+        pelo=hair([(304, 352), (292, 250), (322, 164), (400, 116), (506, 114), (580, 164), (610, 250), (598, 352), (584, 276), (550, 206), (450, 180), (352, 206), (318, 276)], "#7a7270", "M346,192 Q430,134 548,164 M380,168 Q450,140 520,146"),
+        torso=lambda c: suit(c, "#33363f", "#8a2434", pin=pin("#c8102e", "#ffc400")), manga="#33363f"),
+
+    "colin_powell": dict(       # pelo corto canoso, gafas metálicas, traje oscuro
+        piel="#b98560", cara=(136, 148, 136, 68, 584), ojos=(62, 356, 28, 21, 0.24), cejas=(14, 0, "#4a403c"), nariz=(42, 466, 90), boca=(526, 58), colorete="#a86a4a",
+        gafas=glasses(62, 358, 44, 32, "#b8a067"), arrugas=lines(92, 454, 540) + P("M396,260 Q450,252 504,260", stroke="SH", w=5),
+        pelo=hair([(312, 318), (306, 236), (336, 166), (410, 134), (490, 134), (564, 166), (594, 236), (588, 318), (574, 256), (536, 206), (450, 190), (364, 206), (326, 256)], "#8d8682"),
+        torso=lambda c: suit(c, "#262a38", "#b02a3a", pin=pin("#2b4bb0", "#ffffff")), manga="#262a38"),
+
+    "gendarme_ma": dict(
+        piel="#cf9a6c", cara=(132, 142, 124, 56, 580), ojos=(62, 366, 32, 25, 0.14), cejas=(18, 0, "#241c1a"), nariz=(35, 466, 80), boca=(526, 50),
+        pelo=mirror(P("M308,390 Q300,330 312,290 L334,290 Q326,340 330,386Z", "#241c1a", w=6)) + gorra_plato("#7d8a96"), arrugas=lines(80, 454, 534),
+        delante=P("M392,508 Q450,482 508,508 Q450,502 392,508Z", "#241c1a", w=6),
+        torso=lambda c: tunica(c, "#8896a3", "#22303c", extra=P("M346,792 h42 v26 h-42Z", "#c1272d", w=5) + P("M367,796 l3,9 h9 l-7,5 3,8 -8,-5 -8,5 3,-8 -7,-5 h9Z", "#0b6b3a", "#0b6b3a", 1)), manga="#8896a3", puno="#6d7a86"),
+
+    "soldado_es": dict(         # Operaciones Especiales: boina verde
+        piel="#e2ab80", cara=(134, 142, 128, 62, 580), ojos=(62, 362, 31, 24, 0.14), cejas=(17, 2, "#3a2a22"), nariz=(33, 464, 78), boca=(520, 54),
+        pelo=mirror(P("M306,390 Q300,330 312,280 L334,280 Q326,340 330,386Z", "#3a2a22", w=6)) + boina("#2f6b3f"), arrugas=lines(82, 452, 532),
+        torso=lambda c: camuflaje(c) + pin("#c8102e", "#ffc400"), manga="#6f7a4c", puno="#5a6440"),
+
+    "soldado_azul": dict(       # voluntario de la División Azul: abrigo y gorro de invierno, sin insignias
+        piel="#e6b390", cara=(128, 134, 116, 54, 584), ojos=(60, 362, 32, 26, 0.12), cejas=(16, -6, "#3a2a22"), nariz=(32, 466, 80), boca=(526, 46), nariz_col="#e08a78",
+        pelo=P("M282,300 Q276,150 450,122 Q624,150 618,300 Q450,240 282,300Z", "#6a6d70") + P("M286,300 Q450,238 614,300 L622,410 L584,410 L576,322 Q450,282 324,322 L316,410 L278,410Z", "#555a5e"),
+        torso=lambda c: tunica(c, "#7b8288", "#4a4f55", extra=P("M352,786 h40 v24 h-40Z", "#c8102e", w=5) + f'<rect x="354" y="794" width="36" height="8" fill="#ffc400"/>'), manga="#7b8288", puno="#5e646a"),
+
+    "hassan_ii": dict(          # traje claro, pelo negro corto y entradas, cejas arqueadas
+        piel="#cf9a70", cara=(122, 126, 108, 48, 590), ojos=(60, 356, 32, 23, 0.24), cejas=(15, -6, "#1d1716"), nariz=(35, 472, 112), boca=(532, 50),
+        arrugas=lines(76, 462, 544) + P("M400,262 Q450,254 500,262", stroke="SH", w=5),
+        pelo=mirror(P("M318,376 Q306,310 316,244 L340,236 Q332,310 336,374Z", "#1d1716", w=6)) + hair([(322, 268), (324, 196), (368, 144), (450, 124), (532, 144), (576, 196), (578, 268), (548, 214), (504, 190), (450, 184), (396, 190), (352, 214)], "#1d1716", "M364,176 Q440,140 520,158"),
+        torso=lambda c: suit(c, "#e4dccb", "#1f6b45", "#ffffff", P("M346,786 h42 v26 h-42Z", "#c1272d", w=5)), manga="#e4dccb"),
+
+    "juan_carlos": dict(        # 1975: alto, rubio oscuro con raya, uniforme
+        piel="#f0c09c", cara=(126, 130, 118, 60, 600), ojos=(60, 356, 29, 21, 0.24), cejas=(14, -2, "#8a6a42"), nariz=(35, 478, 122), boca=(538, 54), iris="#4a78a8",
+        arrugas=lines(80, 470, 556),
+        pelo=hair([(312, 372), (300, 258), (324, 164), (398, 106), (506, 102), (576, 150), (602, 252), (590, 372), (576, 288), (554, 220), (500, 180), (400, 196), (346, 232), (328, 300)], "#a37a48", "M350,186 Q430,126 548,146 M392,176 Q470,140 566,186"),
+        torso=lambda c: tunica(c, "#77784f", "#5c5a38", extra=medallas(530, 770, 2)), manga="#77784f", puno="#5f6040"),
+
+    "fraga_traje": dict(        # Fraga de ministro, con traje
+        piel="#ecb793", cara=(146, 164, 158, 92, 582), ojos=(62, 352, 29, 21, 0.3), cejas=(22, 10, "#2f2826"), nariz=(42, 458, 86), boca=(518, 60),
+        arrugas=lines(96, 446, 536, 18) + P("M384,240 Q450,230 516,240 M396,266 Q450,258 504,266", stroke="SH", w=5) + P("M392,566 Q450,592 508,566", stroke="SH", w=6),
+        pelo=mirror(hair([(300, 370), (284, 290), (300, 214), (346, 176), (352, 214), (326, 270), (322, 330)], "#3a3230")) + hair([(318, 220), (340, 168), (420, 132), (510, 130), (570, 172), (584, 224), (540, 178), (450, 160), (370, 180)], "#3a3230", "M370,166 Q450,140 530,160"),
+        torso=lambda c: suit(c, "#2c2f3a", "#4a4f5c"), manga="#2c2f3a"),
+
+    "francisco_macias": dict(
+        piel="#6b4630", cara=(130, 138, 122, 56, 586), ojos=(62, 358, 31, 24, 0.18), cejas=(15, 2, "#17110f"), nariz=(44, 470, 84), boca=(530, 54), colorete="#8a4a36",
+        arrugas=lines(86, 460, 542),
+        pelo=hair([(314, 316), (306, 236), (334, 162), (410, 126), (490, 126), (566, 162), (594, 236), (586, 316), (572, 256), (530, 208), (450, 196), (370, 208), (328, 256)], "#17110f"),
+        torso=lambda c: suit(c, "#3b3f4c", "#8a2434"), manga="#3b3f4c"),
+
+    "teodoro_obiang": dict(     # pelo muy corto, cara delgada, gafas
+        piel="#7a5138", cara=(124, 130, 114, 50, 590), ojos=(60, 358, 29, 21, 0.26), cejas=(12, 0, "#2a201c"), nariz=(42, 474, 92), boca=(534, 52), colorete="#8f5038",
+        gafas=glasses(60, 360, 44, 32, "#c0a468"), arrugas=lines(80, 464, 548) + P("M398,262 Q450,254 502,262", stroke="SH", w=5),
+        pelo=hair([(320, 306), (314, 236), (342, 170), (412, 138), (488, 138), (558, 170), (586, 236), (580, 306), (566, 252), (528, 210), (450, 198), (372, 210), (334, 252)], "#3a3230"),
+        torso=lambda c: suit(c, "#20242f", "#2f5fae"), manga="#20242f"),
+
+    "adolf_hitler": dict(       # solo contexto histórico: uniforme gris liso, SIN símbolos
+        piel="#eec3a6", cara=(126, 130, 114, 52, 584), ojos=(60, 356, 29, 21, 0.24), cejas=(14, 6, "#2a2120"), nariz=(37, 470, 104), boca=(534, 42), iris="#5a86a8",
+        arrugas=lines(80, 460, 544) + mirror(P("M484,390 q24,14 44,2", stroke="SH", w=5)),
+        pelo=hair([(312, 372), (300, 262), (322, 168), (392, 116), (500, 110), (574, 158), (602, 256), (590, 372), (576, 290), (556, 226), (520, 196), (470, 220), (400, 290), (346, 306), (330, 300)], "#2a2120", "M350,200 Q410,140 530,144 M352,250 Q410,190 520,166"),
+        delante=P("M424,488 L476,488 L480,518 L420,518Z", "#2a2120", w=5),
+        torso=lambda c: tunica(c, "#8a8c80", "#26262c", "#ece8dc"), manga="#8a8c80", puno="#6f7167"),
+
+    "benito_mussolini": dict(   # calvo, mandíbula muy ancha; sin símbolos
+        piel="#e2ae88", cara=(136, 158, 166, 98, 592), ojos=(62, 352, 33, 27, 0.08), cejas=(19, 8, "#2a2120"), nariz=(40, 462, 92), boca=(528, 58),
+        arrugas=lines(98, 452, 544, 14) + P("M396,574 Q450,596 504,574", stroke="SH", w=6) + P("M392,246 Q450,238 508,246", stroke="SH", w=5),
+        pelo=mirror(P("M312,380 Q300,330 310,282 L330,280 Q324,330 328,378Z", "#6a5e58", w=6, extra='opacity="0.8"')),
+        torso=lambda c: tunica(c, "#4c5344", "#26262c", "#d9d5c5"), manga="#4c5344", puno="#3c4236"),
+
+    "felipe_ii": dict(          # negro austero, gola pequeña, barba rubia corta
+        piel="#f4d0b6", cara=(116, 120, 112, 58, 606), ojos=(56, 356, 29, 22, 0.3), cejas=(11, -2, "#a5763c"), nariz=(31, 470, 110), boca=(536, 42), iris="#4a78a8", labio="#d0484a",
+        barba=P(smooth([(326, 420), (340, 520), (394, 600), (450, 622), (506, 600), (560, 520), (574, 420), (546, 486), (506, 500), (450, 494), (394, 500), (354, 486)]), "#b98a4e", w=6),
+        pelo=P("M322,300 Q318,170 450,140 Q582,170 578,300 Q560,236 450,226 Q340,236 322,300Z", "#a5763c") + P("M300,246 Q310,96 450,84 Q590,96 600,246 Q450,196 300,246Z", "#1c1a22") + P("M296,240 Q450,190 604,240 L606,272 Q450,226 294,272Z", "#2a2733") + E(560, 176, 14, 18, "#f7f5f0", w=5),
+        delante=P("M392,516 Q450,490 508,516 Q450,508 392,516Z", "#a5763c", w=5),
+        torso=ruff, manga="#201d28", puno="#fbfaf5"),
+
+    "dwight_eisenhower": dict(  # calvo, sonrisa ancha, ojos azules
+        piel="#f2c3a4", cara=(136, 142, 126, 62, 588), ojos=(62, 360, 29, 21, 0.24), cejas=(11, -4, "#c9b9a4"), nariz=(35, 470, 100), boca=(522, 68), iris="#3f7fc0",
+        arrugas=lines(94, 452, 548) + P("M386,240 Q450,230 514,240 M396,264 Q450,256 504,264", stroke="SH", w=5) + mirror(P("M548,372 l24,-10 M550,384 l26,0", stroke="SH", w=5)),
+        pelo=mirror(hair([(306, 392), (292, 330), (300, 262), (322, 234), (334, 270), (324, 322), (326, 380)], "#ddd2c2")),
+        torso=lambda c: suit(c, "#4a5060", "#2b4a86", pin=pin("#2b4bb0", "#ffffff")), manga="#4a5060"),
 }

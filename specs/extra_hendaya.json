@@ -1,0 +1,617 @@
+{
+ "name": "extra_hendaya",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -1.5,
+    43.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este encuentro entre Franco y Hitler pudo meter a España en la Segunda Guerra Mundial.",
+     "keys": [
+      "Franco",
+      "Hitler",
+      "Guerra"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.78,
+      "lat": 43.35,
+      "label": "HENDAYA",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.2
+   ],
+   "media": [
+    {
+     "scene": "anden",
+     "label": "Estación de Hendaya",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_1940",
+     "b": "adolf_hitler"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "est",
+   "cam": [
+    -1.7,
+    43.4,
+    5200
+   ],
+   "lines": [
+    {
+     "id": "est1",
+     "text": "Se vieron en la estación de tren de Hendaya, al lado de Irún, en octubre de mil novecientos cuarenta.",
+     "keys": [
+      "tren",
+      "Hendaya,",
+      "1940."
+     ],
+     "caption": "Se vieron en la estación de tren de Hendaya, al lado de Irún, en octubre de 1940."
+    }
+   ],
+   "elements": {
+    "pill": "HENDAYA, FRANCIA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.78,
+      "lat": 43.35,
+      "label": "HENDAYA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "23 OCT 1940",
+      "headline": "La cita en la estación de Hendaya",
+      "note5": "Fuente: El Orden Mundial",
+      "at": {
+       "line": "est1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [],
+   "cast": []
+  },
+  {
+   "id": "ped",
+   "cam": [
+    -5.0,
+    37.0,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "ped1",
+     "text": "Hitler quería a España en la guerra. Pero Franco puso un precio muy alto.",
+     "keys": [
+      "Hitler",
+      "Franco",
+      "precio"
+     ]
+    },
+    {
+     "id": "ped2",
+     "text": "Pidió Gibraltar, el Marruecos francés, comida, gasolina y armas.",
+     "keys": [
+      "Gibraltar,",
+      "Marruecos",
+      "armas."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LO QUE PIDIÓ FRANCO",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.35,
+      "lat": 36.14,
+      "label": "GIBRALTAR",
+      "at": {
+       "line": "ped2",
+       "off": 0.0,
+       "word": "Gibraltar"
+      }
+     },
+     {
+      "lon": -6.0,
+      "lat": 33.2,
+      "label": "MARRUECOS",
+      "at": {
+       "line": "ped2",
+       "off": 0.0,
+       "word": "Marruecos"
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1940",
+      "headline": "El precio de Franco para ir a la guerra",
+      "note5": "Fuentes: Preston (LSE) · Armada",
+      "at": {
+       "line": "ped1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "La negociación",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_1940",
+     "b": "adolf_hitler",
+     "na": "Franco",
+     "nb": "Hitler",
+     "fondo": "vagon"
+    },
+    {
+     "scene": "lista",
+     "label": "La lista de Franco",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "titulo": "FRANCO PIDE",
+     "filas": [
+      [
+       "Gibraltar",
+       0.3
+      ],
+      [
+       "Marruecos francés",
+       1.0
+      ],
+      [
+       "Comida",
+       2.1
+      ],
+      [
+       "Gasolina",
+       2.7
+      ],
+      [
+       "Armas",
+       3.3
+      ]
+     ],
+     "at": {
+      "line": "ped2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "adolf_hitler",
+     "at": {
+      "line": "ped1",
+      "off": 0.0,
+      "word": "Hitler"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Adolf Hitler",
+     "role": "Dictador de Alemania",
+     "until": {
+      "line": "ped2",
+      "off": 0.0
+     }
+    },
+    {
+     "who": "franco_1940",
+     "at": {
+      "line": "ped1",
+      "off": 0.0,
+      "word": "Franco"
+     },
+     "side": "izq",
+     "gest": "explica",
+     "name": "Francisco Franco",
+     "role": "Dictador de España",
+     "until": {
+      "line": "ped2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "mue",
+   "cam": [
+    2,
+    45.5,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "mue1",
+     "text": "A Hitler le pareció demasiado. Días después le dijo a Mussolini que prefería que le sacaran tres o cuatro muelas antes que repetir aquella charla.",
+     "keys": [
+      "Hitler",
+      "Mussolini",
+      "3",
+      "4",
+      "muelas"
+     ],
+     "caption": "A Hitler le pareció demasiado. Días después le dijo a Mussolini que prefería que le sacaran 3 o 4 muelas antes que repetir aquella charla."
+    }
+   ],
+   "elements": {
+    "pill": "HENDAYA",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     },
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.75
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "OCT 1940",
+      "headline": "«Antes, que me saquen las muelas»",
+      "note5": "Frase atribuida, según Ciano",
+      "at": {
+       "line": "mue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "muelas",
+     "label": "Lo que contó Hitler",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": [
+    {
+     "who": "adolf_hitler",
+     "at": {
+      "line": "mue1",
+      "off": 0.0,
+      "word": "Hitler"
+     },
+     "side": "izq",
+     "gest": "duda",
+     "name": "Adolf Hitler",
+     "role": "Dictador de Alemania"
+    },
+    {
+     "who": "benito_mussolini",
+     "at": {
+      "line": "mue1",
+      "off": 0.0,
+      "word": "Mussolini"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Benito Mussolini",
+     "role": "Dictador de Italia"
+    }
+   ]
+  },
+  {
+   "id": "sec",
+   "cam": [
+    -3.5,
+    40.5,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "sec1",
+     "text": "Hubo un acuerdo secreto. Franco prometió entrar en la guerra, pero sin poner fecha.",
+     "keys": [
+      "secreto.",
+      "prometió",
+      "sin",
+      "fecha."
+     ]
+    },
+    {
+     "id": "sec2",
+     "text": "Y nunca entró. Eso sí, mandó voluntarios a luchar contra los rusos: la División Azul.",
+     "keys": [
+      "nunca",
+      "voluntarios",
+      "Azul."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1940",
+      "headline": "Una promesa secreta y sin fecha",
+      "note5": "Fuentes: El Orden Mundial · Wikipedia",
+      "at": {
+       "line": "sec1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El protocolo secreto",
+     "src": "ANIMACIÓN G24",
+     "titulo": "PROTOCOLO SECRETO",
+     "sub": "España, Alemania e Italia, 1940",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "SIN FECHA",
+       "t": 3.0
+      }
+     ]
+    },
+    {
+     "scene": "duo",
+     "label": "La respuesta de Franco",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_1940",
+     "b": "soldado_azul",
+     "na": "Franco",
+     "nb": "División Azul",
+     "fondo": "nieve",
+     "at": {
+      "line": "sec2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "franco_1940",
+     "at": {
+      "line": "sec1",
+      "off": 0.0,
+      "word": "Franco"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Francisco Franco",
+     "role": "Dictador de España"
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "cam": [
+    -1.7,
+    43.4,
+    3800
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Fue listo Franco o tuvo suerte? Los historiadores aún discuten. Te leo en comentarios.",
+     "keys": [
+      "listo",
+      "suerte?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "HENDAYA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.78,
+      "lat": 43.35,
+      "label": "HENDAYA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Listo o con suerte?",
+      "note5": "Fuente: Preston (LSE)",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "anden",
+     "label": "Estación de Hendaya",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_1940",
+     "b": "adolf_hitler"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚂 23 de octubre de 1940: Franco y Hitler se ven en la estación de Hendaya.\n\n• Hitler quería a España en la guerra\n• Franco pidió Gibraltar, el Marruecos francés, comida, gasolina y armas\n• Hubo un acuerdo secreto, pero sin fecha\n• España no entró en la guerra, aunque envió la División Azul\n\n¿Fue listo o tuvo suerte? 👇\n\nFuentes: Paul Preston (LSE), Armada Española, El Orden Mundial. Caricaturas y animaciones: G24, con fin informativo. Foto (Wikimedia Commons): @CRED@.\n#historia #franco #hendaya #segundaguerramundial #españa #g24",
+ "cover_text": [
+  "23 DE OCTUBRE DE 1940",
+  "FRANCO Y HITLER",
+  "CARA A CARA"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 310,
+   "gest": "explica"
+  },
+  {
+   "who": "adolf_hitler",
+   "x": 770,
+   "gest": "duda"
+  }
+ ]
+}

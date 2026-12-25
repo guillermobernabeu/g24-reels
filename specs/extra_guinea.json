@@ -1,0 +1,594 @@
+{
+ "name": "extra_guinea",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    6,
+    10,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En el centro de África hay un país que habla español. Porque hace menos de sesenta años era de España.",
+     "keys": [
+      "África",
+      "español.",
+      "España."
+     ],
+     "caption": "En el centro de África hay un país que habla español. Porque hace menos de 60 años era de España."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "GQ",
+      "flag": "gq",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 8.78,
+      "lat": 3.75,
+      "label": "MALABO",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.25
+   ],
+   "media": [],
+   "cast": []
+  },
+  {
+   "id": "don",
+   "cam": [
+    9.6,
+    2.6,
+    4200
+   ],
+   "lines": [
+    {
+     "id": "don1",
+     "text": "Es Guinea Ecuatorial. Portugal se la cedió a España en el siglo dieciocho.",
+     "keys": [
+      "Guinea",
+      "Ecuatorial.",
+      "Portugal"
+     ],
+     "caption": "Es Guinea Ecuatorial. Portugal se la cedió a España en el siglo XVIII."
+    },
+    {
+     "id": "don2",
+     "text": "De allí llegaban el cacao y la madera.",
+     "keys": [
+      "cacao",
+      "madera."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GUINEA ECUATORIAL",
+    "countries": [
+     {
+      "code": "GQ",
+      "flag": "gq",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 8.78,
+      "lat": 3.75,
+      "label": "MALABO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1778",
+      "headline": "Guinea Ecuatorial, colonia española",
+      "note5": "Fuentes: Diario de León · Wikipedia",
+      "at": {
+       "line": "don1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cacao",
+     "label": "Cacao de Guinea",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ind",
+   "cam": [
+    9.2,
+    3.0,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "ind1",
+     "text": "El doce de octubre de mil novecientos sesenta y ocho, el ministro Manuel Fraga fue a firmar la independencia.",
+     "keys": [
+      "12",
+      "1968,",
+      "Fraga",
+      "independencia."
+     ],
+     "caption": "El 12 de octubre de 1968, el ministro Manuel Fraga fue a firmar la independencia."
+    }
+   ],
+   "elements": {
+    "pill": "MALABO",
+    "countries": [
+     {
+      "code": "GQ",
+      "flag": "gq",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 8.78,
+      "lat": 3.75,
+      "label": "MALABO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "12 OCT 1968",
+      "headline": "España firma la independencia",
+      "note5": "Fuente: Diario de León",
+      "at": {
+       "line": "ind1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "image": "media/extra/fraga_guinea.jpg",
+     "label": "Fraga firma la independencia",
+     "src": "WIKIMEDIA COMMONS"
+    }
+   ],
+   "cast": [
+    {
+     "who": "fraga_traje",
+     "at": {
+      "line": "ind1",
+      "off": 0.0,
+      "word": "Manuel"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Manuel Fraga",
+     "role": "Ministro de Franco"
+    }
+   ]
+  },
+  {
+   "id": "mac",
+   "cam": [
+    9.6,
+    2.6,
+    4200
+   ],
+   "lines": [
+    {
+     "id": "mac1",
+     "text": "El primer presidente, Francisco Macías, se convirtió en un dictador muy violento.",
+     "keys": [
+      "Macías,",
+      "dictador",
+      "violento."
+     ]
+    },
+    {
+     "id": "mac2",
+     "text": "En pocos meses huyeron casi todos los españoles.",
+     "keys": [
+      "huyeron",
+      "españoles."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GUINEA ECUATORIAL",
+    "countries": [
+     {
+      "code": "GQ",
+      "flag": "gq",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 8.78,
+      "lat": 3.75,
+      "label": "MALABO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1969",
+      "headline": "De la independencia a la dictadura",
+      "note5": "Fuentes: Tufts · El Debate",
+      "at": {
+       "line": "mac1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Francisco Macías",
+     "src": "ANIMACIÓN G24",
+     "who": "francisco_macias",
+     "fondo": "gq"
+    },
+    {
+     "scene": "barcos",
+     "label": "La salida de los españoles",
+     "src": "ANIMACIÓN G24",
+     "at": {
+      "line": "mac2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "francisco_macias",
+     "at": {
+      "line": "mac1",
+      "off": 0.0,
+      "word": "Francisco"
+     },
+     "side": "der",
+     "gest": "senala",
+     "name": "Francisco Macías",
+     "role": "Presidente de 1968 a 1979"
+    }
+   ]
+  },
+  {
+   "id": "cen",
+   "cam": [
+    -3.7,
+    40.0,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "cen1",
+     "text": "Y en España no se podía contar. Franco lo declaró secreto oficial.",
+     "keys": [
+      "no",
+      "Franco",
+      "secreto"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1971",
+      "headline": "Prohibido hablar de Guinea",
+      "note5": "Fuente: Fundación Juan March",
+      "at": {
+       "line": "cen1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Prensa española",
+     "src": "ANIMACIÓN G24",
+     "titulo": "¿QUÉ PASA EN GUINEA?",
+     "sello": "MATERIA RESERVADA"
+    }
+   ],
+   "cast": [
+    {
+     "who": "franco_mayor",
+     "at": {
+      "line": "cen1",
+      "off": 0.0,
+      "word": "Franco"
+     },
+     "side": "der",
+     "gest": "quieto",
+     "name": "Francisco Franco",
+     "role": "Dictador de España"
+    }
+   ]
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    9.6,
+    2.6,
+    4200
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "En mil novecientos setenta y nueve, su sobrino Teodoro Obiang lo derrocó. Y sigue mandando hoy.",
+     "keys": [
+      "1979,",
+      "Obiang",
+      "hoy."
+     ],
+     "caption": "En 1979, su sobrino Teodoro Obiang lo derrocó. Y sigue mandando hoy."
+    }
+   ],
+   "elements": {
+    "pill": "GUINEA ECUATORIAL",
+    "countries": [
+     {
+      "code": "GQ",
+      "flag": "gq",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 8.78,
+      "lat": 3.75,
+      "label": "MALABO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1979 – HOY",
+      "headline": "El presidente que más dura del mundo",
+      "note5": "Fuentes: El Comercio · Wikipedia",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Teodoro Obiang",
+     "src": "ANIMACIÓN G24",
+     "who": "teodoro_obiang",
+     "fondo": "gq"
+    }
+   ],
+   "cast": [
+    {
+     "who": "teodoro_obiang",
+     "at": {
+      "line": "hoy1",
+      "off": 0.0,
+      "word": "Teodoro"
+     },
+     "side": "der",
+     "gest": "saluda",
+     "name": "Teodoro Obiang",
+     "role": "Presidente desde 1979"
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "cam": [
+    6,
+    14,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te contaron esto en el colegio? Te leo en comentarios.",
+     "keys": [
+      "colegio?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GUINEA ECUATORIAL",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "GQ",
+      "flag": "gq",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 8.78,
+      "lat": 3.75,
+      "label": "MALABO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te lo contaron en clase?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [],
+   "cast": []
+  }
+ ],
+ "post": "🇬🇶🇪🇸 En el centro de África hay un país que habla español. Porque hasta 1968 era de España.\n\n• Portugal se lo cedió a España en el siglo XVIII\n• 12 de octubre de 1968: independencia\n• Macías se convirtió en dictador y huyeron casi todos los españoles\n• Franco declaró el tema secreto oficial\n• Obiang gobierna desde 1979\n\n¿Te lo contaron en el colegio? 👇\n\nFuentes: Fundación Juan March, El Debate, Tufts University, Diario de León. Caricaturas y animaciones: G24. Fotos (Wikimedia Commons): @CRED@.\n#guineaecuatorial #historia #españa #africa #franco #g24",
+ "cover_text": [
+  "HASTA 1968",
+  "EL PAÍS AFRICANO",
+  "QUE FUE ESPAÑOL"
+ ],
+ "cover_cast": [
+  {
+   "who": "fraga_traje",
+   "x": 310,
+   "gest": "explica"
+  },
+  {
+   "who": "francisco_macias",
+   "x": 770,
+   "gest": "duda"
+  }
+ ]
+}

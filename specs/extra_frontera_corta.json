@@ -1,0 +1,517 @@
+{
+ "name": "extra_frontera_corta",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -4.0,
+    36.2,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "La frontera más corta del mundo mide unos ochenta y cinco metros. Y es de España.",
+     "keys": [
+      "85",
+      "España."
+     ],
+     "caption": "La frontera más corta del mundo mide unos 85 metros. Y es de España."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.301,
+      "lat": 35.172,
+      "label": "AQUÍ",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.2
+   ],
+   "media": [],
+   "cast": []
+  },
+  {
+   "id": "don",
+   "cam": [
+    -4.3,
+    35.4,
+    5200
+   ],
+   "lines": [
+    {
+     "id": "don1",
+     "text": "Está en el peñón de Vélez de la Gomera, una roca española pegada a la costa de Marruecos.",
+     "keys": [
+      "Vélez",
+      "Gomera,",
+      "Marruecos."
+     ]
+    },
+    {
+     "id": "don2",
+     "text": "Ojo, no tiene nada que ver con La Gomera, la isla canaria.",
+     "keys": [
+      "nada",
+      "Gomera,"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "COSTA DE MARRUECOS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.301,
+      "lat": 35.172,
+      "label": "PEÑÓN DE VÉLEZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "Una roca española en África",
+      "note5": "Fuentes: elDiario.es · Dialnet",
+      "at": {
+       "line": "don1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [],
+   "cast": []
+  },
+  {
+   "id": "ist",
+   "cam": [
+    -4.3,
+    35.25,
+    7000
+   ],
+   "lines": [
+    {
+     "id": "ist1",
+     "text": "Antes era una isla. Pero en los años treinta, la arena tapó el canal y la unió a tierra.",
+     "keys": [
+      "isla.",
+      "arena",
+      "unió"
+     ],
+     "caption": "Antes era una isla. Pero en los años 30, la arena tapó el canal y la unió a tierra."
+    },
+    {
+     "id": "ist2",
+     "text": "Así nació esta frontera, más corta que un campo de fútbol.",
+     "keys": [
+      "frontera,",
+      "campo",
+      "fútbol."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "PEÑÓN DE VÉLEZ",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.301,
+      "lat": 35.172,
+      "label": "PEÑÓN DE VÉLEZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS 30",
+      "headline": "La arena convirtió la isla en frontera",
+      "note5": "Fuentes: El Faro de Melilla · Dialnet",
+      "at": {
+       "line": "ist1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "istmo",
+     "label": "Cómo nació la frontera",
+     "src": "ANIMACIÓN G24"
+    },
+    {
+     "scene": "regla",
+     "label": "Comparada con un campo",
+     "src": "ANIMACIÓN G24",
+     "at": {
+      "line": "ist2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "gendarme_ma",
+     "at": {
+      "line": "ist2",
+      "off": 0.0
+     },
+     "side": "izq",
+     "gest": "duda",
+     "name": null,
+     "role": null
+    },
+    {
+     "who": "soldado_es",
+     "at": {
+      "line": "ist2",
+      "off": 0.25
+     },
+     "side": "der",
+     "gest": "saluda",
+     "name": null,
+     "role": null
+    }
+   ]
+  },
+  {
+   "id": "his",
+   "cam": [
+    -4.2,
+    35.6,
+    4200
+   ],
+   "lines": [
+    {
+     "id": "his1",
+     "text": "España conquistó el peñón en mil quinientos sesenta y cuatro, con Felipe Segundo.",
+     "keys": [
+      "1564,",
+      "Felipe",
+      "II."
+     ],
+     "caption": "España conquistó el peñón en 1564, con Felipe II."
+    },
+    {
+     "id": "his2",
+     "text": "Y no lo ha soltado desde entonces.",
+     "keys": [
+      "no",
+      "soltado"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "DESDE 1564",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.301,
+      "lat": 35.172,
+      "label": "PEÑÓN DE VÉLEZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1564",
+      "headline": "Más de 460 años bajo bandera española",
+      "note5": "Fuente: Dialnet",
+      "at": {
+       "line": "his1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [],
+   "cast": [
+    {
+     "who": "felipe_ii",
+     "at": {
+      "line": "his1",
+      "off": 0.0,
+      "word": "Felipe"
+     },
+     "side": "der",
+     "gest": "senala",
+     "name": "Felipe II",
+     "role": "Rey de España"
+    }
+   ]
+  },
+  {
+   "id": "sol",
+   "cam": [
+    -4.3,
+    35.3,
+    6200
+   ],
+   "lines": [
+    {
+     "id": "sol1",
+     "text": "Hoy allí solo hay militares españoles. No vive ningún vecino.",
+     "keys": [
+      "militares",
+      "ningún"
+     ]
+    },
+    {
+     "id": "sol2",
+     "text": "Y Marruecos dice que el peñón es suyo.",
+     "keys": [
+      "Marruecos",
+      "suyo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "EL PEÑÓN, HOY",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.301,
+      "lat": 35.172,
+      "label": "PEÑÓN DE VÉLEZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Solo viven soldados",
+      "note5": "Fuentes: elDiario.es · El Faro de Melilla",
+      "at": {
+       "line": "sol1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "garita",
+     "label": "La frontera, hoy",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -4.3,
+    35.6,
+    4200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Aguantarías un mes viviendo allí? Te leo en comentarios.",
+     "keys": [
+      "mes",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "PEÑÓN DE VÉLEZ",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.301,
+      "lat": 35.172,
+      "label": "PEÑÓN DE VÉLEZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Un mes en esta roca?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [],
+   "cast": []
+  }
+ ],
+ "post": "🇪🇸🇲🇦 La frontera más corta del mundo mide unos 85 metros. Y es de España.\n\n• Está en el peñón de Vélez de la Gomera, en la costa de Marruecos\n• Era una isla hasta los años 30, cuando la arena la unió a tierra\n• Es española desde 1564\n• Allí solo hay militares\n\n¿Aguantarías un mes viviendo allí? 👇\n\nFuentes: elDiario.es, El Faro de Melilla, Dialnet. Las cifras de la frontera varían entre 80 y 85 metros. Caricaturas y animaciones: G24. Fotos (Wikimedia Commons): @CRED@.\n#frontera #marruecos #españa #curiosidades #geografia #g24",
+ "cover_text": [
+  "ESPAÑA Y MARRUECOS",
+  "85 METROS",
+  "LA FRONTERA MÁS CORTA"
+ ],
+ "cover_cast": [
+  {
+   "who": "soldado_es",
+   "x": 540,
+   "gest": "brazos",
+   "mouth": "o"
+  }
+ ]
+}
