@@ -37,7 +37,7 @@ def _pantalla(it, t, w, h):
             a = math.radians(i * 30 + t * 14); b = a + math.radians(15)
             d.polygon([(W / 2, H / 2), (W / 2 + 600 * math.cos(a), H / 2 + 600 * math.sin(a)), (W / 2 + 600 * math.cos(b), H / 2 + 600 * math.sin(b))], fill=74)
         k = .9 + .1 * ease(t / .6)
-        d.text((W / 2, H / 2 - 18), it.get("titulo", "NO-DO"), font=F(int(116 * k), "Black"), fill=240, anchor="mm", stroke_width=7, stroke_fill=16)
+        d.text((W / 2, H / 2 - 18), it.get("titulo", "NO-DO"), font=F(int((116 if len(it.get("titulo", "")) < 9 else 850 / len(it["titulo"])) * k), "Black"), fill=240, anchor="mm", stroke_width=7, stroke_fill=16)
         if it.get("sub"): d.text((W / 2, H / 2 + 80), it["sub"], font=F(29, "Black"), fill=226, anchor="mm", stroke_width=4, stroke_fill=16)
     k = int(t * 12); a = np.asarray(f, np.int16) + np.int16(7 * math.sin(k * 2.3)); f = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)); d = ImageDraw.Draw(f)
     for i in range(2): x = (k * 97 + i * 331) % f.width; d.line((x, 0, x + 3, f.height), fill=210, width=1)

@@ -1,0 +1,550 @@
+{
+ "name": "extra_casablanca",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -5,
+    37,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En la España de Franco, a Casablanca le cambiaron una frase, y casi nadie se enteró.",
+     "keys": [
+      "Franco,",
+      "Casablanca",
+      "frase,",
+      "enteró."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -7.59,
+      "lat": 33.57,
+      "label": "CASABLANCA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "En un cine español",
+     "src": "ANIMACIÓN G24",
+     "titulo": "CASABLANCA",
+     "sub": "1942"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pel",
+   "cam": [
+    -5,
+    36,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "pel1",
+     "text": "Rick es el dueño de un bar, y tiene un pasado.",
+     "keys": [
+      "Rick",
+      "bar,",
+      "pasado."
+     ]
+    },
+    {
+     "id": "pel2",
+     "text": "En la película original, había ayudado a la República en la guerra de España.",
+     "keys": [
+      "original,",
+      "República",
+      "España."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CASABLANCA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -7.59,
+      "lat": 33.57,
+      "label": "CASABLANCA",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1942",
+      "headline": "Rick tenía un pasado",
+      "note5": "Fuente: SensaCine",
+      "at": {
+       "line": "pel1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "bar",
+     "label": "El bar de Rick",
+     "src": "ANIMACIÓN G24",
+     "who": "rick",
+     "text": "El dueño del bar"
+    },
+    {
+     "scene": "bar",
+     "label": "Lo que decía en inglés",
+     "src": "ANIMACIÓN G24",
+     "who": "rick",
+     "antes": "Ayudó a la República",
+     "at": {
+      "line": "pel2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cen",
+   "cam": [
+    5,
+    42,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "cen1",
+     "text": "Pero Franco había ganado esa guerra, y un héroe del otro bando no gustaba.",
+     "keys": [
+      "Franco",
+      "guerra,",
+      "héroe",
+      "bando"
+     ]
+    },
+    {
+     "id": "cen2",
+     "text": "Así que en el doblaje, Rick ya no hablaba de España. Había defendido a Austria contra los nazis.",
+     "keys": [
+      "doblaje,",
+      "España.",
+      "Austria",
+      "nazis."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "AT",
+      "flag": "at",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": 16.37,
+      "lat": 48.21,
+      "label": "AUSTRIA",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ESPAÑA",
+      "headline": "Un héroe del otro bando",
+      "note5": "Fuentes: SensaCine · eCartelera",
+      "at": {
+       "line": "cen1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "rollo",
+     "label": "La tijera",
+     "src": "ANIMACIÓN G24",
+     "corta": 1.6,
+     "rotulos": [
+      "ESPAÑA",
+      "AUSTRIA"
+     ],
+     "cast": [
+      "rick",
+      "censor"
+     ]
+    },
+    {
+     "scene": "bar",
+     "label": "Lo que oyeron aquí",
+     "src": "ANIMACIÓN G24",
+     "who": "rick",
+     "antes": "Ayudó a la República",
+     "ahora": "Defendió a Austria",
+     "at": {
+      "line": "cen2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "censor",
+     "at": {
+      "line": "cen1",
+      "off": 0.0
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Un censor",
+     "role": "Años cuarenta",
+     "until": {
+      "line": "cen2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "est",
+   "cam": [
+    -3.7,
+    39.4,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "est1",
+     "text": "Además llegó con cuatro años de retraso. Se estrenó en diciembre de mil novecientos cuarenta y seis.",
+     "keys": [
+      "4",
+      "retraso.",
+      "1946."
+     ],
+     "caption": "Además llegó con 4 años de retraso. Se estrenó en diciembre de 1946."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "19 DIC 1946",
+      "headline": "Cuatro años tarde",
+      "note5": "Fuente: Diario de Avisos",
+      "at": {
+       "line": "est1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "Diciembre de 1946",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ESTRENO",
+     "sub": "19 de diciembre de 1946"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    -3.7,
+    39.4,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Si la ves con el doblaje antiguo, fíjate en esa frase.",
+     "keys": [
+      "doblaje",
+      "antiguo,",
+      "frase."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Fíjate en esa frase",
+      "note5": "Fuente: SensaCine",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "bar",
+     "label": "Si la ves doblada",
+     "src": "ANIMACIÓN G24",
+     "who": "rick",
+     "antes": "Ayudó a la República",
+     "ahora": "Defendió a Austria"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -5,
+    37,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú las ves dobladas o en versión original? Te leo en comentarios.",
+     "keys": [
+      "dobladas",
+      "original?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -7.59,
+      "lat": 33.57,
+      "label": "CASABLANCA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Doblada u original?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "¿La has visto?",
+     "src": "ANIMACIÓN G24",
+     "titulo": "CASABLANCA",
+     "sub": "¿Original o doblada?"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎬 En la España de Franco, a Casablanca le cambiaron una frase, y casi nadie se enteró.\n\n• En la original, Rick había ayudado a la República en la guerra civil\n• En el doblaje español, lo que había hecho era oponerse a que los nazis se quedaran con Austria\n• La película es de 1942 y aquí se estrenó el 19 de diciembre de 1946\n\n¿Doblada o en versión original? 👇\n\nFuentes: SensaCine, Diario de Avisos, eCartelera. Caricaturas y animaciones: G24.\n#casablanca #cine #censura #franco #g24",
+ "cover_text": [
+  "CASABLANCA",
+  "LO QUE CORTÓ",
+  "LA CENSURA DE FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "rick",
+   "x": 300,
+   "gest": "explica"
+  },
+  {
+   "who": "censor",
+   "x": 780,
+   "gest": "brazos"
+  }
+ ]
+}

@@ -918,3 +918,26 @@ CAST.update({
         delante=P("M380,530 Q414,498 450,512 Q486,498 520,530 Q486,540 450,526 Q414,540 380,530Z", "#b4aea6", w=6),
         torso=lambda c: suit(c, "#e8e2d0", "#2c3e64", "#ffffff"), manga="#e8e2d0"),
 })
+
+CAST.update({
+    "salvador_madariaga": dict( # Salvador de Madariaga, 1962: 75 anos, calvo con pelo blanco a los lados, cara fina
+        piel="#eec0a0", cara=(116, 122, 100, 44, 604), ojos=(54, 366, 25, 16, 0.32), iris="#5a5048", cejas=(17, -5, "#d8d4cc"), nariz=(42, 490, 128), boca=(560, 58), arrugas=lines(80, 462, 564) + lines(58, 286, 308),
+        pelo=mirror(P("M326,420 Q296,392 304,316 Q310,268 338,256 Q346,300 338,344 Q336,384 344,416Z", "#e4e0d8", w=7)) + P("M372,196 Q450,160 528,196", None, "#d8b496", 5),
+        torso=lambda c: suit(c, "#4a4640", "#7a2f36", "#f4f2ec"), manga="#4a4640"),
+
+    "gil_robles": dict(         # Jose Maria Gil-Robles, 1962: cara redonda, calvo, gafas de pasta
+        piel="#ecba98", cara=(138, 146, 138, 74, 590), ojos=(58, 368, 25, 15, 0.3), cejas=(15, 0, "#5e5650"), nariz=(46, 478, 96), boca=(546, 60), arrugas=lines(94, 458, 550),
+        pelo=mirror(P("M308,420 Q284,384 292,308 Q300,266 324,252 Q332,300 324,344 Q320,384 328,416Z", "#6e665e", w=7)) + P("M350,206 Q450,166 550,206 M366,190 Q450,154 534,190", None, "#6e665e", 5),
+        gafas=glasses(58, 368, 44, 36, "#2c2a30"),
+        torso=lambda c: suit(c, "#39404e", "#33363e", "#f4f2ec"), manga="#39404e"),
+
+    "lucius_clay": dict(        # general Lucius Clay, 1961, ya de paisano: cejas muy negras, nariz grande, sombrero
+        piel="#e8b48e", cara=(120, 128, 110, 50, 602), ojos=(56, 370, 28, 17, 0.3), iris="#3a2c26", cejas=(26, 4, "#1c1818"), nariz=(50, 492, 124), boca=(560, 58), arrugas=lines(84, 466, 562),
+        pelo=mirror(P("M316,414 Q304,350 314,290 L338,290 Q332,350 340,412Z", "#4a4644", w=6)) + P("M318,282 Q318,150 386,140 Q450,164 514,140 Q582,150 582,282Z", "#6a6660") + P("M316,250 Q450,222 584,250 L584,286 Q450,258 316,286Z", "#33302e", w=6) + P("M236,300 Q450,232 664,300 Q560,322 450,304 Q340,322 236,300Z", "#6a6660"),
+        torso=lambda c: suit(c, "#5c5852", "#28304a", "#f4f2ec"), manga="#5c5852"),
+
+    "rick": dict(               # el dueno del bar de Casablanca (1942): esmoquin blanco, pajarita, pelo negro hacia atras
+        piel="#e8bc9c", cara=(116, 126, 106, 48, 604), ojos=(56, 370, 28, 15, 0.38), iris="#3c302a", cejas=(16, 6, "#1e1a1c"), nariz=(40, 484, 104), boca=(554, 58), arrugas=lines(80, 462, 558) + lines(54, 304, 324),
+        pelo=hair([(318, 404), (306, 320), (316, 230), (372, 168), (450, 150), (528, 168), (584, 230), (594, 320), (582, 404), (570, 306), (532, 232), (450, 204), (368, 232), (330, 306)], "#1e1a1e", "M366,200 Q450,164 536,200"),
+        torso=lambda c: suit(c, "#f2ece0", None, "#ffffff") + P("M450,668 L404,644 L404,694Z M450,668 L496,644 L496,694Z", "#1a181e", w=6), manga="#f2ece0"),
+})

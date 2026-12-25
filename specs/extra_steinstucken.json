@@ -1,0 +1,528 @@
+{
+ "name": "extra_steinstucken",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    12,
+    50.4,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Esta aldea estaba tan encerrada, que los soldados llegaban en helicóptero.",
+     "keys": [
+      "aldea",
+      "encerrada,",
+      "helicóptero."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 13.13,
+      "lat": 52.39,
+      "label": "STEINSTÜCKEN",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "aldea_muro",
+     "label": "Steinstücken, 1961",
+     "src": "ANIMACIÓN G24",
+     "heli": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "don",
+   "cam": [
+    12,
+    50.8,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "don1",
+     "text": "Se llama Steinstücken. Era de Berlín Oeste, pero quedaba fuera, metida en la Alemania comunista.",
+     "keys": [
+      "Steinstücken.",
+      "Oeste,",
+      "comunista."
+     ]
+    },
+    {
+     "id": "don2",
+     "text": "Para ir a comprar a su propia ciudad, los vecinos pasaban controles de otro país.",
+     "keys": [
+      "comprar",
+      "ciudad,",
+      "controles",
+      "país."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BERLÍN",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 13.13,
+      "lat": 52.39,
+      "label": "STEINSTÜCKEN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "BERLÍN",
+      "headline": "Una isla en tierra firme",
+      "note5": "Fuentes: Wikipedia · Big Think",
+      "at": {
+       "line": "don1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "aldea_muro",
+     "label": "Una isla en tierra",
+     "src": "ANIMACIÓN G24",
+     "text": "Berlín Oeste, por fuera de Berlín Oeste"
+    },
+    {
+     "scene": "lista",
+     "label": "De quién era",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "STEINSTÜCKEN",
+     "filas": [
+      [
+       "Unos 200 vecinos",
+       0.4
+      ],
+      [
+       "Eran de Berlín Oeste",
+       1.2
+      ],
+      [
+       "Fuera, la otra Alemania",
+       2
+      ]
+     ],
+     "at": {
+      "line": "don2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mur",
+   "cam": [
+    12,
+    50.8,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "mur1",
+     "text": "En mil novecientos sesenta y uno llegó el Muro. Y un general de Estados Unidos fue a verlos en helicóptero.",
+     "keys": [
+      "1961",
+      "Muro.",
+      "general",
+      "helicóptero."
+     ],
+     "caption": "En 1961 llegó el Muro. Y un general de Estados Unidos fue a verlos en helicóptero."
+    },
+    {
+     "id": "mur2",
+     "text": "Dejó allí unos pocos soldados, y desde entonces los relevaban por el aire.",
+     "keys": [
+      "soldados,",
+      "relevaban",
+      "aire."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BERLÍN",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 13.13,
+      "lat": 52.39,
+      "label": "STEINSTÜCKEN",
+      "at": 0.1
+     },
+     {
+      "lon": 13.4,
+      "lat": 52.52,
+      "label": "BERLÍN",
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "21 SEP 1961",
+      "headline": "El general que llegó volando",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "mur1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "aldea_muro",
+     "label": "Septiembre de 1961",
+     "src": "ANIMACIÓN G24",
+     "heli": true,
+     "text": "21 de septiembre de 1961"
+    }
+   ],
+   "cast": [
+    {
+     "who": "lucius_clay",
+     "at": {
+      "line": "mur1",
+      "off": 0.0
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Lucius Clay",
+     "role": "General de EE. UU.",
+     "until": {
+      "line": "mur2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "gua",
+   "cam": [
+    12,
+    50.8,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "gua1",
+     "text": "Lo mejor: más de veinte guardias que vigilaban el muro, se escaparon por allí.",
+     "keys": [
+      "20",
+      "guardias",
+      "escaparon"
+     ],
+     "caption": "Lo mejor: más de 20 guardias que vigilaban el muro, se escaparon por allí."
+    }
+   ],
+   "elements": {
+    "pill": "BERLÍN",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 13.13,
+      "lat": 52.39,
+      "label": "STEINSTÜCKEN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MÁS DE 20",
+      "headline": "Se fugaban los guardias",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "gua1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Los que vigilaban",
+     "src": "ANIMACIÓN G24",
+     "who": "guardia_ddr",
+     "fondo": "ddr"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "car",
+   "cam": [
+    12,
+    50.8,
+    3700
+   ],
+   "lines": [
+    {
+     "id": "car1",
+     "text": "Diez años después les hicieron una carretera de un kilómetro, con muro a los dos lados.",
+     "keys": [
+      "10",
+      "carretera",
+      "kilómetro,",
+      "muro"
+     ],
+     "caption": "10 años después les hicieron una carretera de 1 kilómetro, con muro a los 2 lados."
+    },
+    {
+     "id": "car2",
+     "text": "Y por fin llegó el autobús.",
+     "keys": [
+      "fin",
+      "autobús."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BERLÍN",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 13.13,
+      "lat": 52.39,
+      "label": "STEINSTÜCKEN",
+      "at": 0.1
+     },
+     {
+      "lon": 13.4,
+      "lat": 52.52,
+      "label": "BERLÍN",
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1971 – 1972",
+      "headline": "Un pasillo entre dos muros",
+      "note5": "Fuentes: Wikipedia · Berliner Zeitung",
+      "at": {
+       "line": "car1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pasillo",
+     "label": "La carretera",
+     "src": "ANIMACIÓN G24",
+     "text": "1 kilómetro de largo, 20 metros de ancho"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    12,
+    50.4,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú te habrías quedado a vivir? Te leo en comentarios.",
+     "keys": [
+      "quedado",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BERLÍN",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 13.13,
+      "lat": 52.39,
+      "label": "STEINSTÜCKEN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te habrías quedado?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "aldea_muro",
+     "label": "¿Te habrías quedado?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚁 Esta aldea estaba tan encerrada, que los soldados llegaban en helicóptero.\n\n• Steinstücken era de Berlín Oeste, pero quedaba fuera, dentro de la Alemania comunista\n• En septiembre de 1961, el general Clay llegó volando y dejó allí un puesto militar\n• Más de 20 guardias que vigilaban el muro se escaparon por la aldea\n• En 1971-72 les hicieron una carretera de 1 km con muro a los dos lados\n\n¿Te habrías quedado a vivir? 👇\n\nFuentes: Wikipedia, Berliner Zeitung, Big Think. Caricaturas y animaciones: G24.\n#berlin #muro #fronteras #guerrafria #g24",
+ "cover_text": [
+  "BERLÍN, 1961",
+  "LA ALDEA ISLA",
+  "RODEADA DE MURO"
+ ],
+ "cover_cast": [
+  {
+   "who": "lucius_clay",
+   "x": 300,
+   "gest": "explica"
+  },
+  {
+   "who": "guardia_ddr",
+   "x": 780,
+   "gest": "duda"
+  }
+ ]
+}

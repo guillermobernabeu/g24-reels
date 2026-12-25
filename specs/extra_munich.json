@@ -1,0 +1,586 @@
+{
+ "name": "extra_munich",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    2,
+    42,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Fueron a una reunión en Alemania, y Franco desterró a nueve en Canarias.",
+     "keys": [
+      "reunión",
+      "Alemania,",
+      "Franco",
+      "9",
+      "Canarias."
+     ],
+     "caption": "Fueron a una reunión en Alemania, y Franco desterró a 9 en Canarias."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 11.58,
+      "lat": 48.14,
+      "label": "MÚNICH",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "destino",
+     "label": "A la vuelta",
+     "src": "ANIMACIÓN G24",
+     "who": "gil_robles",
+     "a": "A UNA ISLA",
+     "b": "AL EXILIO"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "reu",
+   "cam": [
+    6,
+    44,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "reu1",
+     "text": "En junio de mil novecientos sesenta y dos se juntaron en Múnich unos ciento dieciocho españoles.",
+     "keys": [
+      "Múnich",
+      "118",
+      "españoles."
+     ],
+     "caption": "En junio de 1962 se juntaron en Múnich unos 118 españoles."
+    },
+    {
+     "id": "reu2",
+     "text": "Unos vivían en España y otros en el exilio. Habían sido enemigos en la guerra.",
+     "keys": [
+      "España",
+      "exilio.",
+      "enemigos"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MÚNICH",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 11.58,
+      "lat": 48.14,
+      "label": "MÚNICH",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUNIO 1962",
+      "headline": "118 españoles en Múnich",
+      "note5": "Fuentes: Casa África · UC3M",
+      "at": {
+       "line": "reu1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "congreso",
+     "label": "Múnich, junio de 1962",
+     "src": "ANIMACIÓN G24",
+     "who": "gil_robles"
+    },
+    {
+     "scene": "duo",
+     "label": "Los que hablaban",
+     "src": "ANIMACIÓN G24",
+     "a": "gil_robles",
+     "b": "salvador_madariaga",
+     "na": "Gil-Robles",
+     "nb": "Madariaga",
+     "at": {
+      "line": "reu2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ped",
+   "cam": [
+    6,
+    44,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "ped1",
+     "text": "Pidieron una cosa: que España no entrara en Europa sin democracia.",
+     "keys": [
+      "España",
+      "Europa",
+      "democracia."
+     ]
+    },
+    {
+     "id": "ped2",
+     "text": "Uno de ellos, Madariaga, dijo que la guerra civil había terminado allí, en Múnich.",
+     "keys": [
+      "Madariaga,",
+      "guerra",
+      "Múnich."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MÚNICH",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 11.58,
+      "lat": 48.14,
+      "label": "MÚNICH",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA PETICIÓN",
+      "headline": "Sin democracia, no",
+      "note5": "Fuente: UC3M",
+      "at": {
+       "line": "ped1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "congreso",
+     "label": "Lo que pedían",
+     "src": "ANIMACIÓN G24",
+     "who": "salvador_madariaga",
+     "aplaude": true,
+     "text": "Europa sí, pero con democracia"
+    },
+    {
+     "scene": "atril",
+     "label": "Salvador de Madariaga",
+     "src": "ANIMACIÓN G24",
+     "who": "salvador_madariaga",
+     "fondo": "liso",
+     "at": {
+      "line": "ped2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fra",
+   "cam": [
+    -3.7,
+    39.4,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "fra1",
+     "text": "La prensa de Franco lo llamó el contubernio, que es como decir una alianza sucia.",
+     "keys": [
+      "Franco",
+      "contubernio,",
+      "sucia."
+     ]
+    },
+    {
+     "id": "fra2",
+     "text": "Y al volver, a varios les dieron a elegir: una isla, o irse del país.",
+     "keys": [
+      "volver,",
+      "isla,",
+      "país."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MADRID",
+      "headline": "Lo llamaron contubernio",
+      "note5": "Fuente: UC3M",
+      "at": {
+       "line": "fra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "La prensa del régimen",
+     "src": "ANIMACIÓN G24",
+     "titulo": "EL CONTUBERNIO",
+     "sello": "TRAICIÓN",
+     "sello_t": 1.6,
+     "tachar": false
+    },
+    {
+     "scene": "destino",
+     "label": "A elegir",
+     "src": "ANIMACIÓN G24",
+     "who": "gil_robles",
+     "a": "A UNA ISLA",
+     "b": "AL EXILIO",
+     "at": {
+      "line": "fra2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "franco_mayor",
+     "at": {
+      "line": "fra1",
+      "off": 0.0
+     },
+     "side": "der",
+     "gest": "brazos",
+     "name": "Francisco Franco",
+     "role": "1962",
+     "until": {
+      "line": "fra2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "isl",
+   "cam": [
+    -12,
+    31,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "isl1",
+     "text": "Nueve acabaron en Canarias, repartidos en cuatro islas. En Fuerteventura estuvieron casi un año.",
+     "keys": [
+      "9",
+      "Canarias,",
+      "4",
+      "Fuerteventura"
+     ],
+     "caption": "9 acabaron en Canarias, repartidos en 4 islas. En Fuerteventura estuvieron casi un año."
+    }
+   ],
+   "elements": {
+    "pill": "CANARIAS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -13.86,
+      "lat": 28.5,
+      "label": "FUERTEVENTURA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CANARIAS",
+      "headline": "Nueve, a cuatro islas",
+      "note5": "Fuentes: Rebelión · Wikipedia",
+      "at": {
+       "line": "isl1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Los nueve deportados",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "A CANARIAS",
+     "filas": [
+      [
+       "Fuerteventura: 4",
+       0.4
+      ],
+      [
+       "El Hierro: 2",
+       1.2
+      ],
+      [
+       "Lanzarote: 2",
+       2
+      ],
+      [
+       "La Gomera: 1",
+       2.8
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    0,
+    41,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías esta historia? Te leo en comentarios.",
+     "keys": [
+      "historia?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 11.58,
+      "lat": 48.14,
+      "label": "MÚNICH",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "congreso",
+     "label": "Múnich, 1962",
+     "src": "ANIMACIÓN G24",
+     "who": "salvador_madariaga",
+     "aplaude": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏝️ Fueron a una reunión en Alemania, y Franco desterró a nueve en Canarias.\n\n• En junio de 1962, unos 118 españoles de dentro y del exilio se juntaron en Múnich\n• Pidieron que España no entrara en Europa sin democracia\n• La prensa del régimen lo llamó «el contubernio de Múnich»\n• A nueve los deportaron a Fuerteventura, El Hierro, Lanzarote y La Gomera\n\n¿Conocías esta historia? 👇\n\nFuentes: Universidad Carlos III, Historia Contemporánea (EHU), Casa África, Rebelión. Caricaturas y animaciones: G24.\n#franco #munich #historiadeespaña #canarias #g24",
+ "cover_text": [
+  "1962: FRANCO CONTRA",
+  "UNA REUNIÓN",
+  "EN MÚNICH"
+ ],
+ "cover_cast": [
+  {
+   "who": "gil_robles",
+   "x": 300,
+   "gest": "explica"
+  },
+  {
+   "who": "franco_mayor",
+   "x": 780,
+   "gest": "brazos"
+  }
+ ]
+}
