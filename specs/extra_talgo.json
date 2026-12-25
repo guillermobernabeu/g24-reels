@@ -1,0 +1,508 @@
+{
+ "name": "extra_talgo",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.4,
+    40.4,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El inventor del tren Talgo hizo algo antes: entregó los planos de las defensas de Bilbao.",
+     "keys": [
+      "Talgo",
+      "planos",
+      "Bilbao."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.93,
+      "lat": 43.26,
+      "label": "BILBAO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "talgo",
+     "label": "El Talgo",
+     "src": "ANIMACIÓN G24"
+    },
+    {
+     "scene": "muralla",
+     "label": "Bilbao, 1937",
+     "src": "ANIMACIÓN G24",
+     "at": {
+      "line": "intro1",
+      "off": 0.0,
+      "word": "antes"
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cin",
+   "cam": [
+    -3,
+    41.4,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "cin1",
+     "text": "En plena Guerra Civil, Bilbao se rodeó de búnkeres y trincheras: el Cinturón de Hierro.",
+     "keys": [
+      "Bilbao",
+      "búnkeres",
+      "Cinturón",
+      "Hierro."
+     ]
+    },
+    {
+     "id": "cin2",
+     "text": "Uno de los que dirigía la obra era un ingeniero, Alejandro Goicoechea.",
+     "keys": [
+      "ingeniero,",
+      "Alejandro",
+      "Goicoechea."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BILBAO",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.93,
+      "lat": 43.26,
+      "label": "BILBAO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1936 – 1937",
+      "headline": "Una muralla para Bilbao",
+      "note5": "Fuente: Labayru Fundazioa",
+      "at": {
+       "line": "cin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "muralla",
+     "label": "El Cinturón de Hierro",
+     "src": "ANIMACIÓN G24",
+     "text": "Búnkeres y trincheras"
+    },
+    {
+     "scene": "atril",
+     "label": "El ingeniero",
+     "src": "ANIMACIÓN G24",
+     "who": "goicoechea",
+     "fondo": "liso",
+     "at": {
+      "line": "cin2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pas",
+   "cam": [
+    -3,
+    41.4,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "pas1",
+     "text": "En febrero de mil novecientos treinta y siete se pasó al bando de Franco, con los planos y los puntos débiles.",
+     "keys": [
+      "1937",
+      "Franco,",
+      "planos",
+      "débiles."
+     ],
+     "caption": "En febrero de 1937 se pasó al bando de Franco, con los planos y los puntos débiles."
+    },
+    {
+     "id": "pas2",
+     "text": "La obra estaba a medias. En junio atacaron, y cayó en dos días.",
+     "keys": [
+      "medias.",
+      "junio",
+      "2",
+      "días."
+     ],
+     "caption": "La obra estaba a medias. En junio atacaron, y cayó en 2 días."
+    }
+   ],
+   "elements": {
+    "pill": "BILBAO",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.93,
+      "lat": 43.26,
+      "label": "BILBAO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "FEB 1937",
+      "headline": "Se fue con los planos",
+      "note5": "Fuentes: elDiario.es · Labayru Fundazioa",
+      "at": {
+       "line": "pas1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUN 1937",
+      "headline": "Cayó en dos días",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "pas2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "27 de febrero de 1937",
+     "src": "ANIMACIÓN G24",
+     "titulo": "PLANOS DE LA DEFENSA",
+     "sub": "Cinturón de Hierro",
+     "flags": [],
+     "sellos": [
+      {
+       "text": "ENTREGADO",
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "scene": "muralla",
+     "label": "Junio de 1937",
+     "src": "ANIMACIÓN G24",
+     "rota": 2.2,
+     "at": {
+      "line": "pas2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "tal",
+   "cam": [
+    -3.4,
+    39.8,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "tal1",
+     "text": "Cinco años después, montó la empresa de un tren distinto: más bajo y mucho más ligero.",
+     "keys": [
+      "5",
+      "empresa",
+      "bajo",
+      "ligero."
+     ],
+     "caption": "5 años después, montó la empresa de un tren distinto: más bajo y mucho más ligero."
+    },
+    {
+     "id": "tal2",
+     "text": "La g y la o de Talgo son de Goicoechea y de Oriol, el que puso el dinero.",
+     "keys": [
+      "Talgo",
+      "Goicoechea",
+      "Oriol,",
+      "dinero."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": -2.93,
+      "lat": 43.26,
+      "label": "BILBAO",
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1942",
+      "headline": "Un tren bajo y ligero",
+      "note5": "Fuente: Fundación de los Ferrocarriles",
+      "at": {
+       "line": "tal1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "TALGO",
+      "headline": "Su apellido va en el nombre",
+      "note5": "Fuente: Fundación de los Ferrocarriles",
+      "at": {
+       "line": "tal2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "talgo",
+     "label": "Bajo, ligero y rápido",
+     "src": "ANIMACIÓN G24"
+    },
+    {
+     "scene": "lista",
+     "label": "Qué significa Talgo",
+     "src": "ANIMACIÓN G24",
+     "who": "goicoechea",
+     "titulo": "TALGO",
+     "filas": [
+      [
+       "Tren Articulado",
+       0.3
+      ],
+      [
+       "Ligero",
+       1.1
+      ],
+      [
+       "Goicoechea",
+       1.7
+      ],
+      [
+       "Oriol",
+       2.4
+      ]
+     ],
+     "at": {
+      "line": "tal2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.4,
+    40.4,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Lo sabías cuando te subiste a un Talgo? Te leo en comentarios.",
+     "keys": [
+      "sabías",
+      "Talgo?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.93,
+      "lat": 43.26,
+      "label": "BILBAO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "talgo",
+     "label": "El Talgo",
+     "src": "ANIMACIÓN G24",
+     "solo": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚄 El inventor del tren Talgo hizo algo antes: entregó los planos de las defensas de Bilbao.\n\n• En la Guerra Civil, Bilbao se rodeó de búnkeres: el Cinturón de Hierro\n• En febrero de 1937, Alejandro Goicoechea, que dirigía parte de la obra, se pasó al bando de Franco con los planos\n• En junio, la línea cayó en dos días. La obra estaba sin terminar\n• En 1942 fundó Talgo: Tren Articulado Ligero Goicoechea Oriol\n\n¿Lo sabías? 👇\n\nFuentes: Labayru Fundazioa, elDiario.es, Wikipedia, Fundación de los Ferrocarriles Españoles. Caricaturas y animaciones: G24.\n#talgo #bilbao #guerracivil #historiadeespaña #g24",
+ "cover_text": [
+  "EL INVENTOR DEL TALGO",
+  "EL HOMBRE",
+  "QUE ENTREGÓ BILBAO"
+ ],
+ "cover_cast": [
+  {
+   "who": "goicoechea",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

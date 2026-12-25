@@ -1,0 +1,530 @@
+{
+ "name": "extra_campione",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    9,
+    44.8,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este pueblo es de Italia, está dentro de Suiza, y se arruinó por un casino.",
+     "keys": [
+      "Italia,",
+      "Suiza,",
+      "arruinó",
+      "casino."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 8.97,
+      "lat": 45.97,
+      "label": "CAMPIONE",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "lago",
+     "label": "Croquis del pueblo",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "lag",
+   "cam": [
+    9,
+    45,
+    4400
+   ],
+   "lines": [
+    {
+     "id": "lag1",
+     "text": "Se llama Campione, y para ir al resto de Italia hay que cruzar Suiza.",
+     "keys": [
+      "Campione,",
+      "Italia",
+      "Suiza."
+     ]
+    },
+    {
+     "id": "lag2",
+     "text": "Allí se cobra en francos suizos, y si te pones malo vas a un hospital suizo.",
+     "keys": [
+      "francos",
+      "suizos,",
+      "hospital"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CAMPIONE",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 8.97,
+      "lat": 45.97,
+      "label": "CAMPIONE",
+      "at": 0.1
+     },
+     {
+      "lon": 9.19,
+      "lat": 45.46,
+      "label": "MILÁN",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CAMPIONE",
+      "headline": "Italia, rodeada de Suiza",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "lag1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lago",
+     "label": "A orillas del lago de Lugano",
+     "src": "ANIMACIÓN G24"
+    },
+    {
+     "scene": "lista",
+     "label": "El día a día",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "CAMPIONE",
+     "filas": [
+      [
+       "País: Italia",
+       0.4
+      ],
+      [
+       "Sueldo: francos",
+       1.2
+      ],
+      [
+       "Hospital: suizo",
+       2.2
+      ]
+     ],
+     "at": {
+      "line": "lag2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cas",
+   "cam": [
+    9,
+    45,
+    4100
+   ],
+   "lines": [
+    {
+     "id": "cas1",
+     "text": "En mil novecientos diecisiete, en plena guerra, abrieron un casino para sacar información a los diplomáticos.",
+     "keys": [
+      "1917,",
+      "casino",
+      "información",
+      "diplomáticos."
+     ],
+     "caption": "En 1917, en plena guerra, abrieron un casino para sacar información a los diplomáticos."
+    },
+    {
+     "id": "cas2",
+     "text": "Después, el pueblo entero vivió de él. La ruleta pagaba el ayuntamiento.",
+     "keys": [
+      "pueblo",
+      "ruleta",
+      "ayuntamiento."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CAMPIONE",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 8.97,
+      "lat": 45.97,
+      "label": "CAMPIONE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1917",
+      "headline": "Un casino para espiar",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "cas1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL CASINO",
+      "headline": "La ruleta pagaba el pueblo",
+      "note5": "Fuente: Swissinfo",
+      "at": {
+       "line": "cas2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "ruleta",
+     "label": "El casino",
+     "src": "ANIMACIÓN G24",
+     "who": "crupier"
+    },
+    {
+     "scene": "pergamino",
+     "label": "Para eso se abrió",
+     "src": "ANIMACIÓN G24",
+     "titulo": "CASINO DE CAMPIONE",
+     "sub": "Abierto en 1917",
+     "flags": [
+      "it"
+     ],
+     "sellos": [
+      {
+       "text": "ESPÍAS",
+       "t": 1.2
+      }
+     ],
+     "at": {
+      "line": "cas1",
+      "off": 0.0,
+      "word": "sacar"
+     }
+    },
+    {
+     "scene": "ruleta",
+     "label": "El dinero",
+     "src": "ANIMACIÓN G24",
+     "who": "crupier",
+     "at": {
+      "line": "cas2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "qui",
+   "cam": [
+    9,
+    45,
+    3900
+   ],
+   "lines": [
+    {
+     "id": "qui1",
+     "text": "Hasta que en dos mil dieciocho quebró, y casi quinientas personas se quedaron sin trabajo.",
+     "keys": [
+      "2018",
+      "quebró,",
+      "500",
+      "trabajo."
+     ],
+     "caption": "Hasta que en 2018 quebró, y casi 500 personas se quedaron sin trabajo."
+    },
+    {
+     "id": "qui2",
+     "text": "Volvió a abrir en dos mil veintidós.",
+     "keys": [
+      "abrir",
+      "2022."
+     ],
+     "caption": "Volvió a abrir en 2022."
+    }
+   ],
+   "elements": {
+    "pill": "CAMPIONE",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 8.97,
+      "lat": 45.97,
+      "label": "CAMPIONE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2018",
+      "headline": "Quiebra y casi 500 despidos",
+      "note5": "Fuente: Swissinfo",
+      "at": {
+       "line": "qui1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2022",
+      "headline": "La ruleta vuelve a girar",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "qui2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Julio de 2018",
+     "src": "ANIMACIÓN G24",
+     "titulo": "EL CASINO QUIEBRA",
+     "sello": "CERRADO",
+     "sello_t": 1.6,
+     "tachar": false
+    },
+    {
+     "scene": "ruleta",
+     "label": "Enero de 2022",
+     "src": "ANIMACIÓN G24",
+     "who": "crupier",
+     "at": {
+      "line": "qui2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    9,
+    44.8,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú lo dejarías en Italia o se lo darías a Suiza? Te leo en comentarios.",
+     "keys": [
+      "Italia",
+      "Suiza?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CAMPIONE",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 8.97,
+      "lat": 45.97,
+      "label": "CAMPIONE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Italia o Suiza?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "lago",
+     "label": "¿Italia o Suiza?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎰 Este pueblo es de Italia, está dentro de Suiza, y se arruinó por un casino.\n\n• Para ir de Campione al resto de Italia hay que cruzar Suiza\n• El casino abrió en 1917 para sacar información a los diplomáticos\n• En 2018 quebró: casi 500 personas sin trabajo. Reabrió en 2022\n\n¿Tú lo dejarías en Italia o se lo darías a Suiza? 👇\n\nFuentes: Swissinfo, Wikipedia. Animaciones: G24.\n#campione #italia #suiza #fronteras #g24",
+ "cover_text": [
+  "ITALIA, DENTRO DE SUIZA",
+  "UN PUEBLO",
+  "CON UN CASINO DE ESPÍAS"
+ ],
+ "cover_cast": [
+  {
+   "who": "crupier",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

@@ -1,0 +1,501 @@
+{
+ "name": "extra_super",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.4,
+    39.8,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Los primeros supermercados de España los trajo el gobierno de Franco, copiados de Estados Unidos.",
+     "keys": [
+      "supermercados",
+      "Franco,",
+      "copiados",
+      "Estados",
+      "Unidos."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "super",
+     "label": "Un invento de fuera",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "eeu",
+   "cam": [
+    -3,
+    39.8,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "eeu1",
+     "text": "Antes ibas a la tienda, hacías cola y te lo daban todo desde el mostrador.",
+     "keys": [
+      "tienda,",
+      "cola",
+      "mostrador."
+     ]
+    },
+    {
+     "id": "eeu2",
+     "text": "En mil novecientos cincuenta y seis, un grupo de españoles viajó a Estados Unidos, y vio que allí la gente cogía las cosas sola.",
+     "keys": [
+      "1956,",
+      "Estados",
+      "Unidos,",
+      "sola."
+     ],
+     "caption": "En 1956, un grupo de españoles viajó a Estados Unidos, y vio que allí la gente cogía las cosas sola."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ANTES",
+      "headline": "Todo, desde el mostrador",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "eeu1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1956",
+      "headline": "El viaje a Estados Unidos",
+      "note5": "Fuente: Universitat de Barcelona",
+      "at": {
+       "line": "eeu2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "La tienda de antes",
+     "src": "ANIMACIÓN G24",
+     "who": "chulapo",
+     "titulo": "EN LA TIENDA",
+     "filas": [
+      [
+       "Haces cola",
+       0.5
+      ],
+      [
+       "Pides",
+       1.4
+      ],
+      [
+       "Te despachan",
+       2.2
+      ]
+     ]
+    },
+    {
+     "scene": "super",
+     "label": "El modelo americano",
+     "src": "ANIMACIÓN G24",
+     "who": "escolar_us",
+     "text": "Estados Unidos",
+     "at": {
+      "line": "eeu2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ope",
+   "cam": [
+    -3,
+    39.8,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "ope1",
+     "text": "El gobierno montó un plan para traerlos. Lo llamó Operación Supermercado.",
+     "keys": [
+      "plan",
+      "Operación",
+      "Supermercado."
+     ]
+    },
+    {
+     "id": "ope2",
+     "text": "Y al año siguiente abrió los suyos. El primero, en San Sebastián.",
+     "keys": [
+      "suyos.",
+      "primero,",
+      "San",
+      "Sebastián."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": -1.98,
+      "lat": 43.32,
+      "label": "SAN SEBASTIÁN",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1957",
+      "headline": "Operación Supermercado",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "ope1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1958",
+      "headline": "Supermercados del Estado",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "ope2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El plan",
+     "src": "ANIMACIÓN G24",
+     "titulo": "OPERACIÓN SÚPER",
+     "sub": "«Operación Supermercado»",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "1957",
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "scene": "super",
+     "label": "Los del Estado",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "text": "San Sebastián, 1958",
+     "at": {
+      "line": "ope2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "doc",
+   "cam": [
+    -2,
+    39.8,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "doc1",
+     "text": "En mil novecientos cincuenta y nueve solo había una docena en toda España. Hoy tienes uno en cada esquina.",
+     "keys": [
+      "1959",
+      "docena",
+      "España.",
+      "esquina."
+     ],
+     "caption": "En 1959 solo había una docena en toda España. Hoy tienes uno en cada esquina."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1959",
+      "headline": "Solo una docena",
+      "note5": "Fuente: Universitat de Barcelona",
+      "at": {
+       "line": "doc1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "España, 1959",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "CUÁNTOS HAY",
+     "filas": [
+      [
+       "Unos doce",
+       0.6
+      ],
+      [
+       "En todo el país",
+       1.6
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.4,
+    39.8,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú eres de súper o de tienda de barrio? Te leo en comentarios.",
+     "keys": [
+      "súper",
+      "barrio?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Súper o tienda de barrio?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "super",
+     "label": "¿Súper o tienda?",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🛒 Los primeros supermercados de España los trajo el gobierno de Franco, copiados de Estados Unidos.\n\n• En 1956, un grupo de industriales y comerciantes viajó a verlos allí\n• En 1957 llegó la «Operación Supermercado», y en 1958 el Estado abrió el suyo en San Sebastián\n• En 1959 solo había una docena en todo el país\n\nOjo: cuál fue el primero se discute. Unos dicen Madrid y otros, Valencia.\n\n¿Súper o tienda de barrio? 👇\n\nFuentes: Público, Universitat de Barcelona, Valencia Bonita. Animaciones: G24.\n#supermercado #franco #historiadeespaña #años50 #g24",
+ "cover_text": [
+  "ESPAÑA, 1957",
+  "EL SÚPER",
+  "LO TRAJO EL ESTADO"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_mayor",
+   "x": 300,
+   "gest": "explica"
+  },
+  {
+   "who": "conductora",
+   "x": 780,
+   "gest": "brazos"
+  }
+ ]
+}

@@ -827,3 +827,11 @@ CAST.update({
         delante=mirror(P("M452,508 Q500,488 540,512 Q572,520 576,488 Q590,530 548,536 Q496,540 452,520Z", "#5a3e2c", w=5)),
         torso=lambda c: suit(c, "#f6f4ee", None, "#f6f4ee") + P("M384,604 L516,604 L470,668 L430,668Z", "#c8303a") + mirror("".join(E(490, y, 11, 11, "#2c2a34", w=4) for y in (740, 820, 900))), manga="#f6f4ee"),
 })
+
+CAST.update({
+    "goicoechea": dict(         # ingeniero vasco, años 40: pelo peinado atrás con entradas, gafas redondas, bigote fino
+        piel="#f0c4a2", cara=(124, 128, 112, 58, 590), ojos=(58, 368, 27, 19, 0.22), cejas=(12, 0, "#4a3a30"), nariz=(36, 474, 98), boca=(544, 54), arrugas=lines(86, 460, 548),
+        pelo=hair([(320, 430), (306, 340), (318, 240), (372, 176), (450, 158), (530, 176), (584, 240), (596, 340), (580, 430), (570, 330), (548, 262), (490, 226), (450, 246), (408, 226), (352, 262), (330, 330)], "#4a3a30", "M372,206 Q450,174 530,206"),
+        delante=mirror('<circle cx="508" cy="368" r="46" fill="none" stroke="#3a3030" stroke-width="9"/>') + '<path d="M462,366 Q450,356 438,366" fill="none" stroke="#3a3030" stroke-width="9"/>' + P("M398,514 Q450,494 502,514 Q450,522 398,514Z", "#4a3a30", w=4),
+        torso=lambda c: suit(c, "#6a5a48", "#3c4a6a"), manga="#6a5a48"),
+})
