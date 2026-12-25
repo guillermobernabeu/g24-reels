@@ -981,3 +981,21 @@ CAST.update({
         delante=P("M330,214 L322,96 L386,150 L450,78 L514,150 L578,96 L570,214 Q450,180 330,214Z", "#f4cc58", w=9),
         torso=lambda c: suit(c, "#34384a", "#5a2a34", "#f4f2ec"), manga="#34384a"),
 })
+
+CAST.update({
+    "manuel_cortes": dict(      # Manuel Cortes, ultimo alcalde republicano de Mijas: barbero, camisa clara y chaleco, pelo canoso
+        piel="#eecab0", cara=(120, 126, 112, 54, 592), ojos=(58, 368, 29, 19, 0.2), iris="#4a382c", cejas=(15, 0, "#6a5e56"), nariz=(40, 480, 104), boca=(550, 58), arrugas=lines(82, 460, 552),
+        pelo=hair([(316, 408), (304, 320), (314, 232), (368, 172), (450, 154), (532, 172), (586, 232), (596, 320), (584, 408), (572, 312), (544, 246), (450, 214), (356, 246), (328, 312)], "#8c827a", "M370,200 Q450,168 532,200"),
+        torso=lambda c: suit(c, "#7a6a52", None, "#f6f0e2"), manga="#f6f0e2"),
+
+    "sanz_briz": dict(          # Angel Sanz Briz, 1944, 34 anos: diplomatico joven, pelo oscuro con brillantina, traje gris
+        piel="#f0c6a6", cara=(114, 122, 104, 46, 590), ojos=(56, 366, 29, 20, 0.16), iris="#4a3a30", cejas=(15, 0, "#2c2420"), nariz=(36, 476, 100), boca=(544, 58),
+        pelo=hair([(320, 406), (308, 316), (316, 228), (370, 166), (450, 150), (532, 164), (586, 228), (594, 316), (582, 406), (572, 312), (552, 256), (480, 212), (398, 218), (342, 258), (330, 312)], "#2c2422", "M368,198 Q450,160 540,200"),
+        torso=lambda c: suit(c, "#5a6474", "#2f4a78", "#f4f2ec"), manga="#5a6474"),
+
+    "jose_maldonado": dict(     # Jose Maldonado, ultimo presidente de la Republica en el exilio, 1977: mayor, calvo, gafas
+        piel="#efc4a6", cara=(124, 132, 118, 60, 594), ojos=(58, 368, 25, 15, 0.3), cejas=(15, -2, "#c8c2ba"), nariz=(44, 484, 106), boca=(552, 58), arrugas=lines(86, 462, 556) + lines(58, 290, 310),
+        pelo=mirror(P("M318,416 Q290,386 298,312 Q304,268 332,254 Q340,300 332,344 Q328,384 338,414Z", "#d8d2ca", w=7)),
+        gafas=glasses(58, 368, 45, 38, "#3a3236"),
+        torso=lambda c: suit(c, "#3a3e4a", "#6a3a78", "#f4f2ec"), manga="#3a3e4a"),
+})

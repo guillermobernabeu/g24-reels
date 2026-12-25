@@ -1,0 +1,480 @@
+{
+ "name": "extra_topo",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -4.2,
+    38.6,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este hombre se escondió en su casa al acabar la guerra, y salió treinta años después.",
+     "keys": [
+      "escondió",
+      "guerra,",
+      "30",
+      "después."
+     ],
+     "caption": "Este hombre se escondió en su casa al acabar la guerra, y salió 30 años después."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.64,
+      "lat": 36.6,
+      "label": "MIJAS",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "escondite",
+     "label": "Una casa de Mijas",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "alc",
+   "cam": [
+    -4.2,
+    38.6,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "alc1",
+     "text": "Manuel Cortés era el alcalde de Mijas, en Málaga, cuando empezó la guerra. Y era del bando que perdió.",
+     "keys": [
+      "Manuel",
+      "Cortés",
+      "Mijas,",
+      "perdió."
+     ]
+    },
+    {
+     "id": "alc2",
+     "text": "Volvió a casa una noche de mil novecientos treinta y nueve. Si lo encontraban, lo podían matar.",
+     "keys": [
+      "noche",
+      "1939.",
+      "encontraban,",
+      "matar."
+     ],
+     "caption": "Volvió a casa una noche de 1939. Si lo encontraban, lo podían matar."
+    }
+   ],
+   "elements": {
+    "pill": "MIJAS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.64,
+      "lat": 36.6,
+      "label": "MIJAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1936",
+      "headline": "El último alcalde republicano",
+      "note5": "Fuente: Ayuntamiento de Mijas",
+      "at": {
+       "line": "alc1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Manuel Cortés",
+     "src": "ANIMACIÓN G24",
+     "who": "manuel_cortes",
+     "fondo": "liso"
+    },
+    {
+     "scene": "escondite",
+     "label": "Noviembre de 1939",
+     "src": "ANIMACIÓN G24",
+     "a": 1939,
+     "b": 1945,
+     "at": {
+      "line": "alc2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "sec",
+   "cam": [
+    -4.2,
+    38.6,
+    3500
+   ],
+   "lines": [
+    {
+     "id": "sec1",
+     "text": "Vivió en un hueco de la pared y en un cuarto sin salir. Escuchaba la radio, bajito.",
+     "keys": [
+      "hueco",
+      "pared",
+      "radio,",
+      "bajito."
+     ]
+    },
+    {
+     "id": "sec2",
+     "text": "Su mujer y su hija guardaron el secreto todos esos años. Ni los vecinos lo sabían.",
+     "keys": [
+      "mujer",
+      "hija",
+      "secreto",
+      "vecinos"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MIJAS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.64,
+      "lat": 36.6,
+      "label": "MIJAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1939 – 1969",
+      "headline": "Una vida detrás de la pared",
+      "note5": "Fuente: Ayuntamiento de Mijas",
+      "at": {
+       "line": "sec1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "escondite",
+     "label": "Año tras año",
+     "src": "ANIMACIÓN G24",
+     "a": 1945,
+     "b": 1968
+    },
+    {
+     "scene": "lista",
+     "label": "El secreto",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "LO SABÍAN",
+     "filas": [
+      [
+       "Juliana, su mujer",
+       0.4
+      ],
+      [
+       "María, su hija",
+       1.3
+      ]
+     ],
+     "at": {
+      "line": "sec2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "sal",
+   "cam": [
+    -3.9,
+    39,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "sal1",
+     "text": "En mil novecientos sesenta y nueve oyó en la radio que el régimen perdonaba lo de la guerra.",
+     "keys": [
+      "1969",
+      "radio",
+      "perdonaba",
+      "guerra."
+     ],
+     "caption": "En 1969 oyó en la radio que el régimen perdonaba lo de la guerra."
+    },
+    {
+     "id": "sal2",
+     "text": "Y una mañana de abril, el alcalde salió a la calle.",
+     "keys": [
+      "abril,",
+      "alcalde",
+      "salió",
+      "calle."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.64,
+      "lat": 36.6,
+      "label": "MIJAS",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1969",
+      "headline": "Lo oyó por la radio",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "sal1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "11 ABR 1969",
+      "headline": "Vuelve a la calle",
+      "note5": "Fuente: Ayuntamiento de Mijas",
+      "at": {
+       "line": "sal2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El anuncio de 1969",
+     "src": "ANIMACIÓN G24",
+     "titulo": "PRESCRITOS",
+     "sub": "Los delitos de la guerra",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "1969",
+       "t": 1.4
+      }
+     ]
+    },
+    {
+     "scene": "escondite",
+     "label": "11 de abril de 1969",
+     "src": "ANIMACIÓN G24",
+     "sale": true,
+     "text": "11 de abril de 1969",
+     "at": {
+      "line": "sal2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -4.2,
+    38.6,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "Hubo más como él: los llamaron topos. ¿Conocías esta historia? Te leo en comentarios.",
+     "keys": [
+      "más",
+      "topos.",
+      "historia?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.64,
+      "lat": 36.6,
+      "label": "MIJAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "escondite",
+     "label": "Treinta años",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🕳️ Este hombre se escondió en su casa al acabar la guerra, y salió treinta años después.\n\n• Manuel Cortés fue el último alcalde republicano de Mijas (Málaga)\n• Volvió en secreto una noche de noviembre de 1939. Solo lo sabían su mujer, Juliana, y su hija, María\n• En 1969 el régimen dio por prescritos los delitos de la guerra, y el 11 de abril volvió a la calle\n• A los que vivieron así los llamaron «topos»\n\n¿Conocías su historia? 👇\n\nFuentes: Ayuntamiento de Mijas, Wikipedia. Caricaturas y animaciones: G24.\n#mijas #malaga #historiadeespaña #posguerra #g24",
+ "cover_text": [
+  "MIJAS, MÁLAGA",
+  "30 AÑOS ESCONDIDO",
+  "EN SU PROPIA CASA"
+ ],
+ "cover_cast": [
+  {
+   "who": "manuel_cortes",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

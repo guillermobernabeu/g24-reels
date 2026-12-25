@@ -1,0 +1,538 @@
+{
+ "name": "extra_sanzbriz",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    17,
+    45.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Un diplomático español salvó a miles de judíos con un truco de papeles.",
+     "keys": [
+      "español",
+      "salvó",
+      "miles",
+      "papeles."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "HU",
+      "flag": "hu",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 19.04,
+      "lat": 47.5,
+      "label": "BUDAPEST",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "cartas",
+     "label": "Budapest, 1944",
+     "src": "ANIMACIÓN G24",
+     "who": "sanz_briz"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "bud",
+   "cam": [
+    17,
+    45.6,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "bud1",
+     "text": "Se llamaba Ángel Sanz Briz. En mil novecientos cuarenta y cuatro llevaba la embajada en Budapest.",
+     "keys": [
+      "Sanz",
+      "Briz.",
+      "1944",
+      "Budapest."
+     ],
+     "caption": "Se llamaba Ángel Sanz Briz. En 1944 llevaba la embajada en Budapest."
+    },
+    {
+     "id": "bud2",
+     "text": "Los nazis estaban deportando a los judíos de Hungría.",
+     "keys": [
+      "nazis",
+      "deportando",
+      "Hungría."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "HUNGRÍA",
+    "countries": [
+     {
+      "code": "HU",
+      "flag": "hu",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 19.04,
+      "lat": 47.5,
+      "label": "BUDAPEST",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "VERANO DE 1944",
+      "headline": "Un joven diplomático",
+      "note5": "Fuente: Yad Vashem",
+      "at": {
+       "line": "bud1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "protegida",
+     "label": "La legación de España",
+     "src": "ANIMACIÓN G24",
+     "who": "sanz_briz"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "tru",
+   "cam": [
+    17,
+    45.6,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "tru1",
+     "text": "Consiguió permiso para proteger a doscientas personas. Y él lo cambió por doscientas familias.",
+     "keys": [
+      "200",
+      "personas.",
+      "200",
+      "familias."
+     ],
+     "caption": "Consiguió permiso para proteger a 200 personas. Y él lo cambió por 200 familias."
+    },
+    {
+     "id": "tru2",
+     "text": "Luego siguió haciendo cartas, una detrás de otra, sin pasarse nunca del número permitido. En apariencia.",
+     "keys": [
+      "cartas,",
+      "número",
+      "apariencia."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "HUNGRÍA",
+    "countries": [
+     {
+      "code": "HU",
+      "flag": "hu",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 19.04,
+      "lat": 47.5,
+      "label": "BUDAPEST",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL TRUCO",
+      "headline": "De personas a familias",
+      "note5": "Fuente: Yad Vashem",
+      "at": {
+       "line": "tru1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "El truco",
+     "src": "ANIMACIÓN G24",
+     "who": "sanz_briz",
+     "titulo": "EL TRUCO",
+     "filas": [
+      [
+       "200 personas",
+       0.4
+      ],
+      [
+       "No: 200 familias",
+       1.8
+      ],
+      [
+       "Y luego, más",
+       3.2
+      ]
+     ]
+    },
+    {
+     "scene": "cartas",
+     "label": "Más y más cartas",
+     "src": "ANIMACIÓN G24",
+     "who": "sanz_briz",
+     "text": "Con sello de España",
+     "at": {
+      "line": "tru2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cas",
+   "cam": [
+    17,
+    45.6,
+    3100
+   ],
+   "lines": [
+    {
+     "id": "cas1",
+     "text": "Alquiló edificios, les puso un cartel de España, y metió dentro a la gente.",
+     "keys": [
+      "edificios,",
+      "cartel",
+      "España,",
+      "gente."
+     ]
+    },
+    {
+     "id": "cas2",
+     "text": "Se calcula que se salvaron unas cinco mil personas.",
+     "keys": [
+      "5.000",
+      "personas."
+     ],
+     "caption": "Se calcula que se salvaron unas 5.000 personas."
+    }
+   ],
+   "elements": {
+    "pill": "HUNGRÍA",
+    "countries": [
+     {
+      "code": "HU",
+      "flag": "hu",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 19.04,
+      "lat": 47.5,
+      "label": "BUDAPEST",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "BUDAPEST",
+      "headline": "Casas con cartel español",
+      "note5": "Fuente: USHMM",
+      "at": {
+       "line": "cas1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1944",
+      "headline": "Unas 5.000 personas",
+      "note5": "Fuentes: USHMM · Biblioteca del Congreso",
+      "at": {
+       "line": "cas2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "protegida",
+     "label": "Casas con cartel español",
+     "src": "ANIMACIÓN G24",
+     "who": "sanz_briz",
+     "text": "Alquiladas por la legación"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rec",
+   "cam": [
+    6,
+    43.6,
+    1600
+   ],
+   "lines": [
+    {
+     "id": "rec1",
+     "text": "Israel lo nombró Justo entre las Naciones. Lo llaman el ángel de Budapest.",
+     "keys": [
+      "Justo",
+      "Naciones.",
+      "ángel",
+      "Budapest."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "HU",
+      "flag": "hu",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 19.04,
+      "lat": 47.5,
+      "label": "BUDAPEST",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "El ángel de Budapest",
+      "note5": "Fuente: Yad Vashem",
+      "at": {
+       "line": "rec1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El reconocimiento",
+     "src": "ANIMACIÓN G24",
+     "titulo": "JUSTO ENTRE",
+     "sub": "LAS NACIONES",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "YAD VASHEM",
+       "t": 1.4,
+       "color": "verde"
+      }
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    17,
+    45.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te hablaron de él en el colegio? Te leo en comentarios.",
+     "keys": [
+      "colegio?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "HUNGRÍA",
+    "countries": [
+     {
+      "code": "HU",
+      "flag": "hu",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 19.04,
+      "lat": 47.5,
+      "label": "BUDAPEST",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te hablaron de él?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "protegida",
+     "label": "Ángel Sanz Briz",
+     "src": "ANIMACIÓN G24",
+     "who": "sanz_briz"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🕊️ Un diplomático español salvó a miles de judíos con un truco de papeles.\n\n• Ángel Sanz Briz llevaba la legación de España en Budapest en 1944\n• Le dejaron proteger a 200 personas: lo convirtió en 200 familias, y siguió ampliándolo\n• Alquiló edificios y les puso carteles de la legación española\n• El Museo del Holocausto de EE. UU. calcula entre 4.000 y 5.000 personas salvadas\n• Es Justo entre las Naciones\n\n¿Te hablaron de él en el colegio? 👇\n\nFuentes: Yad Vashem, USHMM, Biblioteca del Congreso. Caricaturas y animaciones: G24.\n#sanzbriz #budapest #holocausto #historia #g24",
+ "cover_text": [
+  "BUDAPEST, 1944",
+  "EL ESPAÑOL QUE",
+  "SALVÓ A MILES"
+ ],
+ "cover_cast": [
+  {
+   "who": "sanz_briz",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

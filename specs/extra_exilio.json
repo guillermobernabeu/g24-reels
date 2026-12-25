@@ -1,0 +1,557 @@
+{
+ "name": "extra_exilio",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    0,
+    43,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Mientras Franco mandaba en España, había otro Gobierno español. Y duró hasta mil novecientos setenta y siete.",
+     "keys": [
+      "Franco",
+      "otro",
+      "Gobierno",
+      "1977."
+     ],
+     "caption": "Mientras Franco mandaba en España, había otro Gobierno español. Y duró hasta 1977."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     },
+     {
+      "lon": 2.35,
+      "lat": 48.86,
+      "label": "PARÍS",
+      "at": 0.6
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Los dos a la vez",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_mayor",
+     "b": "jose_maldonado",
+     "na": "Madrid",
+     "nb": "París"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "nac",
+   "cam": [
+    -99,
+    21,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "nac1",
+     "text": "Era el de la República, la que perdió la guerra. Se volvió a montar en México, en mil novecientos cuarenta y cinco.",
+     "keys": [
+      "República,",
+      "México,",
+      "1945."
+     ],
+     "caption": "Era el de la República, la que perdió la guerra. Se volvió a montar en México, en 1945."
+    },
+    {
+     "id": "nac2",
+     "text": "Tenía presidente, ministros y bandera. Lo que no tenía era país.",
+     "keys": [
+      "presidente,",
+      "ministros",
+      "no",
+      "país."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MÉXICO",
+    "countries": [
+     {
+      "code": "MX",
+      "flag": "mx",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -99.13,
+      "lat": 19.43,
+      "label": "MÉXICO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AGOSTO 1945",
+      "headline": "La República, desde fuera",
+      "note5": "Fuente: Dialnet",
+      "at": {
+       "line": "nac1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "congreso",
+     "label": "México, agosto de 1945",
+     "src": "ANIMACIÓN G24",
+     "who": "juan_negrin",
+     "titulo": "REPÚBLICA ESPAÑOLA"
+    },
+    {
+     "scene": "despacho",
+     "label": "Un Gobierno sin país",
+     "src": "ANIMACIÓN G24",
+     "who": "jose_maldonado",
+     "at": {
+      "line": "nac2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "par",
+   "cam": [
+    1,
+    44.6,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "par1",
+     "text": "Luego se fue a París, y allí siguió treinta años, esperando volver.",
+     "keys": [
+      "París,",
+      "30",
+      "volver."
+     ],
+     "caption": "Luego se fue a París, y allí siguió 30 años, esperando volver."
+    }
+   ],
+   "elements": {
+    "pill": "PARÍS",
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     },
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.35,
+      "lat": 48.86,
+      "label": "PARÍS",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 1946",
+      "headline": "30 años en París",
+      "note5": "Fuente: UNED",
+      "at": {
+       "line": "par1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "despacho",
+     "label": "París, desde 1946",
+     "src": "ANIMACIÓN G24",
+     "who": "jose_maldonado",
+     "text": "Sede en París"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mex",
+   "cam": [
+    -99,
+    21,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "mex1",
+     "text": "Casi todos los países acabaron tratando con Franco. México, nunca. Siguió con la República hasta el final.",
+     "keys": [
+      "Franco.",
+      "México,",
+      "nunca.",
+      "República"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MÉXICO",
+    "countries": [
+     {
+      "code": "MX",
+      "flag": "mx",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -99.13,
+      "lat": 19.43,
+      "label": "MÉXICO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1945 – 1977",
+      "headline": "México nunca lo reconoció",
+      "note5": "Fuente: El Colegio de México",
+      "at": {
+       "line": "mex1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "México dijo que no",
+     "src": "ANIMACIÓN G24",
+     "titulo": "MÉXICO",
+     "sub": "Sin relaciones con Franco",
+     "flags": [
+      "mx"
+     ],
+     "sellos": [
+      {
+       "text": "NUNCA",
+       "t": 1.4
+      }
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    1,
+    44.6,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "En junio de mil novecientos setenta y siete, España votó.",
+     "keys": [
+      "junio",
+      "1977,",
+      "votó."
+     ],
+     "caption": "En junio de 1977, España votó."
+    },
+    {
+     "id": "fin2",
+     "text": "Seis días después cerraron la puerta. Dijeron que su misión había terminado.",
+     "keys": [
+      "6",
+      "cerraron",
+      "misión",
+      "terminado."
+     ],
+     "caption": "6 días después cerraron la puerta. Dijeron que su misión había terminado."
+    }
+   ],
+   "elements": {
+    "pill": "PARÍS",
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     },
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.35,
+      "lat": 48.86,
+      "label": "PARÍS",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUNIO 1977",
+      "headline": "España vuelve a votar",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "15 de junio de 1977",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ESPAÑA VOTA",
+     "sello": "15 JUNIO 1977",
+     "sello_t": 1.2,
+     "tachar": false
+    },
+    {
+     "scene": "despacho",
+     "label": "Seis días después",
+     "src": "ANIMACIÓN G24",
+     "who": "jose_maldonado",
+     "cierra": true,
+     "text": "21 de junio de 1977",
+     "at": {
+      "line": "fin2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    0,
+    43,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Sabías que hubo dos? Te leo en comentarios.",
+     "keys": [
+      "2?",
+      "comentarios."
+     ],
+     "caption": "¿Sabías que hubo 2? Te leo en comentarios."
+    }
+   ],
+   "elements": {
+    "pill": "PARÍS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": 2.35,
+      "lat": 48.86,
+      "label": "PARÍS",
+      "at": 0.3
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.95
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_mayor",
+     "b": "jose_maldonado",
+     "na": "Madrid",
+     "nb": "París"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏛️ Mientras Franco mandaba en España, había otro Gobierno español. Y duró hasta 1977.\n\n• Las instituciones de la República se reconstituyeron en México en agosto de 1945, y desde 1946 tuvieron su sede en París\n• México nunca reconoció a Franco y mantuvo relaciones con ellos hasta marzo de 1977\n• El 21 de junio de 1977, seis días después de las primeras elecciones, se disolvió. Su último presidente fue José Maldonado\n\n¿Lo sabías? 👇\n\nFuentes: UNED, El Colegio de México, Dialnet, Wikipedia. Caricaturas y animaciones: G24.\n#republica #exilio #franco #historiadeespaña #g24",
+ "cover_text": [
+  "HASTA 1977",
+  "ESPAÑA TUVO",
+  "DOS GOBIERNOS"
+ ],
+ "cover_cast": [
+  {
+   "who": "jose_maldonado",
+   "x": 300,
+   "gest": "explica"
+  },
+  {
+   "who": "franco_mayor",
+   "x": 780,
+   "gest": "duda"
+  }
+ ]
+}
