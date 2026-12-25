@@ -225,10 +225,14 @@ class Video7(e5.Video5):
                 e3.draw_country(img, cc["code"], c, cc.get("flag"), None, k, True)
         for ar in el.get("arcs", []):
             e4.arc4(img, ar["from"], ar["to"], c, t - self.at(s, ar.get("at", 0.3)), ar.get("dur", 1.2), ar.get("lift", 0.22))
-        for p in el.get("pins", []):
+        pins = el.get("pins", [])
+        if len(pins) > 1 and "_izq" not in el:                # dos sitios juntos: la etiqueta del que está más al oeste va a la izquierda
+            q = [e5.project5(p["lon"], p["lat"], c) for p in pins]
+            el["_izq"] = [any(j != i and abs(b[1] - a[1]) < 56 and 0 <= b[0] - a[0] < 250 for j, b in enumerate(q)) for i, a in enumerate(q)]
+        for n_p, p in enumerate(pins):
             ta = t - max(self.at(s, p.get("at", 0.9)), self.cover_until - 0.1 if s is st[0] and self.spec.get("cover", True) else 0)   # nunca detrás del texto de portada
             if ta > 0:
-                e3.pin(img, e5.project5(p["lon"], p["lat"], c), p["label"], p.get("sub"), ta)
+                e3.pin(img, e5.project5(p["lon"], p["lat"], c), p["label"], p.get("sub"), ta, len(pins) > 1 and el["_izq"][n_p])
         cover_on = t < self.cover_until and self.spec.get("cover", True)
         news = [cd for cd in el.get("cards", []) if cd["type"] == "news"]
         ym = self.y_media(i)

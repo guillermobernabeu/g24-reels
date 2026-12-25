@@ -1,0 +1,532 @@
+{
+ "name": "extra_sealand",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    1.0,
+    52.0,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Esta plataforma en medio del mar dice que es un país. Tiene bandera, moneda y hasta príncipe.",
+     "keys": [
+      "plataforma",
+      "país.",
+      "bandera,",
+      "príncipe."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.48,
+      "lat": 51.895,
+      "label": "SEALAND",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.25
+   ],
+   "media": [
+    {
+     "scene": "plataforma",
+     "label": "Sealand, mar del Norte",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "roy",
+   "cam": [
+    1.2,
+    51.9,
+    4600
+   ],
+   "lines": [
+    {
+     "id": "roy1",
+     "text": "Era un viejo fuerte británico de la Segunda Guerra Mundial, abandonado.",
+     "keys": [
+      "fuerte",
+      "británico",
+      "abandonado."
+     ]
+    },
+    {
+     "id": "roy2",
+     "text": "En mil novecientos sesenta y siete, Roy Bates lo ocupó y se proclamó príncipe.",
+     "keys": [
+      "1967,",
+      "Roy",
+      "Bates",
+      "príncipe."
+     ],
+     "caption": "En 1967, Roy Bates lo ocupó y se proclamó príncipe."
+    }
+   ],
+   "elements": {
+    "pill": "MAR DEL NORTE",
+    "countries": [
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.48,
+      "lat": 51.895,
+      "label": "SEALAND",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SEP 1967",
+      "headline": "Un fuerte abandonado, un país nuevo",
+      "note5": "Fuentes: Wikipedia · NPR",
+      "at": {
+       "line": "roy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "plataforma",
+     "label": "Un fuerte de la guerra",
+     "src": "ANIMACIÓN G24",
+     "text": "Segunda Guerra Mundial"
+    },
+    {
+     "scene": "plataforma",
+     "label": "Roy Bates, 1967",
+     "src": "ANIMACIÓN G24",
+     "who": "roy_bates",
+     "at": {
+      "line": "roy2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "roy_bates",
+     "at": {
+      "line": "roy2",
+      "off": 0.0,
+      "word": "Roy"
+     },
+     "side": "der",
+     "gest": "brazos",
+     "name": "Roy Bates",
+     "role": "Príncipe de Sealand"
+    }
+   ]
+  },
+  {
+   "id": "jui",
+   "cam": [
+    0.5,
+    52.2,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "jui1",
+     "text": "Los británicos lo llevaron a juicio. Y el juez dijo que aquello estaba fuera de sus aguas.",
+     "keys": [
+      "juicio.",
+      "juez",
+      "fuera",
+      "aguas."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "REINO UNIDO",
+    "countries": [
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.48,
+      "lat": 51.895,
+      "label": "SEALAND",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1968",
+      "headline": "El juez: «No son nuestras aguas»",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "jui1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Lo que dijo el juez",
+     "src": "ANIMACIÓN G24",
+     "titulo": "LA SENTENCIA",
+     "sub": "Reino Unido, 1968",
+     "flags": [
+      "gb"
+     ],
+     "sellos": [
+      {
+       "text": "NO ES NUESTRO",
+       "t": 2.0
+      }
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ata",
+   "cam": [
+    2.6,
+    52.2,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "ata1",
+     "text": "En mil novecientos setenta y ocho, unos hombres la asaltaron y se llevaron a su hijo de rehén.",
+     "keys": [
+      "1978,",
+      "asaltaron",
+      "hijo",
+      "rehén."
+     ],
+     "caption": "En 1978, unos hombres la asaltaron y se llevaron a su hijo de rehén."
+    },
+    {
+     "id": "ata2",
+     "text": "Bates volvió de madrugada y la recuperó.",
+     "keys": [
+      "Bates",
+      "madrugada",
+      "recuperó."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MAR DEL NORTE",
+    "countries": [
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     },
+     {
+      "code": "NL",
+      "flag": "nl",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.48,
+      "lat": 51.895,
+      "label": "SEALAND",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AGO 1978",
+      "headline": "Asalto al país más pequeño",
+      "note5": "Fuentes: Wikipedia · Público",
+      "at": {
+       "line": "ata1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "El ataque de 1978",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ATACAN SEALAND",
+     "sello": "REHÉN",
+     "tachar": false,
+     "sello_t": 1.8
+    },
+    {
+     "scene": "plataforma",
+     "label": "El contraataque",
+     "src": "ANIMACIÓN G24",
+     "heli": true,
+     "who": "roy_bates",
+     "at": {
+      "line": "ata2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "roy_bates",
+     "at": {
+      "line": "ata2",
+      "off": 0.0,
+      "word": "Bates"
+     },
+     "side": "der",
+     "gest": "senala",
+     "name": "Roy Bates",
+     "role": "Príncipe de Sealand"
+    }
+   ]
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    1.4,
+    51.9,
+    5200
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Ningún país lo reconoce. Pero ahí sigue, y ahora manda su hijo.",
+     "keys": [
+      "Ningún",
+      "reconoce.",
+      "sigue,",
+      "hijo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SEALAND",
+    "countries": [
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.48,
+      "lat": 51.895,
+      "label": "SEALAND",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Ningún país lo reconoce",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "plataforma",
+     "label": "Sealand, hoy",
+     "src": "ANIMACIÓN G24",
+     "text": "Reconocido por: nadie"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    1.0,
+    52.0,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Es un país o una broma? Te leo en comentarios.",
+     "keys": [
+      "país",
+      "broma?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SEALAND",
+    "countries": [
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.48,
+      "lat": 51.895,
+      "label": "SEALAND",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿País o broma?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "plataforma",
+     "label": "Sealand, mar del Norte",
+     "src": "ANIMACIÓN G24",
+     "who": "roy_bates"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏴 Una plataforma en medio del mar dice que es un país. Tiene bandera, moneda y príncipe.\n\n• Era un fuerte británico de la Segunda Guerra Mundial\n• 1967: Roy Bates lo ocupa y se proclama príncipe\n• 1968: un juez británico dice que está fuera de sus aguas\n• 1978: lo asaltan, toman a su hijo de rehén y Bates lo recupera\n• Ningún país lo reconoce\n\n¿País o broma? 👇\n\nFuentes: Wikipedia, NPR, Público. Caricaturas y animaciones: G24.\n#sealand #fronteras #curiosidades #historia #g24",
+ "cover_text": [
+  "MAR DEL NORTE",
+  "EL PAÍS QUE CABE",
+  "EN UNA PLATAFORMA"
+ ],
+ "cover_cast": [
+  {
+   "who": "roy_bates",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

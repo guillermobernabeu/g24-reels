@@ -477,7 +477,7 @@ def person_tag(img, xy, name, role, t, photo=None):
         d.text((bx - w2 / 2, y + 122), role.upper(), font=fr, fill=(220, 220, 220))
 
 
-def pin(img, xy, label, sub=None, t=1.0):
+def pin(img, xy, label, sub=None, t=1.0, izq=False):
     if t <= 0:
         return
     d = ImageDraw.Draw(img)
@@ -491,7 +491,7 @@ def pin(img, xy, label, sub=None, t=1.0):
     d.ellipse((x - 7, y - 7, x + 7, y + 7), fill=RED)
     f = F(30, "Black")
     w = tw(d, label, f)
-    lx = x + 24 if x + 24 + w + 28 < W - 20 else x - 24 - w - 28
+    lx = x + 24 if not izq and x + 24 + w + 28 < W - 20 else x - 24 - w - 28
     lx = min(max(lx, 20), W - 20 - w - 28)
     d.rounded_rectangle((lx, y - 26, lx + w + 28, y + 22), 10, fill=(15, 15, 15))
     d.text((lx + 14, y - 22), label, font=f, fill=(255, 255, 255))

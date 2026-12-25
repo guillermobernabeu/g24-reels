@@ -1,0 +1,511 @@
+{
+ "name": "extra_tordesillas",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -45,
+    -5,
+    1100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "¿Por qué en Brasil hablan portugués y no español? Por una raya pintada en un pueblo de Valladolid.",
+     "keys": [
+      "Brasil",
+      "portugués",
+      "raya",
+      "Valladolid."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "BR",
+      "flag": "br",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     },
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 1.0
+     }
+    ],
+    "pins": []
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.2
+   ],
+   "media": [
+    {
+     "scene": "meridiano",
+     "label": "La raya de Tordesillas (croquis)",
+     "src": "ANIMACIÓN G24",
+     "mueve": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "col",
+   "cam": [
+    -5,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "col1",
+     "text": "Tras el viaje de Colón, Isabel y Fernando querían las tierras nuevas. Y Juan Segundo de Portugal, también.",
+     "keys": [
+      "Colón,",
+      "Isabel",
+      "Fernando",
+      "Juan",
+      "Portugal,"
+     ],
+     "caption": "Tras el viaje de Colón, Isabel y Fernando querían las tierras nuevas. Y Juan II de Portugal, también."
+    }
+   ],
+   "elements": {
+    "pill": "CASTILLA Y PORTUGAL",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1493",
+      "headline": "Dos reinos quieren lo mismo",
+      "note5": "Fuente: World History Encyclopedia",
+      "at": {
+       "line": "col1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "El enfado",
+     "src": "ANIMACIÓN G24",
+     "a": "isabel_catolica",
+     "b": "juan_ii_portugal",
+     "na": "Isabel de Castilla",
+     "nb": "Juan II",
+     "fondo": "mar"
+    }
+   ],
+   "cast": [
+    {
+     "who": "fernando_catolico",
+     "at": {
+      "line": "col1",
+      "off": 0.0,
+      "word": "Fernando"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Fernando de Aragón",
+     "role": "Rey Católico"
+    }
+   ]
+  },
+  {
+   "id": "tor",
+   "cam": [
+    -5.0,
+    41.3,
+    4200
+   ],
+   "lines": [
+    {
+     "id": "tor1",
+     "text": "En mil cuatrocientos noventa y cuatro se sentaron en Tordesillas y se repartieron el mundo.",
+     "keys": [
+      "1494",
+      "Tordesillas",
+      "mundo."
+     ],
+     "caption": "En 1494 se sentaron en Tordesillas y se repartieron el mundo."
+    },
+    {
+     "id": "tor2",
+     "text": "Lo que quedara al oeste de la raya, para Castilla. Lo del este, para Portugal.",
+     "keys": [
+      "oeste",
+      "Castilla.",
+      "este,",
+      "Portugal."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "TORDESILLAS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.0,
+      "lat": 41.5,
+      "label": "TORDESILLAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUN 1494",
+      "headline": "Se reparten el mundo",
+      "note5": "Fuentes: Memoria Chilena · Wikipedia",
+      "at": {
+       "line": "tor1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El tratado",
+     "src": "ANIMACIÓN G24",
+     "titulo": "TORDESILLAS",
+     "sub": "7 de junio de 1494",
+     "flags": [
+      "es",
+      "pt"
+     ],
+     "sellos": [
+      {
+       "text": "TRATO HECHO",
+       "t": 2.4,
+       "color": "verde"
+      }
+     ]
+    },
+    {
+     "scene": "meridiano",
+     "label": "El reparto (croquis)",
+     "src": "ANIMACIÓN G24",
+     "at": {
+      "line": "tor2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mov",
+   "cam": [
+    -35,
+    5,
+    1050
+   ],
+   "lines": [
+    {
+     "id": "mov1",
+     "text": "Portugal pidió mover la raya más al oeste. Parecía una tontería, era solo mar.",
+     "keys": [
+      "Portugal",
+      "mover",
+      "oeste.",
+      "mar."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "OCÉANO ATLÁNTICO",
+    "countries": [
+     {
+      "code": "BR",
+      "flag": "br",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     },
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 1.0
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "Portugal mueve la raya",
+      "note5": "Fuente: World History Encyclopedia",
+      "at": {
+       "line": "mov1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "meridiano",
+     "label": "La raya se mueve (croquis)",
+     "src": "ANIMACIÓN G24",
+     "mueve": true
+    }
+   ],
+   "cast": [
+    {
+     "who": "juan_ii_portugal",
+     "at": {
+      "line": "mov1",
+      "off": 0.0,
+      "word": "Portugal"
+     },
+     "side": "der",
+     "gest": "senala",
+     "name": "Juan II",
+     "role": "Rey de Portugal"
+    }
+   ]
+  },
+  {
+   "id": "bra",
+   "cam": [
+    -48,
+    -10,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "bra1",
+     "text": "Pero en mil quinientos, el portugués Cabral llegó a Brasil. Y caía en su lado.",
+     "keys": [
+      "1500,",
+      "Cabral",
+      "Brasil.",
+      "lado."
+     ],
+     "caption": "Pero en 1500, el portugués Cabral llegó a Brasil. Y caía en su lado."
+    }
+   ],
+   "elements": {
+    "pill": "BRASIL",
+    "countries": [
+     {
+      "code": "BR",
+      "flag": "br",
+      "at": 0.5
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1500",
+      "headline": "Brasil cae en el lado portugués",
+      "note5": "Fuentes: BBC Mundo · Wikipedia",
+      "at": {
+       "line": "bra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "barcos",
+     "label": "Cabral llega a Brasil",
+     "src": "ANIMACIÓN G24",
+     "flag": "pt"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -50,
+    -5,
+    1100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Suerte, o Portugal ya lo sabía? Te leo en comentarios.",
+     "keys": [
+      "Suerte,",
+      "sabía?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BRASIL",
+    "countries": [
+     {
+      "code": "BR",
+      "flag": "br",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Suerte o ya lo sabían?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "meridiano",
+     "label": "La raya de Tordesillas (croquis)",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🗺️ ¿Por qué en Brasil hablan portugués? Por una raya pintada en Tordesillas, un pueblo de Valladolid.\n\n• 1494: Castilla y Portugal se reparten el mundo con una raya en el Atlántico\n• Portugal pidió moverla más al oeste\n• 1500: Cabral llega a Brasil, que caía en su lado\n\n¿Suerte, o ya lo sabían? 👇\n\nFuentes: World History Encyclopedia, Memoria Chilena, BBC Mundo, Wikipedia. Caricaturas y animaciones: G24. Los mapas de la raya son croquis.\n#brasil #portugal #tordesillas #historia #curiosidades #g24",
+ "cover_text": [
+  "1494",
+  "UNA RAYA",
+  "PARTIÓ EL MUNDO"
+ ],
+ "cover_cast": [
+  {
+   "who": "isabel_catolica",
+   "x": 310,
+   "gest": "explica"
+  },
+  {
+   "who": "juan_ii_portugal",
+   "x": 770,
+   "gest": "duda"
+  }
+ ]
+}

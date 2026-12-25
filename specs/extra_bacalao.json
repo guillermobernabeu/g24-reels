@@ -1,0 +1,566 @@
+{
+ "name": "extra_bacalao",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -12,
+    60,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Islandia no tiene ejército. Pero le ganó una guerra al Reino Unido por el bacalao.",
+     "keys": [
+      "Islandia",
+      "ejército.",
+      "Unido",
+      "bacalao."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "IS",
+      "flag": "is",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": []
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.2
+   ],
+   "media": [
+    {
+     "scene": "redes",
+     "label": "La guerra del bacalao",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "por",
+   "cam": [
+    -18,
+    64,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "por1",
+     "text": "Los islandeses vivían de la pesca. Y los barcos británicos pescaban en su puerta.",
+     "keys": [
+      "pesca.",
+      "británicos",
+      "puerta."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ISLANDIA",
+    "countries": [
+     {
+      "code": "IS",
+      "flag": "is",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -21.9,
+      "lat": 64.15,
+      "label": "REIKIAVIK",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1958 – 1976",
+      "headline": "Una pelea por el pescado",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "por1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "La pelea",
+     "src": "ANIMACIÓN G24",
+     "a": "marinero_is",
+     "b": "marino_uk",
+     "na": "Islandia",
+     "nb": "Reino Unido",
+     "fondo": "mar"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mil",
+   "cam": [
+    -18,
+    63.6,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "mil1",
+     "text": "En mil novecientos setenta y cinco, Islandia dijo que nadie más pescaba a menos de doscientas millas.",
+     "keys": [
+      "1975,",
+      "Islandia",
+      "200",
+      "millas."
+     ],
+     "caption": "En 1975, Islandia dijo que nadie más pescaba a menos de 200 millas."
+    },
+    {
+     "id": "mil2",
+     "text": "Y al que entraba, los guardacostas le cortaban las redes.",
+     "keys": [
+      "guardacostas",
+      "cortaban",
+      "redes."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "AGUAS DE ISLANDIA",
+    "countries": [
+     {
+      "code": "IS",
+      "flag": "is",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1975",
+      "headline": "Tijeras contra barcos de guerra",
+      "note5": "Fuentes: nat.is · Wikipedia",
+      "at": {
+       "line": "mil1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "La nueva norma",
+     "src": "ANIMACIÓN G24",
+     "titulo": "200 MILLAS",
+     "sub": "Solo pesca Islandia",
+     "flags": [
+      "is"
+     ],
+     "sellos": [
+      {
+       "text": "PROHIBIDO",
+       "t": 2.2
+      }
+     ]
+    },
+    {
+     "scene": "redes",
+     "label": "Los guardacostas cortan las redes",
+     "src": "ANIMACIÓN G24",
+     "corta": 1.8,
+     "text": "Aguas de Islandia",
+     "at": {
+      "line": "mil2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "gue",
+   "cam": [
+    -12,
+    61,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "gue1",
+     "text": "Londres mandó barcos de guerra. Hubo choques en alta mar durante meses.",
+     "keys": [
+      "Londres",
+      "guerra.",
+      "choques",
+      "meses."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ATLÁNTICO NORTE",
+    "countries": [
+     {
+      "code": "IS",
+      "flag": "is",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1975 – 1976",
+      "headline": "Londres manda la Marina",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "gue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "La respuesta británica",
+     "src": "ANIMACIÓN G24",
+     "a": "marino_uk",
+     "b": "marinero_is",
+     "na": "Reino Unido",
+     "nb": "Islandia",
+     "fondo": "mar"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ota",
+   "cam": [
+    -21,
+    64,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "ota1",
+     "text": "Entonces Islandia usó su mejor carta. Amenazó con cerrar la base de la OTAN en su isla.",
+     "keys": [
+      "Islandia",
+      "carta.",
+      "cerrar",
+      "OTAN"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "KEFLAVIK",
+    "countries": [
+     {
+      "code": "IS",
+      "flag": "is",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -22.6,
+      "lat": 63.98,
+      "label": "BASE DE KEFLAVIK",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1976",
+      "headline": "«O me ayudan, o cierro la base»",
+      "note5": "Fuentes: Wikipedia · The Archive",
+      "at": {
+       "line": "ota1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "La carta de Islandia",
+     "src": "ANIMACIÓN G24",
+     "titulo": "BASE DE KEFLAVIK",
+     "sub": "La OTAN la necesitaba",
+     "flags": [
+      "is"
+     ],
+     "sellos": [
+      {
+       "text": "O CIERRO",
+       "t": 1.8
+      }
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -15,
+    62,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Funcionó. En junio de mil novecientos setenta y seis, los británicos se rindieron.",
+     "keys": [
+      "Funcionó.",
+      "1976,",
+      "británicos",
+      "rindieron."
+     ],
+     "caption": "Funcionó. En junio de 1976, los británicos se rindieron."
+    }
+   ],
+   "elements": {
+    "pill": "ISLANDIA",
+    "countries": [
+     {
+      "code": "IS",
+      "flag": "is",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUN 1976",
+      "headline": "El Reino Unido cede",
+      "note5": "Fuentes: Wikipedia · HK01",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Junio de 1976",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ISLANDIA GANA",
+     "sello": "200 MILLAS",
+     "tachar": false,
+     "sello_t": 1.2
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -14,
+    61,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías la guerra del bacalao? Te leo en comentarios.",
+     "keys": [
+      "bacalao?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ISLANDIA",
+    "countries": [
+     {
+      "code": "IS",
+      "flag": "is",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "redes",
+     "label": "La guerra del bacalao",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🐟 Islandia no tiene ejército. Y le ganó una guerra al Reino Unido por el bacalao.\n\n• Los barcos británicos pescaban en sus aguas\n• 1975: Islandia prohíbe pescar a menos de 200 millas y corta las redes a quien entra\n• Londres manda barcos de guerra\n• Islandia amenaza con cerrar la base de la OTAN\n• 1976: el Reino Unido cede\n\n¿La conocías? 👇\n\nFuentes: Wikipedia, nat.is, The Archive. Caricaturas y animaciones: G24.\n#islandia #reinounido #historia #curiosidades #geopolitica #g24",
+ "cover_text": [
+  "ISLANDIA CONTRA REINO UNIDO",
+  "LA GUERRA",
+  "DEL BACALAO"
+ ],
+ "cover_cast": [
+  {
+   "who": "marinero_is",
+   "x": 310,
+   "gest": "brazos"
+  },
+  {
+   "who": "marino_uk",
+   "x": 770,
+   "gest": "duda"
+  }
+ ]
+}

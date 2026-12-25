@@ -8,6 +8,9 @@ planos    plan de obras con sello y presas marcadas                  {"titulo", 
 lago      lago de montaña con patrullera                              {"flag", "who", "text"}
 cabana    cabaña en la nieve y bandera                              {"flag", "flag2", "cambia", "text"}
 corona    personaje coronado (y descoronado)                          {"who", "text", "cae"}
+plataforma  Sealand                                                   {"who", "heli", "text"}
+redes     guardacostas que corta una red                              {"corta", "text"}
+meridiano la raya de Tordesillas                                      {"mueve"}
 valle     cruz del Valle y helicóptero que se va                     {"heli": bool, "text"}
 """
 import functools, math
@@ -332,13 +335,107 @@ def cabana(it, t, w, h):
     return im
 
 
-es.SC.update({f.__name__: f for f in (raya, parches, tienda, presa, planos, valle, lago, corona, cabana)})
+def _torre(d, s):
+    for x in (70, 300):
+        d.rounded_rectangle((x * s, 120 * s, (x + 90) * s, 420 * s), 20 * s, fill=(166, 160, 148), outline=INK, width=7 * s)
+        for y in (190, 250):
+            d.rectangle(((x + 32) * s, y * s, (x + 58) * s, (y + 24) * s), fill=(70, 74, 84), outline=INK, width=4 * s)
+    d.rectangle((20 * s, 92 * s, 440 * s, 130 * s), fill=(132, 126, 116), outline=INK, width=7 * s)
+    d.rectangle((150 * s, 24 * s, 330 * s, 94 * s), fill=(226, 222, 212), outline=INK, width=6 * s)
+    for x in (170, 214, 258):
+        d.rectangle((x * s, 44 * s, (x + 28) * s, 68 * s), fill=(110, 170, 200), outline=INK, width=4 * s)
+
+
+def plataforma(it, t, w, h):
+    """Fuerte marino sobre dos torres (Sealand): {"who", "heli": bool, "text"}."""
+    im = es.bg("mar", w, h).copy()
+    waves(im, 330, t, (78, 160, 206, 255), 6, 1.2, 180)
+    if it.get("heli"):
+        k = ease((t - .2) / 1.6)
+        heli(im, 960 - 560 * k, 40 + 66 * k + 6 * math.sin(t * 3), t, .8)
+    lay = S(460, 430, _torre); x0 = 330 if it.get("who") else 190
+    im.paste(lay, (x0, 140), lay)
+    bandera(im, "sealand", x0 + 60, 236, 62, t)
+    waves(im, 404, t, (46, 138, 188, 250), 9, 1.5, 160, 1)
+    if it.get("who"):
+        mu.draw(im, it["who"], 150, h + 8, 400, t, gest="senala" if t % 4 < 2 else "brazos", talk=t % 3 < 1.7, seed=2)
+    if it.get("text"):
+        tag(im, x0 + 240, h - 58, it["text"], ease((t - .8) / .3))
+    return im
+
+
+def redes(it, t, w, h):
+    """El guardacostas corta la red del pesquero: {"text", "corta": segundo}."""
+    im = grad(w, h, (128, 160, 186), (206, 220, 228)).copy()
+    waves(im, 190, t, (60, 112, 146, 255), 7, 1.2, 170)
+    c = it.get("corta", 1.6)
+    d = ImageDraw.Draw(im)
+    B = [(470 + 40 * math.sin(t * 1.4) * .3, 128 + 5 * math.sin(t * 2)), (60 + min(150, 90 * t), 214 + 5 * math.sin(t * 2.3 + 1))]
+    # red
+    x0, y0 = B[0][0] + 20, B[0][1] + 90
+    dy = max(0, t - c) * 90
+    P = [(x0 - 60, y0 + 130 + dy), (x0 + 150, y0 + 120 + dy), (x0 + 110, y0 + 240 + dy), (x0 - 20, y0 + 250 + dy)]
+    if t < c:
+        d.line((x0, y0, x0 + 40, y0 + 124), fill=INK, width=5)
+    else:
+        d.line((x0, y0, x0 - 20 + 8 * math.sin(t * 5), y0 + 46), fill=INK, width=5)
+    im2 = Image.new("RGBA", (w, h)); e = ImageDraw.Draw(im2)
+    e.polygon(P, fill=(240, 236, 220, 90), outline=INK, width=5)
+    for i in range(1, 6):
+        a = i / 6
+        for (p, q), (r, u) in (((P[0], P[1]), (P[3], P[2])), ((P[0], P[3]), (P[1], P[2]))):
+            e.line((p[0] + (q[0] - p[0]) * a, p[1] + (q[1] - p[1]) * a, r[0] + (u[0] - r[0]) * a, r[1] + (u[1] - r[1]) * a), fill=(250, 246, 232, 230), width=3)
+    im.paste(im2, (0, 0), im2)
+    es.put(im, "pez", int(x0 + 45), int(y0 + 186 + dy), 60) if "pez" in getattr(es, "OBJ", {}) else None
+    for (x, y), casco, fl in ((B[0], (176, 60, 52), "gb"), (B[1], (232, 236, 240), "is")):
+        l = Image.new("RGBA", (340, 200)); g = ImageDraw.Draw(l)
+        g.polygon([(6, 104), (330, 92), (286, 176), (44, 176)], fill=casco, outline=INK, width=6)
+        g.polygon([(70, 102), (84, 52), (190, 52), (206, 98)], fill=(250, 248, 240), outline=INK, width=6)
+        for q in (98, 130, 162):
+            g.rectangle((q, 62, q + 20, 82), fill=(80, 130, 160), outline=INK, width=4)
+        g.line((236, 96, 236, 24), fill=INK, width=7); g.line((236, 30, 300, 92), fill=INK, width=4)
+        im.paste(l, (int(x), int(y)), l)
+        bandera(im, fl, int(x + 34), int(y + 104), 46, t)
+    waves(im, 392, t, (44, 92, 126, 215), 9, 1.5, 150, 1)
+    sello(im, "¡ZAS!", 650, 300, (t - c) / .2, (206, 26, 34), -8, 54, 235)
+    if it.get("text"):
+        tag(im, 420, h - 58, it["text"], ease((t - .8) / .3))
+    return im
+
+
+def meridiano(it, t, w, h):
+    """La raya de Tordesillas se mueve al oeste y Brasil cambia de lado (croquis): {"mueve": bool}."""
+    im = Image.new("RGB", (w, h), (70, 146, 192)); d = ImageDraw.Draw(im)
+    for i in range(0, h, 44):
+        d.line((0, i, w, i), fill=(80, 156, 202), width=3)
+    A = [(70, -10), (260, -10), (300, 60), (270, 110), (330, 150), (420, 190), (478, 250), (452, 330), (400, 400), (350, 470), (320, 530), (180, 530), (150, 430), (90, 330), (110, 230), (170, 160), (120, 90)]
+    F_ = [(640, 40), (760, 20), (w + 10, 30), (w + 10, 530), (800, 530), (770, 380), (690, 330), (600, 300), (560, 210), (600, 110)]
+    E_ = [(650, -10), (690, 24), (760, 10), (w + 10, 14), (w + 10, -10)]
+    for q in (A, F_, E_):
+        d.polygon(q, fill=(238, 220, 172), outline=INK, width=6)
+    m = ease((t - 1.0) / 1.2) if it.get("mueve") else 1
+    x = 520 - 130 * m
+    lay = Image.new("RGBA", (w, h)); e = ImageDraw.Draw(lay)
+    e.rectangle((0, 0, x, h), fill=(232, 176, 40, 74)); e.rectangle((x, 0, w, h), fill=(40, 150, 80, 84))
+    im.paste(lay, (0, 0), lay)
+    d = ImageDraw.Draw(im)
+    for y in range(-20 + int(t * 30) % 40, h, 40):
+        d.line((x, y, x, y + 24), fill=RED, width=9)
+    for fl, bx, by in (("es", max(20, x - 250), 300), ("pt", 690, 180)):
+        b = e3.flag(fl).resize((96, 64)); im.paste(b, (int(bx), by)); d.rectangle((bx, by, bx + 96, by + 64), outline=INK, width=5)
+    tag(im, max(100, x - 200), 390, "Castilla", 1); tag(im, 740, 270, "Portugal", 1)
+    if m >= .98:
+        tag(im, 470, 460, "Brasil, para Portugal", ease((t - (2.2 if it.get("mueve") else .6)) / .3))
+    return im
+
+
+es.SC.update({f.__name__: f for f in (raya, parches, tienda, presa, planos, valle, lago, corona, cabana, plataforma, redes, meridiano)})
 
 if __name__ == "__main__":
     T = [({"scene": "raya", "mueve": True}, 1.3), ({"scene": "raya", "mueve": True, "text": "Cambia la puerta, cambia el país"}, 3), ({"scene": "parches", "text": "22 trozos belgas"}, 3),
          ({"scene": "tienda", "text": "La misma tienda, dos leyes"}, 3), ({"scene": "presa", "who": "franco_mayor", "text": "Embalses"}, 3), ({"scene": "planos", "titulo": "PLAN DE 1933", "sub": "Obras hidráulicas", "n": 8}, 3),
-         ({"scene": "valle"}, 2), ({"scene": "valle", "heli": True, "text": "24 de octubre de 2019"}, 1.8), ({"scene": "corona", "who": "boris_skossyreff", "text": "Boris I"}, 1.4), ({"scene": "corona", "who": "boris_skossyreff", "cae": 2}, 2.4), ({"scene": "lago", "who": "evo_morales", "text": "Lago Titicaca"}, 2), ({"scene": "cabana", "flag2": "us", "cambia": 1.5, "text": "A miles de kilómetros"}, 2.8)]
-    o = Image.new("RGB", (560 * 3, 337 * 4))
+         ({"scene": "valle"}, 2), ({"scene": "valle", "heli": True, "text": "24 de octubre de 2019"}, 1.8), ({"scene": "corona", "who": "boris_skossyreff", "text": "Boris I"}, 1.4), ({"scene": "corona", "who": "boris_skossyreff", "cae": 2}, 2.4), ({"scene": "lago", "who": "evo_morales", "text": "Lago Titicaca"}, 2), ({"scene": "cabana", "flag2": "us", "cambia": 1.5, "text": "A miles de kilómetros"}, 2.8), ({"scene": "plataforma", "who": "roy_bates", "heli": True, "text": "Mar del Norte"}, 2.2), ({"scene": "redes", "text": "Mar de Islandia"}, 1.2), ({"scene": "redes"}, 2.3), ({"scene": "meridiano", "mueve": True}, .8), ({"scene": "meridiano", "mueve": True}, 3)]
+    o = Image.new("RGB", (560 * 3, 337 * 6))
     for i, (it, t) in enumerate(T):
         o.paste(es.scene(it, t, 840, 506).resize((560, 337)), (i % 3 * 560, i // 3 * 337))
     o.save("/tmp/escenas3.jpg", quality=88)
