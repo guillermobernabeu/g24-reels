@@ -15,11 +15,11 @@ GUION = {
              "media": [sc("nauru", "Nauru", rica=True)],
              "lines": [L("Este país se hizo riquísimo vendiendo el suelo que pisaba. Literalmente.", ["país", "riquísimo", "suelo", "Literalmente."])]},
     "stories": [
-        story("min", "Nauru", [163, -8, 2100], ["au", "pg", "nr"], [pin(NAU, "NAURU")],
+        story("min", "Nauru", [162, -4.5, 1900], ["au", "pg", "nr"], [pin(NAU, "NAURU")],
               [sc("nauru", "La mina", rica=True, text="21 km²"), sc("lista", "Lo que compraron", at("min2"), who=N, titulo="EN QUÉ GASTAR", filas=[["Una aerolínea", .5], ["Edificios", 1.3], ["Un musical", 2.1]])],
               [L("Es Nauru, una isla diminuta del Pacífico. Su suelo estaba lleno de fosfato, que sirve para hacer abono.", ["Nauru,", "Pacífico.", "fosfato,", "abono."], card=title("Una isla de abono", "Fuente: Te Ara", "NAURU")),
                L("En los años setenta eran de los más ricos del mundo. Compraron hasta una aerolínea.", ["70", "ricos", "mundo.", "aerolínea."], "En los años 70 eran de los más ricos del mundo. Compraron hasta una aerolínea.", card=title("De los más ricos del mundo", "Fuente: CIA World Factbook", "AÑOS 70"))]),
-        story("rui", "Nauru", [163, -8, 2300], ["au", "pg", "nr"], [pin(NAU, "NAURU")],
+        story("rui", "Nauru", [162, -4.5, 2000], ["au", "pg", "nr"], [pin(NAU, "NAURU")],
               [sc("nauru", "Lo que quedó", text="El 80 % de la isla"), sc("periodico", "Año 2000", at("rui2"), titulo="SE ACABÓ EL DINERO", sello="CASI EN QUIEBRA", sello_t=3, tachar=False)],
               [L("Pero excavaron tanto, que ocho de cada diez partes de la isla son hoy un desierto de piedras.", ["8", "10", "desierto", "piedras."], "Pero excavaron tanto, que 8 de cada 10 partes de la isla son hoy un desierto de piedras.", card=title("Una isla vaciada", "Fuente: Te Ara", "EL 80 %")),
                L("El fosfato se fue acabando. Y en el año dos mil, el país estaba casi en la ruina.", ["fosfato", "2000,", "ruina."], "El fosfato se fue acabando. Y en el año 2000, el país estaba casi en la ruina.", card=title("Del lujo a la ruina", "Fuente: CIA World Factbook", "AÑO 2000"))]),

@@ -973,3 +973,11 @@ CAST.update({
         gafas=glasses(56, 366, 45, 36, "#2c2a30"),
         torso=lambda c: suit(c, "#8a8e98", "#7a2a34", "#f4f2ec"), manga="#8a8e98"),
 })
+
+CAST.update({
+    "javier_marias": dict(      # Javier Marias, escritor y rey de Redonda: pelo ralo hacia atras, cejas marcadas, corona de papel
+        piel="#efc4a4", cara=(122, 128, 114, 56, 592), ojos=(58, 368, 29, 17, 0.32), iris="#4a3a30", cejas=(17, 5, "#4a3e38"), nariz=(40, 480, 104), boca=(550, 62), arrugas=lines(84, 460, 554),
+        pelo=hair([(316, 408), (302, 320), (312, 236), (364, 180), (450, 162), (536, 180), (588, 236), (598, 320), (584, 408), (572, 310), (540, 238), (450, 204), (360, 238), (328, 310)], "#6e6058", "M372,206 Q450,174 530,206"),
+        delante=P("M330,214 L322,96 L386,150 L450,78 L514,150 L578,96 L570,214 Q450,180 330,214Z", "#f4cc58", w=9),
+        torso=lambda c: suit(c, "#34384a", "#5a2a34", "#f4f2ec"), manga="#34384a"),
+})

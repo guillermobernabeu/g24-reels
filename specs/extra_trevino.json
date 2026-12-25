@@ -1,0 +1,457 @@
+{
+ "name": "extra_trevino",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.4,
+    40.8,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este pueblo es de Burgos, pero para salir de él, tienes que pasar por Álava.",
+     "keys": [
+      "Burgos,",
+      "salir",
+      "Álava."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.75,
+      "lat": 42.73,
+      "label": "TREVIÑO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "trozo",
+     "label": "El hueco del mapa",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.4,
+    41,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Se llama Treviño, y es una isla. Pero sin mar: alrededor, todo es País Vasco.",
+     "keys": [
+      "Treviño,",
+      "isla.",
+      "sin",
+      "Vasco."
+     ]
+    },
+    {
+     "id": "que2",
+     "text": "Son dos municipios, y Vitoria la tienen al lado.",
+     "keys": [
+      "2",
+      "municipios,",
+      "Vitoria"
+     ],
+     "caption": "Son 2 municipios, y Vitoria la tienen al lado."
+    }
+   ],
+   "elements": {
+    "pill": "TREVIÑO",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.75,
+      "lat": 42.73,
+      "label": "TREVIÑO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "TREVIÑO",
+      "headline": "Una isla sin mar",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "trozo",
+     "label": "Rodeado de Álava",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "text": "Rodeado por todas partes"
+    },
+    {
+     "scene": "lista",
+     "label": "Qué hay dentro",
+     "src": "ANIMACIÓN G24",
+     "who": "pensionista",
+     "titulo": "EL ENCLAVE",
+     "filas": [
+      [
+       "Condado de Treviño",
+       0.4
+      ],
+      [
+       "La Puebla de Arganzón",
+       1.3
+      ]
+     ],
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "por",
+   "cam": [
+    -3.4,
+    41,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "por1",
+     "text": "Viene de la Edad Media. El rey de Castilla se la dio a una familia de nobles, y quedó aparte de Álava.",
+     "keys": [
+      "Media.",
+      "rey",
+      "nobles,",
+      "aparte"
+     ]
+    },
+    {
+     "id": "por2",
+     "text": "En mil ochocientos treinta y tres dibujaron las provincias, y nadie lo cambió.",
+     "keys": [
+      "1833",
+      "provincias,",
+      "nadie"
+     ],
+     "caption": "En 1833 dibujaron las provincias, y nadie lo cambió."
+    }
+   ],
+   "elements": {
+    "pill": "TREVIÑO",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.75,
+      "lat": 42.73,
+      "label": "TREVIÑO",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 42.34,
+      "label": "BURGOS",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EDAD MEDIA",
+      "headline": "El regalo de un rey",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "por1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Hace 800 años",
+     "src": "ANIMACIÓN G24",
+     "titulo": "TREVIÑO",
+     "sub": "Para una familia noble de Castilla",
+     "flags": [],
+     "sellos": [
+      {
+       "text": "CASTILLA",
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "scene": "trozo",
+     "label": "Las provincias, 1833",
+     "src": "ANIMACIÓN G24",
+     "text": "1833: se queda igual",
+     "at": {
+      "line": "por2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "vid",
+   "cam": [
+    -3.4,
+    41,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "vid1",
+     "text": "Para muchas cosas, como el médico, van a Vitoria. Pero los papeles son de Burgos.",
+     "keys": [
+      "médico,",
+      "Vitoria.",
+      "papeles",
+      "Burgos."
+     ]
+    },
+    {
+     "id": "vid2",
+     "text": "Han pedido varias veces pasarse a Álava. Y ahí siguen, en Burgos.",
+     "keys": [
+      "varias",
+      "Álava.",
+      "Burgos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "TREVIÑO",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.75,
+      "lat": 42.73,
+      "label": "TREVIÑO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Médico en un lado, papeles en otro",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "vid1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Vivir entre dos sitios",
+     "src": "ANIMACIÓN G24",
+     "who": "pensionista",
+     "titulo": "VIVIR ALLÍ",
+     "filas": [
+      [
+       "Médico: en Vitoria",
+       0.4
+      ],
+      [
+       "Colegio: en Vitoria",
+       1.2
+      ],
+      [
+       "Provincia: Burgos",
+       2
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.4,
+    40.8,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú lo cambiarías, o lo dejarías así? Te leo en comentarios.",
+     "keys": [
+      "cambiarías,",
+      "así?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "TREVIÑO",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.75,
+      "lat": 42.73,
+      "label": "TREVIÑO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Burgos o Álava?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "trozo",
+     "label": "¿Burgos o Álava?",
+     "src": "ANIMACIÓN G24",
+     "quien": "¿DE QUIÉN?"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🗺️ Este pueblo es de Burgos, pero para salir de él tienes que pasar por Álava.\n\n• El enclave de Treviño está rodeado por completo de Álava, y tiene dos municipios: Condado de Treviño y La Puebla de Arganzón\n• Viene de la Edad Media: un rey de Castilla se lo dio a una familia noble\n• En 1833 se dibujaron las provincias y siguió siendo de Burgos\n• Han intentado pasar a Álava varias veces\n\n¿Lo cambiarías? 👇\n\nFuente: Wikipedia. Caricaturas y animaciones: G24.\n#treviño #burgos #alava #fronteras #g24",
+ "cover_text": [
+  "DENTRO DE ÁLAVA",
+  "PERO ES BURGOS",
+  "EL CASO DE TREVIÑO"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

@@ -1,0 +1,479 @@
+{
+ "name": "extra_redonda",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -64,
+    11,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Un escritor de Madrid fue rey de esta isla. Y no vivía nadie.",
+     "keys": [
+      "Madrid",
+      "rey",
+      "isla.",
+      "nadie."
+     ]
+    }
+   ],
+   "elements": {
+    "pins": [
+     {
+      "lon": -62.35,
+      "lat": 16.94,
+      "label": "REDONDA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "redonda",
+     "label": "Isla de Redonda",
+     "src": "ANIMACIÓN G24",
+     "who": "javier_marias"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "isl",
+   "cam": [
+    -64,
+    11,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "isl1",
+     "text": "Se llama Redonda. Es una roca del Caribe, con pájaros y poco más.",
+     "keys": [
+      "Redonda.",
+      "roca",
+      "Caribe,",
+      "pájaros"
+     ]
+    },
+    {
+     "id": "isl2",
+     "text": "Hacia mil ochocientos ochenta, un comerciante la pidió para su hijo. Por su cumpleaños, lo hizo rey.",
+     "keys": [
+      "1880,",
+      "hijo.",
+      "cumpleaños,",
+      "rey."
+     ],
+     "caption": "Hacia 1880, un comerciante la pidió para su hijo. Por su cumpleaños, lo hizo rey."
+    }
+   ],
+   "elements": {
+    "pill": "CARIBE",
+    "pins": [
+     {
+      "lon": -62.35,
+      "lat": 16.94,
+      "label": "REDONDA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "REDONDA",
+      "headline": "Una roca en el Caribe",
+      "note5": "Fuente: The Spectator",
+      "at": {
+       "line": "isl1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "redonda",
+     "label": "Una roca en el Caribe",
+     "src": "ANIMACIÓN G24",
+     "text": "Más o menos una milla de largo"
+    },
+    {
+     "scene": "libro",
+     "label": "Empieza como un cuento",
+     "src": "ANIMACIÓN G24",
+     "titulo": "EL REY\nNIÑO",
+     "sub": "Hacia 1880",
+     "at": {
+      "line": "isl2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "her",
+   "cam": [
+    -64,
+    11,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "her1",
+     "text": "El niño se hizo escritor. Y la corona, medio en broma, fue pasando de un escritor a otro.",
+     "keys": [
+      "escritor.",
+      "corona,",
+      "broma,",
+      "otro."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CARIBE",
+    "pins": [
+     {
+      "lon": -62.35,
+      "lat": 16.94,
+      "label": "REDONDA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CUATRO REYES",
+      "headline": "Una corona de escritores",
+      "note5": "Fuentes: The Paris Review · Lecturalia",
+      "at": {
+       "line": "her1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Los reyes de Redonda",
+     "src": "ANIMACIÓN G24",
+     "who": "javier_marias",
+     "titulo": "LOS REYES",
+     "filas": [
+      [
+       "M. P. Shiel",
+       0.4
+      ],
+      [
+       "John Gawsworth",
+       1.1
+      ],
+      [
+       "Jon Wynne-Tyson",
+       1.8
+      ],
+      [
+       "Javier Marías",
+       2.5
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mar",
+   "cam": [
+    -3.7,
+    39.4,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "mar1",
+     "text": "Javier Marías habló de uno de esos reyes en una novela. Y al rey de entonces le gustó tanto, que le dejó el trono.",
+     "keys": [
+      "Marías",
+      "novela.",
+      "gustó",
+      "trono."
+     ]
+    },
+    {
+     "id": "mar2",
+     "text": "Desde mil novecientos noventa y siete fue Xavier primero.",
+     "keys": [
+      "1997",
+      "Xavier",
+      "primero."
+     ],
+     "caption": "Desde 1997 fue Xavier primero."
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1997",
+      "headline": "Una novela, una corona",
+      "note5": "Fuente: The Paris Review",
+      "at": {
+       "line": "mar1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "libro",
+     "label": "La novela",
+     "src": "ANIMACIÓN G24",
+     "titulo": "TODAS LAS\nALMAS",
+     "sub": "Javier Marías"
+    },
+    {
+     "scene": "redonda",
+     "label": "Xavier I",
+     "src": "ANIMACIÓN G24",
+     "who": "javier_marias",
+     "text": "Xavier I de Redonda",
+     "at": {
+      "line": "mar2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3.7,
+    39.4,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Con ese nombre montó hasta una editorial. Él decía que era un reino de papel y tinta.",
+     "keys": [
+      "editorial.",
+      "reino",
+      "papel",
+      "tinta."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 2000",
+      "headline": "Un reino de papel y tinta",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "libro",
+     "label": "Un reino de papel",
+     "src": "ANIMACIÓN G24",
+     "titulo": "REINO DE\nREDONDA",
+     "sub": "Una editorial"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -64,
+    11,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿A quién pondrías tú de rey? Te leo en comentarios.",
+     "keys": [
+      "quién",
+      "rey?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CARIBE",
+    "pins": [
+     {
+      "lon": -62.35,
+      "lat": 16.94,
+      "label": "REDONDA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿A quién pondrías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.95
+   ],
+   "media": [
+    {
+     "scene": "redonda",
+     "label": "Se busca rey",
+     "src": "ANIMACIÓN G24",
+     "text": "¿Rey o reina?"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "👑 Un escritor de Madrid fue rey de esta isla. Y no vivía nadie.\n\n• Redonda es una roca deshabitada del Caribe, de Antigua y Barbuda\n• Hacia 1880 un comerciante la reclamó para su hijo, el futuro escritor M. P. Shiel, y lo coronó por su cumpleaños\n• El título, medio en broma, fue pasando de escritor a escritor\n• En 1997 llegó a Javier Marías, que reinó como Xavier I hasta su muerte en 2022\n\n¿A quién pondrías de rey? 👇\n\nFuentes: The Paris Review, The Spectator, Wikipedia. Caricaturas y animaciones: G24.\n#javiermarias #redonda #islas #literatura #g24",
+ "cover_text": [
+  "UN ESCRITOR DE MADRID",
+  "REY DE UNA ISLA",
+  "SIN HABITANTES"
+ ],
+ "cover_cast": [
+  {
+   "who": "javier_marias",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}
