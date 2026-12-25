@@ -1,0 +1,505 @@
+{
+ "name": "extra_marshall",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    4,
+    46,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Estados Unidos repartió millones para levantar Europa. A España no le tocó nada.",
+     "keys": [
+      "Unidos",
+      "millones",
+      "Europa.",
+      "España",
+      "nada."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     },
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 1.0
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 1.25
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 1.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "ESPAÑA",
+      "at": 0.6
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "reparto",
+     "label": "El reparto",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pla",
+   "cam": [
+    -35,
+    46,
+    1200
+   ],
+   "lines": [
+    {
+     "id": "pla1",
+     "text": "Después de la Segunda Guerra Mundial, Europa estaba en ruinas.",
+     "keys": [
+      "Guerra",
+      "Europa",
+      "ruinas."
+     ]
+    },
+    {
+     "id": "pla2",
+     "text": "El presidente Truman puso en marcha una ayuda enorme. Se llamó Plan Marshall.",
+     "keys": [
+      "Truman",
+      "ayuda",
+      "Plan",
+      "Marshall."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "WASHINGTON",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     },
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 1.0
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 1.25
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 1.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -77.04,
+      "lat": 38.91,
+      "label": "WASHINGTON",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1948",
+      "headline": "Dinero para levantar Europa",
+      "note5": "Fuente: The Globalist",
+      "at": {
+       "line": "pla1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Harry Truman, 1948",
+     "src": "ANIMACIÓN G24",
+     "who": "harry_truman",
+     "fondo": "us"
+    },
+    {
+     "scene": "reparto",
+     "label": "El Plan Marshall",
+     "src": "ANIMACIÓN G24",
+     "text": "Plan Marshall",
+     "at": {
+      "line": "pla2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "harry_truman",
+     "at": {
+      "line": "pla2",
+      "off": 0.0,
+      "word": "Truman"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Harry Truman",
+     "role": "Presidente de EE. UU."
+    }
+   ]
+  },
+  {
+   "id": "no",
+   "cam": [
+    -3.7,
+    41.2,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "no1",
+     "text": "Pero España era una dictadura, y Franco había sido amigo de Hitler y Mussolini.",
+     "keys": [
+      "dictadura,",
+      "Franco",
+      "Hitler",
+      "Mussolini."
+     ]
+    },
+    {
+     "id": "no2",
+     "text": "Así que se quedó fuera. Y tardó mucho más en recuperarse.",
+     "keys": [
+      "fuera.",
+      "tardó",
+      "recuperarse."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MADRID",
+      "headline": "Una dictadura, fuera del reparto",
+      "note5": "Fuentes: The Globalist · Univ. de Barcelona",
+      "at": {
+       "line": "no1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Francisco Franco",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "fondo": "es"
+    },
+    {
+     "scene": "puerta",
+     "label": "España, fuera",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "at": {
+      "line": "no2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "franco_1940",
+     "at": {
+      "line": "no1",
+      "off": 0.0,
+      "word": "Franco"
+     },
+     "side": "der",
+     "gest": "duda",
+     "name": "Francisco Franco",
+     "role": "Dictador de España",
+     "until": {
+      "line": "no2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "pel",
+   "cam": [
+    -3.5,
+    40.8,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "pel1",
+     "text": "Berlanga lo convirtió en película. Un pueblo entero se disfraza de andaluz para recibir a los americanos.",
+     "keys": [
+      "Berlanga",
+      "película.",
+      "pueblo",
+      "andaluz",
+      "americanos."
+     ]
+    },
+    {
+     "id": "pel2",
+     "text": "Y los coches pasan de largo.",
+     "keys": [
+      "coches",
+      "largo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CINE",
+      "headline": "Bienvenido, Mister Marshall",
+      "note5": "Película de Luis García Berlanga",
+      "at": {
+       "line": "pel1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pleno",
+     "label": "Un pueblo de fiesta",
+     "src": "ANIMACIÓN G24",
+     "titulo": "¡BIENVENIDOS!",
+     "sub": "Todo el pueblo espera"
+    },
+    {
+     "scene": "pasan",
+     "label": "Y pasan de largo",
+     "src": "ANIMACIÓN G24",
+     "at": {
+      "line": "pel2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    4,
+    46,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Has visto la película? Te leo en comentarios.",
+     "keys": [
+      "película?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     },
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 1.0
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La has visto?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "reparto",
+     "label": "El reparto",
+     "src": "ANIMACIÓN G24",
+     "text": "Plan Marshall"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "💵 Estados Unidos repartió millones para levantar Europa. A España no le tocó nada.\n\n• Tras la Segunda Guerra Mundial, el presidente Truman impulsó el Plan Marshall\n• España era una dictadura y Franco había sido cercano a Hitler y Mussolini: se quedó fuera\n• Berlanga lo contó en «Bienvenido, Mister Marshall»: un pueblo entero se prepara para los americanos y los coches pasan de largo\n\n¿Has visto la película? 👇\n\nFuentes: The Globalist, Universidad de Barcelona. Caricaturas y animaciones: G24.\n#franco #planmarshall #cineespañol #historia #g24",
+ "cover_text": [
+  "DINERO PARA",
+  "MEDIA EUROPA",
+  "Y ESPAÑA, NADA"
+ ],
+ "cover_cast": [
+  {
+   "who": "harry_truman",
+   "x": 310,
+   "gest": "explica"
+  },
+  {
+   "who": "franco_1940",
+   "x": 770,
+   "gest": "duda"
+  }
+ ]
+}

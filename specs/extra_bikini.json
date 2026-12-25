@@ -1,0 +1,478 @@
+{
+ "name": "extra_bikini",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -1.5,
+    39.8,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En la España de Franco, un bikini podía costarte una multa. Menos en Benidorm.",
+     "keys": [
+      "Franco,",
+      "bikini",
+      "multa.",
+      "Benidorm."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.13,
+      "lat": 38.54,
+      "label": "BENIDORM",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "benidorm",
+     "label": "Benidorm, años 50",
+     "src": "ANIMACIÓN G24",
+     "tendedero": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "alc",
+   "cam": [
+    -1,
+    39.6,
+    4300
+   ],
+   "lines": [
+    {
+     "id": "alc1",
+     "text": "Benidorm era un pueblo de pescadores. Su alcalde, Pedro Zaragoza, quería llenarlo de turistas.",
+     "keys": [
+      "pescadores.",
+      "alcalde,",
+      "Zaragoza,",
+      "turistas."
+     ]
+    },
+    {
+     "id": "alc2",
+     "text": "Y las turistas europeas traían bikini. Así que él lo permitió.",
+     "keys": [
+      "turistas",
+      "bikini.",
+      "permitió."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BENIDORM",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.13,
+      "lat": 38.54,
+      "label": "BENIDORM",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS 50",
+      "headline": "Un alcalde con una idea",
+      "note5": "Fuente: Universidad de Alicante",
+      "at": {
+       "line": "alc1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "benidorm",
+     "label": "Un pueblo de pescadores",
+     "src": "ANIMACIÓN G24",
+     "who": "pedro_zaragoza",
+     "text": "Benidorm, años 50"
+    },
+    {
+     "scene": "benidorm",
+     "label": "El bikini",
+     "src": "ANIMACIÓN G24",
+     "tendedero": true,
+     "at": {
+      "line": "alc2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "pedro_zaragoza",
+     "at": {
+      "line": "alc1",
+      "off": 0.0,
+      "word": "Zaragoza,"
+     },
+     "side": "der",
+     "gest": "saluda",
+     "name": "Pedro Zaragoza",
+     "role": "Alcalde de Benidorm",
+     "until": {
+      "line": "alc2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "igl",
+   "cam": [
+    -2.5,
+    40.3,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "igl1",
+     "text": "A la Iglesia no le hizo gracia. Lo amenazaron con echarlo, con la excomunión.",
+     "keys": [
+      "Iglesia",
+      "gracia.",
+      "excomunión."
+     ]
+    },
+    {
+     "id": "igl2",
+     "text": "Se cuenta que cogió la Vespa y se plantó en Madrid a hablar con Franco. Y que Franco no le puso pegas.",
+     "keys": [
+      "cuenta",
+      "Vespa",
+      "Franco.",
+      "pegas."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.13,
+      "lat": 38.54,
+      "label": "BENIDORM",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "EL PARDO",
+      "at": {
+       "line": "igl2",
+       "off": 0.0
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ESCÁNDALO",
+      "headline": "La Iglesia, en contra",
+      "note5": "Fuente: AFP",
+      "at": {
+       "line": "igl1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL PARDO",
+      "headline": "La leyenda de la Vespa",
+      "note5": "Fuente: The Objective",
+      "at": {
+       "line": "igl2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "El escándalo",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ESCÁNDALO EN LA PLAYA",
+     "sello": "¡UN BIKINI!",
+     "tachar": false
+    },
+    {
+     "scene": "duo",
+     "label": "La visita a El Pardo",
+     "src": "ANIMACIÓN G24",
+     "a": "pedro_zaragoza",
+     "b": "franco_mayor",
+     "na": "Zaragoza",
+     "nb": "Franco",
+     "fondo": "congreso",
+     "at": {
+      "line": "igl2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "franco_mayor",
+     "at": {
+      "line": "igl2",
+      "off": 0.0,
+      "word": "Franco."
+     },
+     "side": "der",
+     "gest": "duda",
+     "name": "Francisco Franco",
+     "role": "Dictador de España"
+    }
+   ]
+  },
+  {
+   "id": "tur",
+   "cam": [
+    -1,
+    39.6,
+    4500
+   ],
+   "lines": [
+    {
+     "id": "tur1",
+     "text": "Lo de la Vespa tiene mucho de leyenda. Lo que vino después, no. Benidorm se llenó de torres y de turistas.",
+     "keys": [
+      "leyenda.",
+      "Benidorm",
+      "torres",
+      "turistas."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BENIDORM",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.13,
+      "lat": 38.54,
+      "label": "BENIDORM",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "BENIDORM",
+      "headline": "Del pueblo a las torres",
+      "note5": "Fuentes: Univ. de Alicante · AFP",
+      "at": {
+       "line": "tur1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "benidorm",
+     "label": "La ciudad de las torres",
+     "src": "ANIMACIÓN G24",
+     "torres": true,
+     "text": "Turismo de masas"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -1.5,
+    39.8,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Benidorm, sí o no? Te leo en comentarios.",
+     "keys": [
+      "Benidorm,",
+      "sí",
+      "no?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BENIDORM",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.13,
+      "lat": 38.54,
+      "label": "BENIDORM",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Benidorm, sí o no?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "benidorm",
+     "label": "Benidorm",
+     "src": "ANIMACIÓN G24",
+     "torres": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "👙 En la España de Franco, un bikini podía costarte una multa. Menos en Benidorm.\n\n• Su alcalde, Pedro Zaragoza, quería llenar de turistas un pueblo de pescadores y permitió el bikini\n• La Iglesia lo amenazó con la excomunión\n• Se cuenta que fue en Vespa hasta Madrid para hablar con Franco. Tiene mucho de leyenda\n• Benidorm acabó siendo la ciudad de las torres\n\n¿Benidorm, sí o no? 👇\n\nFuentes: Universidad de Alicante (Cátedra Pedro Zaragoza), AFP, The Objective. Caricaturas y animaciones: G24.\n#benidorm #franco #historia #españa #g24",
+ "cover_text": [
+  "EL ALCALDE QUE",
+  "DEFENDIÓ EL BIKINI",
+  "ANTE FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "pedro_zaragoza",
+   "x": 310,
+   "gest": "explica"
+  },
+  {
+   "who": "franco_mayor",
+   "x": 770,
+   "gest": "duda"
+  }
+ ]
+}

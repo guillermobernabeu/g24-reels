@@ -1,0 +1,425 @@
+{
+ "name": "extra_ferdinandea",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    11,
+    39.5,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Varios países se pelearon por esta isla. Y mientras discutían, la isla se hundió.",
+     "keys": [
+      "países",
+      "isla.",
+      "discutían,",
+      "hundió."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.7,
+      "lat": 37.17,
+      "label": "FERDINANDEA",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "volcan",
+     "label": "La isla nueva",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "sal",
+   "cam": [
+    13,
+    38.4,
+    4300
+   ],
+   "lines": [
+    {
+     "id": "sal1",
+     "text": "En julio de mil ochocientos treinta y uno, un volcán salió del mar cerca de Sicilia. De la nada, había una isla nueva.",
+     "keys": [
+      "1831,",
+      "volcán",
+      "Sicilia.",
+      "isla",
+      "nueva."
+     ],
+     "caption": "En julio de 1831, un volcán salió del mar cerca de Sicilia. De la nada, había una isla nueva."
+    }
+   ],
+   "elements": {
+    "pill": "SICILIA",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.7,
+      "lat": 37.17,
+      "label": "FERDINANDEA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUL 1831",
+      "headline": "Una isla sale del mar",
+      "note5": "Fuentes: Wikipedia · Muy Interesante",
+      "at": {
+       "line": "sal1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "volcan",
+     "label": "Sale del mar",
+     "src": "ANIMACIÓN G24",
+     "text": "Julio de 1831"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pel",
+   "cam": [
+    6,
+    43.5,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "pel1",
+     "text": "Estaba en un sitio perfecto para controlar el Mediterráneo. Así que todos la querían.",
+     "keys": [
+      "perfecto",
+      "Mediterráneo.",
+      "todos"
+     ]
+    },
+    {
+     "id": "pel2",
+     "text": "Llegaron los británicos, los franceses y los del sur de Italia. Cada uno le puso un nombre. Y España también le echó el ojo.",
+     "keys": [
+      "británicos,",
+      "franceses",
+      "Italia.",
+      "nombre.",
+      "España"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MEDITERRÁNEO",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 1.0
+     },
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 1.25
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.7,
+      "lat": 37.17,
+      "label": "FERDINANDEA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1831",
+      "headline": "Todos la quieren",
+      "note5": "Fuentes: Wikipedia · Amusing Planet",
+      "at": {
+       "line": "pel1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "velero",
+     "label": "Llegan los barcos",
+     "src": "ANIMACIÓN G24",
+     "flag": "gb"
+    },
+    {
+     "scene": "volcan",
+     "label": "Cada uno, su bandera",
+     "src": "ANIMACIÓN G24",
+     "fase": "banderas",
+     "flags": [
+      "gb",
+      "fr",
+      "it",
+      "es"
+     ],
+     "at": {
+      "line": "pel2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hun",
+   "cam": [
+    13,
+    38,
+    4700
+   ],
+   "lines": [
+    {
+     "id": "hun1",
+     "text": "Pero era de ceniza, y las olas se la comieron. A los cinco meses ya no estaba.",
+     "keys": [
+      "ceniza,",
+      "olas",
+      "5",
+      "meses"
+     ],
+     "caption": "Pero era de ceniza, y las olas se la comieron. A los 5 meses ya no estaba."
+    },
+    {
+     "id": "hun2",
+     "text": "Sigue ahí abajo, a pocos metros de la superficie.",
+     "keys": [
+      "abajo,",
+      "metros"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SICILIA",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.7,
+      "lat": 37.17,
+      "label": "FERDINANDEA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "INVIERNO 1831",
+      "headline": "Se la tragó el mar",
+      "note5": "Fuentes: Muy Interesante · Wikipedia",
+      "at": {
+       "line": "hun1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "volcan",
+     "label": "Vuelve al fondo",
+     "src": "ANIMACIÓN G24",
+     "fase": "hunde",
+     "text": "Duró unos 5 meses"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    11,
+    39.5,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "Si vuelve a salir, ¿de quién será? Te leo en comentarios.",
+     "keys": [
+      "salir,",
+      "quién",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SICILIA",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.7,
+      "lat": 37.17,
+      "label": "FERDINANDEA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿De quién será si vuelve?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "volcan",
+     "label": "¿Y si vuelve a salir?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🌋 Varios países se pelearon por esta isla. Y mientras discutían, la isla se hundió.\n\n• En julio de 1831, un volcán salió del mar cerca de Sicilia\n• Británicos, franceses y el reino del sur de Italia la reclamaron, y cada uno le puso un nombre. España también mostró interés\n• Era de ceniza y el mar se la comió en unos 5 meses\n\nSi vuelve a salir, ¿de quién será? 👇\n\nFuentes: Muy Interesante, Amusing Planet, Wikipedia. Animaciones: G24.\n#volcan #sicilia #italia #curiosidades #g24",
+ "cover_text": [
+  "LA ISLA QUE",
+  "SE HUNDIÓ",
+  "MIENTRAS PELEABAN"
+ ],
+ "cover_cast": [
+  {
+   "who": "marino_uk",
+   "x": 310,
+   "gest": "senala"
+  },
+  {
+   "who": "marino_fr",
+   "x": 770,
+   "gest": "brazos"
+  }
+ ]
+}

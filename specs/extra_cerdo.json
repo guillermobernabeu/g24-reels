@@ -1,0 +1,473 @@
+{
+ "name": "extra_cerdo",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -112,
+    46,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Estados Unidos y Reino Unido casi van a la guerra por un cerdo. Y murió uno. El cerdo.",
+     "keys": [
+      "Estados",
+      "Unidos",
+      "Reino",
+      "guerra",
+      "cerdo."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -123.05,
+      "lat": 48.53,
+      "label": "ISLA SAN JUAN",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "cerdo",
+     "label": "El culpable",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cer",
+   "cam": [
+    -122,
+    48.6,
+    4300
+   ],
+   "lines": [
+    {
+     "id": "cer1",
+     "text": "En esta isla vivían estadounidenses y británicos, y los dos países decían que era suya.",
+     "keys": [
+      "isla",
+      "estadounidenses",
+      "británicos,",
+      "suya."
+     ]
+    },
+    {
+     "id": "cer2",
+     "text": "Un día, un cerdo británico se coló en el huerto de un estadounidense y se comió sus patatas. Y él lo mató.",
+     "keys": [
+      "cerdo",
+      "huerto",
+      "patatas.",
+      "mató."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ISLA SAN JUAN",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -123.05,
+      "lat": 48.53,
+      "label": "ISLA SAN JUAN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1859",
+      "headline": "Una isla con dos dueños",
+      "note5": "Fuente: National Park Service",
+      "at": {
+       "line": "cer1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Una isla, dos dueños",
+     "src": "ANIMACIÓN G24",
+     "a": "lyman_cutlar",
+     "b": "marino_uk",
+     "na": "EE. UU.",
+     "nb": "Reino Unido",
+     "fondo": "mar"
+    },
+    {
+     "scene": "cerdo",
+     "label": "El huerto",
+     "src": "ANIMACIÓN G24",
+     "who": "lyman_cutlar",
+     "text": "15 de junio de 1859",
+     "at": {
+      "line": "cer2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "lyman_cutlar",
+     "at": {
+      "line": "cer2",
+      "off": 0.0,
+      "word": "estadounidense"
+     },
+     "side": "der",
+     "gest": "brazos",
+     "name": "Lyman Cutlar",
+     "role": "Colono estadounidense"
+    }
+   ]
+  },
+  {
+   "id": "tro",
+   "cam": [
+    -122.5,
+    48.6,
+    5200
+   ],
+   "lines": [
+    {
+     "id": "tro1",
+     "text": "La bronca creció tanto que uno mandó soldados y el otro, barcos de guerra.",
+     "keys": [
+      "bronca",
+      "soldados",
+      "barcos"
+     ]
+    },
+    {
+     "id": "tro2",
+     "text": "Pero nadie se atrevió a disparar. Se quedaron allí los dos ejércitos, doce años.",
+     "keys": [
+      "disparar.",
+      "12",
+      "años."
+     ],
+     "caption": "Pero nadie se atrevió a disparar. Se quedaron allí los dos ejércitos, 12 años."
+    }
+   ],
+   "elements": {
+    "pill": "ISLA SAN JUAN",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -123.05,
+      "lat": 48.53,
+      "label": "ISLA SAN JUAN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1859",
+      "headline": "Soldados y barcos por un cerdo",
+      "note5": "Fuentes: National Park Service · HistoryLink",
+      "at": {
+       "line": "tro1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "velero",
+     "label": "Los barcos británicos",
+     "src": "ANIMACIÓN G24",
+     "flag": "gb"
+    },
+    {
+     "scene": "garita",
+     "label": "Dos ejércitos, una isla",
+     "src": "ANIMACIÓN G24",
+     "a": "us",
+     "b": "gb",
+     "who": "lyman_cutlar",
+     "who2": "marino_uk",
+     "na": "EE. UU.",
+     "nb": "Reino Unido",
+     "at": {
+      "line": "tro2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -121,
+    48,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Al final le pidieron al emperador alemán que decidiera. Y la isla fue para Estados Unidos.",
+     "keys": [
+      "emperador",
+      "alemán",
+      "isla",
+      "Unidos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ISLA SAN JUAN",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -123.05,
+      "lat": 48.53,
+      "label": "ISLA SAN JUAN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "21 OCT 1872",
+      "headline": "Lo decidió el emperador alemán",
+      "note5": "Fuente: National Park Service",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "La decisión",
+     "src": "ANIMACIÓN G24",
+     "titulo": "LA ISLA, PARA EE. UU.",
+     "sub": "21 de octubre de 1872",
+     "flags": [
+      "us",
+      "gb"
+     ],
+     "sellos": [
+      {
+       "text": "DECIDIDO",
+       "t": 1.6
+      }
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -112,
+    46,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Cuál es la pelea más tonta con un vecino que conoces? Te leo en comentarios.",
+     "keys": [
+      "pelea",
+      "tonta",
+      "vecino",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ISLA SAN JUAN",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -123.05,
+      "lat": 48.53,
+      "label": "ISLA SAN JUAN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Y tu pelea más tonta?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cerdo",
+     "label": "El culpable",
+     "src": "ANIMACIÓN G24",
+     "come": false
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🐷 Estados Unidos y Reino Unido casi van a la guerra por un cerdo.\n\n• En 1859, los dos países decían que la isla San Juan era suya\n• Un cerdo británico se comió las patatas de un estadounidense, y él lo mató\n• Uno mandó soldados y el otro, barcos. Nadie disparó, pero se quedaron allí 12 años\n• En 1872 decidió el emperador alemán: la isla, para Estados Unidos\n\n¿Cuál es la pelea más tonta con un vecino que conoces? 👇\n\nFuentes: National Park Service, HistoryLink. Animaciones: G24.\n#historia #estadosunidos #fronteras #curiosidades #g24",
+ "cover_text": [
+  "EE. UU. CONTRA",
+  "REINO UNIDO",
+  "POR UN CERDO"
+ ],
+ "cover_cast": [
+  {
+   "who": "lyman_cutlar",
+   "x": 310,
+   "gest": "brazos"
+  },
+  {
+   "who": "marino_uk",
+   "x": 770,
+   "gest": "duda"
+  }
+ ]
+}

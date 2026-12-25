@@ -2,7 +2,7 @@ import sys,json; sys.path.insert(0,"/home/user/g24-reels")
 import engine7, escenas as es
 from PIL import Image
 T=[]
-for n in "evita maletin carnaval seiscientos groenlandia bunkeres".split():
+for n in " ".join(sys.argv[1:]).split():
     s=json.load(open(f"specs/extra_{n}.json"))
     def f(o):
         if isinstance(o,dict):

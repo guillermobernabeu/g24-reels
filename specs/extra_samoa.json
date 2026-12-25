@@ -1,0 +1,461 @@
+{
+ "name": "extra_samoa",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -178,
+    -20,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En este país, el treinta de diciembre de dos mil once no existió. Se acostaron un jueves y se despertaron un sábado.",
+     "keys": [
+      "30",
+      "2011",
+      "existió.",
+      "jueves",
+      "sábado."
+     ],
+     "caption": "En este país, el 30 de diciembre de 2011 no existió. Se acostaron un jueves y se despertaron un sábado."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "WS",
+      "flag": "ws",
+      "at": 0.5
+     },
+     {
+      "code": "NZ",
+      "flag": "nz",
+      "at": 0.75
+     },
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": -171.77,
+      "lat": -13.83,
+      "label": "SAMOA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "calendario",
+     "label": "El viernes que no existió",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pro",
+   "cam": [
+    178,
+    -24,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "pro1",
+     "text": "Samoa vivía casi un día por detrás de Australia y Nueva Zelanda, que son con los que más negocios hace.",
+     "keys": [
+      "Samoa",
+      "detrás",
+      "Australia",
+      "Zelanda,",
+      "negocios"
+     ]
+    },
+    {
+     "id": "pro2",
+     "text": "Cuando en Samoa era viernes, allí ya era fin de semana. Perdían días de trabajo.",
+     "keys": [
+      "viernes,",
+      "fin",
+      "semana.",
+      "trabajo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SAMOA",
+    "countries": [
+     {
+      "code": "WS",
+      "flag": "ws",
+      "at": 0.5
+     },
+     {
+      "code": "NZ",
+      "flag": "nz",
+      "at": 0.75
+     },
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": -171.77,
+      "lat": -13.83,
+      "label": "SAMOA",
+      "at": 0.1
+     },
+     {
+      "lon": 174.76,
+      "lat": -36.85,
+      "label": "NUEVA ZELANDA",
+      "at": 0.4
+     },
+     {
+      "lon": 151.2,
+      "lat": -33.87,
+      "label": "AUSTRALIA",
+      "at": 0.7
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SAMOA",
+      "headline": "Casi un día de retraso",
+      "note5": "Fuentes: EarthSky · NZ Herald",
+      "at": {
+       "line": "pro1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "El problema",
+     "src": "ANIMACIÓN G24",
+     "who": "tuilaepa",
+     "titulo": "LA SEMANA",
+     "filas": [
+      [
+       "Viernes en Samoa",
+       1.6
+      ],
+      [
+       "Sábado en Australia",
+       3.0
+      ],
+      [
+       "Lunes en Australia",
+       5.0
+      ],
+      [
+       "Domingo en Samoa",
+       6.2
+      ]
+     ]
+    }
+   ],
+   "cast": [
+    {
+     "who": "tuilaepa",
+     "at": {
+      "line": "pro2",
+      "off": 0.0,
+      "word": "Cuando"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Tuilaepa Sailele",
+     "role": "Primer ministro de Samoa"
+    }
+   ]
+  },
+  {
+   "id": "sal",
+   "cam": [
+    -175,
+    -16,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "sal1",
+     "text": "Así que cambiaron de lado la línea que separa un día del siguiente. Y borraron el viernes.",
+     "keys": [
+      "línea",
+      "día",
+      "borraron",
+      "viernes."
+     ]
+    },
+    {
+     "id": "sal2",
+     "text": "Eso sí, el día que no existió se cobró igual.",
+     "keys": [
+      "existió",
+      "cobró"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "APIA",
+    "countries": [
+     {
+      "code": "WS",
+      "flag": "ws",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -171.77,
+      "lat": -13.83,
+      "label": "APIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "30 DIC 2011",
+      "headline": "Del jueves 29 al sábado 31",
+      "note5": "Fuentes: Al Jazeera · EarthSky",
+      "at": {
+       "line": "sal1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "calendario",
+     "label": "Adiós al 30 de diciembre",
+     "src": "ANIMACIÓN G24",
+     "text": "Samoa, 2011"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ano",
+   "cam": [
+    -176,
+    -18,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "ano1",
+     "text": "Antes eran de los últimos en celebrar el Año Nuevo. Desde entonces, son de los primeros.",
+     "keys": [
+      "últimos",
+      "Año",
+      "Nuevo.",
+      "primeros."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SAMOA",
+    "countries": [
+     {
+      "code": "WS",
+      "flag": "ws",
+      "at": 0.5
+     },
+     {
+      "code": "NZ",
+      "flag": "nz",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -171.77,
+      "lat": -13.83,
+      "label": "SAMOA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑO NUEVO",
+      "headline": "De los últimos a los primeros",
+      "note5": "Fuente: Cooperativa",
+      "at": {
+       "line": "ano1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "calendario",
+     "label": "El Año Nuevo",
+     "src": "ANIMACIÓN G24",
+     "dias": [
+      "31",
+      "1"
+     ],
+     "text": "De los últimos a los primeros"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -178,
+    -20,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Qué día borrarías tú? Te leo en comentarios.",
+     "keys": [
+      "día",
+      "borrarías",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SAMOA",
+    "countries": [
+     {
+      "code": "WS",
+      "flag": "ws",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -171.77,
+      "lat": -13.83,
+      "label": "SAMOA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Qué día borrarías tú?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "calendario",
+     "label": "El día borrado",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "📅 En este país, el 30 de diciembre de 2011 no existió.\n\n• Samoa vivía casi un día por detrás de Australia y Nueva Zelanda, sus grandes socios comerciales\n• Para trabajar los mismos días, cambió de lado la línea de fecha\n• Se acostaron un jueves 29 y se despertaron un sábado 31. El día perdido se cobró igual\n• Pasaron de ser de los últimos en celebrar el Año Nuevo a ser de los primeros\n\n¿Qué día borrarías tú? 👇\n\nFuentes: EarthSky, Al Jazeera, NZ Herald, Cooperativa. Caricaturas y animaciones: G24.\n#samoa #añonuevo #curiosidades #geografia #g24",
+ "cover_text": [
+  "EL PAÍS QUE",
+  "BORRÓ UN DÍA",
+  "DEL CALENDARIO"
+ ],
+ "cover_cast": [
+  {
+   "who": "tuilaepa",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}
