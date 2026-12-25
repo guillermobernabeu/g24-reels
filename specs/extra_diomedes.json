@@ -1,0 +1,553 @@
+{
+ "name": "extra_diomedes",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -168,
+    62,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Desde esta isla ves la de enfrente, y allí ya es mañana.",
+     "keys": [
+      "isla",
+      "mañana."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -169.0,
+      "lat": 65.77,
+      "label": "AQUÍ",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.25
+   ],
+   "media": [
+    {
+     "scene": "diomedes",
+     "label": "Islas Diómedes",
+     "src": "ANIMACIÓN G24",
+     "dias": [
+      [
+       "RUSIA",
+       "SÁBADO"
+      ],
+      [
+       "EE. UU.",
+       "VIERNES"
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "don",
+   "cam": [
+    -169,
+    65.2,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "don1",
+     "text": "Son las islas Diómedes. Una es de Rusia y la otra de Estados Unidos.",
+     "keys": [
+      "Diómedes.",
+      "Rusia",
+      "Estados",
+      "Unidos."
+     ]
+    },
+    {
+     "id": "don2",
+     "text": "Las separan menos de cuatro kilómetros.",
+     "keys": [
+      "4",
+      "kilómetros."
+     ],
+     "caption": "Las separan menos de 4 kilómetros."
+    }
+   ],
+   "elements": {
+    "pill": "ESTRECHO DE BERING",
+    "countries": [
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -169.0,
+      "lat": 65.77,
+      "label": "ISLAS DIÓMEDES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "Rusia y Estados Unidos, frente a frente",
+      "note5": "Fuentes: Xataka · La Nación",
+      "at": {
+       "line": "don1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "diomedes",
+     "label": "Islas Diómedes",
+     "src": "ANIMACIÓN G24",
+     "dist": "3,8 km"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hor",
+   "cam": [
+    -169,
+    63.5,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "hor1",
+     "text": "Pero entre las dos pasa la línea donde cambia el día. Por eso hay veintiuna horas de diferencia.",
+     "keys": [
+      "línea",
+      "día.",
+      "21",
+      "horas"
+     ],
+     "caption": "Pero entre las 2 pasa la línea donde cambia el día. Por eso hay 21 horas de diferencia."
+    }
+   ],
+   "elements": {
+    "pill": "LA LÍNEA DE LA FECHA",
+    "countries": [
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -169.0,
+      "lat": 65.77,
+      "label": "ISLAS DIÓMEDES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "La isla de mañana y la isla de ayer",
+      "note5": "Fuentes: Meteored · Xataka",
+      "at": {
+       "line": "hor1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "diomedes",
+     "label": "21 horas de diferencia",
+     "src": "ANIMACIÓN G24",
+     "dias": [
+      [
+       "MAÑANA",
+       "SÁBADO"
+      ],
+      [
+       "AYER",
+       "VIERNES"
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "viv",
+   "cam": [
+    -168.9,
+    65.6,
+    3800
+   ],
+   "lines": [
+    {
+     "id": "viv1",
+     "text": "En la americana viven unas ochenta personas. En la rusa solo hay militares.",
+     "keys": [
+      "80",
+      "militares."
+     ],
+     "caption": "En la americana viven unas 80 personas. En la rusa solo hay militares."
+    }
+   ],
+   "elements": {
+    "pill": "DIÓMEDES MENOR",
+    "countries": [
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -169.0,
+      "lat": 65.77,
+      "label": "ISLAS DIÓMEDES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "Un pueblo mirando a Rusia",
+      "note5": "Fuentes: La Nación · Meteored",
+      "at": {
+       "line": "viv1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "diomedes",
+     "label": "Diómedes Menor, en invierno",
+     "src": "ANIMACIÓN G24",
+     "hielo": true,
+     "who": "yupik"
+    }
+   ],
+   "cast": [
+    {
+     "who": "yupik",
+     "at": {
+      "line": "viv1",
+      "off": 0.0,
+      "word": "ochenta"
+     },
+     "side": "der",
+     "gest": "saluda",
+     "name": "Vecino",
+     "role": "Diómedes Menor, Alaska"
+    }
+   ]
+  },
+  {
+   "id": "hie",
+   "cam": [
+    -169,
+    65.2,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "hie1",
+     "text": "En invierno el mar se hiela y podrías ir andando de América a Rusia.",
+     "keys": [
+      "hiela",
+      "andando",
+      "Rusia."
+     ]
+    },
+    {
+     "id": "hie2",
+     "text": "Pero está prohibido. La frontera se cerró en mil novecientos cuarenta y ocho.",
+     "keys": [
+      "prohibido.",
+      "1948."
+     ],
+     "caption": "Pero está prohibido. La frontera se cerró en 1948."
+    }
+   ],
+   "elements": {
+    "pill": "EL MAR SE HIELA",
+    "countries": [
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -169.0,
+      "lat": 65.77,
+      "label": "ISLAS DIÓMEDES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "INVIERNO",
+      "headline": "De América a Rusia, a pie",
+      "note5": "Fuentes: Xataka · Meteored",
+      "at": {
+       "line": "hie1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "diomedes",
+     "label": "El mar helado",
+     "src": "ANIMACIÓN G24",
+     "hielo": true,
+     "who": "yupik"
+    },
+    {
+     "scene": "pergamino",
+     "label": "Paso cerrado",
+     "src": "ANIMACIÓN G24",
+     "titulo": "FRONTERA",
+     "sub": "Cerrada en 1948",
+     "flags": [
+      "ru",
+      "us"
+     ],
+     "sellos": [
+      {
+       "text": "PROHIBIDO",
+       "t": 1.0
+      }
+     ],
+     "at": {
+      "line": "hie2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -168,
+    62,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Celebrarías dos veces la Nochevieja? Te leo en comentarios.",
+     "keys": [
+      "2",
+      "Nochevieja?",
+      "comentarios."
+     ],
+     "caption": "¿Celebrarías 2 veces la Nochevieja? Te leo en comentarios."
+    }
+   ],
+   "elements": {
+    "pill": "ISLAS DIÓMEDES",
+    "countries": [
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -169.0,
+      "lat": 65.77,
+      "label": "ISLAS DIÓMEDES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Dos Nocheviejas?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "diomedes",
+     "label": "Islas Diómedes",
+     "src": "ANIMACIÓN G24",
+     "dias": [
+      [
+       "MAÑANA",
+       "SÁBADO"
+      ],
+      [
+       "AYER",
+       "VIERNES"
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🗓️ Desde esta isla ves la de enfrente, y allí ya es mañana.\n\n• Son las islas Diómedes, entre Rusia y Alaska\n• Las separan menos de 4 kilómetros\n• Hay 21 horas de diferencia, porque entre ellas pasa la línea donde cambia el día\n• En invierno el mar se hiela, pero está prohibido cruzar\n\n¿Celebrarías dos veces la Nochevieja? 👇\n\nFuentes: Xataka, Meteored, La Nación. Caricaturas y animaciones: G24.\n#diomedes #rusia #estadosunidos #curiosidades #geografia #nochevieja #g24",
+ "cover_text": [
+  "RUSIA Y EE. UU.",
+  "A 4 KILÓMETROS",
+  "Y EN DÍAS DISTINTOS"
+ ],
+ "cover_cast": [
+  {
+   "who": "yupik",
+   "x": 540,
+   "gest": "brazos",
+   "mouth": "o"
+  }
+ ]
+}

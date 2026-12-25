@@ -1,0 +1,536 @@
+{
+ "name": "extra_petrov",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    37,
+    56,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Una noche, el mundo estuvo muy cerca de una guerra nuclear. Y este hombre no hizo caso a la máquina.",
+     "keys": [
+      "guerra",
+      "nuclear.",
+      "hombre",
+      "máquina."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 37.62,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.25
+   ],
+   "media": [
+    {
+     "scene": "bunker",
+     "label": "Un búnker cerca de Moscú",
+     "src": "ANIMACIÓN G24",
+     "n": 5
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pet",
+   "cam": [
+    37.4,
+    55.6,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "pet1",
+     "text": "Se llamaba Stanislav Petrov. En septiembre de mil novecientos ochenta y tres vigilaba el cielo para la Unión Soviética.",
+     "keys": [
+      "Stanislav",
+      "Petrov.",
+      "1983",
+      "Soviética."
+     ],
+     "caption": "Se llamaba Stanislav Petrov. En septiembre de 1983 vigilaba el cielo para la Unión Soviética."
+    }
+   ],
+   "elements": {
+    "pill": "CERCA DE MOSCÚ",
+    "countries": [
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 37.62,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SEP 1983",
+      "headline": "El oficial de guardia aquella noche",
+      "note5": "Fuentes: NPS · APS",
+      "at": {
+       "line": "pet1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "bunker",
+     "label": "Stanislav Petrov, de guardia",
+     "src": "ANIMACIÓN G24",
+     "n": 0,
+     "who": "stanislav_petrov"
+    }
+   ],
+   "cast": [
+    {
+     "who": "stanislav_petrov",
+     "at": {
+      "line": "pet1",
+      "off": 0.0,
+      "word": "Stanislav"
+     },
+     "side": "der",
+     "gest": "saluda",
+     "name": "Stanislav Petrov",
+     "role": "Oficial soviético"
+    }
+   ]
+  },
+  {
+   "id": "ala",
+   "cam": [
+    -30,
+    62,
+    900
+   ],
+   "lines": [
+    {
+     "id": "ala1",
+     "text": "De repente, la pantalla avisó: Estados Unidos acaba de lanzar un misil. Y luego, cuatro más.",
+     "keys": [
+      "pantalla",
+      "Estados",
+      "Unidos",
+      "misil.",
+      "4"
+     ],
+     "caption": "De repente, la pantalla avisó: Estados Unidos acaba de lanzar un misil. Y luego, 4 más."
+    }
+   ],
+   "elements": {
+    "pill": "LA ALARMA",
+    "countries": [
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 37.62,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "at": 0.1
+     }
+    ],
+    "arcs": [
+     {
+      "from": [
+       -104.8,
+       41.1
+      ],
+      "to": [
+       37.62,
+       55.75
+      ],
+      "at": 2.0,
+      "dur": 3.0
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "26 SEP 1983",
+      "headline": "La pantalla dice que hay un ataque",
+      "note5": "Fuentes: APS · Wikipedia",
+      "at": {
+       "line": "ala1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "bunker",
+     "label": "La pantalla avisa",
+     "src": "ANIMACIÓN G24",
+     "n": 5,
+     "who": "stanislav_petrov",
+     "paso": 0.7
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "dud",
+   "cam": [
+    37.4,
+    55.6,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "dud1",
+     "text": "Su orden era avisar. Pero pensó: si fuera un ataque de verdad, serían cientos de misiles, no cinco.",
+     "keys": [
+      "avisar.",
+      "cientos",
+      "5."
+     ],
+     "caption": "Su orden era avisar. Pero pensó: si fuera un ataque de verdad, serían cientos de misiles, no 5."
+    },
+    {
+     "id": "dud2",
+     "text": "Así que dijo que era un fallo. Y acertó: el satélite se había equivocado.",
+     "keys": [
+      "fallo.",
+      "acertó:",
+      "satélite"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LA DUDA",
+    "countries": [
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 37.62,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1983",
+      "headline": "Algo no le cuadraba",
+      "note5": "Fuentes: APS · NPS",
+      "at": {
+       "line": "dud1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pizarra",
+     "label": "Lo que pensó Petrov",
+     "src": "ANIMACIÓN G24",
+     "who": "stanislav_petrov",
+     "comparar": [
+      [
+       "ESTO",
+       5
+      ],
+      [
+       "UN ATAQUE",
+       90
+      ]
+     ]
+    },
+    {
+     "scene": "bunker",
+     "label": "Decidió no dar la alarma",
+     "src": "ANIMACIÓN G24",
+     "n": 5,
+     "who": "stanislav_petrov",
+     "falsa": true,
+     "falsa_t": 1.6,
+     "at": {
+      "line": "dud2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "des",
+   "cam": [
+    38,
+    56,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "des1",
+     "text": "Su país no le dio ninguna medalla. Se jubiló antes de tiempo y casi nadie supo su historia hasta años después.",
+     "keys": [
+      "medalla.",
+      "jubiló",
+      "años"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "RUSIA",
+    "countries": [
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 37.62,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1983 – 2017",
+      "headline": "Un héroe sin medalla",
+      "note5": "Fuentes: NPS · EFE",
+      "at": {
+       "line": "des1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Lo que recibió",
+     "src": "ANIMACIÓN G24",
+     "titulo": "STANISLAV PETROV",
+     "sub": "Expediente",
+     "flags": [
+      "ru"
+     ],
+     "sellos": [
+      {
+       "text": "SIN PREMIO",
+       "t": 1.4
+      }
+     ]
+    }
+   ],
+   "cast": [
+    {
+     "who": "stanislav_petrov",
+     "at": {
+      "line": "des1",
+      "off": 0.0,
+      "word": "medalla"
+     },
+     "side": "der",
+     "gest": "duda",
+     "name": "Stanislav Petrov",
+     "role": "Murió en 2017"
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "cam": [
+    37,
+    56,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Qué habrías hecho tú en su lugar? Te leo en comentarios.",
+     "keys": [
+      "tú",
+      "lugar?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MOSCÚ",
+    "countries": [
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 37.62,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Habrías dado la alarma?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "bunker",
+     "label": "26 de septiembre de 1983",
+     "src": "ANIMACIÓN G24",
+     "n": 5,
+     "who": "stanislav_petrov"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "☢️ Una noche de 1983, el mundo estuvo muy cerca de una guerra nuclear. Y un hombre no hizo caso a la máquina.\n\n• Stanislav Petrov estaba de guardia cerca de Moscú\n• La pantalla avisó de cinco misiles de Estados Unidos\n• Pensó que un ataque real serían cientos y dijo que era un fallo\n• Tenía razón: el satélite se había equivocado\n\n¿Qué habrías hecho tú? 👇\n\nFuentes: American Physical Society, National Park Service, EFE. Caricaturas y animaciones: G24.\n#petrov #guerrafria #historia #rusia #nuclear #g24",
+ "cover_text": [
+  "26 DE SEPTIEMBRE DE 1983",
+  "EL HOMBRE QUE",
+  "SALVÓ EL MUNDO"
+ ],
+ "cover_cast": [
+  {
+   "who": "stanislav_petrov",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

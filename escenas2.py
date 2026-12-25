@@ -30,6 +30,8 @@ enclave   trozo de país dentro de otro             {"fuera", "casa", "dentro", 
 lineas    Bir Tawil y Hala'ib                      {"modo": "eg|sd|nadie", "text"}
 hemiciclo Congreso                                 {"sit", "nn"} o {"who"}
 tanques   tanques de noche                         {"text"}
+diomedes  dos islas                                {"dist", "dias": [[a, b], [a, b]], "hielo", "who"}
+bunker    pantalla que avisa de misiles            {"n", "who", "falsa"}
 puerta    embajadores que se van                   {"who"}
 """
 import functools, math
@@ -183,6 +185,18 @@ def pizarra(it, t, w, h):
     im = cache("pizarra", w, h).copy()
     d = ImageDraw.Draw(im)
     W = (236, 244, 236)
+    if it.get("comparar"):                                    # pocos misiles frente a cientos
+        (s1, n1), (s2, n2) = it["comparar"]
+        f = F(34, "Black")
+        for x0, s, n, t0 in ((350, s1, n1, .3), (580, s2, n2, 1.6)):
+            if t > t0:
+                d.text((x0 + 95 - tw(d, s, f) / 2, 90), s, font=f, fill=(255, 214, 90))
+                c, g, z = (10, 19, 1) if n > 20 else (3, 62, 2.6)
+                for i in range(int(n * ease((t - t0) / 1.4) + .5)):
+                    x, y = x0 + (i % c) * g + (0 if n > 20 else 14), 146 + (i // c) * g * 1.25
+                    d.polygon([(x, y + 14 * z), (x, y + 5 * z), (x + 4 * z, y), (x + 8 * z, y + 5 * z), (x + 8 * z, y + 14 * z)], fill=(255, 112, 96) if n > 20 else W)
+        mu.draw(im, it["who"], 158, h, h * .93, t + .3, gest="senala", talk=1 < t < 4, seed=1)
+        return im
     cx, cy = 440, 210
     k = ease(t / 1.0)
     for a in (0, 60, 120):                                    # átomo que se dibuja
@@ -1199,7 +1213,87 @@ def tanques(it, t, w, h):
     return im
 
 
-es.SC.update({f.__name__: f for f in (pizarra, central, islote, duo, atril, istmo, regla, garita, caravana, cama, marcha, cacao, barcos, periodico, anden, lista, muelas, puerta, penon, gomeras, malabo, estacion, fortin, urna, verja, oro, senal, enclave, lineas, hemiciclo, tanques)})
+def diomedes(it, t, w, h):
+    """Dos islas con sus calendarios y, si «hielo», el mar helado y alguien que cruza."""
+    hielo = it.get("hielo")
+    im = grad(w, h, (150, 190, 220), (226, 238, 244)).copy() if hielo else es.bg("mar", w, h).copy()
+    d = ImageDraw.Draw(im)
+    if not hielo:
+        waves(im, 352, t, (78, 160, 206, 255), 6, 1.2, 180)
+        d = ImageDraw.Draw(im)
+    for q, c in (([(20, 400), (50, 290), (120, 220), (240, 206), (320, 260), (360, 400)], (118, 124, 128)), ([(560, 400), (590, 310), (650, 262), (740, 270), (800, 330), (822, 400)], (134, 128, 116))):
+        d.polygon(q, fill=c, outline=INK, width=7)
+    d.polygon([(74, 262), (120, 220), (240, 206), (296, 244), (250, 250), (200, 236), (150, 262), (110, 250)], fill=(250, 252, 255), outline=INK, width=4)
+    d.polygon([(612, 292), (650, 262), (740, 270), (776, 304), (730, 298), (690, 286), (650, 304)], fill=(250, 252, 255), outline=INK, width=4)
+    bandera(im, "ru", 200, 212, 80, t, ease((t - .2) / .7)); bandera(im, "us", 690, 270, 80, t, ease((t - .4) / .7))
+    if hielo:
+        d = ImageDraw.Draw(im)
+        d.rectangle((0, 396, w, h), fill=(224, 240, 248)); d.line((0, 396, w, 396), fill=INK, width=5)
+        for i in range(7):
+            d.line([(i * 130 - 20, 420 + (i % 3) * 22), (i * 130 + 40, 432 + (i % 2) * 20), (i * 130 + 90, 416 + (i % 3) * 26)], fill=(170, 206, 226), width=5)
+        if it.get("who"):
+            mu.draw(im, it["who"], 640 - 260 * ease((t - .8) / 3), h + 6, 250, t, gest="duda", seed=3)
+    else:
+        waves(im, 398, t, (46, 138, 188, 245), 8, 1.6, 150, 1)
+    d = ImageDraw.Draw(im)
+    if it.get("dist"):
+        k = ease((t - .9) / .7)
+        d.line((372, 340, 372 + 178 * k, 340), fill=RED, width=10)
+        for x in (372, 372 + 178 * k):
+            d.line((x, 320, x, 360), fill=RED, width=10)
+        tag(im, 461, 296, it["dist"], ease((t - 1.5) / .3))
+    if it.get("dias"):
+        f, g = F(30, "Black"), F(40, "Black")
+        for x, (a, b), dt in ((200, it["dias"][0], .5), (690, it["dias"][1], 1.0)):
+            k = mu.spring(t - dt) if t > dt else 0
+            if k > .05:
+                y = 36
+                d.rounded_rectangle((x - 98, y, x + 98, y + 104 * min(1, k)), 12, fill=(255, 255, 255), outline=INK, width=6)
+                d.rounded_rectangle((x - 98, y, x + 98, y + 42), 12, fill=RED, outline=INK, width=6)
+                if k > .8:
+                    d.text((x - tw(d, a, f) / 2, y + 2), a, font=f, fill=(255, 255, 255)); d.text((x - tw(d, b, g) / 2, y + 48), b, font=g, fill=INK)
+    tag(im, 190, 444, "Rusia", ease((t - .3) / .3)); tag(im, 690, 444, "Estados Unidos", ease((t - .5) / .3))
+    return im
+
+
+def bunker(it, t, w, h):
+    """Pantalla soviética que avisa de misiles: {"n": misiles, "who", "falsa"}."""
+    im = grad(w, h, (46, 54, 62), (28, 32, 40)).copy()
+    d = ImageDraw.Draw(im)
+    falsa = it.get("falsa") and t > it.get("falsa_t", 1.2)
+    on = falsa or t % .8 < .5
+    d.rounded_rectangle((270, 40, 806, 350), 20, fill=(20, 26, 30), outline=INK, width=9)
+    d.rounded_rectangle((292, 60, 784, 330), 10, fill=(14, 46, 34), outline=(70, 90, 96), width=5)
+    for x in range(330, 784, 60):
+        d.line((x, 62, x, 328), fill=(24, 74, 54), width=2)
+    for y in range(90, 330, 48):
+        d.line((294, y, 782, y), fill=(24, 74, 54), width=2)
+    c = im.crop((294, 62, 782, 328)); ImageDraw.Draw(c).ellipse((250, 140, 560, 450), fill=(28, 88, 62)); im.paste(c, (294, 62))
+    n = it.get("n", 5)
+    for i in range(n):
+        q = min(1, max(0, (t - .3 - i * it.get("paso", .5)) / 2.6))
+        if q > 0 and not falsa:
+            pts = [(330 + i * 22 + 340 * u, 306 - 420 * u * (1 - u) * (.72 + .1 * i) - 40 * u) for u in (q * j / 12 for j in range(13))]
+            d.line(pts, fill=(255, 92, 80), width=5, joint="curve")
+            x, y = pts[-1]; d.ellipse((x - 9, y - 9, x + 9, y + 9), fill=(255, 214, 90), outline=INK, width=3)
+    d.rounded_rectangle((270, 352, 806, 500), 12, fill=(64, 74, 84), outline=INK, width=7)
+    for i in range(14):
+        c = [(230, 60, 60), (250, 200, 70), (90, 200, 120)][(i * 7 + int(t * 5)) % 3]
+        d.ellipse((300 + i * 36, 380, 320 + i * 36, 400), fill=c, outline=INK, width=3)
+    for i in range(10):
+        d.rounded_rectangle((300 + i * 50, 418, 338 + i * 50, 446), 6, fill=(120, 130, 140), outline=INK, width=3)
+    f = F(44, "Black")
+    s, c = (("FALSA ALARMA", (96, 226, 140)) if falsa else ("¡ATAQUE!", (255, 84, 76)))
+    if not n:
+        s, c, on = "TODO EN CALMA", (96, 226, 140), True
+    if on:
+        d.text((538 - tw(d, s, f) / 2, 74), s, font=f, fill=c)
+    if it.get("who"):
+        mu.draw(im, it["who"], 140, h, h * .88, t, gest="explica" if falsa else "duda", talk=False, seed=1)
+    return im
+
+
+es.SC.update({f.__name__: f for f in (pizarra, central, islote, duo, atril, istmo, regla, garita, caravana, cama, marcha, cacao, barcos, periodico, anden, lista, muelas, puerta, penon, gomeras, malabo, estacion, fortin, urna, verja, oro, senal, enclave, lineas, hemiciclo, tanques, diomedes, bunker)})
 
 if __name__ == "__main__":
     W_, H_ = 840, 506
