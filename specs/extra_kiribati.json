@@ -1,0 +1,452 @@
+{
+ "name": "extra_kiribati",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -172,
+    -6,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este país movió el calendario, y ahora es el primero del mundo en celebrar el Año Nuevo.",
+     "keys": [
+      "calendario,",
+      "primero",
+      "Año",
+      "Nuevo."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "KI",
+      "flag": "ki",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -157.4,
+      "lat": 1.87,
+      "label": "KIRITIMATI",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "fiesta",
+     "label": "Año Nuevo en Kiribati",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "lin",
+   "cam": [
+    -172,
+    -5,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "lin1",
+     "text": "Es Kiribati, un montón de islas en mitad del Pacífico. Y la línea que cambia el día lo partía en dos.",
+     "keys": [
+      "Kiribati,",
+      "Pacífico.",
+      "línea",
+      "2."
+     ],
+     "caption": "Es Kiribati, un montón de islas en mitad del Pacífico. Y la línea que cambia el día lo partía en 2."
+    },
+    {
+     "id": "lin2",
+     "text": "En unas islas era lunes, y en otras todavía domingo.",
+     "keys": [
+      "lunes,",
+      "domingo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "KIRIBATI",
+    "countries": [
+     {
+      "code": "KI",
+      "flag": "ki",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -157.4,
+      "lat": 1.87,
+      "label": "KIRITIMATI",
+      "at": 0.1
+     },
+     {
+      "lon": 173.0,
+      "lat": 1.45,
+      "label": "TARAWA",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ANTES DE 1995",
+      "headline": "Un país, dos días distintos",
+      "note5": "Fuente: Deccan Herald",
+      "at": {
+       "line": "lin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "linea",
+     "label": "Partido por la mitad",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mov",
+   "cam": [
+    -172,
+    -5,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "mov1",
+     "text": "En mil novecientos noventa y cinco movieron la línea, y todo el país pasó a tener el mismo día.",
+     "keys": [
+      "1995",
+      "línea,",
+      "mismo",
+      "día."
+     ],
+     "caption": "En 1995 movieron la línea, y todo el país pasó a tener el mismo día."
+    },
+    {
+     "id": "mov2",
+     "text": "Los vecinos pensaron otra cosa: que querían ser los primeros en entrar en el año dos mil.",
+     "keys": [
+      "vecinos",
+      "primeros",
+      "2000."
+     ],
+     "caption": "Los vecinos pensaron otra cosa: que querían ser los primeros en entrar en el año 2000."
+    }
+   ],
+   "elements": {
+    "pill": "KIRIBATI",
+    "countries": [
+     {
+      "code": "KI",
+      "flag": "ki",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -157.4,
+      "lat": 1.87,
+      "label": "KIRITIMATI",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1995",
+      "headline": "Movieron la línea",
+      "note5": "Fuente: Derecha Diario",
+      "at": {
+       "line": "mov1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL MILENIO",
+      "headline": "¿Querían ser los primeros?",
+      "note5": "Fuente: Deccan Herald",
+      "at": {
+       "line": "mov2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "linea",
+     "label": "La solución, 1995",
+     "src": "ANIMACIÓN G24",
+     "mueve": true
+    },
+    {
+     "scene": "periodico",
+     "label": "Los vecinos sospechan",
+     "src": "ANIMACIÓN G24",
+     "titulo": "¿POR EL AÑO 2000?",
+     "sello": "SOSPECHOSO",
+     "sello_t": 2,
+     "tachar": false,
+     "at": {
+      "line": "mov2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    -172,
+    -5,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Cuando allí brindan, en España son las once de la mañana del día treinta y uno.",
+     "keys": [
+      "España",
+      "11",
+      "mañana",
+      "31."
+     ],
+     "caption": "Cuando allí brindan, en España son las 11 de la mañana del día 31."
+    },
+    {
+     "id": "hoy2",
+     "text": "O sea, que ellos ya están de resaca, y tú aún no has comprado las uvas.",
+     "keys": [
+      "resaca,",
+      "uvas."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "KIRIBATI",
+    "countries": [
+     {
+      "code": "KI",
+      "flag": "ki",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -157.4,
+      "lat": 1.87,
+      "label": "KIRITIMATI",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "31 DIC, 11:00",
+      "headline": "Trece horas antes que España",
+      "note5": "Hora oficial: UTC+14",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "31 de diciembre",
+     "src": "ANIMACIÓN G24",
+     "who": "nauruano",
+     "titulo": "MISMO MOMENTO",
+     "filas": [
+      [
+       "Kiribati: 00:00",
+       0.6
+      ],
+      [
+       "España: 11:00",
+       1.8
+      ]
+     ]
+    },
+    {
+     "scene": "fiesta",
+     "label": "Isla de Kiritimati",
+     "src": "ANIMACIÓN G24",
+     "text": "Los primeros del mundo",
+     "at": {
+      "line": "hoy2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -172,
+    -6,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Dónde lo celebras tú? Te leo en comentarios.",
+     "keys": [
+      "celebras",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "KIRIBATI",
+    "countries": [
+     {
+      "code": "KI",
+      "flag": "ki",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -157.4,
+      "lat": 1.87,
+      "label": "KIRITIMATI",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Dónde lo celebras?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "fiesta",
+     "label": "Año Nuevo en Kiribati",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎆 Este país movió el calendario, y ahora es el primero del mundo en celebrar el Año Nuevo.\n\n• La línea que cambia el día partía Kiribati en dos: en unas islas era lunes y en otras, domingo\n• En 1995 la movieron para que todo el país tuviera el mismo día\n• Sus vecinos sospecharon que era para ser los primeros en entrar en el año 2000\n• Cuando brindan en la isla de Kiritimati, en España son las 11 de la mañana del 31\n\n¿Dónde lo celebras tú? 👇\n\nFuentes: Deccan Herald, El Comercio, Derecha Diario. Caricaturas y animaciones: G24.\n#añonuevo #nochevieja #kiribati #geografia #g24",
+ "cover_text": [
+  "KIRIBATI, PACÍFICO",
+  "EL PRIMERO",
+  "EN CELEBRAR AÑO NUEVO"
+ ],
+ "cover_cast": [
+  {
+   "who": "nauruano",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

@@ -1,0 +1,466 @@
+{
+ "name": "extra_rihonor",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -6,
+    39.6,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En este pueblo cruzas la calle, y es una hora menos.",
+     "keys": [
+      "pueblo",
+      "calle,",
+      "hora",
+      "menos."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.61,
+      "lat": 41.94,
+      "label": "RIHONOR",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "dospaises",
+     "label": "Rihonor de Castilla",
+     "src": "ANIMACIÓN G24",
+     "relojes": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pue",
+   "cam": [
+    -6,
+    40,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "pue1",
+     "text": "Medio pueblo es de Zamora, y el otro medio de Portugal. La frontera pasa por en medio.",
+     "keys": [
+      "Zamora,",
+      "Portugal.",
+      "frontera"
+     ]
+    },
+    {
+     "id": "pue2",
+     "text": "Entre los dos lados no llegan a cincuenta vecinos. Para quedar a comer, tienen que decir en qué hora.",
+     "keys": [
+      "50",
+      "vecinos.",
+      "comer,",
+      "hora."
+     ],
+     "caption": "Entre los 2 lados no llegan a 50 vecinos. Para quedar a comer, tienen que decir en qué hora."
+    }
+   ],
+   "elements": {
+    "pill": "RIHONOR",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.61,
+      "lat": 41.94,
+      "label": "RIHONOR",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "RIHONOR",
+      "headline": "Medio pueblo en cada país",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "pue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MENOS DE 50",
+      "headline": "¿En tu hora o en la mía?",
+      "note5": "Fuentes: The Objective · Escapada Rural",
+      "at": {
+       "line": "pue2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "dospaises",
+     "label": "Medio pueblo, cada uno",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora"
+    },
+    {
+     "scene": "lista",
+     "label": "Todo doble",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "TODO POR DOS",
+     "filas": [
+      [
+       "2 países",
+       0.4
+      ],
+      [
+       "2 nombres",
+       1.1
+      ],
+      [
+       "2 horas",
+       1.8
+      ]
+     ],
+     "at": {
+      "line": "pue2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "vid",
+   "cam": [
+    -6,
+    40,
+    3500
+   ],
+   "lines": [
+    {
+     "id": "vid1",
+     "text": "Ellos ni lo llaman frontera. Dicen pueblo de arriba y pueblo de abajo.",
+     "keys": [
+      "frontera.",
+      "arriba",
+      "abajo."
+     ]
+    },
+    {
+     "id": "vid2",
+     "text": "Y hasta tenían su propia forma de hablar, mezcla de los dos lados.",
+     "keys": [
+      "hablar,",
+      "2",
+      "lados."
+     ],
+     "caption": "Y hasta tenían su propia forma de hablar, mezcla de los 2 lados."
+    }
+   ],
+   "elements": {
+    "pill": "RIHONOR",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.61,
+      "lat": 41.94,
+      "label": "RIHONOR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "UN SOLO PUEBLO",
+      "headline": "Arriba y abajo",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "vid1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "dospaises",
+     "label": "Arriba y abajo",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "text": "Pueblo de arriba, pueblo de abajo"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pan",
+   "cam": [
+    -6,
+    40,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "pan1",
+     "text": "En la pandemia les cerraron la frontera, y el pueblo se quedó partido en dos.",
+     "keys": [
+      "pandemia",
+      "frontera,",
+      "partido",
+      "2."
+     ],
+     "caption": "En la pandemia les cerraron la frontera, y el pueblo se quedó partido en 2."
+    }
+   ],
+   "elements": {
+    "pill": "RIHONOR",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.61,
+      "lat": 41.94,
+      "label": "RIHONOR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2020 – 2021",
+      "headline": "El cierre partió el pueblo",
+      "note5": "Fuente: Euronews",
+      "at": {
+       "line": "pan1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "La pandemia",
+     "src": "ANIMACIÓN G24",
+     "titulo": "CIERRAN LA CALLE",
+     "sello": "FRONTERA",
+     "sello_t": 2,
+     "tachar": false
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -6,
+    39.6,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿En qué lado vivirías tú? Te leo en comentarios.",
+     "keys": [
+      "lado",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "RIHONOR",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.61,
+      "lat": 41.94,
+      "label": "RIHONOR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿En qué lado vivirías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "dospaises",
+     "label": "¿En qué lado vivirías?",
+     "src": "ANIMACIÓN G24",
+     "relojes": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🕐 En este pueblo cruzas la calle, y es una hora menos.\n\n• Rihonor de Castilla es de Zamora, y su otra mitad, Rio de Onor, es de Portugal\n• Entre los dos lados no llegan a 50 vecinos\n• Ellos hablan de «pueblo de arriba» y «pueblo de abajo», y tenían su propio dialecto\n• En la pandemia les cerraron la frontera y se quedaron partidos en dos\n\n¿En qué lado vivirías? 👇\n\nFuentes: Euronews, The Objective, Escapada Rural, Wikipedia. Caricaturas y animaciones: G24.\n#zamora #portugal #fronteras #pueblos #g24",
+ "cover_text": [
+  "ZAMORA Y PORTUGAL",
+  "CRUZAS LA CALLE",
+  "Y CAMBIA LA HORA"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

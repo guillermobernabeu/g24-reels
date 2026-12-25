@@ -1,0 +1,548 @@
+{
+ "name": "extra_europa",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    1,
+    44.5,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Franco también quiso entrar en lo que hoy es la Unión Europea.",
+     "keys": [
+      "Franco",
+      "entrar",
+      "Unión",
+      "Europea."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "puerta",
+     "label": "La carta de 1962",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "car",
+   "cam": [
+    1.5,
+    45,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "car1",
+     "text": "En febrero de mil novecientos sesenta y dos, su gobierno mandó una carta para pedir negociar.",
+     "keys": [
+      "1962,",
+      "carta",
+      "negociar."
+     ],
+     "caption": "En febrero de 1962, su gobierno mandó una carta para pedir negociar."
+    },
+    {
+     "id": "car2",
+     "text": "El club tenía entonces seis países, y mucho comercio. España no quería quedarse fuera.",
+     "keys": [
+      "6",
+      "países,",
+      "comercio.",
+      "fuera."
+     ],
+     "caption": "El club tenía entonces 6 países, y mucho comercio. España no quería quedarse fuera."
+    }
+   ],
+   "elements": {
+    "pill": "EUROPA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 1.0
+     },
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 1.25
+     },
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 1.5
+     },
+     {
+      "code": "NL",
+      "flag": "nl",
+      "at": 1.75
+     },
+     {
+      "code": "LU",
+      "flag": "lu",
+      "at": 2.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": 4.35,
+      "lat": 50.85,
+      "label": "BRUSELAS",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "9 FEB 1962",
+      "headline": "Una carta a Europa",
+      "note5": "Fuente: Real Academia de la Historia",
+      "at": {
+       "line": "car1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA CEE",
+      "headline": "El club de los seis",
+      "note5": "Fuente: CVCE",
+      "at": {
+       "line": "car2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "La petición",
+     "src": "ANIMACIÓN G24",
+     "titulo": "CARTA A EUROPA",
+     "sub": "9 de febrero de 1962",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "ENVIADA",
+       "t": 2
+      }
+     ]
+    },
+    {
+     "scene": "puerta",
+     "label": "Eran seis países",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "at": {
+      "line": "car2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "no",
+   "cam": [
+    1.5,
+    45,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "no1",
+     "text": "Pero había un problema: era una dictadura. Y allí decían que solo podían entrar democracias.",
+     "keys": [
+      "problema:",
+      "dictadura.",
+      "democracias."
+     ]
+    },
+    {
+     "id": "no2",
+     "text": "Le contestaron que habían recibido la carta, y poco más. Dos años después, tuvo que insistir.",
+     "keys": [
+      "recibido",
+      "carta,",
+      "2",
+      "insistir."
+     ],
+     "caption": "Le contestaron que habían recibido la carta, y poco más. 2 años después, tuvo que insistir."
+    }
+   ],
+   "elements": {
+    "pill": "EUROPA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 1.0
+     },
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 1.25
+     },
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 1.5
+     },
+     {
+      "code": "NL",
+      "flag": "nl",
+      "at": 1.75
+     },
+     {
+      "code": "LU",
+      "flag": "lu",
+      "at": 2.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": 4.35,
+      "lat": 50.85,
+      "label": "BRUSELAS",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL REQUISITO",
+      "headline": "Solo para democracias",
+      "note5": "Fuente: CVCE, informe Birkelbach",
+      "at": {
+       "line": "no1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1962 – 1964",
+      "headline": "Recibida, y poco más",
+      "note5": "Fuente: CVCE",
+      "at": {
+       "line": "no2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "puerta",
+     "label": "El problema",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "cartel": "SOLO DEMOCRACIAS",
+     "gest": "duda"
+    },
+    {
+     "scene": "lista",
+     "label": "La respuesta",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "titulo": "LA RESPUESTA",
+     "filas": [
+      [
+       "1962: recibida",
+       0.5
+      ],
+      [
+       "1964: otra carta",
+       1.6
+      ],
+      [
+       "Entrar: no",
+       2.8
+      ]
+     ],
+     "at": {
+      "line": "no2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -2,
+    41.5,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "España entró en mil novecientos ochenta y seis, con Felipe González y ya en democracia.",
+     "keys": [
+      "España",
+      "1986,",
+      "Felipe",
+      "González",
+      "democracia."
+     ],
+     "caption": "España entró en 1986, con Felipe González y ya en democracia."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1 ENE 1986",
+      "headline": "La puerta se abrió en 1986",
+      "note5": "Fuente: CVCE",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Felipe González",
+     "src": "ANIMACIÓN G24",
+     "who": "felipe_gonzalez",
+     "fondo": "es"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    1,
+    44.5,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Nos ha ido bien dentro? Te leo en comentarios.",
+     "keys": [
+      "bien",
+      "dentro?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "EUROPA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Nos ha ido bien dentro?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "puerta",
+     "label": "¿Y si hubiera entrado?",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🇪🇺 Franco también quiso entrar en lo que hoy es la Unión Europea.\n\n• En febrero de 1962 su Gobierno mandó una carta para pedir negociar\n• El problema: era una dictadura, y en Europa defendían que solo podían entrar democracias\n• Le confirmaron que la habían recibido, y poco más. En 1964 tuvo que insistir\n• España entró el 1 de enero de 1986, ya en democracia\n\n¿Nos ha ido bien dentro? 👇\n\nFuentes: CVCE (Universidad de Luxemburgo), Real Academia de la Historia. Caricaturas y animaciones: G24.\n#unioneuropea #franco #historiadeespaña #europa #g24",
+ "cover_text": [
+  "FRANCO, 1962",
+  "QUISO ENTRAR",
+  "EN LA EUROPA UNIDA"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_mayor",
+   "x": 540,
+   "gest": "saluda"
+  }
+ ]
+}
