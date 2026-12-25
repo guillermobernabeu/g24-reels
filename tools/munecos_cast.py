@@ -664,4 +664,34 @@ CAST = {
         pelo=hair([(312, 380), (302, 300), (314, 216), (372, 160), (450, 146), (530, 160), (586, 216), (598, 300), (588, 380), (574, 300), (548, 240), (480, 216), (400, 212), (350, 240), (326, 306)], "#dcd8d2", "M360,206 Q450,160 540,206"),
         gafas=glasses(58, 360, 42, 34, "#7a7466"),
         torso=lambda c: suit(c, "#6a7486", "#7a2436", "#ffffff"), manga="#6a7486"),
+
+    "jorge_videla": dict(       # Argentina, 1978: cara muy delgada, bigote negro poblado, pelo hacia atras y uniforme
+        piel="#e6b694", cara=(108, 114, 92, 40, 588), ojos=(52, 360, 27, 18, 0.28), cejas=(15, 2, "#231d1d"), nariz=(38, 474, 98), boca=(546, 46), arrugas=lines(66, 466, 554) + mirror(P("M530,470 Q520,520 530,560", stroke="SH", w=6)),
+        pelo=hair([(330, 390), (318, 300), (328, 210), (380, 152), (450, 134), (520, 152), (572, 210), (582, 300), (570, 390), (560, 300), (536, 232), (490, 200), (450, 192), (410, 200), (364, 232), (340, 300)], "#2a2324", "M372,200 Q450,152 528,200"),
+        delante=P("M382,520 Q400,488 450,492 Q500,488 518,520 Q484,526 450,518 Q416,526 382,520Z", "#231d1d", w=6),
+        torso=lambda c: tunica(c, "#6c6b48", "#3a3a2c", "#d6cda6", extra=medallas(530, 770, 2)), manga="#6c6b48"),
+
+    "augusto_pinochet": dict(   # Chile, 1978: cara ancha, pelo canoso peinado atras, bigote gris y guerrera clara
+        piel="#edbb9c", cara=(138, 150, 142, 78, 588), ojos=(60, 360, 28, 18, 0.28), cejas=(14, 3, "#8a8480"), nariz=(40, 470, 98), boca=(540, 50), iris="#5a80a0", arrugas=lines(96, 460, 550),
+        pelo=hair([(302, 390), (290, 300), (304, 210), (362, 150), (450, 132), (538, 150), (596, 210), (610, 300), (598, 390), (582, 300), (556, 238), (500, 206), (450, 200), (400, 206), (344, 238), (318, 300)], "#b4aeaa", "M358,204 Q450,152 542,204"),
+        delante=P("M392,518 Q410,490 450,494 Q490,490 508,518 Q480,522 450,516 Q420,522 392,518Z", "#8a8480", w=6),
+        torso=lambda c: tunica(c, "#8f9a9e", "#2e3440", "#ffffff", extra=medallas(530, 770, 3)), manga="#8f9a9e"),
+
+    "juan_pablo_ii": dict(      # 1978, 58 anos: cara ancha, solideo y sotana blanca, cruz al pecho
+        piel="#f4cab0", cara=(136, 146, 136, 74, 590), ojos=(60, 362, 27, 17, 0.28), cejas=(13, 2, "#b8a898"), nariz=(42, 470, 98), boca=(536, 62), iris="#5a86a8", arrugas=lines(92, 458, 548),
+        pelo=mirror(hair([(308, 390), (292, 320), (306, 240), (340, 200), (346, 250), (330, 310), (328, 380)], "#d2c8ba")) + P("M326,214 Q350,122 450,114 Q550,122 574,214 Q450,170 326,214Z", "#fdfbf6") + P("M450,114 L450,100", stroke=INK, w=9),
+        torso=lambda c: suit(c, "#faf8f2", None, "#faf8f2") + P("M250,680 Q450,600 650,680 L640,860 Q450,760 260,860Z", "#ffffff") + "".join(E(450, y, 8, 8, "#e4dfd2", w=4) for y in range(700, 1120, 48))
+        + P("M340,650 Q450,900 560,650", stroke="#d8b04a", w=8) + P("M450,800 L450,892 M420,826 L480,826", stroke=INK, w=26) + P("M450,804 L450,888 M424,826 L476,826", stroke="#e8c25a", w=14), manga="#faf8f2", puno="#ffffff"),
+
+    "camarera": dict(           # trabajadora actual, generica: coleta, camisa blanca y delantal
+        piel="#f0c2a2", cara=(118, 126, 108, 46, 578), ojos=(58, 362, 32, 24, 0.12), cejas=(9, -4, "#4a2f26"), nariz=(29, 462, 78), boca=(526, 58), iris="#5a7a4a", colorete="#f0a090",
+        pelo_detras=P("M540,220 Q690,240 660,470 Q640,560 590,570 Q630,430 560,330Z", "#5a3628"),
+        pelo=hair([(316, 390), (300, 300), (312, 206), (370, 146), (450, 128), (530, 146), (588, 206), (600, 300), (584, 390), (570, 300), (530, 226), (450, 208), (370, 240), (330, 310)], "#6a4030", "M356,212 Q450,160 544,212"),
+        torso=lambda c: suit(c, "#ffffff", None, "#ffffff") + P("M340,720 L560,720 L590,1120 L310,1120Z", "#2f6f5a", w=8) + mirror(P("M548,722 L520,612", stroke="#2f6f5a", w=16)), manga="#ffffff"),
+
+    "pensionista": dict(        # jubilado actual, generico: boina, gafas y jersey de punto
+        piel="#edbea0", cara=(130, 138, 126, 66, 588), ojos=(58, 364, 25, 16, 0.3), cejas=(14, 3, "#d6d0ca"), nariz=(42, 474, 100), boca=(540, 58), arrugas=lines(88, 460, 550) + P("M396,300 Q450,290 504,300", stroke="SH", w=5),
+        pelo=mirror(P("M306,430 Q292,360 306,290 L334,290 Q324,360 336,430Z", "#dcd8d2", w=7)) + P("M288,264 Q280,150 450,136 Q636,140 630,250 Q540,232 450,236 Q350,238 288,264Z", "#3a4048") + P("M452,138 L456,112", stroke=INK, w=12),
+        gafas=glasses(58, 362, 42, 34, "#5a4a3a"),
+        torso=lambda c: suit(c, "#8a5a44", None, "#e8e0cc") + "".join(P(f"M{x},760 l24,30 l-24,30 l-24,-30Z", "#c89a5a", w=5) for x in (320, 450, 580)), manga="#8a5a44"),
 }

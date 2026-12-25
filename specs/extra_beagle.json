@@ -1,0 +1,639 @@
+{
+ "name": "extra_beagle",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -68,
+    -44,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Chile y Argentina estuvieron a unas horas de la guerra por tres islas. Y la paró el Papa.",
+     "keys": [
+      "Chile",
+      "Argentina",
+      "horas",
+      "guerra",
+      "tres",
+      "Papa."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "CL",
+      "flag": "cl",
+      "at": 0.5
+     },
+     {
+      "code": "AR",
+      "flag": "ar",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -66.8,
+      "lat": -55.15,
+      "label": "CANAL BEAGLE",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "canal",
+     "label": "Diciembre de 1978",
+     "src": "ANIMACIÓN G24",
+     "ar": true,
+     "cl": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "isl",
+   "cam": [
+    -67.5,
+    -51,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "isl1",
+     "text": "Son tres islas muy pequeñas, en la punta sur de América.",
+     "keys": [
+      "pequeñas,",
+      "sur",
+      "América."
+     ]
+    },
+    {
+     "id": "isl2",
+     "text": "En mil novecientos setenta y siete, un tribunal dijo que eran de Chile.",
+     "keys": [
+      "1977,",
+      "tribunal",
+      "Chile."
+     ],
+     "caption": "En 1977, un tribunal dijo que eran de Chile."
+    }
+   ],
+   "elements": {
+    "pill": "CANAL BEAGLE",
+    "countries": [
+     {
+      "code": "CL",
+      "flag": "cl",
+      "at": 0.5
+     },
+     {
+      "code": "AR",
+      "flag": "ar",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -66.8,
+      "lat": -55.15,
+      "label": "LAS TRES ISLAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1977",
+      "headline": "Tres islas en el fin del mundo",
+      "note5": "Fuentes: Wikipedia · La Nación",
+      "at": {
+       "line": "isl1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "canal",
+     "label": "Picton, Nueva y Lennox",
+     "src": "ANIMACIÓN G24"
+    },
+    {
+     "scene": "pergamino",
+     "label": "La decisión de 1977",
+     "src": "ANIMACIÓN G24",
+     "titulo": "LAS ISLAS",
+     "sub": "Son de Chile",
+     "flags": [
+      "cl"
+     ],
+     "sellos": [
+      {
+       "text": "1977",
+       "t": 1.4,
+       "color": "verde"
+      }
+     ],
+     "at": {
+      "line": "isl2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "gue",
+   "cam": [
+    -67,
+    -48,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "gue1",
+     "text": "El dictador argentino, Videla, no lo aceptó.",
+     "keys": [
+      "Videla,",
+      "no",
+      "aceptó."
+     ]
+    },
+    {
+     "id": "gue2",
+     "text": "En diciembre de mil novecientos setenta y ocho mandó sus barcos. Enfrente esperaban los de Pinochet, el dictador de Chile.",
+     "keys": [
+      "1978",
+      "barcos.",
+      "Pinochet,",
+      "Chile."
+     ],
+     "caption": "En diciembre de 1978 mandó sus barcos. Enfrente esperaban los de Pinochet, el dictador de Chile."
+    }
+   ],
+   "elements": {
+    "pill": "TIERRA DEL FUEGO",
+    "countries": [
+     {
+      "code": "CL",
+      "flag": "cl",
+      "at": 0.5
+     },
+     {
+      "code": "AR",
+      "flag": "ar",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -58.4,
+      "lat": -34.6,
+      "label": "BUENOS AIRES",
+      "at": 0.1
+     },
+     {
+      "lon": -66.8,
+      "lat": -55.15,
+      "label": "LAS TRES ISLAS",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DIC 1978",
+      "headline": "La orden de invadir",
+      "note5": "Fuentes: Wikipedia · La Nación",
+      "at": {
+       "line": "gue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Jorge Videla, 1978",
+     "src": "ANIMACIÓN G24",
+     "who": "jorge_videla",
+     "fondo": "ar"
+    },
+    {
+     "scene": "canal",
+     "label": "La flota argentina",
+     "src": "ANIMACIÓN G24",
+     "ar": true,
+     "cl": true,
+     "text": "22 de diciembre de 1978",
+     "at": {
+      "line": "gue2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "jorge_videla",
+     "at": {
+      "line": "gue1",
+      "off": 0.0,
+      "word": "Videla"
+     },
+     "side": "der",
+     "gest": "senala",
+     "name": "Jorge Videla",
+     "role": "Dictador de Argentina",
+     "until": {
+      "line": "gue2",
+      "off": 0.0
+     }
+    },
+    {
+     "who": "augusto_pinochet",
+     "at": {
+      "line": "gue2",
+      "off": 0.0,
+      "word": "Pinochet"
+     },
+     "side": "der",
+     "gest": "brazos",
+     "name": "Augusto Pinochet",
+     "role": "Dictador de Chile"
+    }
+   ]
+  },
+  {
+   "id": "pap",
+   "cam": [
+    -67,
+    -48,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "pap1",
+     "text": "Primero, un temporal retrasó el ataque.",
+     "keys": [
+      "temporal",
+      "ataque."
+     ]
+    },
+    {
+     "id": "pap2",
+     "text": "Y entonces llegó un mensaje del Vaticano. El Papa Juan Pablo Segundo se ofrecía a poner paz.",
+     "keys": [
+      "mensaje",
+      "Vaticano.",
+      "Juan",
+      "Pablo",
+      "paz."
+     ],
+     "caption": "Y entonces llegó un mensaje del Vaticano. El Papa Juan Pablo II se ofrecía a poner paz."
+    },
+    {
+     "id": "pap3",
+     "text": "Argentina aceptó y los barcos dieron la vuelta.",
+     "keys": [
+      "aceptó",
+      "vuelta."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CANAL BEAGLE",
+    "countries": [
+     {
+      "code": "CL",
+      "flag": "cl",
+      "at": 0.5
+     },
+     {
+      "code": "AR",
+      "flag": "ar",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -66.8,
+      "lat": -55.15,
+      "label": "CANAL BEAGLE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "22 DIC 1978",
+      "headline": "Un temporal y un mensaje",
+      "note5": "Fuentes: Meganoticias · Infobae",
+      "at": {
+       "line": "pap1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "canal",
+     "label": "El temporal",
+     "src": "ANIMACIÓN G24",
+     "ar": true,
+     "temporal": true
+    },
+    {
+     "scene": "atril",
+     "label": "Juan Pablo II",
+     "src": "ANIMACIÓN G24",
+     "who": "juan_pablo_ii",
+     "fondo": "va",
+     "at": {
+      "line": "pap2",
+      "off": 0.0
+     }
+    },
+    {
+     "scene": "canal",
+     "label": "Media vuelta",
+     "src": "ANIMACIÓN G24",
+     "ar": true,
+     "vuelve": 0.6,
+     "at": {
+      "line": "pap3",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "juan_pablo_ii",
+     "at": {
+      "line": "pap2",
+      "off": 0.0,
+      "word": "Juan"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Juan Pablo II",
+     "role": "Papa"
+    }
+   ]
+  },
+  {
+   "id": "paz",
+   "cam": [
+    -67.5,
+    -50,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "paz1",
+     "text": "En mil novecientos ochenta y cuatro firmaron la paz. Y las islas se quedaron en Chile.",
+     "keys": [
+      "1984",
+      "paz.",
+      "Chile."
+     ],
+     "caption": "En 1984 firmaron la paz. Y las islas se quedaron en Chile."
+    }
+   ],
+   "elements": {
+    "pill": "CANAL BEAGLE",
+    "countries": [
+     {
+      "code": "CL",
+      "flag": "cl",
+      "at": 0.5
+     },
+     {
+      "code": "AR",
+      "flag": "ar",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -66.8,
+      "lat": -55.15,
+      "label": "ISLAS DE CHILE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1984",
+      "headline": "La paz, seis años después",
+      "note5": "Fuentes: Wikipedia · La Nación",
+      "at": {
+       "line": "paz1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "La paz",
+     "src": "ANIMACIÓN G24",
+     "titulo": "TRATADO DE PAZ",
+     "sub": "Noviembre de 1984",
+     "flags": [
+      "cl",
+      "ar"
+     ],
+     "sellos": [
+      {
+       "text": "FIRMADO",
+       "t": 1.2,
+       "color": "verde"
+      }
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -67,
+    -46,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías esta historia? Te leo en comentarios.",
+     "keys": [
+      "historia?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CANAL BEAGLE",
+    "countries": [
+     {
+      "code": "CL",
+      "flag": "cl",
+      "at": 0.5
+     },
+     {
+      "code": "AR",
+      "flag": "ar",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -66.8,
+      "lat": -55.15,
+      "label": "CANAL BEAGLE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "La guerra que no fue",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "canal",
+     "label": "La guerra que no fue",
+     "src": "ANIMACIÓN G24",
+     "ar": true,
+     "vuelve": 0.4
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🕊️ Chile y Argentina estuvieron a unas horas de la guerra por tres islas.\n\n• En 1977 un tribunal dio a Chile las islas Picton, Nueva y Lennox\n• Videla no lo aceptó y en diciembre de 1978 mandó su flota\n• Un temporal retrasó el ataque y el Papa Juan Pablo II se ofreció a mediar\n• En 1984 firmaron la paz y las islas quedaron en Chile\n\n¿Conocías esta historia? 👇\n\nFuentes: Wikipedia, La Nación, Infobae, Meganoticias. Caricaturas y animaciones: G24.\n#chile #argentina #historia #beagle #g24",
+ "cover_text": [
+  "CHILE Y ARGENTINA, 1978",
+  "LA GUERRA",
+  "QUE PARÓ EL PAPA"
+ ],
+ "cover_cast": [
+  {
+   "who": "jorge_videla",
+   "x": 210,
+   "gest": "senala"
+  },
+  {
+   "who": "juan_pablo_ii",
+   "x": 540,
+   "gest": "explica"
+  },
+  {
+   "who": "augusto_pinochet",
+   "x": 870,
+   "gest": "brazos"
+  }
+ ]
+}
