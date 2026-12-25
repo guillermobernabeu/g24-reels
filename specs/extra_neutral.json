@@ -1,0 +1,510 @@
+{
+ "name": "extra_neutral",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    45,
+    27,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Durante casi sesenta años, hubo un trozo de desierto que era de dos países, y de ninguno.",
+     "keys": [
+      "60",
+      "desierto",
+      "2",
+      "países,",
+      "ninguno."
+     ],
+     "caption": "Durante casi 60 años, hubo un trozo de desierto que era de 2 países, y de ninguno."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "IQ",
+      "flag": "iq",
+      "at": 0.5
+     },
+     {
+      "code": "SA",
+      "flag": "sa",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 45.5,
+      "lat": 29.4,
+      "label": "ZONA NEUTRAL",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "diamante",
+     "label": "La zona neutral",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ori",
+   "cam": [
+    45,
+    27.5,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "ori1",
+     "text": "En mil novecientos veintidós, los británicos se sentaron con el jefe de los saudíes a dibujar la frontera con Irak.",
+     "keys": [
+      "1922,",
+      "británicos",
+      "saudíes",
+      "Irak."
+     ],
+     "caption": "En 1922, los británicos se sentaron con el jefe de los saudíes a dibujar la frontera con Irak."
+    },
+    {
+     "id": "ori2",
+     "text": "Pero allí vivían pastores que iban de un pozo a otro. Una raya los dejaba sin agua.",
+     "keys": [
+      "pastores",
+      "pozo",
+      "raya",
+      "agua."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ARABIA",
+    "countries": [
+     {
+      "code": "IQ",
+      "flag": "iq",
+      "at": 0.5
+     },
+     {
+      "code": "SA",
+      "flag": "sa",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 45.5,
+      "lat": 29.4,
+      "label": "ZONA NEUTRAL",
+      "at": 0.1
+     },
+     {
+      "lon": 46.7,
+      "lat": 24.7,
+      "label": "RIAD",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "UQAIR, 1922",
+      "headline": "Una frontera en el desierto",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "ori1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1922",
+      "headline": "Los pozos eran de todos",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "ori2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Uqair, 1922",
+     "src": "ANIMACIÓN G24",
+     "a": "ibn_saud",
+     "b": "percy_cox",
+     "na": "IBN SAUD",
+     "nb": "PERCY COX"
+    },
+    {
+     "scene": "pergamino",
+     "label": "El acuerdo",
+     "src": "ANIMACIÓN G24",
+     "titulo": "FRONTERA",
+     "sub": "2 de diciembre de 1922",
+     "flags": [
+      "iq",
+      "sa"
+     ],
+     "sellos": [
+      {
+       "text": "ZONA NEUTRAL",
+       "t": 2.2
+      }
+     ],
+     "at": {
+      "line": "ori2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "zon",
+   "cam": [
+    45.3,
+    28.5,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "zon1",
+     "text": "La solución fue dejar un trozo para los dos, casi tan grande como el País Vasco.",
+     "keys": [
+      "solución",
+      "2,",
+      "País",
+      "Vasco."
+     ],
+     "caption": "La solución fue dejar un trozo para los 2, casi tan grande como el País Vasco."
+    },
+    {
+     "id": "zon2",
+     "text": "Los pastores entraban libremente. Y nadie podía construir, ni meter soldados.",
+     "keys": [
+      "pastores",
+      "construir,",
+      "soldados."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ZONA NEUTRAL",
+    "countries": [
+     {
+      "code": "IQ",
+      "flag": "iq",
+      "at": 0.5
+     },
+     {
+      "code": "SA",
+      "flag": "sa",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 45.5,
+      "lat": 29.4,
+      "label": "ZONA NEUTRAL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "7.044 KM²",
+      "headline": "Casi como el País Vasco",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "zon1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LAS NORMAS",
+      "headline": "Prohibido construir",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "zon2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "diamante",
+     "label": "Forma de cometa",
+     "src": "ANIMACIÓN G24",
+     "text": "7.044 km²"
+    },
+    {
+     "scene": "lista",
+     "label": "Las normas",
+     "src": "ANIMACIÓN G24",
+     "who": "ibn_saud",
+     "titulo": "LAS NORMAS",
+     "filas": [
+      [
+       "Pozos para todos",
+       0.5
+      ],
+      [
+       "Sin cuarteles",
+       1.5
+      ],
+      [
+       "Sin edificios",
+       2.4
+      ]
+     ],
+     "at": {
+      "line": "zon2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    45.3,
+    28.2,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "En mil novecientos ochenta y uno la partieron por la mitad, y desapareció del mapa.",
+     "keys": [
+      "1981",
+      "mitad,",
+      "mapa."
+     ],
+     "caption": "En 1981 la partieron por la mitad, y desapareció del mapa."
+    }
+   ],
+   "elements": {
+    "pill": "ZONA NEUTRAL",
+    "countries": [
+     {
+      "code": "IQ",
+      "flag": "iq",
+      "at": 0.5
+     },
+     {
+      "code": "SA",
+      "flag": "sa",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 45.5,
+      "lat": 29.4,
+      "label": "ZONA NEUTRAL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DICIEMBRE 1981",
+      "headline": "Partida por la mitad",
+      "note5": "Fuente: Departamento de Estado de EE. UU.",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "diamante",
+     "label": "El reparto",
+     "src": "ANIMACIÓN G24",
+     "reparte": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    45,
+    27,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Funcionaría algo así hoy? Te leo en comentarios.",
+     "keys": [
+      "hoy?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ZONA NEUTRAL",
+    "countries": [
+     {
+      "code": "IQ",
+      "flag": "iq",
+      "at": 0.5
+     },
+     {
+      "code": "SA",
+      "flag": "sa",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 45.5,
+      "lat": 29.4,
+      "label": "ZONA NEUTRAL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Funcionaría hoy?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "diamante",
+     "label": "La zona neutral",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🐪 Durante casi 60 años, hubo un trozo de desierto que era de dos países, y de ninguno.\n\n• En 1922, los británicos y los saudíes dibujaron la frontera con Irak\n• Para que los pastores no se quedaran sin pozos, dejaron una zona neutral de unos 7.000 km²\n• Nadie podía construir allí ni meter soldados\n• En 1981 la partieron por la mitad\n\n¿Funcionaría algo así hoy? 👇\n\nFuentes: Wikipedia, Departamento de Estado de EE. UU., Tratados de la ONU. Caricaturas y animaciones: G24.\n#fronteras #irak #arabiasaudi #geografia #g24",
+ "cover_text": [
+  "IRAK Y ARABIA SAUDÍ",
+  "UN TROZO",
+  "DE LOS DOS Y DE NADIE"
+ ],
+ "cover_cast": [
+  {
+   "who": "ibn_saud",
+   "x": 300,
+   "gest": "explica"
+  },
+  {
+   "who": "percy_cox",
+   "x": 780,
+   "gest": "duda"
+  }
+ ]
+}

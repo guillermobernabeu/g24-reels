@@ -1,0 +1,475 @@
+{
+ "name": "extra_athletic",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.5,
+    40.2,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Franco obligó al Athletic de Bilbao a cambiarse el nombre. Sonaba demasiado inglés.",
+     "keys": [
+      "Franco",
+      "Athletic",
+      "nombre.",
+      "inglés."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.93,
+      "lat": 43.26,
+      "label": "BILBAO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "escudo",
+     "label": "Cambio de nombre",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rot",
+   "cam": [
+    -3.2,
+    40,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "rot1",
+     "text": "En mil novecientos cuarenta, el régimen prohibió las palabras extranjeras en la calle.",
+     "keys": [
+      "1940,",
+      "prohibió",
+      "extranjeras",
+      "calle."
+     ],
+     "caption": "En 1940, el régimen prohibió las palabras extranjeras en la calle."
+    },
+    {
+     "id": "rot2",
+     "text": "Ni en los rótulos de las tiendas, ni en los anuncios. Y después le tocó al fútbol.",
+     "keys": [
+      "rótulos",
+      "anuncios.",
+      "fútbol."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MAYO 1940",
+      "headline": "Fuera palabras extranjeras",
+      "note5": "Fuente: BOE",
+      "at": {
+       "line": "rot1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1940 – 1941",
+      "headline": "Y luego, el fútbol",
+      "note5": "Fuentes: BOE · RFEF",
+      "at": {
+       "line": "rot2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "rotulo",
+     "label": "Mayo de 1940",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940"
+    },
+    {
+     "scene": "lista",
+     "label": "Qué se prohibió",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "titulo": "SOLO ESPAÑOL",
+     "filas": [
+      [
+       "Rótulos",
+       0.5
+      ],
+      [
+       "Anuncios",
+       1.2
+      ],
+      [
+       "Muestras",
+       1.9
+      ]
+     ],
+     "at": {
+      "line": "rot2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fut",
+   "cam": [
+    -3.3,
+    40.6,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "fut1",
+     "text": "En mil novecientos cuarenta y uno, el Athletic de Bilbao tuvo que llamarse Atlético.",
+     "keys": [
+      "1941,",
+      "Bilbao",
+      "Atlético."
+     ],
+     "caption": "En 1941, el Athletic de Bilbao tuvo que llamarse Atlético."
+    },
+    {
+     "id": "fut2",
+     "text": "Y al de Madrid le pasó lo mismo. Por eso hoy se llama Atlético, y no Athletic.",
+     "keys": [
+      "Madrid",
+      "hoy",
+      "Atlético,",
+      "Athletic."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BILBAO",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.93,
+      "lat": 43.26,
+      "label": "BILBAO",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1941",
+      "headline": "De Athletic a Atlético",
+      "note5": "Fuente: Athletic Club",
+      "at": {
+       "line": "fut1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1941",
+      "headline": "El de Madrid se lo quedó",
+      "note5": "Fuente: Atlético de Madrid",
+      "at": {
+       "line": "fut2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "escudo",
+     "label": "Bilbao, 1941",
+     "src": "ANIMACIÓN G24",
+     "ahora": "ATLÉTICO",
+     "text": "Bilbao"
+    },
+    {
+     "scene": "escudo",
+     "label": "Madrid, 1941",
+     "src": "ANIMACIÓN G24",
+     "antes": "ATHLETIC AVIACIÓN",
+     "ahora": "ATLÉTICO AVIACIÓN",
+     "text": "Madrid",
+     "at": {
+      "line": "fut2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "vue",
+   "cam": [
+    -3.3,
+    40.6,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "vue1",
+     "text": "El de Bilbao recuperó su nombre en mil novecientos setenta y dos. Treinta y un años después.",
+     "keys": [
+      "Bilbao",
+      "1972.",
+      "31",
+      "después."
+     ],
+     "caption": "El de Bilbao recuperó su nombre en 1972. 31 años después."
+    }
+   ],
+   "elements": {
+    "pill": "BILBAO",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.93,
+      "lat": 43.26,
+      "label": "BILBAO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1972",
+      "headline": "Bilbao recupera el suyo",
+      "note5": "Fuente: Athletic Club",
+      "at": {
+       "line": "vue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "escudo",
+     "label": "Bilbao, 1972",
+     "src": "ANIMACIÓN G24",
+     "antes": "ATLÉTICO",
+     "ahora": "ATHLETIC",
+     "gest": "brazos",
+     "text": "1972"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.5,
+    40.2,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿De qué equipo eres tú? Te leo en comentarios.",
+     "keys": [
+      "equipo",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.93,
+      "lat": 43.26,
+      "label": "BILBAO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿De qué equipo eres?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "escudo",
+     "label": "¿Y tu equipo?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "⚽ Franco obligó al Athletic de Bilbao a cambiarse el nombre. Sonaba demasiado inglés.\n\n• En mayo de 1940 el régimen prohibió las palabras extranjeras en rótulos y anuncios\n• En 1941 el Athletic de Bilbao tuvo que llamarse Atlético\n• Al de Madrid le pasó lo mismo, y se quedó con el nombre nuevo\n• El de Bilbao recuperó el suyo en 1972\n\n¿De qué equipo eres? 👇\n\nFuentes: BOE, Athletic Club, Atlético de Madrid, RFEF. Caricaturas y animaciones: G24.\n#athletic #atleticodemadrid #futbol #historiadeespaña #g24",
+ "cover_text": [
+  "ESPAÑA, 1941",
+  "ATHLETIC NO,",
+  "ATLÉTICO SÍ"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 300,
+   "gest": "explica"
+  },
+  {
+   "who": "jugador_es",
+   "x": 780,
+   "gest": "duda"
+  }
+ ]
+}

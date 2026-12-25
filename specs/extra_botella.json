@@ -1,0 +1,495 @@
+{
+ "name": "extra_botella",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    9.5,
+    49,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este país nació porque dos círculos dibujados en un mapa no llegaban a tocarse.",
+     "keys": [
+      "país",
+      "2",
+      "círculos",
+      "mapa",
+      "tocarse."
+     ],
+     "caption": "Este país nació porque 2 círculos dibujados en un mapa no llegaban a tocarse."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.8,
+      "lat": 50.04,
+      "label": "LORCH",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "cuello",
+     "label": "Dos círculos en un mapa",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cir",
+   "cam": [
+    8.5,
+    49,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "cir1",
+     "text": "Alemania había perdido la primera guerra mundial, y los ganadores ocuparon trozos junto al río Rin.",
+     "keys": [
+      "Alemania",
+      "guerra",
+      "ocuparon",
+      "Rin."
+     ]
+    },
+    {
+     "id": "cir2",
+     "text": "Los marcaron con círculos de treinta kilómetros. Pero entre dos de ellos quedó un hueco.",
+     "keys": [
+      "círculos",
+      "30",
+      "2",
+      "hueco."
+     ],
+     "caption": "Los marcaron con círculos de 30 kilómetros. Pero entre 2 de ellos quedó un hueco."
+    }
+   ],
+   "elements": {
+    "pill": "ALEMANIA",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.8,
+      "lat": 50.04,
+      "label": "LORCH",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1919",
+      "headline": "Alemania, ocupada",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "cir1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "30 KM",
+      "headline": "El hueco entre dos círculos",
+      "note5": "Fuente: Big Think",
+      "at": {
+       "line": "cir2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Fin de la guerra",
+     "src": "ANIMACIÓN G24",
+     "titulo": "OCUPACIÓN DEL RIN",
+     "sub": "Alemania, 1919",
+     "flags": [
+      "fr",
+      "us",
+      "gb"
+     ],
+     "sellos": [
+      {
+       "text": "30 KM",
+       "t": 2.6
+      }
+     ]
+    },
+    {
+     "scene": "cuello",
+     "label": "Un hueco en medio",
+     "src": "ANIMACIÓN G24",
+     "text": "Año 1919",
+     "at": {
+      "line": "cir2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pai",
+   "cam": [
+    8.8,
+    49,
+    3800
+   ],
+   "lines": [
+    {
+     "id": "pai1",
+     "text": "Los pueblos del hueco se quedaron aislados. Así que se declararon Estado libre del Cuello de Botella.",
+     "keys": [
+      "aislados.",
+      "Estado",
+      "libre",
+      "Cuello",
+      "Botella."
+     ]
+    },
+    {
+     "id": "pai2",
+     "text": "Tenían capital y billetes propios. Y vivían, en buena parte, del contrabando de vino.",
+     "keys": [
+      "capital",
+      "billetes",
+      "contrabando",
+      "vino."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LORCH",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.8,
+      "lat": 50.04,
+      "label": "LORCH",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ENERO 1919",
+      "headline": "El Cuello de Botella",
+      "note5": "Fuente: Sonntagsblatt",
+      "at": {
+       "line": "pai1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LORCH",
+      "headline": "Billetes y contrabando",
+      "note5": "Fuentes: Wikipedia · Sonntagsblatt",
+      "at": {
+       "line": "pai2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "El alcalde de Lorch",
+     "src": "ANIMACIÓN G24",
+     "who": "burgues",
+     "fondo": "liso"
+    },
+    {
+     "scene": "carreta",
+     "label": "De noche, junto al Rin",
+     "src": "ANIMACIÓN G24",
+     "text": "Contrabando",
+     "at": {
+      "line": "pai2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    8.8,
+    49,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Duró cuatro años, hasta que entraron los franceses en mil novecientos veintitrés.",
+     "keys": [
+      "4",
+      "años,",
+      "franceses",
+      "1923."
+     ],
+     "caption": "Duró 4 años, hasta que entraron los franceses en 1923."
+    },
+    {
+     "id": "fin2",
+     "text": "Hoy la zona lo usa para atraer turistas, con pasaporte y todo.",
+     "keys": [
+      "turistas,",
+      "pasaporte"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LORCH",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.8,
+      "lat": 50.04,
+      "label": "LORCH",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1919 – 1923",
+      "headline": "Duró cuatro años",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Hoy es un reclamo turístico",
+      "note5": "Fuente: Sonntagsblatt",
+      "at": {
+       "line": "fin2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Febrero de 1923",
+     "src": "ANIMACIÓN G24",
+     "titulo": "SE ACABÓ EL PAÍS",
+     "sello": "1923",
+     "sello_t": 1.8,
+     "tachar": false
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    9.5,
+    49,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conoces alguna frontera más absurda? Te leo en comentarios.",
+     "keys": [
+      "frontera",
+      "absurda?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LORCH",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.8,
+      "lat": 50.04,
+      "label": "LORCH",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Una frontera más absurda?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cuello",
+     "label": "El Cuello de Botella",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🍾 Este país nació porque dos círculos dibujados en un mapa no llegaban a tocarse.\n\n• En 1919, los ganadores de la guerra ocuparon zonas de 30 km junto al Rin\n• Entre dos de ellas quedó un hueco, y sus pueblos se declararon Estado Libre del Cuello de Botella\n• Tenían capital, billetes propios y mucho contrabando de vino. Nadie lo reconoció\n• Duró hasta 1923. Hoy atrae turistas con su propio pasaporte\n\n¿Conoces alguna frontera más absurda? 👇\n\nFuentes: Wikipedia, Big Think, Sonntagsblatt. Caricaturas y animaciones: G24.\n#alemania #fronteras #curiosidades #historia #g24",
+ "cover_text": [
+  "ALEMANIA, 1919",
+  "UN PAÍS POR",
+  "UN ERROR DE COMPÁS"
+ ],
+ "cover_cast": [
+  {
+   "who": "burgues",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}
