@@ -1008,3 +1008,16 @@ CAST.update({
         delante=mirror(E(304, 384, 28, 44, "#3a3e4a", w=8)) + P("M300,344 Q300,132 450,128 Q600,132 600,344", None, "#3a3e4a", 16) + P("M306,424 Q320,540 398,556", None, "#3a3e4a", 9),
         torso=lambda c: suit(c, "#f4f2ec", "#22242c", "#f4f2ec"), manga="#f4f2ec"),
 })
+
+CAST.update({
+    "jose_maria_peman": dict(   # Jose Maria Peman, escritor, hacia 1940: cara larga, pelo negro hacia atras con canas en las sienes, traje oscuro
+        piel="#efc5a4", cara=(114, 122, 106, 50, 600), ojos=(56, 366, 27, 17, 0.28), iris="#4a3628", cejas=(15, -1, "#2a2224"), nariz=(42, 486, 104), boca=(552, 58), arrugas=lines(84, 462, 556),
+        pelo=mirror(P("M322,410 Q302,376 310,320 L332,308 Q336,356 332,404Z", "#9a9490", w=6)) + hair([(326, 318), (314, 262), (338, 196), (400, 158), (450, 150), (500, 158), (562, 196), (586, 262), (574, 318), (548, 250), (450, 208), (352, 250)], "#2a2426", "M382,196 Q450,160 518,196"),
+        torso=lambda c: suit(c, "#2c3040", "#7a2a36", "#f4f2ec"), manga="#2c3040"),
+    "jaime_i": dict(            # Jaime I el Conquistador: melena y barba rubias, corona, tunica con barras de Aragon
+        piel="#f0c4a0", cara=(128, 136, 122, 60, 590), ojos=(60, 362, 30, 20, 0.2), iris="#4a7aa0", cejas=(15, 0, "#b07c34"), nariz=(36, 468, 96), boca=(530, 50),
+        pelo_detras=hair([(296, 560), (268, 430), (278, 260), (340, 156), (450, 126), (560, 156), (622, 260), (632, 430), (604, 560)], "#d29a48"),
+        pelo=hair([(312, 470), (296, 340), (308, 246), (450, 190), (592, 246), (604, 340), (588, 470), (570, 344), (548, 280), (450, 256), (352, 280), (330, 344)], "#d29a48", "M370,226 L362,276 M530,226 L538,276")
+        + P("M306,236 L296,110 L352,166 L398,88 L450,156 L502,88 L548,166 L604,110 L594,236 Q450,196 306,236Z", "#efc244") + E(450, 188, 15, 15, "#c8323a", w=6) + E(372, 200, 11, 11, "#3a7ac0", w=5) + E(528, 200, 11, 11, "#3a7ac0", w=5),
+        torso=lambda c: suit(c, "#f0c23c", None, "#c8323a") + "".join(P(f"M{x},{700} L{x},1130", stroke="#c8323a", w=26) for x in (360, 420, 480, 540)), manga="#c8323a", puno="#efc244"),
+})

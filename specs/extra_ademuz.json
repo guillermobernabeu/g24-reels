@@ -1,0 +1,401 @@
+{
+ "name": "extra_ademuz",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -2.6,
+    38.9,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este trozo es de la provincia de Valencia. Pero no toca el resto de Valencia.",
+     "keys": [
+      "trozo",
+      "provincia",
+      "Valencia.",
+      "no"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.28,
+      "lat": 40.06,
+      "label": "ADEMUZ",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "ademuz",
+     "label": "Una isla en tierra",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "don",
+   "cam": [
+    -2.6,
+    38.9,
+    3500
+   ],
+   "lines": [
+    {
+     "id": "don1",
+     "text": "Es el Rincón de Ademuz. Está encerrado entre Teruel y Cuenca, como una isla.",
+     "keys": [
+      "Rincón",
+      "Ademuz.",
+      "Teruel",
+      "Cuenca,"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ADEMUZ",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.28,
+      "lat": 40.06,
+      "label": "ADEMUZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "7 PUEBLOS",
+      "headline": "Una isla sin mar",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "don1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "ademuz",
+     "label": "Entre Teruel y Cuenca",
+     "src": "ANIMACIÓN G24",
+     "text": "Rodeado por otras dos provincias"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rey",
+   "cam": [
+    -2.6,
+    38.9,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "rey1",
+     "text": "Un rey de Aragón, Pedro segundo, conquistó esta tierra en mil doscientos diez.",
+     "keys": [
+      "Aragón,",
+      "Pedro",
+      "conquistó",
+      "1210."
+     ],
+     "caption": "Un rey de Aragón, Pedro II, conquistó esta tierra en 1210."
+    },
+    {
+     "id": "rey2",
+     "text": "Después, su hijo, Jaime primero, conquistó Valencia. Y decidió que Ademuz fuera valenciano.",
+     "keys": [
+      "hijo,",
+      "Jaime",
+      "Valencia.",
+      "Ademuz"
+     ],
+     "caption": "Después, su hijo, Jaime I, conquistó Valencia. Y decidió que Ademuz fuera valenciano."
+    }
+   ],
+   "elements": {
+    "pill": "REINO DE ARAGÓN",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.28,
+      "lat": 40.06,
+      "label": "ADEMUZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1210",
+      "headline": "La conquista",
+      "note5": "Fuente: El Debate",
+      "at": {
+       "line": "rey1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Pedro II de Aragón",
+     "src": "ANIMACIÓN G24",
+     "titulo": "AÑO 1210",
+     "sub": "El rey conquista Ademuz",
+     "flags": [],
+     "sellos": [
+      {
+       "text": "ARAGÓN",
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "scene": "ademuz",
+     "label": "Jaime I decide",
+     "src": "ANIMACIÓN G24",
+     "union": true,
+     "at": {
+      "line": "rey2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    -2.6,
+    38.9,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Han pasado ocho siglos, y nadie lo ha cambiado. Allí siguen siendo valencianos.",
+     "keys": [
+      "8",
+      "siglos,",
+      "cambiado.",
+      "valencianos."
+     ],
+     "caption": "Han pasado 8 siglos, y nadie lo ha cambiado. Allí siguen siendo valencianos."
+    }
+   ],
+   "elements": {
+    "pill": "ADEMUZ",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.28,
+      "lat": 40.06,
+      "label": "ADEMUZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Ocho siglos igual",
+      "note5": "Fuente: Universitat de València",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Ocho siglos después",
+     "src": "ANIMACIÓN G24",
+     "a": "jaime_i",
+     "b": "pensionista",
+     "na": "Jaime I",
+     "nb": "Un vecino"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -2.6,
+    38.9,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conoces otro trozo de España así? Te leo en comentarios.",
+     "keys": [
+      "otro",
+      "España",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ADEMUZ",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.28,
+      "lat": 40.06,
+      "label": "ADEMUZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Conoces otro?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "ademuz",
+     "label": "¿Conoces otro?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏝️ Este trozo es de la provincia de Valencia. Pero no toca el resto de Valencia.\n\n• El Rincón de Ademuz está encerrado entre Teruel y Cuenca\n• Pedro II de Aragón lo conquistó en 1210\n• Su hijo, Jaime I, conquistó Valencia y decidió que Ademuz fuera valenciano\n• Son siete municipios\n\n¿Conoces otro trozo de España así? 👇\n\nFuentes: El Debate, Universitat de València, Wikipedia. Caricaturas y animaciones: G24.\n#ademuz #valencia #teruel #cuenca #g24",
+ "cover_text": [
+  "RINCÓN DE ADEMUZ",
+  "ES VALENCIA",
+  "Y NO TOCA VALENCIA"
+ ],
+ "cover_cast": [
+  {
+   "who": "jaime_i",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

@@ -1,0 +1,504 @@
+{
+ "name": "extra_himno",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El himno de España no tiene letra. Y mira que lo han intentado.",
+     "keys": [
+      "himno",
+      "España",
+      "letra.",
+      "intentado."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "ESPAÑA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "fila",
+     "label": "Suena el himno",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mar",
+   "cam": [
+    -3.7,
+    39.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "mar1",
+     "text": "Nació como una marcha militar. Era música para desfilar, no para cantar.",
+     "keys": [
+      "marcha",
+      "militar.",
+      "desfilar,",
+      "cantar."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1761",
+      "headline": "Una marcha militar",
+      "note5": "Fuente: Goal",
+      "at": {
+       "line": "mar1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "partitura",
+     "label": "La Marcha Granadera",
+     "src": "ANIMACIÓN G24",
+     "text": "Marcha Granadera, 1761"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "dic",
+   "cam": [
+    -3.7,
+    39.4,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "dic1",
+     "text": "En la dictadura de Franco se cantaba una letra, la del escritor José María Pemán.",
+     "keys": [
+      "Franco",
+      "letra,",
+      "escritor",
+      "Pemán."
+     ]
+    },
+    {
+     "id": "dic2",
+     "text": "Con la democracia se quedó la música, y la letra se quitó.",
+     "keys": [
+      "democracia",
+      "música,",
+      "letra",
+      "quitó."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA DICTADURA",
+      "headline": "La letra de Pemán",
+      "note5": "Fuente: BBC",
+      "at": {
+       "line": "dic1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "partitura",
+     "label": "José María Pemán",
+     "src": "ANIMACIÓN G24",
+     "who": "jose_maria_peman",
+     "letra": [
+      "Viva España…"
+     ]
+    },
+    {
+     "scene": "partitura",
+     "label": "Llega la democracia",
+     "src": "ANIMACIÓN G24",
+     "letra": [
+      "La letra de Pemán"
+     ],
+     "tacha": 1.2,
+     "at": {
+      "line": "dic2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "con",
+   "cam": [
+    -3.7,
+    39.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "con1",
+     "text": "En dos mil siete hubo un concurso. Ganó un hombre en paro, y la iba a cantar Plácido Domingo.",
+     "keys": [
+      "2007",
+      "concurso.",
+      "paro,",
+      "Plácido"
+     ],
+     "caption": "En 2007 hubo un concurso. Ganó un hombre en paro, y la iba a cantar Plácido Domingo."
+    },
+    {
+     "id": "con2",
+     "text": "Pero se filtró antes de tiempo, no gustó, y la retiraron sin estrenarla.",
+     "keys": [
+      "filtró",
+      "gustó,",
+      "retiraron",
+      "estrenarla."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2007",
+      "headline": "Un concurso para la letra",
+      "note5": "Fuentes: El Tiempo · thinkSPAIN",
+      "at": {
+       "line": "con1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "El plan de 2008",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "LETRA NUEVA",
+     "filas": [
+      [
+       "Un concurso",
+       0.4
+      ],
+      [
+       "Un ganador en paro",
+       1.6
+      ],
+      [
+       "Plácido Domingo",
+       2.8
+      ]
+     ]
+    },
+    {
+     "scene": "partitura",
+     "label": "16 de enero de 2008",
+     "src": "ANIMACIÓN G24",
+     "letra": [
+      "La letra nueva"
+     ],
+     "tacha": 1.8,
+     "at": {
+      "line": "con2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    -3.7,
+    39.4,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Por eso, en los partidos, unos tararean y otros se quedan callados.",
+     "keys": [
+      "partidos,",
+      "tararean",
+      "callados."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "El lolo lolo",
+      "note5": "G24",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "fila",
+     "label": "Hoy, en los partidos",
+     "src": "ANIMACIÓN G24",
+     "text": "Unos tararean, otros callan"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú le pondrías letra? Te leo en comentarios.",
+     "keys": [
+      "letra?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Con letra o sin letra?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "partitura",
+     "label": "¿Con letra o sin letra?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎵 El himno de España no tiene letra. Y mira que lo han intentado.\n\n• Nació como marcha militar: ya se conocía en 1761 como Marcha Granadera\n• En la dictadura se cantaba una letra de José María Pemán, que se quitó con la democracia\n• En 2007 hubo un concurso para una letra nueva. Se filtró, no hubo consenso y la retiraron el 16 de enero de 2008, sin estrenarla\n\n¿Tú le pondrías letra? 👇\n\nFuentes: BBC, Goal, El Tiempo, thinkSPAIN. Caricaturas y animaciones: G24.\n#himno #españa #seleccion #historia #g24",
+ "cover_text": [
+  "ESPAÑA",
+  "UN HIMNO MUDO",
+  "¿POR QUÉ NO TIENE LETRA?"
+ ],
+ "cover_cast": [
+  {
+   "who": "jugador_es",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

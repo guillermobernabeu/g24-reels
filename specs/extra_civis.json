@@ -1,0 +1,430 @@
+{
+ "name": "extra_civis",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    0.4,
+    40.6,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este pueblo es español. Pero para llegar en coche, tienes que salir de España.",
+     "keys": [
+      "español.",
+      "coche,",
+      "salir",
+      "España."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "AD",
+      "flag": "ad",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.44,
+      "lat": 42.51,
+      "label": "OS DE CIVÍS",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "civis",
+     "label": "Os de Civís, Lleida",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "car",
+   "cam": [
+    0.4,
+    40.6,
+    3700
+   ],
+   "lines": [
+    {
+     "id": "car1",
+     "text": "Se llama Os de Civís, y está en los Pirineos. Por el lado español no hay carretera.",
+     "keys": [
+      "Os",
+      "Civís,",
+      "Pirineos.",
+      "carretera."
+     ]
+    },
+    {
+     "id": "car2",
+     "text": "Así que entras en Andorra, subes por un valle, y vuelves a España.",
+     "keys": [
+      "Andorra,",
+      "valle,",
+      "vuelves",
+      "España."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "OS DE CIVÍS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "AD",
+      "flag": "ad",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.44,
+      "lat": 42.51,
+      "label": "OS DE CIVÍS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LLEIDA",
+      "headline": "Un pueblo sin entrada",
+      "note5": "Fuente: Escapada Rural",
+      "at": {
+       "line": "car1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "civis",
+     "label": "Por el lado español",
+     "src": "ANIMACIÓN G24",
+     "muro": true
+    },
+    {
+     "scene": "civis",
+     "label": "Por el lado de Andorra",
+     "src": "ANIMACIÓN G24",
+     "text": "La única carretera",
+     "at": {
+      "line": "car2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "viv",
+   "cam": [
+    0.4,
+    40.6,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "viv1",
+     "text": "La luz y el teléfono no llegaron hasta los años ochenta. Y hoy quedan unos sesenta vecinos.",
+     "keys": [
+      "luz",
+      "teléfono",
+      "80.",
+      "60"
+     ],
+     "caption": "La luz y el teléfono no llegaron hasta los años 80. Y hoy quedan unos 60 vecinos."
+    }
+   ],
+   "elements": {
+    "pill": "OS DE CIVÍS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "AD",
+      "flag": "ad",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.44,
+      "lat": 42.51,
+      "label": "OS DE CIVÍS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "60 VECINOS",
+      "headline": "Sin luz hasta los 80",
+      "note5": "Fuentes: Escapada Rural · INE",
+      "at": {
+       "line": "viv1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "La vida allí arriba",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "OS DE CIVÍS",
+     "filas": [
+      [
+       "Luz: años 80",
+       0.5
+      ],
+      [
+       "Teléfono: años 80",
+       1.3
+      ],
+      [
+       "60 vecinos en 2022",
+       3.2
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ley",
+   "cam": [
+    0.4,
+    40.6,
+    3500
+   ],
+   "lines": [
+    {
+     "id": "ley1",
+     "text": "¿Y por qué es español? La leyenda dice que un catalán y un andorrano se pelearon por él, y ganó el catalán.",
+     "keys": [
+      "leyenda",
+      "catalán",
+      "andorrano",
+      "ganó"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "PIRINEOS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "AD",
+      "flag": "ad",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.44,
+      "lat": 42.51,
+      "label": "OS DE CIVÍS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA LEYENDA",
+      "headline": "Una pelea por el pueblo",
+      "note5": "Es una leyenda, no un hecho probado",
+      "at": {
+       "line": "ley1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Cuenta la leyenda",
+     "src": "ANIMACIÓN G24",
+     "a": "burgues",
+     "b": "chulapo",
+     "na": "Un catalán",
+     "nb": "Un andorrano"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    0.4,
+    40.6,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Vivirías en un sitio así? Te leo en comentarios.",
+     "keys": [
+      "Vivirías",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "OS DE CIVÍS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "AD",
+      "flag": "ad",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.44,
+      "lat": 42.51,
+      "label": "OS DE CIVÍS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Vivirías aquí?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "civis",
+     "label": "¿Vivirías aquí?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "⛰️ Este pueblo es español. Pero para llegar en coche tienes que salir de España.\n\n• Os de Civís (Lleida) está en los Pirineos y su única carretera llega desde Andorra\n• La luz y el teléfono no llegaron hasta los años 80\n• En 2022 tenía 60 vecinos censados\n• La leyenda dice que un catalán y un andorrano se pelearon por él\n\n¿Vivirías en un sitio así? 👇\n\nFuentes: Escapada Rural, El Español, INE. Caricaturas y animaciones: G24.\n#pirineos #andorra #lleida #pueblos #g24",
+ "cover_text": [
+  "ES UN PUEBLO DE LLEIDA",
+  "PERO SE ENTRA",
+  "POR ANDORRA"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}
