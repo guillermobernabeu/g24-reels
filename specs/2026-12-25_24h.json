@@ -1,0 +1,701 @@
+{
+ "name": "2026-12-25_24h",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v5",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    28,
+    61,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Lo que derribó Finlandia era, muy probablemente, un misil ruso. Y llevaba explosivos.",
+     "keys": [
+      "Finlandia",
+      "misil",
+      "explosivos."
+     ],
+     "caption": "Lo que derribó Finlandia era, muy probablemente, un misil ruso. Y llevaba explosivos."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "FI",
+      "flag": "fi",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    -2,
+    1,
+    1.2
+   ],
+   "media": [
+    {
+     "image": "media/2026-12-24_24h/hornet.jpg",
+     "label": "Caza F/A-18 finlandés · archivo",
+     "src": "WIKIMEDIA"
+    },
+    {
+     "faces": [
+      {
+       "name": "Alexander Stubb",
+       "role": "Presidente de Finlandia",
+       "flag": "fi"
+      },
+      {
+       "name": "Vladimir Putin",
+       "role": "Presidente de Rusia",
+       "flag": "ru"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "cam": [
+    25.9,
+    60.99,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Lo ha dicho hoy su presidente. El misil pasó unos treinta y cinco minutos dentro de un país de la OTAN.",
+     "keys": [
+      "presidente.",
+      "35",
+      "OTAN."
+     ],
+     "caption": "Lo ha dicho hoy su presidente. El misil pasó unos 35 minutos dentro de un país de la OTAN."
+    },
+    {
+     "id": "fin2",
+     "text": "Pero no cree que fuera un ataque a propósito. El Kremlin no comenta hasta que se investigue.",
+     "keys": [
+      "no",
+      "propósito.",
+      "Kremlin"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "FINLANDIA",
+    "countries": [
+     {
+      "code": "FI",
+      "flag": "fi",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 25.9,
+      "lat": 63.45,
+      "label": "PIHTIPUDAS",
+      "sub": "Aquí lo derribaron",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Euronews",
+      "kind": "tv",
+      "date": "25 DIC 2026",
+      "headline": "Finlandia dice que el objeto no tripulado que derribó era probablemente un misil ruso",
+      "keys": [
+       "probablemente",
+       "misil ruso"
+      ],
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Euronews (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    1.0,
+    -0.5,
+    1.1
+   ],
+   "focus": [
+    25.9,
+    63.45
+   ],
+   "media": [
+    {
+     "faces": [
+      {
+       "name": "Alexander Stubb",
+       "role": "Presidente de Finlandia",
+       "flag": "fi"
+      }
+     ]
+    },
+    {
+     "clip": "media/clips/tu95.mp4",
+     "ss": 4,
+     "label": "Bombardero ruso Tu-95, 2021",
+     "src": "MIL.RU"
+    },
+    {
+     "image": "media/2026-12-16_24h/fi.jpg",
+     "label": "Frontera Finlandia-Rusia",
+     "src": "WIKIMEDIA COMMONS"
+    },
+    {
+     "faces": [
+      {
+       "name": "Alexander Stubb",
+       "role": "Presidente de Finlandia",
+       "flag": "fi"
+      },
+      {
+       "name": "Mark Rutte",
+       "role": "Jefe de la OTAN",
+       "flag": "nl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mos",
+   "cam": [
+    37.62,
+    53.29,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "mos1",
+     "text": "Y hoy mismo, Putin firma la orden para llamar al servicio militar a doscientos ochenta y seis mil jóvenes en dos mil veintisiete.",
+     "keys": [
+      "Putin",
+      "militar",
+      "286.000"
+     ],
+     "caption": "Y hoy mismo, Putin firma la orden para llamar al servicio militar a 286.000 jóvenes en 2027."
+    },
+    {
+     "id": "mos2",
+     "text": "Un alto cargo del Parlamento ruso ya explicó que hacen falta soldados para cubrir la frontera con Finlandia.",
+     "keys": [
+      "Parlamento",
+      "soldados",
+      "Finlandia."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MOSCÚ · RUSIA",
+    "countries": [
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 37.62,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "stat",
+      "title": "Servicio militar obligatorio en Rusia",
+      "rows": [
+       [
+        "286.000",
+        "reclutas en 2027"
+       ],
+       [
+        "+10 %",
+        "respecto a 2026"
+       ],
+       [
+        "18-30",
+        "años de edad"
+       ]
+      ],
+      "note": "Kyiv Post e Infobae. 25 DIC 2026",
+      "at": {
+       "line": "mos1",
+       "off": -0.1
+      }
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "focus": [
+    37.62,
+    55.75
+   ],
+   "media": [
+    {
+     "clip": "media/clips/putin_mil.mp4",
+     "ss": 2,
+     "label": "Vladimir Putin, 3 jul 2026",
+     "src": "KREMLIN.RU"
+    },
+    {
+     "faces": [
+      {
+       "name": "Vladimir Putin",
+       "role": "Presidente de Rusia",
+       "flag": "ru"
+      }
+     ]
+    },
+    {
+     "clip": "media/clips/kremlin.mp4",
+     "ss": 1,
+     "label": "Kremlin, Moscú",
+     "src": "KREMLIN.RU"
+    }
+   ]
+  },
+  {
+   "id": "ucr",
+   "cam": [
+    37.6,
+    46.61,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "ucr1",
+     "text": "Mientras tanto, la tregua de Navidad en Ucrania acaba esta noche, a las diez. No ha habido grandes bombardeos, pero sí ataques en el frente y al menos dos muertos.",
+     "keys": [
+      "tregua",
+      "noche,",
+      "ataques"
+     ],
+     "caption": "Mientras tanto, la tregua de Navidad en Ucrania acaba esta noche, a las 22:00. No ha habido grandes bombardeos, pero sí ataques en el frente y al menos 2 muertos."
+    },
+    {
+     "id": "ucr2",
+     "text": "Putin dice que, en general, se respeta. Zelenski le acusa de romperla.",
+     "keys": [
+      "Putin",
+      "respeta.",
+      "romperla."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "DONETSK · UCRANIA",
+    "countries": [
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "lon": 37.6,
+      "lat": 48.85,
+      "label": "REGIÓN DE DONETSK",
+      "sub": "Este de Ucrania",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Euronews",
+      "kind": "tv",
+      "date": "25 DIC 2026",
+      "headline": "Un ataque ruso mata a 2 personas mientras Moscú y Kiev se acusan de violar la tregua de Navidad",
+      "keys": [
+       "violar la tregua"
+      ],
+      "at": {
+       "line": "ucr1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Euronews (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "focus": [
+    37.6,
+    48.85
+   ],
+   "media": [
+    {
+     "clip": "media/clips/kyiv.mp4",
+     "ss": 6,
+     "label": "Kiev, 1 dic 2026",
+     "src": "ARCHIVO"
+    },
+    {
+     "clip": "media/clips/drone.mp4",
+     "ss": 8,
+     "label": "Jersón, 2023",
+     "src": "ARCHIVO"
+    },
+    {
+     "faces": [
+      {
+       "name": "Vladimir Putin",
+       "role": "Presidente de Rusia",
+       "flag": "ru"
+      },
+      {
+       "name": "Volodímir Zelenski",
+       "role": "Presidente de Ucrania",
+       "flag": "ua",
+       "photo": "media/people/volodimir_zelenski.jpg"
+      }
+     ]
+    },
+    {
+     "clip": "media/clips/putin2.mp4",
+     "ss": 2,
+     "label": "Vladimir Putin · archivo",
+     "src": "KREMLIN.RU"
+    },
+    {
+     "clip": "media/clips/zel.mp4",
+     "ss": 2,
+     "label": "Volodímir Zelenski · archivo",
+     "src": "PRESIDENCIA DE UCRANIA"
+    }
+   ]
+  },
+  {
+   "id": "us",
+   "cam": [
+    -95.85,
+    32.09,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "us1",
+     "text": "Trump promete ayudar a Ucrania a conseguir misiles Patriot, los que derriban misiles rusos. Pero no dice cuántos ni cuándo.",
+     "keys": [
+      "Trump",
+      "Patriot,",
+      "cuándo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "tint": [
+       165,
+       18,
+       18
+      ],
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Kyiv Independent",
+      "kind": "paper",
+      "date": "25 DIC 2026",
+      "headline": "Trump dice que Ucrania necesita «desesperadamente» misiles Patriot",
+      "keys": [
+       "desesperadamente"
+      ],
+      "at": {
+       "line": "us1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Kyiv Independent (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "focus": "us",
+   "media": [
+    {
+     "faces": [
+      {
+       "name": "Donald Trump",
+       "role": "Presidente de EE. UU.",
+       "flag": "us"
+      }
+     ]
+    },
+    {
+     "clip": "media/clips/patriot.mp4",
+     "ss": 1,
+     "label": "Misil Patriot · archivo",
+     "src": "EJÉRCITO DE EE. UU."
+    }
+   ]
+  },
+  {
+   "id": "bel",
+   "cam": [
+    5.63,
+    49.24,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "bel1",
+     "text": "Y en Bélgica, los servicios secretos avisan a cuatro empresas de defensa: peligro inminente de incendios provocados o ataques con drones. No han dicho quién estaría detrás.",
+     "keys": [
+      "Bélgica,",
+      "inminente",
+      "drones."
+     ],
+     "caption": "Y en Bélgica, los servicios secretos avisan a 4 empresas de defensa: peligro inminente de incendios provocados o ataques con drones. No han dicho quién estaría detrás."
+    }
+   ],
+   "elements": {
+    "pill": "HERSTAL · BÉLGICA",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 5.63,
+      "lat": 50.67,
+      "label": "HERSTAL",
+      "sub": "Fábrica de armas FN",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "Kyiv Post",
+      "kind": "paper",
+      "date": "25 DIC 2026",
+      "headline": "Bélgica avisa a sus empresas de defensa de una amenaza inminente de incendios y drones",
+      "keys": [
+       "amenaza inminente"
+      ],
+      "at": {
+       "line": "bel1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: Kyiv Post (traducido)",
+      "color": [
+       20,
+       20,
+       20
+      ]
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "focus": [
+    5.63,
+    50.67
+   ],
+   "media": [
+    {
+     "image": "media/2026-12-25_24h/fn.jpg",
+     "label": "Fábrica FN, Herstal",
+     "src": "WIKIMEDIA COMMONS"
+    },
+    {
+     "clip": "media/clips/brussels.mp4",
+     "ss": 1,
+     "label": "Bruselas · archivo",
+     "src": "COMISIÓN EUROPEA"
+    }
+   ]
+  },
+  {
+   "id": "es",
+   "cam": [
+    -3.7,
+    37.84,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "es1",
+     "text": "¿Y España? En su mensaje de Navidad, el rey habló de tensiones y de amenazas híbridas, como los sabotajes o los ciberataques.",
+     "keys": [
+      "España?",
+      "rey",
+      "híbridas,"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿Y ESPAÑA?",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "quotes": [
+     {
+      "text": "Incertidumbre, tensiones, amenazas híbridas",
+      "who": "Felipe VI, mensaje de Navidad (24 DIC 2026)",
+      "at": {
+       "line": "es1",
+       "off": 2.6
+      },
+      "y": 1180
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "focus": [
+    -3.7,
+    40.42
+   ],
+   "media": [
+    {
+     "faces": [
+      {
+       "name": "Felipe VI",
+       "role": "Rey de España",
+       "flag": "es"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "cam": [
+    28,
+    58,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Crees que el misil entró en Finlandia por error? Te leo en comentarios.",
+     "keys": [
+      "misil",
+      "error?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿Y TÚ QUÉ CREES?"
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    5,
+    1,
+    0.9
+   ],
+   "media": [
+    {
+     "faces": [
+      {
+       "name": "Alexander Stubb",
+       "role": "Finlandia",
+       "flag": "fi"
+      },
+      {
+       "name": "Vladimir Putin",
+       "role": "Rusia",
+       "flag": "ru"
+      },
+      {
+       "name": "Mark Rutte",
+       "role": "Jefe de la OTAN",
+       "flag": "nl"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "post": "Las últimas 24 horas en geopolítica, en 1 minuto 🌍\n🇫🇮 Finlandia dice que el objeto que derribó el 23 de diciembre era, muy probablemente, un misil de crucero ruso con explosivos. No cree que fuera un ataque deliberado\n🇷🇺 Putin firma el decreto para llamar al servicio militar a 286.000 jóvenes en 2027, un 10 % más que este año\n🕊️ La tregua de Navidad en Ucrania acaba esta noche, a las 22:00 en España: sin grandes bombardeos, pero con ataques en el frente y al menos 2 muertos\n🇺🇸 Trump promete ayudar a Ucrania a conseguir misiles Patriot, sin decir cuántos ni cuándo\n🇧🇪 Bélgica avisa a 4 empresas de defensa de un peligro inminente de incendios provocados o drones\n🇪🇸 El rey habla de «amenazas híbridas» en su mensaje de Navidad\n¿Crees que el misil entró por error? 👇\nFuentes: Euronews, AFP, Kyiv Post, Kyiv Independent, Bloomberg, Infobae. Imágenes: Wikimedia Commons (créditos en el vídeo). Voz generada con IA.\n#geopolitica #noticias #finlandia #rusia #ucrania #otan #europa #españa",
+ "voz": "lucia"
+}
