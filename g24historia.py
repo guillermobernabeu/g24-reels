@@ -56,5 +56,6 @@ def pin(p, label, t=0.1, sub=None):
     return d
 
 
+# cam = [lon, lat, zoom]: el zoom es el radio de la Tierra en píxeles, así que MÁS número = MÁS cerca (España entera ~3400, Europa ~1700, un país pequeño ~6000)
 def story(sid, place, cam, countries, pins, media, lines, cast=(), drift=(0, 0, 1.08), **k):
     return {"id": sid, "place": place, "cam": cam, "drift": list(drift), "countries": countries, "pins": pins, "media": media, "cast": list(cast), "lines": lines, **k}

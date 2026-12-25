@@ -525,8 +525,37 @@ def _persona(i, fr):
     return S(96, 164, f)
 
 
+@functools.lru_cache(None)
+def _calle_m(kind, w, h):
+    im = grad(w, h, (150, 192, 222), (232, 230, 214)).copy()
+
+    def f(d, s):
+        P = lambda q, c, k=6: d.polygon([(a * s, b * s) for a, b in q], fill=c, outline=INK, width=int(k * s))
+        R = lambda a, b, c, e, col, k=5: d.rectangle((a * s, b * s, c * s, e * s), fill=col, outline=INK, width=int(k * s))
+        if kind == "ciudad":
+            for i, (x, y, c) in enumerate(((-30, 110, (236, 222, 196)), (150, 80, (226, 208, 182)), (340, 120, (240, 230, 208)), (520, 86, (228, 212, 186)), (700, 116, (238, 224, 200)))):
+                P([(x, y), (x + 24, y - 54), (x + 156, y - 54), (x + 180, y)], (104, 114, 134))
+                R(x + 40, y - 40, x + 66, y - 8, (246, 220, 140), 4); R(x + 112, y - 40, x + 138, y - 8, (246, 220, 140), 4)
+                R(x, y, x + 180, 400, c)
+                for yy in range(y + 18, 300, 58):
+                    for xx in (22, 76, 130):
+                        R(x + xx, yy, x + xx + 28, yy + 38, (112, 140, 160), 4)
+            d.rectangle((-10, 296 * s, (w + 10) * s, (h + 10) * s), fill=(168, 160, 152), outline=INK, width=int(5 * s))
+        else:
+            P([(-10, 260), (140, 130), (280, 240), (440, 110), (620, 236), (740, 160), (w + 10, 240), (w + 10, 330), (-10, 330)], (92, 142, 110))
+            d.rectangle((-10, 280 * s, (w + 10) * s, (h + 10) * s), fill=(150, 186, 96), outline=INK, width=int(5 * s))
+            for i in range(26):
+                x, y = (i * 97) % w, 292 + (i * 53) % 200
+                d.line((x * s, y * s, x * s, (y - 26) * s), fill=(70, 124, 60), width=int(6 * s)); d.line((x * s, (y - 14) * s, (x + 14) * s, (y - 28) * s), fill=(70, 124, 60), width=int(5 * s))
+    l = S(w, h, f); im.paste(l, (0, 0), l)
+    return im
+
+
 def marcha(it, t, w, h):
-    im = cache("arena", w, h).copy() if not it.get("puerto") else es.bg("mar", w, h).copy()
+    if it.get("fondo"):
+        im = _calle_m(it["fondo"], w, h).copy()
+    else:
+        im = cache("arena", w, h).copy() if not it.get("puerto") else es.bg("mar", w, h).copy()
     if it.get("puerto"):
         waves(im, 200, t, (46, 138, 188, 245), 7, 1.2, 170)
         ImageDraw.Draw(im).rectangle((0, 300, w, h), fill=(170, 160, 146))

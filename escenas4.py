@@ -223,7 +223,7 @@ def pleno(it, t, w, h):
         d.text((235, 66), it["titulo"], font=F(min(38, int(38 * 15 / max(1, len(it["titulo"]))))), fill=(60, 40, 30), anchor="mm"); d.text((235, 104), it.get("sub", ""), font=F(24), fill=(110, 80, 60), anchor="mm")
         l = l.resize((470, max(2, int(200 * k)))); im.paste(l, (330, 296), l)
         if it.get("sello"):
-            sello(im, it["sello"], 610, 458, (t - it.get("sello_t", 1.6)) / .2, it.get("color", (206, 26, 34)), -6, 32, 240)
+            sello(im, it["sello"], 610, 458, (t - it.get("sello_t", 1.6)) / .2, tuple(it.get("color", (206, 26, 34))), -6, 32, 240)
     if it.get("text"):
         tag(im, 560, h - 50 if not it.get("titulo") else 250, it["text"], ease((t - .8) / .3))
     return im
