@@ -50,6 +50,28 @@ def bilinear(tex, u, v):
     return (a * (1 - fx) + b * fx) * (1 - fy) + (c * (1 - fx) + d * fx) * fy
 
 
+try:                                                          # la misma cuenta compilada: unas 10 veces más rápida (pip install numba)
+    import numba
+
+    @numba.njit(cache=True, fastmath=True)
+    def _bil(tex, u, v, out):
+        h, w = tex.shape[0], tex.shape[1]
+        for i in range(u.shape[0]):
+            a = min(max(u[i], 0.0), w - 1.001); b = min(max(v[i], 0.0), h - 1.001)
+            x, y = int(a), int(b)
+            fx, fy = a - x, b - y
+            for c in range(3):
+                out[i, c] = (tex[y, x, c] * (1 - fx) + tex[y, x + 1, c] * fx) * (1 - fy) + (tex[y + 1, x, c] * (1 - fx) + tex[y + 1, x + 1, c] * fx) * fy
+        return out
+
+    _bilinear_np = bilinear
+
+    def bilinear(tex, u, v):
+        return _bil(tex, u, v, np.empty((len(u), 3), np.float32))
+except ImportError:
+    pass
+
+
 def globe(lon0, lat0, R):
     X = (xx - W / 2) / R
     Y = (H / 2 - yy) / R
