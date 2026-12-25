@@ -6,7 +6,7 @@ sys.path.insert(0, os.getcwd())
 from g24historia import L, at, pin, sc, story, title, who
 
 MAD, WAS = [-3.7, 40.42], [-77.04, 38.9]
-F, E = "franco_mayor", "eisenhower"
+F, E = "franco_mayor", "dwight_eisenhower"
 PAR = dict(a=E, b=F, fa="us", fb="es")
 GUION = {
     "name": "extra_eisenhower",

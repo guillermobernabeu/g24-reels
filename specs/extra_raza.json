@@ -1,0 +1,560 @@
+{
+ "name": "extra_raza",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.4,
+    39.8,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Franco escribió una película, y la firmó con un nombre falso.",
+     "keys": [
+      "Franco",
+      "película,",
+      "falso."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "maquina",
+     "label": "El guionista secreto",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "titulo": "RAZA",
+     "firma": "Jaime de Andrade"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "raz",
+   "cam": [
+    -3,
+    39.6,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "raz1",
+     "text": "Se llamaba Raza, se estrenó en mil novecientos cuarenta y dos, y contaba la guerra a su manera.",
+     "keys": [
+      "Raza,",
+      "1942,",
+      "guerra"
+     ],
+     "caption": "Se llamaba Raza, se estrenó en 1942, y contaba la guerra a su manera."
+    },
+    {
+     "id": "raz2",
+     "text": "El autor era un tal Jaime de Andrade. O sea, Franco.",
+     "keys": [
+      "Jaime",
+      "Andrade.",
+      "Franco."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1942",
+      "headline": "«Raza», la película",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "raz1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SEUDÓNIMO",
+      "headline": "Jaime de Andrade era Franco",
+      "note5": "Fuente: Patrimonio Nacional",
+      "at": {
+       "line": "raz2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "Estreno en 1942",
+     "src": "ANIMACIÓN G24",
+     "titulo": "RAZA",
+     "sub": "1942"
+    },
+    {
+     "scene": "atril",
+     "label": "¿Quién es el autor?",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "fondo": "es",
+     "at": {
+      "line": "raz2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fam",
+   "cam": [
+    -3.7,
+    39.6,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "fam1",
+     "text": "Va de una familia de militares, partida en dos por la guerra. Se parecía a la suya, pero en bonito.",
+     "keys": [
+      "militares,",
+      "guerra.",
+      "suya,"
+     ]
+    },
+    {
+     "id": "fam2",
+     "text": "Y la pagó el Estado.",
+     "keys": [
+      "pagó",
+      "Estado."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL ARGUMENTO",
+      "headline": "Su familia, pero en bonito",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "fam1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "La trama",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "titulo": "EL GUION",
+     "filas": [
+      [
+       "Familia militar",
+       0.6
+      ],
+      [
+       "Hijo héroe",
+       1.6
+      ],
+      [
+       "Hermano rival",
+       2.6
+      ]
+     ]
+    },
+    {
+     "scene": "cine",
+     "label": "En los cines",
+     "src": "ANIMACIÓN G24",
+     "titulo": "PAGADA",
+     "sub": "Con dinero del Estado",
+     "at": {
+      "line": "fam2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cor",
+   "cam": [
+    -3.7,
+    39.6,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "cor1",
+     "text": "En mil novecientos cincuenta la estrenaron otra vez, con otro título y diez minutos menos.",
+     "keys": [
+      "1950",
+      "título",
+      "10",
+      "menos."
+     ],
+     "caption": "En 1950 la estrenaron otra vez, con otro título y 10 minutos menos."
+    },
+    {
+     "id": "cor2",
+     "text": "Quitaron símbolos fascistas y críticas a Estados Unidos. Ahora tocaba llevarse bien.",
+     "keys": [
+      "fascistas",
+      "Estados",
+      "Unidos.",
+      "bien."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1950",
+      "headline": "La película, recortada",
+      "note5": "Fuente: La Izquierda Diario",
+      "at": {
+       "line": "cor1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "La nueva versión",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ESPÍRITU DE UNA RAZA",
+     "sub": "Versión de 1950",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "RECORTADA",
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "scene": "lista",
+     "label": "Lo que se cortó",
+     "src": "ANIMACIÓN G24",
+     "who": "censor",
+     "titulo": "FUERA",
+     "filas": [
+      [
+       "Símbolos fascistas",
+       0.4
+      ],
+      [
+       "Críticas a EE. UU.",
+       1.4
+      ]
+     ],
+     "at": {
+      "line": "cor2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "boo",
+   "cam": [
+    -3.7,
+    39.6,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "boo1",
+     "text": "Y no fue su único nombre falso. En la prensa firmaba como Jakim Boor, para atacar a los masones.",
+     "keys": [
+      "falso.",
+      "Jakim",
+      "Boor,",
+      "masones."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1946 – 1952",
+      "headline": "También era Jakim Boor",
+      "note5": "Fuente: Patrimonio Nacional",
+      "at": {
+       "line": "boo1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "maquina",
+     "label": "Otro nombre falso",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "titulo": "MASONERÍA",
+     "firma": "Jakim Boor"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.4,
+    39.8,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿La verías? Te leo en comentarios.",
+     "keys": [
+      "verías?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La verías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "¿La verías?",
+     "src": "ANIMACIÓN G24",
+     "titulo": "RAZA",
+     "sub": "De Jaime de Andrade"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎬 Franco escribió una película, y la firmó con un nombre falso.\n\n• «Raza» se estrenó en 1942, y el autor era un tal Jaime de Andrade: Franco\n• En 1950 la reestrenaron con otro título y unos 10 minutos menos: fuera símbolos fascistas y críticas a Estados Unidos\n• En la prensa usó otro nombre falso, Jakim Boor, para atacar a los masones\n\n¿La verías? 👇\n\nFuentes: Patrimonio Nacional, Wikipedia, La Izquierda Diario. Caricaturas y animaciones: G24.\n#franco #raza #cine #historiadeespaña #g24",
+ "cover_text": [
+  "ESPAÑA, 1942",
+  "LA PELÍCULA",
+  "QUE ESCRIBIÓ FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

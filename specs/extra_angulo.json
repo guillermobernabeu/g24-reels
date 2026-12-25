@@ -1,0 +1,504 @@
+{
+ "name": "extra_angulo",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -95.5,
+    46.6,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este trozo de Estados Unidos existe por un mapa mal dibujado.",
+     "keys": [
+      "Estados",
+      "Unidos",
+      "mapa",
+      "mal"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -95.1,
+      "lat": 49.32,
+      "label": "ÁNGULO DEL NOROESTE",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "cabina",
+     "label": "En mitad del bosque",
+     "src": "ANIMACIÓN G24",
+     "flag": "us"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "map",
+   "cam": [
+    -95.5,
+    46.8,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "map1",
+     "text": "En mil setecientos ochenta y tres pintaron la frontera con un mapa que tenía mal los ríos y los lagos.",
+     "keys": [
+      "1783",
+      "frontera",
+      "mal",
+      "lagos."
+     ],
+     "caption": "En 1783 pintaron la frontera con un mapa que tenía mal los ríos y los lagos."
+    },
+    {
+     "id": "map2",
+     "text": "Al corregirlo, quedó un pedazo de Estados Unidos suelto, pegado a Canadá.",
+     "keys": [
+      "pedazo",
+      "suelto,",
+      "Canadá."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -95.1,
+      "lat": 49.32,
+      "label": "ÁNGULO DEL NOROESTE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1783",
+      "headline": "La frontera, con un mal mapa",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "map1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SIGLO XIX",
+      "headline": "Un pedazo suelto",
+      "note5": "Fuente: CBS News",
+      "at": {
+       "line": "map2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El tratado",
+     "src": "ANIMACIÓN G24",
+     "titulo": "TRATADO DE 1783",
+     "sub": "Frontera, según el mapa",
+     "flags": [
+      "us",
+      "gb"
+     ],
+     "sellos": [
+      {
+       "text": "MAPA MALO",
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "scene": "periodico",
+     "label": "El resultado",
+     "src": "ANIMACIÓN G24",
+     "titulo": "SOBRA UN PEDAZO",
+     "sello": "¿Y ESTO?",
+     "tachar": false,
+     "at": {
+      "line": "map2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "viv",
+   "cam": [
+    -95.3,
+    47.4,
+    4600
+   ],
+   "lines": [
+    {
+     "id": "viv1",
+     "text": "Viven unas ciento cincuenta personas. Y para llegar por carretera, hay que cruzar Canadá.",
+     "keys": [
+      "150",
+      "carretera,",
+      "Canadá."
+     ],
+     "caption": "Viven unas 150 personas. Y para llegar por carretera, hay que cruzar Canadá."
+    },
+    {
+     "id": "viv2",
+     "text": "En la frontera no hay nadie: paras en un teléfono, y llamas tú a la aduana.",
+     "keys": [
+      "nadie:",
+      "teléfono,",
+      "aduana."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MINNESOTA",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -95.1,
+      "lat": 49.32,
+      "label": "ANGLE INLET",
+      "at": 0.1
+     },
+     {
+      "lon": -97.14,
+      "lat": 49.9,
+      "label": "WINNIPEG",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "150 VECINOS",
+      "headline": "A casa, pasando por Canadá",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "viv1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SIN GUARDIAS",
+      "headline": "La aduana, por teléfono",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "viv2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "garita",
+     "label": "Ir a casa",
+     "src": "ANIMACIÓN G24",
+     "a": "us",
+     "b": "ca",
+     "who": "escolar_us",
+     "who2": "mayor_meredith",
+     "na": "EE. UU.",
+     "nb": "Canadá"
+    },
+    {
+     "scene": "cabina",
+     "label": "La aduana",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "flag": "us",
+     "text": "Nadie en la frontera",
+     "at": {
+      "line": "viv2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "esc",
+   "cam": [
+    -95.3,
+    47.4,
+    4200
+   ],
+   "lines": [
+    {
+     "id": "esc1",
+     "text": "Tienen una escuela con una sola clase, la última que queda así en Minnesota.",
+     "keys": [
+      "escuela",
+      "clase,",
+      "última"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ANGLE INLET",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -95.1,
+      "lat": 49.32,
+      "label": "ANGLE INLET",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MINNESOTA",
+      "headline": "Una escuela, una clase",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "esc1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "El pueblo",
+     "src": "ANIMACIÓN G24",
+     "who": "escolar_us",
+     "titulo": "ANGLE INLET",
+     "filas": [
+      [
+       "Una escuela",
+       0.5
+      ],
+      [
+       "Una sola clase",
+       1.6
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -95.5,
+    46.6,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Se lo darías a Canadá? Te leo en comentarios.",
+     "keys": [
+      "Canadá?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -95.1,
+      "lat": 49.32,
+      "label": "ÁNGULO DEL NOROESTE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Se lo darías a Canadá?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cabina",
+     "label": "¿Se lo damos a Canadá?",
+     "src": "ANIMACIÓN G24",
+     "flag": "ca"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🗺️ Este trozo de Estados Unidos existe por un mapa mal dibujado.\n\n• En 1783 pintaron la frontera con un mapa que tenía mal los ríos y los lagos\n• Quedó un pedazo suelto, pegado a Canadá, donde viven unas 150 personas\n• Para llegar por carretera hay que cruzar Canadá, y a la aduana se la llama por teléfono\n\n¿Se lo darías a Canadá? 👇\n\nFuentes: Wikipedia, CBS News. Animaciones: G24.\n#estadosunidos #canada #fronteras #mapas #g24",
+ "cover_text": [
+  "ESTADOS UNIDOS",
+  "EL PUEBLO",
+  "QUE NACIÓ DE UN ERROR"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

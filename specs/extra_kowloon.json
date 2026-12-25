@@ -1,0 +1,497 @@
+{
+ "name": "extra_kowloon",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    114,
+    20.4,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Treinta y tres mil personas vivían en cuatro campos de fútbol, y nadie mandaba allí.",
+     "keys": [
+      "33.000",
+      "4",
+      "fútbol,",
+      "nadie"
+     ],
+     "caption": "33.000 personas vivían en 4 campos de fútbol, y nadie mandaba allí."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 114.19,
+      "lat": 22.33,
+      "label": "HONG KONG",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "kowloon",
+     "label": "Kowloon",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fro",
+   "cam": [
+    114,
+    19.8,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "fro1",
+     "text": "Hong Kong era de los británicos, pero dentro quedó un trocito que seguía siendo de China.",
+     "keys": [
+      "Hong",
+      "Kong",
+      "británicos,",
+      "trocito",
+      "China."
+     ]
+    },
+    {
+     "id": "fro2",
+     "text": "China no podía mandar allí, y los británicos preferían no meterse.",
+     "keys": [
+      "China",
+      "británicos",
+      "meterse."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "HONG KONG",
+    "countries": [
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 114.19,
+      "lat": 22.33,
+      "label": "KOWLOON",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1898",
+      "headline": "Un trozo de China dentro",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "fro1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El hueco en el mapa",
+     "src": "ANIMACIÓN G24",
+     "titulo": "HONG KONG, BRITÁNICO",
+     "sub": "Menos un fuerte chino",
+     "flags": [
+      "gb"
+     ],
+     "sellos": [
+      {
+       "text": "1898",
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "scene": "garita",
+     "label": "Ni uno ni otro",
+     "src": "ANIMACIÓN G24",
+     "a": "gb",
+     "b": "cn",
+     "who": "soldado_uk14",
+     "who2": "soldado_azul",
+     "na": "Reino Unido",
+     "nb": "China",
+     "at": {
+      "line": "fro2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ciu",
+   "cam": [
+    114,
+    20,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "ciu1",
+     "text": "Así que la gente construyó sin permiso: piso sobre piso, pegados, casi sin luz.",
+     "keys": [
+      "sin",
+      "permiso:",
+      "luz."
+     ]
+    },
+    {
+     "id": "ciu2",
+     "text": "Durante años mandaron las mafias, con juego y drogas.",
+     "keys": [
+      "mafias,",
+      "juego",
+      "drogas."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "KOWLOON",
+    "countries": [
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 114.19,
+      "lat": 22.33,
+      "label": "KOWLOON",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "KOWLOON",
+      "headline": "Piso sobre piso, sin permiso",
+      "note5": "Fuente: History Hit",
+      "at": {
+       "line": "ciu1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS 50 A 70",
+      "headline": "El barrio de las mafias",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "ciu2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "kowloon",
+     "label": "Pisos y más pisos",
+     "src": "ANIMACIÓN G24",
+     "text": "33.000 vecinos"
+    },
+    {
+     "scene": "lista",
+     "label": "Sin control",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "QUIÉN MANDA",
+     "filas": [
+      [
+       "Policía: poco",
+       0.5
+      ],
+      [
+       "Mafias: mucho",
+       1.6
+      ]
+     ],
+     "at": {
+      "line": "ciu2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    114,
+    20,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "En mil novecientos ochenta y siete, los dos países se pusieron de acuerdo para tirarla.",
+     "keys": [
+      "1987,",
+      "2",
+      "tirarla."
+     ],
+     "caption": "En 1987, los 2 países se pusieron de acuerdo para tirarla."
+    },
+    {
+     "id": "fin2",
+     "text": "Hoy, donde estaba todo aquello, hay un parque.",
+     "keys": [
+      "Hoy,",
+      "parque."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "KOWLOON",
+    "countries": [
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 114.19,
+      "lat": 22.33,
+      "label": "KOWLOON",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1987",
+      "headline": "Se acabó: la derriban",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Ahora es un parque",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "fin2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El acuerdo",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ORDEN DE DERRIBO",
+     "sub": "China y Reino Unido, de acuerdo",
+     "flags": [
+      "gb",
+      "cn"
+     ],
+     "sellos": [
+      {
+       "text": "SE TIRA",
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "scene": "kowloon",
+     "label": "Hoy es un parque",
+     "src": "ANIMACIÓN G24",
+     "parque": true,
+     "text": "Parque desde 1995",
+     "at": {
+      "line": "fin2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    114,
+    20.4,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú habrías vivido allí? Te leo en comentarios.",
+     "keys": [
+      "vivido",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "HONG KONG",
+    "countries": [
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 114.19,
+      "lat": 22.33,
+      "label": "HONG KONG",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Habrías vivido allí?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "kowloon",
+     "label": "Kowloon",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏙️ 33.000 personas vivían en unos 4 campos de fútbol, y nadie mandaba allí.\n\n• Hong Kong era británico, pero dentro quedó un trocito de China: Kowloon\n• Ni unos ni otros mandaban, así que se construyó sin permiso y durante años mandaron las mafias\n• En 1987 acordaron tirarla. Hoy es un parque\n\n¿Tú habrías vivido allí? 👇\n\nFuentes: Wikipedia, History Hit. Animaciones: G24.\n#hongkong #kowloon #china #historia #g24",
+ "cover_text": [
+  "HONG KONG",
+  "LA CIUDAD",
+  "SIN LEY"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

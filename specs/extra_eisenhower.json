@@ -52,7 +52,7 @@
      "scene": "desfile",
      "label": "Madrid, diciembre de 1959",
      "src": "ANIMACIÓN G24",
-     "a": "eisenhower",
+     "a": "dwight_eisenhower",
      "b": "franco_mayor",
      "fa": "us",
      "fb": "es"
@@ -153,7 +153,7 @@
      "scene": "atril",
      "label": "Eisenhower",
      "src": "ANIMACIÓN G24",
-     "who": "eisenhower",
+     "who": "dwight_eisenhower",
      "fondo": "us",
      "at": {
       "line": "no2",
@@ -260,7 +260,7 @@
      "src": "ANIMACIÓN G24",
      "a": "us",
      "b": "es",
-     "who": "eisenhower",
+     "who": "dwight_eisenhower",
      "who2": "franco_mayor",
      "na": "EE. UU.",
      "nb": "España"
@@ -270,7 +270,7 @@
      "label": "21 de diciembre de 1959",
      "src": "ANIMACIÓN G24",
      "text": "Casi un millón de personas",
-     "a": "eisenhower",
+     "a": "dwight_eisenhower",
      "b": "franco_mayor",
      "fa": "us",
      "fb": "es",
@@ -445,7 +445,7 @@
      "scene": "desfile",
      "label": "Madrid, 1959",
      "src": "ANIMACIÓN G24",
-     "a": "eisenhower",
+     "a": "dwight_eisenhower",
      "b": "franco_mayor",
      "fa": "us",
      "fb": "es"
@@ -462,7 +462,7 @@
  ],
  "cover_cast": [
   {
-   "who": "eisenhower",
+   "who": "dwight_eisenhower",
    "x": 300,
    "gest": "saluda"
   },
