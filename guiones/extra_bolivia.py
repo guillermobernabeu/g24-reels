@@ -23,7 +23,7 @@ GUION = {
                  title("Una guerra por diez centavos", "Fuentes: eju.tv · Wikipedia", "1878 – 1883")),
                L("Hubo guerra, ganó Chile, y Bolivia se quedó sin mar.", ["guerra,", "Chile,", "Bolivia", "mar."])]),
         story("arm", "Lago Titicaca", [-69.2, -16.2, 3600], ["bo", "pe"], [pin(TIT, "TITICACA")],
-              [sc("lago", "Lago Titicaca", text="A 3.800 metros de altura"), sc("marcha", "Día del Mar, 23 de marzo", at("arm2"), flag="bo", text="Día del Mar")],
+              [sc("barcos", "La Armada de Bolivia", flag="bo"), sc("lago", "Lago Titicaca", at("arm1", "Titicaca,"), text="A 3.800 metros de altura"), sc("marcha", "Día del Mar, 23 de marzo", at("arm2"), flag="bo", text="Día del Mar")],
               [L("Aun así, conserva la Armada. Navega por ríos y por el lago Titicaca, a tres mil ochocientos metros de altura.", ["Armada.", "Titicaca,", "3.800", "metros"], "Aun así, conserva la Armada. Navega por ríos y por el lago Titicaca, a 3.800 metros de altura.",
                  title("Barcos a 3.800 metros de altura", "Fuentes: BBC Mundo · Foreign Policy", "HOY")),
                L("Y cada veintitrés de marzo celebra el Día del Mar.", ["23", "marzo", "Mar."], "Y cada 23 de marzo celebra el Día del Mar.")]),

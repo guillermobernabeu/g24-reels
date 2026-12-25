@@ -341,10 +341,21 @@
    ],
    "media": [
     {
+     "scene": "barcos",
+     "label": "La Armada de Bolivia",
+     "src": "ANIMACIÓN G24",
+     "flag": "bo"
+    },
+    {
      "scene": "lago",
      "label": "Lago Titicaca",
      "src": "ANIMACIÓN G24",
-     "text": "A 3.800 metros de altura"
+     "text": "A 3.800 metros de altura",
+     "at": {
+      "line": "arm1",
+      "off": 0.0,
+      "word": "Titicaca,"
+     }
     },
     {
      "scene": "marcha",
@@ -537,5 +548,6 @@
    "x": 540,
    "gest": "explica"
   }
- ]
+ ],
+ "voz": "lucia"
 }
