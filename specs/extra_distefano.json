@@ -1,0 +1,409 @@
+{
+ "name": "extra_distefano",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -68,
+    5,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "A la estrella del Real Madrid la secuestraron en su hotel. Y no pidieron dinero.",
+     "keys": [
+      "estrella",
+      "Real",
+      "secuestraron",
+      "dinero."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "VE",
+      "flag": "ve",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -66.9,
+      "lat": 10.49,
+      "label": "CARACAS",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "caracas",
+     "label": "Madrugada del 24 de agosto",
+     "src": "ANIMACIÓN G24",
+     "sale": 1.8
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hot",
+   "cam": [
+    -68,
+    5,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "hot1",
+     "text": "Era Alfredo Di Stéfano. El Madrid estaba de gira en Venezuela, en agosto del sesenta y tres.",
+     "keys": [
+      "Alfredo",
+      "Di",
+      "Stéfano.",
+      "Venezuela,"
+     ],
+     "caption": "Era Alfredo Di Stéfano. El Madrid estaba de gira en Venezuela, en agosto del 63."
+    },
+    {
+     "id": "hot2",
+     "text": "De madrugada, unos hombres dijeron que eran policías y se lo llevaron.",
+     "keys": [
+      "madrugada,",
+      "policías",
+      "llevaron."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CARACAS",
+    "countries": [
+     {
+      "code": "VE",
+      "flag": "ve",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -66.9,
+      "lat": 10.49,
+      "label": "CARACAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AGOSTO 1963",
+      "headline": "De gira en Venezuela",
+      "note5": "Fuente: BBC Mundo",
+      "at": {
+       "line": "hot1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Alfredo Di Stéfano",
+     "src": "ANIMACIÓN G24",
+     "who": "alfredo_di_stefano",
+     "fondo": "liso"
+    },
+    {
+     "scene": "caracas",
+     "label": "Hotel Potomac",
+     "src": "ANIMACIÓN G24",
+     "sale": 2,
+     "text": "Falsos policías",
+     "at": {
+      "line": "hot2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fal",
+   "cam": [
+    -68,
+    5,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "fal1",
+     "text": "Eran guerrilleros. Querían salir en todos los periódicos del mundo, y lo consiguieron.",
+     "keys": [
+      "guerrilleros.",
+      "periódicos",
+      "mundo,",
+      "consiguieron."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "VENEZUELA",
+    "countries": [
+     {
+      "code": "VE",
+      "flag": "ve",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -66.9,
+      "lat": 10.49,
+      "label": "CARACAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "GUERRILLA FALN",
+      "headline": "Querían publicidad",
+      "note5": "Fuente: BBC Mundo",
+      "at": {
+       "line": "fal1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "En todas las portadas",
+     "src": "ANIMACIÓN G24",
+     "titulo": "¿DÓNDE ESTÁ?",
+     "sello": "SECUESTRADO",
+     "sello_t": 1.6,
+     "tachar": false
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "lib",
+   "cam": [
+    -68,
+    5,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "lib1",
+     "text": "Miles de policías lo buscaron. Y a los dos días lo soltaron, sin un rasguño.",
+     "keys": [
+      "Miles",
+      "policías",
+      "soltaron,",
+      "rasguño."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CARACAS",
+    "countries": [
+     {
+      "code": "VE",
+      "flag": "ve",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -66.9,
+      "lat": 10.49,
+      "label": "CARACAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "26 AGOSTO 1963",
+      "headline": "Libre y sin un rasguño",
+      "note5": "Fuente: El Observador",
+      "at": {
+       "line": "lib1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Casi tres días",
+     "src": "ANIMACIÓN G24",
+     "who": "alfredo_di_stefano",
+     "titulo": "EL SECUESTRO",
+     "filas": [
+      [
+       "Sábado: se lo llevan",
+       0.3
+      ],
+      [
+       "Domingo: lo buscan",
+       1.3
+      ],
+      [
+       "Lunes: libre",
+       2.4
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -68,
+    5,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías esta historia? Te leo en comentarios.",
+     "keys": [
+      "Conocías",
+      "historia?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "VENEZUELA",
+    "countries": [
+     {
+      "code": "VE",
+      "flag": "ve",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -66.9,
+      "lat": 10.49,
+      "label": "CARACAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "caracas",
+     "label": "¿Conocías la historia?",
+     "src": "ANIMACIÓN G24",
+     "sale": 1.4
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "⚽ A la estrella del Real Madrid la secuestraron en su hotel. Y no pidieron dinero.\n\n• Fue en Caracas, la madrugada del 24 de agosto de 1963, durante una gira\n• Se hicieron pasar por policías. Eran de la guerrilla FALN y buscaban publicidad\n• Miles de policías lo buscaron. Lo soltaron el lunes 26, ileso\n\n¿Conocías la historia? 👇\n\nFuentes: BBC Mundo, El Observador. Caricaturas y animaciones: G24.\n#distefano #realmadrid #futbol #historia #g24",
+ "cover_text": [
+  "CARACAS, 1963",
+  "SECUESTRARON",
+  "A DI STÉFANO"
+ ],
+ "cover_cast": [
+  {
+   "who": "alfredo_di_stefano",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

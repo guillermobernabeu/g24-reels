@@ -1,0 +1,431 @@
+{
+ "name": "extra_tabarca",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    3,
+    38,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Esta isla española se llenó con cautivos rescatados. Y todos venían de otra isla.",
+     "keys": [
+      "isla",
+      "cautivos",
+      "rescatados.",
+      "otra"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.48,
+      "lat": 38.17,
+      "label": "TABARCA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "tabarca",
+     "label": "Nueva Tabarca, Alicante",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ori",
+   "cam": [
+    5,
+    37.5,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "ori1",
+     "text": "Eran familias de Génova que pescaban coral en Tabarka, una isla de Túnez.",
+     "keys": [
+      "Génova",
+      "coral",
+      "Tabarka,",
+      "Túnez."
+     ]
+    },
+    {
+     "id": "ori2",
+     "text": "Los capturaron, y acabaron presos en Argel durante años.",
+     "keys": [
+      "capturaron,",
+      "presos",
+      "Argel"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "TABARKA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "TN",
+      "flag": "tn",
+      "at": 0.75
+     },
+     {
+      "code": "DZ",
+      "flag": "dz",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 8.76,
+      "lat": 36.96,
+      "label": "TABARKA",
+      "at": 0.1
+     },
+     {
+      "lon": 3.06,
+      "lat": 36.75,
+      "label": "ARGEL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SIGLO XVIII",
+      "headline": "Pescadores de coral",
+      "note5": "Fuente: Ayuntamiento de Alicante",
+      "at": {
+       "line": "ori1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tabarca",
+     "label": "La otra Tabarca",
+     "src": "ANIMACIÓN G24",
+     "text": "Pescadores de coral"
+    },
+    {
+     "scene": "lista",
+     "label": "Su viaje",
+     "src": "ANIMACIÓN G24",
+     "who": "pescador",
+     "titulo": "EL VIAJE",
+     "filas": [
+      [
+       "De Génova",
+       0.2
+      ],
+      [
+       "A Túnez",
+       0.8
+      ],
+      [
+       "Presos en Argel",
+       1.6
+      ]
+     ],
+     "at": {
+      "line": "ori2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rey",
+   "cam": [
+    2,
+    38.4,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "rey1",
+     "text": "El rey Carlos Tercero pagó el rescate de más de trescientos. Y les dio esta isla vacía, frente a Alicante.",
+     "keys": [
+      "Carlos",
+      "rescate",
+      "300.",
+      "Alicante."
+     ],
+     "caption": "El rey Carlos III pagó el rescate de más de 300. Y les dio esta isla vacía, frente a Alicante."
+    }
+   ],
+   "elements": {
+    "pill": "ALICANTE",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "DZ",
+      "flag": "dz",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 3.06,
+      "lat": 36.75,
+      "label": "ARGEL",
+      "at": 0.1
+     },
+     {
+      "lon": -0.48,
+      "lat": 38.17,
+      "label": "NUEVA TABARCA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1769",
+      "headline": "Una isla para ellos",
+      "note5": "Fuente: Cátedra Naval",
+      "at": {
+       "line": "rey1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tabarca",
+     "label": "El rescate",
+     "src": "ANIMACIÓN G24",
+     "who": "carlos_iii",
+     "text": "Hacia 1769"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    2,
+    38.2,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "La llamaron Nueva Tabarca, como la suya. Y hoy sus vecinos aún tienen apellidos de Génova.",
+     "keys": [
+      "Nueva",
+      "Tabarca,",
+      "apellidos",
+      "Génova."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ALICANTE",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.48,
+      "lat": 38.17,
+      "label": "NUEVA TABARCA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Apellidos de Génova",
+      "note5": "Fuente: Barceló Guía",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tabarca",
+     "label": "Le pusieron el mismo nombre",
+     "src": "ANIMACIÓN G24",
+     "barcas": false,
+     "text": "Nueva Tabarca"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    3,
+    38,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Has estado en Tabarca? Te leo en comentarios.",
+     "keys": [
+      "estado",
+      "Tabarca?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ALICANTE",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.48,
+      "lat": 38.17,
+      "label": "TABARCA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Has estado?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "tabarca",
+     "label": "¿Has estado?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏝️ Esta isla española se llenó con cautivos rescatados. Y todos venían de otra isla.\n\n• Eran familias de Génova que pescaban coral en Tabarka, una isla de Túnez\n• Acabaron cautivas en Argel, hasta que Carlos III pagó su rescate hacia 1769\n• Les dio una isla vacía frente a Alicante, y la llamaron Nueva Tabarca\n• Muchos vecinos conservan apellidos genoveses\n\n¿Has estado? 👇\n\nFuentes: Ayuntamiento de Alicante, Cátedra Naval, Barceló Guía. Caricaturas y animaciones: G24.\n#tabarca #alicante #islas #historia #g24",
+ "cover_text": [
+  "TABARCA, ALICANTE",
+  "LA ISLA POBLADA",
+  "CON CAUTIVOS RESCATADOS"
+ ],
+ "cover_cast": [
+  {
+   "who": "carlos_iii",
+   "x": 540,
+   "gest": "saluda"
+  }
+ ]
+}

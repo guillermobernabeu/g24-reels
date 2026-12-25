@@ -1,0 +1,425 @@
+{
+ "name": "extra_chipre",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    33.2,
+    37,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En este trozo del Reino Unido no se paga en libras. Se paga en euros.",
+     "keys": [
+      "Reino",
+      "Unido",
+      "libras.",
+      "euros."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "CY",
+      "flag": "cy",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 32.97,
+      "lat": 34.6,
+      "label": "AKROTIRI",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "chipre",
+     "label": "En la isla de Chipre",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ind",
+   "cam": [
+    33,
+    38,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "ind1",
+     "text": "Chipre fue colonia británica hasta mil novecientos sesenta.",
+     "keys": [
+      "Chipre",
+      "colonia",
+      "1960."
+     ],
+     "caption": "Chipre fue colonia británica hasta 1960."
+    },
+    {
+     "id": "ind2",
+     "text": "Se hizo independiente, pero Londres se quedó con dos trozos para sus bases militares.",
+     "keys": [
+      "independiente,",
+      "Londres",
+      "dos",
+      "bases"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CHIPRE",
+    "countries": [
+     {
+      "code": "CY",
+      "flag": "cy",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 33.37,
+      "lat": 35.17,
+      "label": "NICOSIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1960",
+      "headline": "Independientes, casi",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "ind1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Año 1960",
+     "src": "ANIMACIÓN G24",
+     "titulo": "INDEPENDENCIA",
+     "sub": "Chipre, 1960",
+     "flags": [
+      "cy",
+      "gb"
+     ],
+     "sellos": [
+      {
+       "text": "MENOS 2 TROZOS",
+       "t": 2.2
+      }
+     ]
+    },
+    {
+     "scene": "chipre",
+     "label": "Las dos bases",
+     "src": "ANIMACIÓN G24",
+     "text": "254 kilómetros cuadrados",
+     "at": {
+      "line": "ind2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "viv",
+   "cam": [
+    33.2,
+    37.4,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "viv1",
+     "text": "Y dentro de esas bases quedaron pueblos. Así que miles de chipriotas viven en suelo británico.",
+     "keys": [
+      "dentro",
+      "pueblos.",
+      "miles",
+      "británico."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CHIPRE",
+    "countries": [
+     {
+      "code": "CY",
+      "flag": "cy",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 32.97,
+      "lat": 34.6,
+      "label": "AKROTIRI",
+      "at": 0.1
+     },
+     {
+      "lon": 33.73,
+      "lat": 34.99,
+      "label": "DHEKELIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AKROTIRI Y DHEKELIA",
+      "headline": "Vecinos en suelo británico",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "viv1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Cómo es por dentro",
+     "src": "ANIMACIÓN G24",
+     "who": "marino_uk",
+     "titulo": "LAS BASES",
+     "filas": [
+      [
+       "Suelo británico",
+       0.3
+      ],
+      [
+       "Pueblos chipriotas",
+       1.6
+      ],
+      [
+       "Moneda: el euro",
+       3.2
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mil",
+   "cam": [
+    33.5,
+    36.5,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "mil1",
+     "text": "¿Y para qué las quieren? Desde allí vigilan todo Oriente Medio.",
+     "keys": [
+      "para",
+      "vigilan",
+      "Oriente",
+      "Medio."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CHIPRE",
+    "countries": [
+     {
+      "code": "CY",
+      "flag": "cy",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 32.97,
+      "lat": 34.6,
+      "label": "AKROTIRI",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "BASES MILITARES",
+      "headline": "Con vistas a Oriente Medio",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "mil1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "chipre",
+     "label": "Mirando a Oriente Medio",
+     "src": "ANIMACIÓN G24",
+     "text": "Base de Akrotiri"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    33.2,
+    37,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Deberían devolverlas a Chipre? Te leo en comentarios.",
+     "keys": [
+      "devolverlas",
+      "Chipre?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CHIPRE",
+    "countries": [
+     {
+      "code": "CY",
+      "flag": "cy",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 32.97,
+      "lat": 34.6,
+      "label": "AKROTIRI",
+      "at": 0.1
+     },
+     {
+      "lon": 33.73,
+      "lat": 34.99,
+      "label": "DHEKELIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Deberían devolverlas?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "chipre",
+     "label": "¿De quién debería ser?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🇨🇾 En este trozo del Reino Unido no se paga en libras. Se paga en euros.\n\n• Chipre se hizo independiente en 1960, pero Londres se quedó con dos zonas: Akrotiri y Dhekelia, 254 km²\n• Son suelo británico, y dentro viven miles de chipriotas\n• Desde allí el Reino Unido vigila Oriente Medio\n\n¿Deberían devolverlas? 👇\n\nFuentes: Wikipedia, Store norske leksikon. Caricaturas y animaciones: G24.\n#chipre #reinounido #fronteras #geografia #g24",
+ "cover_text": [
+  "CHIPRE",
+  "ES REINO UNIDO",
+  "Y SE PAGA EN EUROS"
+ ],
+ "cover_cast": [
+  {
+   "who": "marino_uk",
+   "x": 540,
+   "gest": "saluda"
+  }
+ ]
+}
