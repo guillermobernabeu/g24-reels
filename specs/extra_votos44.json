@@ -1,0 +1,485 @@
+{
+ "name": "extra_votos44",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -4.8,
+    38.4,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Doce mil votaron que no querían ser españoles. Y cuarenta y cuatro, que sí.",
+     "keys": [
+      "12.000",
+      "no",
+      "españoles.",
+      "44,"
+     ],
+     "caption": "12.000 votaron que no querían ser españoles. Y 44, que sí."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.35,
+      "lat": 36.14,
+      "label": "GIBRALTAR",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "recuento",
+     "label": "Gibraltar, 1967",
+     "src": "ANIMACIÓN G24",
+     "a": [
+      "Con el Reino Unido",
+      12138
+     ],
+     "b": [
+      "Con España",
+      44
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "por",
+   "cam": [
+    -4.8,
+    38.2,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "por1",
+     "text": "Franco quería recuperar Gibraltar, y llevaba años presionando.",
+     "keys": [
+      "Franco",
+      "recuperar",
+      "Gibraltar,",
+      "presionando."
+     ]
+    },
+    {
+     "id": "por2",
+     "text": "Los británicos respondieron con una pregunta a los vecinos: ¿con ellos o con España?",
+     "keys": [
+      "británicos",
+      "pregunta",
+      "vecinos:",
+      "España?"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GIBRALTAR",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.35,
+      "lat": 36.14,
+      "label": "GIBRALTAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS 60",
+      "headline": "Franco quiere el Peñón",
+      "note5": "Fuente: Gobierno de Gibraltar",
+      "at": {
+       "line": "por1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Francisco Franco",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor"
+    },
+    {
+     "scene": "penon",
+     "label": "La respuesta de Londres",
+     "src": "ANIMACIÓN G24",
+     "flag": "gb",
+     "at": {
+      "line": "por2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "vot",
+   "cam": [
+    -4.8,
+    38.2,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "vot1",
+     "text": "Votó casi todo el mundo. Doce mil ciento treinta y ocho papeletas a un lado, y cuarenta y cuatro al otro.",
+     "keys": [
+      "todo",
+      "12.138",
+      "44"
+     ],
+     "caption": "Votó casi todo el mundo. 12.138 papeletas a un lado, y 44 al otro."
+    }
+   ],
+   "elements": {
+    "pill": "GIBRALTAR",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.35,
+      "lat": 36.14,
+      "label": "GIBRALTAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "10 SEP 1967",
+      "headline": "12.138 contra 44",
+      "note5": "Fuente: Gobierno de Gibraltar",
+      "at": {
+       "line": "vot1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "recuento",
+     "label": "10 de septiembre de 1967",
+     "src": "ANIMACIÓN G24",
+     "a": [
+      "Con el Reino Unido",
+      12138
+     ],
+     "b": [
+      "Con España",
+      44
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ver",
+   "cam": [
+    -4.8,
+    38.2,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "ver1",
+     "text": "Dos años después, Franco cerró la verja. Y muchas familias se quedaron partidas.",
+     "keys": [
+      "Franco",
+      "cerró",
+      "verja.",
+      "familias"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GIBRALTAR",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.35,
+      "lat": 36.14,
+      "label": "GIBRALTAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1969",
+      "headline": "Y cerró la verja",
+      "note5": "Fuente: The Diplomat in Spain",
+      "at": {
+       "line": "ver1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "verja",
+     "label": "La verja, cerrada",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "dia",
+   "cam": [
+    -4.8,
+    38.2,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "dia1",
+     "text": "Hoy, el día de aquella votación es la fiesta nacional de Gibraltar.",
+     "keys": [
+      "día",
+      "votación",
+      "fiesta",
+      "Gibraltar."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GIBRALTAR",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.35,
+      "lat": 36.14,
+      "label": "GIBRALTAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CADA AÑO",
+      "headline": "Y ahora es su fiesta",
+      "note5": "Fuente: Gobierno de Gibraltar",
+      "at": {
+       "line": "dia1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "penon",
+     "label": "10 de septiembre",
+     "src": "ANIMACIÓN G24",
+     "flag": "gb",
+     "text": "Fiesta nacional: 10 de septiembre"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -4.8,
+    38.4,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Qué crees que votarían hoy? Te leo en comentarios.",
+     "keys": [
+      "votarían",
+      "hoy?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GIBRALTAR",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.35,
+      "lat": 36.14,
+      "label": "GIBRALTAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Qué votarían hoy?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "recuento",
+     "label": "¿Y hoy?",
+     "src": "ANIMACIÓN G24",
+     "a": [
+      "Con el Reino Unido",
+      12138
+     ],
+     "b": [
+      "Con España",
+      44
+     ]
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🗳️ 12.000 votaron que no querían ser españoles. Y 44, que sí.\n\n• El 10 de septiembre de 1967, Gibraltar votó si seguía con el Reino Unido o pasaba a España\n• Resultado: 12.138 contra 44\n• En 1969, la España de Franco cerró la verja\n• Hoy el 10 de septiembre es la fiesta nacional de Gibraltar\n\n¿Qué crees que votarían hoy? 👇\n\nFuentes: Gobierno de Gibraltar, Wikipedia, The Diplomat in Spain. Caricaturas y animaciones: G24.\n#gibraltar #franco #historia #españa #g24",
+ "cover_text": [
+  "GIBRALTAR, 1967",
+  "44 VOTOS",
+  "PARA ESPAÑA"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_mayor",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

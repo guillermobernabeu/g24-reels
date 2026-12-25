@@ -1,0 +1,432 @@
+{
+ "name": "extra_saatse",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    29,
+    55.4,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En esta carretera no te podías parar. Porque durante un kilómetro, estabas en Rusia.",
+     "keys": [
+      "carretera",
+      "parar.",
+      "kilómetro,",
+      "Rusia."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "EE",
+      "flag": "ee",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 27.72,
+      "lat": 57.9,
+      "label": "SAATSE",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "saatse",
+     "label": "La carretera de Saatse",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "don",
+   "cam": [
+    29,
+    55.4,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "don1",
+     "text": "Une dos pueblos de Estonia. Pero en medio hay un trozo de Rusia con forma de bota.",
+     "keys": [
+      "2",
+      "Estonia.",
+      "Rusia",
+      "bota."
+     ],
+     "caption": "Une 2 pueblos de Estonia. Pero en medio hay un trozo de Rusia con forma de bota."
+    }
+   ],
+   "elements": {
+    "pill": "ESTONIA",
+    "countries": [
+     {
+      "code": "EE",
+      "flag": "ee",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 27.72,
+      "lat": 57.9,
+      "label": "SAATSE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ESTONIA",
+      "headline": "La bota de Saatse",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "don1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "saatse",
+     "label": "Un trozo de Rusia en medio",
+     "src": "ANIMACIÓN G24",
+     "text": "La bota de Saatse"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "reg",
+   "cam": [
+    29,
+    55.4,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "reg1",
+     "text": "Se podía pasar en coche y sin visado. Pero nada de ir andando, ni de parar, ni de bajarse.",
+     "keys": [
+      "coche",
+      "visado.",
+      "andando,",
+      "parar,"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTONIA",
+    "countries": [
+     {
+      "code": "EE",
+      "flag": "ee",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 27.72,
+      "lat": 57.9,
+      "label": "SAATSE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LAS NORMAS",
+      "headline": "Pasa, pero no pares",
+      "note5": "Fuente: Policía de Estonia",
+      "at": {
+       "line": "reg1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Las normas",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "LAS NORMAS",
+     "filas": [
+      [
+       "Pasar en coche: sí",
+       0.5
+      ],
+      [
+       "Ir andando: no",
+       2
+      ],
+      [
+       "Parar o bajarse: no",
+       3.2
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cie",
+   "cam": [
+    29,
+    55.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "cie1",
+     "text": "En octubre de dos mil veinticinco, los guardias vieron allí más soldados rusos de lo normal.",
+     "keys": [
+      "2025,",
+      "guardias",
+      "soldados",
+      "rusos"
+     ],
+     "caption": "En octubre de 2025, los guardias vieron allí más soldados rusos de lo normal."
+    },
+    {
+     "id": "cie2",
+     "text": "Y Estonia cortó la carretera. Ahora toca dar un rodeo.",
+     "keys": [
+      "Estonia",
+      "cortó",
+      "rodeo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTONIA",
+    "countries": [
+     {
+      "code": "EE",
+      "flag": "ee",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 27.72,
+      "lat": 57.9,
+      "label": "SAATSE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "10 OCT 2025",
+      "headline": "Más soldados de lo normal",
+      "note5": "Fuente: RFE/RL",
+      "at": {
+       "line": "cie1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "saatse",
+     "label": "Octubre de 2025",
+     "src": "ANIMACIÓN G24",
+     "cierre": true,
+     "text": "10 de octubre de 2025"
+    },
+    {
+     "scene": "periodico",
+     "label": "La carretera, cortada",
+     "src": "ANIMACIÓN G24",
+     "titulo": "CARRETERA CORTADA",
+     "sello": "CERRADO",
+     "sello_t": 1.2,
+     "tachar": false,
+     "at": {
+      "line": "cie2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    29,
+    55.4,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú habrías pasado por ahí? Te leo en comentarios.",
+     "keys": [
+      "pasado",
+      "ahí?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTONIA",
+    "countries": [
+     {
+      "code": "EE",
+      "flag": "ee",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 27.72,
+      "lat": 57.9,
+      "label": "SAATSE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Habrías pasado?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "saatse",
+     "label": "¿Habrías pasado?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚗 En esta carretera no te podías parar. Porque durante un kilómetro, estabas en Rusia.\n\n• Une pueblos de Estonia, pero atraviesa un trozo de Rusia llamado la bota de Saatse\n• Se podía cruzar en coche, sin parar, sin bajarse y sin ir andando\n• El 10 de octubre de 2025, Estonia la cortó al ver más soldados rusos de lo normal\n\n¿Tú habrías pasado por ahí? 👇\n\nFuentes: Policía de Estonia, RFE/RL, Wikipedia. Animaciones: G24.\n#estonia #rusia #fronteras #geografia #g24",
+ "cover_text": [
+  "ESTONIA Y RUSIA",
+  "PROHIBIDO PARAR",
+  "UN KILÓMETRO DE RUSIA"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "senala"
+  }
+ ]
+}

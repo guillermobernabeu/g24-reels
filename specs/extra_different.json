@@ -1,0 +1,413 @@
+{
+ "name": "extra_different",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Todos creen que «Spain is different» lo inventó Fraga. Y no.",
+     "keys": [
+      "Todos",
+      "different»",
+      "Fraga.",
+      "no."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "ESPAÑA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "cartel",
+     "label": "El lema más famoso",
+     "src": "ANIMACIÓN G24",
+     "who": "fraga_traje"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fra",
+   "cam": [
+    -3.7,
+    39.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "fra1",
+     "text": "Manuel Fraga era el ministro de Turismo de Franco, en los años sesenta.",
+     "keys": [
+      "Fraga",
+      "Turismo",
+      "Franco,",
+      "60."
+     ],
+     "caption": "Manuel Fraga era el ministro de Turismo de Franco, en los años 60."
+    },
+    {
+     "id": "fra2",
+     "text": "España se llenó de turistas, y la frase se quedó pegada a él.",
+     "keys": [
+      "turistas,",
+      "frase",
+      "pegada"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1962 – 1969",
+      "headline": "El ministro del turismo",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "fra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Los años del turismo",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_mayor",
+     "b": "fraga_traje",
+     "na": "Franco",
+     "nb": "Manuel Fraga"
+    },
+    {
+     "scene": "benidorm",
+     "label": "Llegan los turistas",
+     "src": "ANIMACIÓN G24",
+     "at": {
+      "line": "fra2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "car",
+   "cam": [
+    -3.7,
+    39.4,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "car1",
+     "text": "Pero la frase es más vieja. Ya salía en unos carteles de mil novecientos treinta y dos.",
+     "keys": [
+      "vieja.",
+      "carteles",
+      "1932."
+     ],
+     "caption": "Pero la frase es más vieja. Ya salía en unos carteles de 1932."
+    },
+    {
+     "id": "car2",
+     "text": "Era la República. Y después de la guerra, la dictadura siguió usándola.",
+     "keys": [
+      "República.",
+      "guerra,",
+      "dictadura",
+      "usándola."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1932",
+      "headline": "Treinta años antes",
+      "note5": "Fuente: Barcelona Metropolitan",
+      "at": {
+       "line": "car1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cartel",
+     "label": "Carteles de los años treinta",
+     "src": "ANIMACIÓN G24",
+     "ano": "1932"
+    },
+    {
+     "scene": "cartel",
+     "label": "Luis Bolín",
+     "src": "ANIMACIÓN G24",
+     "who": "luis_bolin",
+     "ano": "Años 40",
+     "at": {
+      "line": "car2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rec",
+   "cam": [
+    -3.7,
+    39.4,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "rec1",
+     "text": "O sea, que Fraga no la inventó. Como mucho, la volvió a poner de moda.",
+     "keys": [
+      "Fraga",
+      "no",
+      "inventó.",
+      "moda."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1964",
+      "headline": "La puso de moda",
+      "note5": "Fuentes: La Marea · Reina Sofía",
+      "at": {
+       "line": "rec1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cartel",
+     "label": "Fraga la recupera",
+     "src": "ANIMACIÓN G24",
+     "who": "fraga_traje",
+     "ano": "1964"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú crees que España es diferente? Te leo en comentarios.",
+     "keys": [
+      "España",
+      "diferente?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Es diferente?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cartel",
+     "label": "¿Sigue valiendo?",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🌞 Todos creen que «Spain is different» lo inventó Fraga. Y no.\n\n• Manuel Fraga fue ministro de Información y Turismo de Franco entre 1962 y 1969\n• Pero la frase ya aparecía en unos carteles de 1932, en plena República, según una investigación\n• La dictadura la usó después de la guerra, y Fraga la recuperó en los 60\n\n¿Tú crees que España es diferente? 👇\n\nFuentes: Público, Barcelona Metropolitan, La Marea, Museo Reina Sofía. Caricaturas y animaciones: G24.\n#spainisdifferent #turismo #fraga #historia #g24",
+ "cover_text": [
+  "ESPAÑA",
+  "SPAIN IS DIFFERENT",
+  "NO LO INVENTÓ FRAGA"
+ ],
+ "cover_cast": [
+  {
+   "who": "fraga_traje",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}
