@@ -1,0 +1,541 @@
+{
+ "name": "extra_bolivia",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -66,
+    -18,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Bolivia no tiene mar. Pero tiene marineros, barcos y una Armada de verdad.",
+     "keys": [
+      "Bolivia",
+      "mar.",
+      "marineros,",
+      "Armada"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "BO",
+      "flag": "bo",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -69.3,
+      "lat": -15.9,
+      "label": "TITICACA",
+      "at": 0.5
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.2
+   ],
+   "media": [
+    {
+     "scene": "lago",
+     "label": "La Armada de Bolivia",
+     "src": "ANIMACIÓN G24",
+     "text": "Lago Titicaca"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cos",
+   "cam": [
+    -69.5,
+    -22,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "cos1",
+     "text": "Hace siglo y medio sí tenía costa. Allí estaba Antofagasta, que hoy es de Chile.",
+     "keys": [
+      "costa.",
+      "Antofagasta,",
+      "Chile."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ANTOFAGASTA",
+    "countries": [
+     {
+      "code": "BO",
+      "flag": "bo",
+      "at": 0.5
+     },
+     {
+      "code": "CL",
+      "flag": "cl",
+      "at": 0.75
+     },
+     {
+      "code": "PE",
+      "flag": "pe",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": -70.4,
+      "lat": -23.65,
+      "label": "ANTOFAGASTA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HASTA 1879",
+      "headline": "Bolivia tuvo salida al mar",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "cos1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "barcos",
+     "label": "Cuando Bolivia tenía costa",
+     "src": "ANIMACIÓN G24",
+     "flag": "bo",
+     "tierra": "arena"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "imp",
+   "cam": [
+    -69,
+    -21,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "imp1",
+     "text": "Todo empezó por diez centavos. Bolivia puso ese impuesto a una empresa chilena que sacaba salitre.",
+     "keys": [
+      "10",
+      "centavos.",
+      "impuesto",
+      "salitre."
+     ],
+     "caption": "Todo empezó por 10 centavos. Bolivia puso ese impuesto a una empresa chilena que sacaba salitre."
+    },
+    {
+     "id": "imp2",
+     "text": "Hubo guerra, ganó Chile, y Bolivia se quedó sin mar.",
+     "keys": [
+      "guerra,",
+      "Chile,",
+      "Bolivia",
+      "mar."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LA GUERRA",
+    "countries": [
+     {
+      "code": "BO",
+      "flag": "bo",
+      "at": 0.5
+     },
+     {
+      "code": "CL",
+      "flag": "cl",
+      "at": 0.75
+     },
+     {
+      "code": "PE",
+      "flag": "pe",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": -70.4,
+      "lat": -23.65,
+      "label": "ANTOFAGASTA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1878 – 1883",
+      "headline": "Una guerra por diez centavos",
+      "note5": "Fuentes: eju.tv · Wikipedia",
+      "at": {
+       "line": "imp1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El impuesto de 1878",
+     "src": "ANIMACIÓN G24",
+     "titulo": "10 CENTAVOS",
+     "sub": "Impuesto a una empresa chilena",
+     "flags": [
+      "bo",
+      "cl"
+     ],
+     "sellos": [
+      {
+       "text": "GUERRA",
+       "t": 3.2
+      }
+     ]
+    },
+    {
+     "scene": "fortin",
+     "label": "Antofagasta, 1879",
+     "src": "ANIMACIÓN G24",
+     "who": "",
+     "flag": "cl",
+     "text": "Costa perdida",
+     "at": {
+      "line": "imp2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "arm",
+   "cam": [
+    -69.2,
+    -16.2,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "arm1",
+     "text": "Aun así, conserva la Armada. Navega por ríos y por el lago Titicaca, a tres mil ochocientos metros de altura.",
+     "keys": [
+      "Armada.",
+      "Titicaca,",
+      "3.800",
+      "metros"
+     ],
+     "caption": "Aun así, conserva la Armada. Navega por ríos y por el lago Titicaca, a 3.800 metros de altura."
+    },
+    {
+     "id": "arm2",
+     "text": "Y cada veintitrés de marzo celebra el Día del Mar.",
+     "keys": [
+      "23",
+      "marzo",
+      "Mar."
+     ],
+     "caption": "Y cada 23 de marzo celebra el Día del Mar."
+    }
+   ],
+   "elements": {
+    "pill": "LAGO TITICACA",
+    "countries": [
+     {
+      "code": "BO",
+      "flag": "bo",
+      "at": 0.5
+     },
+     {
+      "code": "PE",
+      "flag": "pe",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -69.3,
+      "lat": -15.9,
+      "label": "TITICACA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Barcos a 3.800 metros de altura",
+      "note5": "Fuentes: BBC Mundo · Foreign Policy",
+      "at": {
+       "line": "arm1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lago",
+     "label": "Lago Titicaca",
+     "src": "ANIMACIÓN G24",
+     "text": "A 3.800 metros de altura"
+    },
+    {
+     "scene": "marcha",
+     "label": "Día del Mar, 23 de marzo",
+     "src": "ANIMACIÓN G24",
+     "flag": "bo",
+     "text": "Día del Mar",
+     "at": {
+      "line": "arm2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hay",
+   "cam": [
+    -66,
+    -18,
+    1600
+   ],
+   "lines": [
+    {
+     "id": "hay1",
+     "text": "El presidente Evo Morales llevó a Chile a los tribunales. Y en dos mil dieciocho, perdió.",
+     "keys": [
+      "Evo",
+      "Morales",
+      "Chile",
+      "2018,",
+      "perdió."
+     ],
+     "caption": "El presidente Evo Morales llevó a Chile a los tribunales. Y en 2018, perdió."
+    }
+   ],
+   "elements": {
+    "pill": "LA HAYA",
+    "countries": [
+     {
+      "code": "BO",
+      "flag": "bo",
+      "at": 0.5
+     },
+     {
+      "code": "CL",
+      "flag": "cl",
+      "at": 0.75
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "OCT 2018",
+      "headline": "La Haya da la razón a Chile",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "hay1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Evo Morales",
+     "src": "ANIMACIÓN G24",
+     "who": "evo_morales",
+     "fondo": "bo"
+    }
+   ],
+   "cast": [
+    {
+     "who": "evo_morales",
+     "at": {
+      "line": "hay1",
+      "off": 0.0,
+      "word": "Evo"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Evo Morales",
+     "role": "Presidente de Bolivia (2006 – 2019)"
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "cam": [
+    -66,
+    -18,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Debería Chile darle una salida al mar? Te leo en comentarios.",
+     "keys": [
+      "Chile",
+      "mar?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BOLIVIA",
+    "countries": [
+     {
+      "code": "BO",
+      "flag": "bo",
+      "at": 0.5
+     },
+     {
+      "code": "CL",
+      "flag": "cl",
+      "at": 0.75
+     },
+     {
+      "code": "PE",
+      "flag": "pe",
+      "at": 1.0
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Una salida al mar para Bolivia?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "lago",
+     "label": "La Armada de Bolivia",
+     "src": "ANIMACIÓN G24",
+     "who": "evo_morales"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "⚓ Bolivia no tiene mar. Pero tiene Armada.\n\n• Hasta 1879 tenía costa en el Pacífico\n• Un impuesto de 10 centavos a una empresa chilena encendió la guerra\n• Ganó Chile y Bolivia se quedó sin mar\n• Hoy su Armada navega por ríos y por el lago Titicaca\n• En 2018, La Haya dio la razón a Chile\n\n¿Debería tener una salida al mar? 👇\n\nFuentes: BBC Mundo, Foreign Policy, eju.tv, Wikipedia. Caricaturas y animaciones: G24.\n#bolivia #chile #mar #historia #geopolitica #g24",
+ "cover_text": [
+  "BOLIVIA",
+  "UNA ARMADA",
+  "SIN MAR"
+ ],
+ "cover_cast": [
+  {
+   "who": "evo_morales",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

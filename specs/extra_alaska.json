@@ -1,0 +1,530 @@
+{
+ "name": "extra_alaska",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -160,
+    62,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Alaska era de Rusia. Y se la vendió a Estados Unidos por siete millones de dólares.",
+     "keys": [
+      "Alaska",
+      "Rusia.",
+      "7",
+      "millones"
+     ],
+     "caption": "Alaska era de Rusia. Y se la vendió a Estados Unidos por 7 millones de dólares."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -152.0,
+      "lat": 64.5,
+      "label": "ALASKA",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.2
+   ],
+   "media": [
+    {
+     "scene": "pase",
+     "label": "La venta de Alaska",
+     "src": "ANIMACIÓN G24",
+     "a": "william_seward",
+     "b": "alejandro_ii",
+     "na": "Estados Unidos",
+     "nb": "Rusia",
+     "obj": "dolares",
+     "fondo": "congreso"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "por",
+   "cam": [
+    60,
+    60,
+    1200
+   ],
+   "lines": [
+    {
+     "id": "por1",
+     "text": "El zar Alejandro Segundo estaba sin dinero, después de perder la guerra de Crimea.",
+     "keys": [
+      "zar",
+      "Alejandro",
+      "dinero,",
+      "Crimea."
+     ],
+     "caption": "El zar Alejandro II estaba sin dinero, después de perder la guerra de Crimea."
+    }
+   ],
+   "elements": {
+    "pill": "RUSIA",
+    "countries": [
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 30.3,
+      "lat": 59.9,
+      "label": "SAN PETERSBURGO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1867",
+      "headline": "Un zar sin dinero",
+      "note5": "Fuentes: El Orden Mundial · BBC Mundo",
+      "at": {
+       "line": "por1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Alejandro II, zar de Rusia",
+     "src": "ANIMACIÓN G24",
+     "who": "alejandro_ii",
+     "fondo": "ru"
+    }
+   ],
+   "cast": [
+    {
+     "who": "alejandro_ii",
+     "at": {
+      "line": "por1",
+      "off": 0.0,
+      "word": "Alejandro"
+     },
+     "side": "der",
+     "gest": "duda",
+     "name": "Alejandro II",
+     "role": "Zar de Rusia"
+    }
+   ]
+  },
+  {
+   "id": "mie",
+   "cam": [
+    -150,
+    60,
+    1400
+   ],
+   "lines": [
+    {
+     "id": "mie1",
+     "text": "Y Alaska estaba lejísimos. Tenía miedo de que los británicos se la quitaran gratis.",
+     "keys": [
+      "Alaska",
+      "lejísimos.",
+      "británicos",
+      "gratis."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ALASKA",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -152.0,
+      "lat": 64.5,
+      "label": "ALASKA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "Mejor venderla que perderla",
+      "note5": "Fuente: BBC Mundo",
+      "at": {
+       "line": "mie1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cabana",
+     "label": "Una colonia muy lejana",
+     "src": "ANIMACIÓN G24",
+     "flag": "ru",
+     "text": "A miles de kilómetros"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ven",
+   "cam": [
+    -95,
+    48,
+    1200
+   ],
+   "lines": [
+    {
+     "id": "ven1",
+     "text": "El ministro William Seward la compró en mil ochocientos sesenta y siete.",
+     "keys": [
+      "William",
+      "Seward",
+      "compró",
+      "1867."
+     ],
+     "caption": "El ministro William Seward la compró en 1867."
+    },
+    {
+     "id": "ven2",
+     "text": "Se rieron de él. Decían que había comprado una nevera gigante.",
+     "keys": [
+      "rieron",
+      "nevera",
+      "gigante."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "WASHINGTON",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MAR 1867",
+      "headline": "«La locura de Seward»",
+      "note5": "Fuentes: Wikipedia · El Orden Mundial",
+      "at": {
+       "line": "ven1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El tratado de 1867",
+     "src": "ANIMACIÓN G24",
+     "titulo": "SE VENDE ALASKA",
+     "sub": "30 de marzo de 1867",
+     "flags": [
+      "ru",
+      "us"
+     ],
+     "sellos": [
+      {
+       "text": "7,2 MILLONES",
+       "t": 1.6,
+       "color": "verde"
+      }
+     ]
+    },
+    {
+     "scene": "periodico",
+     "label": "Las burlas",
+     "src": "ANIMACIÓN G24",
+     "titulo": "LA LOCURA DE SEWARD",
+     "sello": "¡UNA NEVERA!",
+     "tachar": false,
+     "sello_t": 1.6,
+     "at": {
+      "line": "ven2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "william_seward",
+     "at": {
+      "line": "ven1",
+      "off": 0.0,
+      "word": "William"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "William Seward",
+     "role": "Secretario de Estado de EE. UU."
+    }
+   ]
+  },
+  {
+   "id": "oro",
+   "cam": [
+    -150,
+    62,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "oro1",
+     "text": "Treinta años después apareció oro. Y luego, petróleo. Hoy nadie se ríe.",
+     "keys": [
+      "30",
+      "oro.",
+      "petróleo.",
+      "ríe."
+     ],
+     "caption": "30 años después apareció oro. Y luego, petróleo. Hoy nadie se ríe."
+    }
+   ],
+   "elements": {
+    "pill": "ALASKA",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -152.0,
+      "lat": 64.5,
+      "label": "ALASKA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 1896",
+      "headline": "Primero el oro, luego el petróleo",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "oro1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "oro",
+     "label": "La fiebre del oro",
+     "src": "ANIMACIÓN G24",
+     "who": "william_seward",
+     "text": "Oro y, después, petróleo"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -165,
+    62,
+    1400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Es el peor negocio de la historia? Te leo en comentarios.",
+     "keys": [
+      "peor",
+      "negocio",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ALASKA",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -152.0,
+      "lat": 64.5,
+      "label": "ALASKA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿El peor negocio de la historia?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cabana",
+     "label": "Alaska cambia de bandera",
+     "src": "ANIMACIÓN G24",
+     "flag": "ru",
+     "flag2": "us",
+     "cambia": 1.3
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🧊 Alaska era de Rusia. Y se la vendió a Estados Unidos en 1867.\n\n• El zar Alejandro II estaba sin dinero tras la guerra de Crimea\n• Temía que los británicos se la quitaran gratis\n• Precio: 7,2 millones de dólares\n• En Estados Unidos se rieron: «la locura de Seward»\n• 30 años después apareció el oro\n\n¿El peor negocio de la historia? 👇\n\nFuentes: El Orden Mundial, BBC Mundo, Wikipedia. Caricaturas y animaciones: G24.\n#alaska #rusia #estadosunidos #historia #curiosidades #g24",
+ "cover_text": [
+  "1867",
+  "RUSIA VENDIÓ",
+  "ALASKA"
+ ],
+ "cover_cast": [
+  {
+   "who": "alejandro_ii",
+   "x": 310,
+   "gest": "explica"
+  },
+  {
+   "who": "william_seward",
+   "x": 770,
+   "gest": "brazos"
+  }
+ ]
+}

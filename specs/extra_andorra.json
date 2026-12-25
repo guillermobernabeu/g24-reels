@@ -1,0 +1,546 @@
+{
+ "name": "extra_andorra",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    1.5,
+    42.6,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En mil novecientos treinta y cuatro, un estafador se proclamó rey de Andorra. Y duró menos de dos semanas.",
+     "keys": [
+      "1934,",
+      "estafador",
+      "Andorra.",
+      "semanas."
+     ],
+     "caption": "En 1934, un estafador se proclamó rey de Andorra. Y duró menos de 2 semanas."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "AD",
+      "flag": "ad",
+      "at": 0.5
+     },
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.75
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.55,
+      "lat": 42.55,
+      "label": "ANDORRA",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.2
+   ],
+   "media": [
+    {
+     "scene": "corona",
+     "label": "Boris, rey de Andorra",
+     "src": "ANIMACIÓN G24",
+     "who": "boris_skossyreff",
+     "text": "Boris I"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pri",
+   "cam": [
+    1.55,
+    42.5,
+    6000
+   ],
+   "lines": [
+    {
+     "id": "pri1",
+     "text": "Andorra no tiene rey. Tiene dos príncipes, y ninguno es andorrano.",
+     "keys": [
+      "rey.",
+      "2",
+      "príncipes,",
+      "andorrano."
+     ],
+     "caption": "Andorra no tiene rey. Tiene 2 príncipes, y ninguno es andorrano."
+    },
+    {
+     "id": "pri2",
+     "text": "Son el obispo de Urgell, en Lleida, y el presidente de Francia.",
+     "keys": [
+      "obispo",
+      "Urgell,",
+      "presidente",
+      "Francia."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ANDORRA",
+    "countries": [
+     {
+      "code": "AD",
+      "flag": "ad",
+      "at": 0.5
+     },
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.75
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.55,
+      "lat": 42.55,
+      "label": "ANDORRA",
+      "at": 0.1
+     },
+     {
+      "lon": 1.46,
+      "lat": 42.36,
+      "label": "LA SEU",
+      "at": {
+       "line": "pri2",
+       "off": 0.0,
+       "word": "obispo"
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 1278",
+      "headline": "Un país con dos príncipes",
+      "note5": "Fuente: enciclopedia.cat",
+      "at": {
+       "line": "pri1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El pacto de 1278",
+     "src": "ANIMACIÓN G24",
+     "titulo": "PACTO DE 1278",
+     "sub": "Andorra se comparte",
+     "flags": [
+      "ad"
+     ],
+     "sellos": [
+      {
+       "text": "DOS JEFES",
+       "t": 2.2
+      }
+     ]
+    }
+   ],
+   "cast": [
+    {
+     "who": "obispo_urgell",
+     "at": {
+      "line": "pri2",
+      "off": 0.0,
+      "word": "obispo"
+     },
+     "side": "der",
+     "gest": "saluda",
+     "name": "El obispo de Urgell",
+     "role": "Copríncipe de Andorra"
+    }
+   ]
+  },
+  {
+   "id": "bor",
+   "cam": [
+    1.55,
+    42.45,
+    5000
+   ],
+   "lines": [
+    {
+     "id": "bor1",
+     "text": "Entonces llegó Boris, un ruso elegante que vivía del cuento.",
+     "keys": [
+      "Boris,",
+      "ruso",
+      "cuento."
+     ]
+    },
+    {
+     "id": "bor2",
+     "text": "Escribió una Constitución, la repartió por ahí y dijo que el rey era él.",
+     "keys": [
+      "Constitución,",
+      "rey",
+      "él."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ANDORRA",
+    "countries": [
+     {
+      "code": "AD",
+      "flag": "ad",
+      "at": 0.5
+     },
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.75
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.55,
+      "lat": 42.55,
+      "label": "ANDORRA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUL 1934",
+      "headline": "Boris I, el rey que nadie pidió",
+      "note5": "Fuentes: Ara · Xataka",
+      "at": {
+       "line": "bor1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Boris Skossyreff",
+     "src": "ANIMACIÓN G24",
+     "who": "boris_skossyreff",
+     "fondo": "ad"
+    },
+    {
+     "scene": "periodico",
+     "label": "La noticia",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ANDORRA TIENE REY",
+     "sello": "BORIS I",
+     "tachar": false,
+     "sello_t": 1.2,
+     "at": {
+      "line": "bor2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "boris_skossyreff",
+     "at": {
+      "line": "bor1",
+      "off": 0.0,
+      "word": "Boris"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Boris Skossyreff",
+     "role": "Estafador",
+     "until": {
+      "line": "bor2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "cam": [
+    1.46,
+    42.3,
+    5000
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Al obispo no le hizo gracia. Avisó a la Guardia Civil, y fueron a por él.",
+     "keys": [
+      "obispo",
+      "Guardia",
+      "Civil,"
+     ]
+    },
+    {
+     "id": "fin2",
+     "text": "Lo llevaron a Barcelona, luego a Madrid, y lo echaron a Portugal por vago y maleante.",
+     "keys": [
+      "Barcelona,",
+      "Madrid,",
+      "Portugal",
+      "vago",
+      "maleante."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LA SEU D'URGELL",
+    "countries": [
+     {
+      "code": "AD",
+      "flag": "ad",
+      "at": 0.5
+     },
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.46,
+      "lat": 42.36,
+      "label": "LA SEU",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "20 JUL 1934",
+      "headline": "Detenido por la Guardia Civil",
+      "note5": "Fuentes: Ara · Xataka",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "El aviso",
+     "src": "ANIMACIÓN G24",
+     "a": "obispo_urgell",
+     "b": "guardia_civil",
+     "na": "Obispo",
+     "nb": "Guardia Civil",
+     "fondo": "sol"
+    },
+    {
+     "scene": "corona",
+     "label": "Se acabó el reinado",
+     "src": "ANIMACIÓN G24",
+     "who": "boris_skossyreff",
+     "cae": 1.0,
+     "at": {
+      "line": "fin2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "obispo_urgell",
+     "at": {
+      "line": "fin1",
+      "off": 0.0,
+      "word": "obispo"
+     },
+     "side": "der",
+     "gest": "duda",
+     "name": "El obispo de Urgell",
+     "role": "Copríncipe de Andorra",
+     "until": {
+      "line": "fin2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "cam": [
+    1.55,
+    42.7,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías al rey de Andorra? Te leo en comentarios.",
+     "keys": [
+      "rey",
+      "Andorra?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ANDORRA",
+    "countries": [
+     {
+      "code": "AD",
+      "flag": "ad",
+      "at": 0.5
+     },
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.75
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.55,
+      "lat": 42.55,
+      "label": "ANDORRA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Conocías a Boris I?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "corona",
+     "label": "Boris I de Andorra",
+     "src": "ANIMACIÓN G24",
+     "who": "boris_skossyreff"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "👑 En 1934, un estafador se proclamó rey de Andorra. Duró menos de dos semanas.\n\n• Andorra no tiene rey: tiene dos príncipes desde 1278\n• Son el obispo de Urgell y el presidente de Francia\n• El ruso Boris Skossyreff escribió una Constitución y se coronó él solo\n• La Guardia Civil lo detuvo y acabó expulsado a Portugal\n\n¿Conocías la historia? 👇\n\nFuentes: Ara, Xataka, Wikipedia, enciclopedia.cat. Caricaturas y animaciones: G24.\n#andorra #historia #curiosidades #reyes #g24",
+ "cover_text": [
+  "ANDORRA, 1934",
+  "EL ESTAFADOR",
+  "QUE FUE REY"
+ ],
+ "cover_cast": [
+  {
+   "who": "boris_skossyreff",
+   "x": 310,
+   "gest": "brazos"
+  },
+  {
+   "who": "guardia_civil",
+   "x": 770,
+   "gest": "duda"
+  }
+ ]
+}

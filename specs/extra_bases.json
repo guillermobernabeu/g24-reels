@@ -52,7 +52,14 @@
     0,
     1.2
    ],
-   "media": [],
+   "media": [
+    {
+     "clip": "media/clips/rota.mp4",
+     "ss": 0,
+     "label": "Base naval de Rota",
+     "src": "MARINA DE EE. UU."
+    }
+   ],
    "cast": []
   },
   {
@@ -208,6 +215,13 @@
    ],
    "media": [
     {
+     "scene": "atril",
+     "label": "Eisenhower, presidente en 1953",
+     "src": "ANIMACIÓN G24",
+     "who": "dwight_eisenhower",
+     "fondo": "us"
+    },
+    {
      "scene": "pase",
      "label": "El trato de 1953",
      "src": "ANIMACIÓN G24",
@@ -216,7 +230,11 @@
      "na": "Estados Unidos",
      "nb": "España",
      "obj": "dolares",
-     "fondo": "congreso"
+     "fondo": "congreso",
+     "at": {
+      "line": "pac2",
+      "off": 0.0
+     }
     }
    ],
    "cast": [
@@ -539,7 +557,28 @@
     0,
     1.08
    ],
-   "media": [],
+   "media": [
+    {
+     "clip": "media/clips/rota.mp4",
+     "ss": 6,
+     "label": "Base naval de Rota",
+     "src": "MARINA DE EE. UU."
+    },
+    {
+     "scene": "duo",
+     "label": "El trato de 1953",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_mayor",
+     "b": "dwight_eisenhower",
+     "na": "Franco",
+     "nb": "Eisenhower",
+     "fondo": "sol",
+     "at": {
+      "line": "hoy2",
+      "off": 0.0
+     }
+    }
+   ],
    "cast": []
   }
  ],
@@ -560,5 +599,6 @@
    "x": 770,
    "gest": "saluda"
   }
- ]
+ ],
+ "voz": "lucia"
 }

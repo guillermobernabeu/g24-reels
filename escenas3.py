@@ -5,6 +5,9 @@ parches   croquis de un pueblo a trozos                              {"a", "b", 
 tienda    tienda partida, media abierta y media cerrada             {"text"}
 presa     presa que se llena y personaje que corta la cinta          {"who", "text", "corta": bool}
 planos    plan de obras con sello y presas marcadas                  {"titulo", "sub", "who", "n"}
+lago      lago de montaña con patrullera                              {"flag", "who", "text"}
+cabana    cabaña en la nieve y bandera                              {"flag", "flag2", "cambia", "text"}
+corona    personaje coronado (y descoronado)                          {"who", "text", "cae"}
 valle     cruz del Valle y helicóptero que se va                     {"heli": bool, "text"}
 """
 import functools, math
@@ -230,13 +233,112 @@ def valle(it, t, w, h):
     return im
 
 
-es.SC.update({f.__name__: f for f in (raya, parches, tienda, presa, planos, valle)})
+def lago(it, t, w, h):
+    """Lago de montaña con patrullera: {"flag", "who", "text"}."""
+    im = grad(w, h, (104, 178, 232), (220, 238, 246)).copy()
+    d = ImageDraw.Draw(im)
+    for x, y, r in ((90, 120, 190), (330, 70, 230), (600, 110, 210), (800, 80, 200)):
+        d.polygon([(x - r, 290), (x, y), (x + r, 290)], fill=(122, 112, 128), outline=INK, width=6)
+        k = .34
+        d.polygon([(x - r * k, y + (290 - y) * k), (x, y), (x + r * k, y + (290 - y) * k), (x + r * .16, y + (290 - y) * k * .74), (x, y + (290 - y) * k * 1.1), (x - r * .16, y + (290 - y) * k * .74)], fill=(255, 255, 255), outline=INK, width=4)
+    d.polygon([(0, 270), (200, 252), (460, 268), (700, 250), (w, 270), (w, 310), (0, 310)], fill=(170, 150, 92), outline=INK, width=5)
+    waves(im, 306, t, (44, 116, 176, 255), 5, 1.1, 150)
+    x, y = 250 + 34 * t, 306 + 5 * math.sin(t * 2.2)
+    lay = S(360, 190, _patrulla); im.paste(lay, (int(x), int(y - 60)), lay)
+    bandera(im, it.get("flag", "bo"), int(x + 46), int(y + 46), 56, t)
+    waves(im, 418, t, (32, 98, 158, 250), 8, 1.5, 150, 1)
+    if it.get("who"):
+        mu.draw(im, it["who"], 140, h + 10, 380, t, gest="senala", talk=t % 3 < 1.7, seed=3)
+    if it.get("text"):
+        tag(im, 520, h - 50, it["text"], ease((t - .9) / .3))
+    return im
+
+
+def _patrulla(d, s):
+    P = lambda *q: [(a * s, b * s) for a, b in q]
+    d.polygon(P((6, 100), (350, 84), (300, 168), (40, 168)), fill=(148, 158, 170), outline=INK, width=6 * s)
+    d.polygon(P((90, 98), (110, 50), (220, 50), (244, 92)), fill=(196, 204, 212), outline=INK, width=6 * s)
+    for x in (122, 156, 190):
+        d.rectangle((x * s, 60 * s, (x + 22) * s, 80 * s), fill=(80, 130, 160), outline=INK, width=4 * s)
+    d.line(P((166, 50), (166, 8)), fill=INK, width=7 * s); d.line(P((146, 22), (186, 22)), fill=INK, width=6 * s)
+    d.rectangle((262 * s, 70 * s, 284 * s, 90 * s), fill=(110, 120, 132), outline=INK, width=4 * s); d.line(P((280, 76), (330, 62)), fill=INK, width=8 * s)
+
+
+def corona(it, t, w, h):
+    """Personaje al que le cae una corona de cartón y se la quitan: {"who", "text", "cae": segundo en que se la quitan}."""
+    im = grad(w, h, (112, 40, 60), (70, 24, 40)).copy()
+    d = ImageDraw.Draw(im)
+    for i in range(9):
+        d.polygon([(i * 100 - 20, 0), (i * 100 + 36, 0), (i * 100 + 24, h), (i * 100 - 8, h)], fill=(130, 52, 72))
+    d.rounded_rectangle((250, 60, 590, h + 40), 40, fill=(206, 160, 60), outline=INK, width=9)
+    d.rounded_rectangle((284, 96, 556, h + 40), 28, fill=(176, 40, 52), outline=INK, width=6)
+    cae = it.get("cae")
+    mu.draw(im, it["who"], 420, h + 6, 400, t + .3, gest="brazos" if not cae or t < cae else "duda", talk=t % 3 < 1.6, seed=1)
+    k = min(1, max(0, (t - .5) / .35)); y, x, ang = -90 + 250 * k * k, 420, 0
+    if cae and t > cae:
+        q = t - cae; x, y, ang = 420 + 330 * q, 160 - 260 * q + 420 * q * q, -200 * q
+    c = Image.new("RGBA", (220, 170)); e = ImageDraw.Draw(c)
+    e.polygon([(20, 140), (10, 40), (62, 92), (110, 16), (158, 92), (210, 40), (200, 140)], fill=(250, 206, 70), outline=INK, width=8)
+    for a, b in ((10, 40), (110, 18), (210, 40)):
+        e.ellipse((a - 11 if a > 20 else 2, b - 11, a + 11 if a < 200 else 218, b + 11), fill=(206, 40, 50), outline=INK, width=4)
+    for a in (62, 110, 158):
+        e.ellipse((a - 10, 112, a + 10, 132), fill=(70, 140, 200), outline=INK, width=4)
+    c = c.resize((172, 133), Image.BICUBIC).rotate(ang, Image.BICUBIC, expand=True)
+    im.paste(c, (int(x - c.width / 2), int(y - c.height / 2 - 10)), c)
+    if it.get("text"):
+        tag(im, w / 2, h - 50, it["text"], ease((t - 1.1) / .3))
+    return im
+
+
+@functools.lru_cache(None)
+def _nieve(w, h):
+    im = grad(w, h, (142, 176, 214), (232, 238, 244)).copy()
+
+    def f(d, s):
+        def poly(P, c):
+            d.polygon([(x * s, y * s) for x, y in P], fill=c, outline=INK, width=6 * s)
+        for x, y, r in ((120, 90, 220), (380, 40, 260), (700, 80, 240)):
+            poly([(x - r, 330), (x, y), (x + r, 330)], (120, 136, 166))
+            poly([(x - r * .45, y + (330 - y) * .45), (x, y), (x + r * .45, y + (330 - y) * .45), (x + r * .2, y + (330 - y) * .36), (x, y + (330 - y) * .52), (x - r * .2, y + (330 - y) * .36)], (255, 255, 255))
+        poly([(-10, 330), (200, 300), (480, 326), (w + 10, 296), (w + 10, h + 10), (-10, h + 10)], (246, 249, 252))
+        for x, y in ((60, 370), (120, 400), (720, 360), (790, 392)):
+            for j in range(3):
+                poly([(x - 44 + j * 8, y - j * 34), (x, y - 62 - j * 34), (x + 44 - j * 8, y - j * 34)], (58, 104, 86))
+        d.rectangle((330 * s, 280 * s, 560 * s, 420 * s), fill=(142, 92, 56), outline=INK, width=6 * s)
+        for y in range(304, 420, 24):
+            d.line((334 * s, y * s, 556 * s, y * s), fill=(104, 64, 40), width=4 * s)
+        poly([(304, 286), (366, 200), (524, 200), (586, 286)], (250, 252, 255))
+        d.rectangle((420 * s, 330 * s, 470 * s, 420 * s), fill=(70, 46, 34), outline=INK, width=5 * s)
+        d.rectangle((356 * s, 318 * s, 402 * s, 360 * s), fill=(255, 218, 110), outline=INK, width=5 * s)
+        d.rectangle((490 * s, 318 * s, 536 * s, 360 * s), fill=(255, 218, 110), outline=INK, width=5 * s)
+    im.paste(l := S(w, h, f), (0, 0), l)
+    return im
+
+
+def cabana(it, t, w, h):
+    """Cabaña en la nieve con bandera que puede cambiar: {"flag", "flag2", "cambia": segundo, "text"}."""
+    im = _nieve(w, h).copy()
+    c = it.get("cambia")
+    if c and t > c:
+        bandera(im, it["flag2"], 640, 430, 96, t, ease((t - c - .2) / .8))
+    else:
+        bandera(im, it.get("flag", "ru"), 640, 430, 96, t, 1 if not c else 1 - ease((t - c + .8) / .7))
+    d = ImageDraw.Draw(im)
+    for i in range(40):
+        x = (i * 97 + 26 * math.sin(t + i) - t * 36) % w; y = (i * 61 + t * (60 + i % 5 * 14)) % h; r = 3 + i % 3
+        d.ellipse((x - r, y - r, x + r, y + r), fill=(255, 255, 255))
+    if it.get("text"):
+        tag(im, w / 2, h - 50, it["text"], ease((t - .8) / .3))
+    return im
+
+
+es.SC.update({f.__name__: f for f in (raya, parches, tienda, presa, planos, valle, lago, corona, cabana)})
 
 if __name__ == "__main__":
     T = [({"scene": "raya", "mueve": True}, 1.3), ({"scene": "raya", "mueve": True, "text": "Cambia la puerta, cambia el país"}, 3), ({"scene": "parches", "text": "22 trozos belgas"}, 3),
          ({"scene": "tienda", "text": "La misma tienda, dos leyes"}, 3), ({"scene": "presa", "who": "franco_mayor", "text": "Embalses"}, 3), ({"scene": "planos", "titulo": "PLAN DE 1933", "sub": "Obras hidráulicas", "n": 8}, 3),
-         ({"scene": "valle"}, 2), ({"scene": "valle", "heli": True, "text": "24 de octubre de 2019"}, 1.8)]
-    o = Image.new("RGB", (560 * 3, 337 * 3))
+         ({"scene": "valle"}, 2), ({"scene": "valle", "heli": True, "text": "24 de octubre de 2019"}, 1.8), ({"scene": "corona", "who": "boris_skossyreff", "text": "Boris I"}, 1.4), ({"scene": "corona", "who": "boris_skossyreff", "cae": 2}, 2.4), ({"scene": "lago", "who": "evo_morales", "text": "Lago Titicaca"}, 2), ({"scene": "cabana", "flag2": "us", "cambia": 1.5, "text": "A miles de kilómetros"}, 2.8)]
+    o = Image.new("RGB", (560 * 3, 337 * 4))
     for i, (it, t) in enumerate(T):
         o.paste(es.scene(it, t, 840, 506).resize((560, 337)), (i % 3 * 560, i // 3 * 337))
     o.save("/tmp/escenas3.jpg", quality=88)
