@@ -80,7 +80,7 @@ def nicosia(it, t, w, h):
     else:
         for i in range(5):                                     # la gente cruza
             q = ((t - c) * .22 + i * .23) % 1; x = w / 2 + (i % 3 - 1) * 62 * (1 + q); y = 372 + q * 110; r = 9 + 12 * q; d.rounded_rectangle((x - r, y, x + r, y + r * 3.2), 6, fill=((206, 80, 76), (70, 120, 180), (226, 176, 70), (96, 150, 110), (150, 100, 170))[i], outline=INK, width=4); d.ellipse((x - r * .9, y - r * 1.7, x + r * .9, y + 2), fill=(230, 180, 146), outline=INK, width=4)
-    bandera(im, "cy", 262, 330, 86, t); bandera(im, "tr", w - 340, 330, 86, t)
+    bandera(im, it.get("a", "cy"), 262, 330, 86, t); bandera(im, it.get("b", "tr"), w - 340, 330, 86, t)
     if it.get("text"): tag(im, w // 2, 36, it["text"], ease((t - .5) / .3))
     return im
 

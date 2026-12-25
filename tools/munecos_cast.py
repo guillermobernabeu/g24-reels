@@ -808,3 +808,9 @@ CAST.update({
         pelo=P("M284,320 Q276,160 450,146 Q624,160 616,320 Q540,284 450,284 Q360,284 284,320Z", "#5aa4dc") + P("M280,300 Q450,262 620,300 L622,330 Q450,290 278,330Z", "#4488c0") + mirror(P("M318,326 L342,328 L372,560 L356,566Z", "#3a4a5a", w=5)),
         torso=lambda c: suit(c, "#6a7a5a", None, "#6a7a5a") + P("M350,690 L550,690 L560,1100 L340,1100Z", "#5aa4dc", w=8), manga="#6a7a5a"),
 })
+
+_l14 = CAST["luis_xiv"]
+CAST["felipe_v"] = dict(        # nieto de Luis XIV: peluca empolvada, cara larga y casaca roja
+    _l14, cara=(112, 118, 102, 44, 598), ojos=(56, 358, 31, 23, 0.24), cejas=(12, -2, "#8a7a6a"), nariz=(36, 474, 116), boca=(538, 48), iris="#5a80a8", manga="#a8323a",
+    pelo_detras=_l14["pelo_detras"].replace("#4a2f1e", "#cfc8bc"), pelo=_l14["pelo"].replace("#5a3a26", "#e8e2d6"), delante="",
+    torso=lambda c: king_fr(c).replace("#2b4bb0", "#a8323a"))

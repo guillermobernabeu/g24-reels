@@ -1,0 +1,472 @@
+{
+ "name": "extra_gordos",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -1.5,
+    40.4,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Hubo un año en que la lotería de Navidad tuvo dos Gordos. Porque había dos Españas.",
+     "keys": [
+      "lotería",
+      "Navidad",
+      "2",
+      "Gordos.",
+      "Españas."
+     ],
+     "caption": "Hubo un año en que la lotería de Navidad tuvo 2 Gordos. Porque había 2 Españas."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.3
+     },
+     {
+      "lon": -3.7,
+      "lat": 42.34,
+      "label": "BURGOS",
+      "at": 0.6
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "bombos",
+     "label": "Navidad de 1938",
+     "src": "ANIMACIÓN G24",
+     "na": "Barcelona",
+     "nb": "Burgos"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "gue",
+   "cam": [
+    -1.8,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "gue1",
+     "text": "Era mil novecientos treinta y ocho, en plena Guerra Civil.",
+     "keys": [
+      "1938,",
+      "Guerra",
+      "Civil."
+     ],
+     "caption": "Era 1938, en plena Guerra Civil."
+    },
+    {
+     "id": "gue2",
+     "text": "El Gobierno de la República hizo su sorteo en Barcelona.",
+     "keys": [
+      "República",
+      "sorteo",
+      "Barcelona."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA, 1938",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 42.34,
+      "label": "BURGOS",
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DIC 1938",
+      "headline": "Un sorteo en cada bando",
+      "note5": "Fuentes: Loterías y Apuestas · El Independiente",
+      "at": {
+       "line": "gue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Dos bandos",
+     "src": "ANIMACIÓN G24",
+     "a": "juan_negrin",
+     "b": "franco_1940",
+     "na": "Negrín",
+     "nb": "Franco"
+    },
+    {
+     "scene": "bombo",
+     "label": "El sorteo republicano",
+     "src": "ANIMACIÓN G24",
+     "bola": "GORDO 1",
+     "sitio": "Barcelona, 1938",
+     "at": {
+      "line": "gue2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fra",
+   "cam": [
+    -3,
+    40.6,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "fra1",
+     "text": "Y Franco montó el suyo en Burgos.",
+     "keys": [
+      "Franco",
+      "Burgos."
+     ]
+    },
+    {
+     "id": "fra2",
+     "text": "No era solo por la ilusión. La lotería daba mucho dinero, y los dos bandos tenían un ejército que pagar.",
+     "keys": [
+      "ilusión.",
+      "dinero,",
+      "2",
+      "ejército",
+      "pagar."
+     ],
+     "caption": "No era solo por la ilusión. La lotería daba mucho dinero, y los 2 bandos tenían un ejército que pagar."
+    }
+   ],
+   "elements": {
+    "pill": "BURGOS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 42.34,
+      "label": "BURGOS",
+      "at": 0.1
+     },
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "BURGOS",
+      "headline": "Franco monta su propia lotería",
+      "note5": "Fuentes: El Independiente · Público",
+      "at": {
+       "line": "fra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "bombo",
+     "label": "El sorteo de Franco",
+     "src": "ANIMACIÓN G24",
+     "bola": "GORDO 2",
+     "sitio": "Burgos, 1938"
+    },
+    {
+     "scene": "lista",
+     "label": "¿Para qué?",
+     "src": "ANIMACIÓN G24",
+     "who": "crupier",
+     "titulo": "LA LOTERÍA",
+     "filas": [
+      [
+       "Ilusión",
+       0.6
+      ],
+      [
+       "Y mucho dinero",
+       1.4
+      ],
+      [
+       "Para la guerra",
+       2.4
+      ]
+     ],
+     "at": {
+      "line": "fra2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "franco_1940",
+     "at": {
+      "line": "fra1",
+      "off": 0.0
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Francisco Franco",
+     "role": "Jefe del bando sublevado",
+     "until": {
+      "line": "fra2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -2.4,
+    40,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "La guerra acabó en mil novecientos treinta y nueve. Y desde entonces, un solo Gordo.",
+     "keys": [
+      "1939.",
+      "solo",
+      "Gordo."
+     ],
+     "caption": "La guerra acabó en 1939. Y desde entonces, un solo Gordo."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1939",
+      "headline": "Vuelve a haber uno",
+      "note5": "Fuente: Loterías y Apuestas",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "bombo",
+     "label": "Un solo Gordo",
+     "src": "ANIMACIÓN G24",
+     "bola": "EL GORDO",
+     "sitio": "Desde 1939"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -1.5,
+    40.4,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te ha tocado algo este año? Te leo en comentarios.",
+     "keys": [
+      "tocado",
+      "año?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te ha tocado algo?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "bombos",
+     "label": "Navidad de 1938",
+     "src": "ANIMACIÓN G24",
+     "na": "Barcelona",
+     "nb": "Burgos"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎱 Hubo un año en que la lotería de Navidad tuvo dos Gordos. Porque había dos Españas.\n\n• Diciembre de 1938, en plena Guerra Civil\n• La República hizo su sorteo en Barcelona\n• Franco montó el suyo en Burgos\n• La lotería daba mucho dinero, y los dos bandos tenían un ejército que pagar\n\n¿Te ha tocado algo este año? 👇\n\nFuentes: Loterías y Apuestas del Estado, El Independiente, Público. Caricaturas y animaciones: G24.\n#loteriadenavidad #elgordo #historiadeespaña #guerracivil #g24",
+ "cover_text": [
+  "ESPAÑA, 1938",
+  "DOS GORDOS",
+  "EL MISMO AÑO"
+ ],
+ "cover_cast": [
+  {
+   "who": "juan_negrin",
+   "x": 300,
+   "gest": "explica"
+  },
+  {
+   "who": "franco_1940",
+   "x": 780,
+   "gest": "explica"
+  }
+ ]
+}

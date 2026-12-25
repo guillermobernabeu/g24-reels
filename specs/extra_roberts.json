@@ -278,15 +278,11 @@
      "titulo": "EN EL PUEBLO",
      "filas": [
       [
-       "Colegio: solo pequeños",
-       1.4
+       "Escuela mínima",
+       0.6
       ],
       [
-       "Hospital: no",
-       2.6
-      ],
-      [
-       "Médicos: no",
+       "Sin hospital",
        3.2
       ]
      ]
@@ -487,5 +483,6 @@
    "x": 540,
    "gest": "duda"
   }
- ]
+ ],
+ "voz": "lucia"
 }

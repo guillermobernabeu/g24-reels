@@ -20,7 +20,7 @@ GUION = {
               [L("Se llama Point Roberts. En mil ochocientos cuarenta y seis, Estados Unidos y el Reino Unido se repartieron estas tierras.", ["Point", "Roberts.", "1846,", "repartieron"], "Se llama Point Roberts. En 1846, Estados Unidos y el Reino Unido se repartieron estas tierras.", card=title("Una frontera en línea recta", "Fuente: HistoryLink", "1846")),
                L("Trazaron una línea recta, y la línea cortó la punta de una península. Esa punta se quedó sola.", ["recta,", "cortó", "península.", "sola."])]),
         story("bus", "Point Roberts", [-122, 47, 3600], ["us", "ca"], [pin(PR, "POINT ROBERTS"), pin(VAN, "VANCOUVER", 0.5)],
-              [sc("lista", "Lo que no tiene", who=ES, titulo="EN EL PUEBLO", filas=[["Colegio: solo pequeños", 1.4], ["Hospital: no", 2.6], ["Médicos: no", 3.2]]), sc("autobus", "El camino al colegio", at("bus2"))],
+              [sc("lista", "Lo que no tiene", who=ES, titulo="EN EL PUEBLO", filas=[["Escuela mínima", 0.6], ["Sin hospital", 3.2]]), sc("autobus", "El camino al colegio", at("bus2"))],
               [L("El colegio del pueblo solo tiene clase para los más pequeños. Y no hay hospital.", ["colegio", "pequeños.", "hospital."], card=title("Cuatro fronteras para ir a clase", "Fuentes: High Country News · CTV News", "HOY")),
                L("Los demás alumnos van en autobús. Entre ir y volver, cruzan la frontera cuatro veces al día.", ["autobús.", "frontera", "4", "veces"], "Los demás alumnos van en autobús. Entre ir y volver, cruzan la frontera 4 veces al día.")],
               [who(ES, at("bus1", "colegio"), "Los alumnos", "Point Roberts", "der", "duda", until=at("bus2"))]),

@@ -1,0 +1,512 @@
+{
+ "name": "extra_argelia",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -1,
+    31,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Marruecos y Argelia son vecinos, y llevan más de treinta años con la frontera cerrada.",
+     "keys": [
+      "Marruecos",
+      "Argelia",
+      "vecinos,",
+      "30",
+      "frontera",
+      "cerrada."
+     ],
+     "caption": "Marruecos y Argelia son vecinos, y llevan más de 30 años con la frontera cerrada."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.5
+     },
+     {
+      "code": "DZ",
+      "flag": "dz",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.84,
+      "lat": 34.02,
+      "label": "RABAT",
+      "at": 0.3
+     },
+     {
+      "lon": 3.06,
+      "lat": 36.75,
+      "label": "ARGEL",
+      "at": 0.5
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "nicosia",
+     "label": "Sin paso",
+     "src": "ANIMACIÓN G24",
+     "a": "ma",
+     "b": "dz"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "por",
+   "cam": [
+    -2,
+    31,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "por1",
+     "text": "En mil novecientos noventa y cuatro hubo un atentado en Marrakech, y Marruecos señaló a Argelia.",
+     "keys": [
+      "1994",
+      "atentado",
+      "Marrakech,",
+      "Argelia."
+     ],
+     "caption": "En 1994 hubo un atentado en Marrakech, y Marruecos señaló a Argelia."
+    },
+    {
+     "id": "por2",
+     "text": "Empezó a pedirles visado. Y Argelia contestó cerrando la frontera.",
+     "keys": [
+      "visado.",
+      "Argelia",
+      "cerrando"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MARRAKECH, 1994",
+    "countries": [
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.5
+     },
+     {
+      "code": "DZ",
+      "flag": "dz",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -7.99,
+      "lat": 31.63,
+      "label": "MARRAKECH",
+      "at": 0.1
+     },
+     {
+      "lon": 3.06,
+      "lat": 36.75,
+      "label": "ARGEL",
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1994",
+      "headline": "Un atentado y un portazo",
+      "note5": "Fuentes: Arab News · AFP",
+      "at": {
+       "line": "por1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Agosto de 1994",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ATENTADO EN MARRAKECH",
+     "sello": "1994",
+     "tachar": false
+    },
+    {
+     "scene": "garita",
+     "label": "Un portazo",
+     "src": "ANIMACIÓN G24",
+     "a": "ma",
+     "b": "dz",
+     "who": "gendarme_ma",
+     "who2": "soldado_es",
+     "na": "Marruecos",
+     "nb": "Argelia",
+     "at": {
+      "line": "por2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fam",
+   "cam": [
+    -1,
+    32.4,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "fam1",
+     "text": "Hay hermanos que viven a pocos kilómetros y llevan media vida sin verse.",
+     "keys": [
+      "hermanos",
+      "kilómetros",
+      "vida",
+      "verse."
+     ]
+    },
+    {
+     "id": "fam2",
+     "text": "Para visitar al vecino, hay que dar la vuelta por otro país.",
+     "keys": [
+      "vecino,",
+      "vuelta",
+      "otro",
+      "país."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "OUJDA, MARRUECOS",
+    "countries": [
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.5
+     },
+     {
+      "code": "DZ",
+      "flag": "dz",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.91,
+      "lat": 34.68,
+      "label": "OUJDA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "OUJDA",
+      "headline": "Familias a los dos lados",
+      "note5": "Fuentes: Arab News · El Faro de Melilla",
+      "at": {
+       "line": "fam1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "nicosia",
+     "label": "A pocos kilómetros",
+     "src": "ANIMACIÓN G24",
+     "a": "ma",
+     "b": "dz",
+     "text": "Familias partidas"
+    },
+    {
+     "scene": "lista",
+     "label": "Para verse",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "PARA VERSE",
+     "filas": [
+      [
+       "No hay paso",
+       0.5
+      ],
+      [
+       "Ni vuelos directos",
+       1.3
+      ],
+      [
+       "Un rodeo enorme",
+       2.2
+      ]
+     ],
+     "at": {
+      "line": "fam2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    -1,
+    31,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "En dos mil veintiuno, Argelia rompió relaciones del todo.",
+     "keys": [
+      "2021,",
+      "Argelia",
+      "rompió"
+     ],
+     "caption": "En 2021, Argelia rompió relaciones del todo."
+    },
+    {
+     "id": "hoy2",
+     "text": "Hoy solo abren un rato, para devolver a migrantes. Y vuelven a cerrar.",
+     "keys": [
+      "rato,",
+      "migrantes.",
+      "cerrar."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MAGREB",
+    "countries": [
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.5
+     },
+     {
+      "code": "DZ",
+      "flag": "dz",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.84,
+      "lat": 34.02,
+      "label": "RABAT",
+      "at": 0.1
+     },
+     {
+      "lon": 3.06,
+      "lat": 36.75,
+      "label": "ARGEL",
+      "at": 0.3
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2021 – 2026",
+      "headline": "Cada vez más lejos",
+      "note5": "Fuentes: Bladi · Assahifa",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Ni se hablan",
+     "src": "ANIMACIÓN G24",
+     "titulo": "RELACIONES ROTAS",
+     "sub": "Argelia, 2021",
+     "flags": [
+      "dz",
+      "ma"
+     ],
+     "sellos": [
+      {
+       "text": "ROTAS",
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "scene": "nicosia",
+     "label": "Solo casos contados",
+     "src": "ANIMACIÓN G24",
+     "a": "ma",
+     "b": "dz",
+     "at": {
+      "line": "hoy2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -1,
+    31,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Crees que la abrirán algún día? Te leo en comentarios.",
+     "keys": [
+      "abrirán",
+      "día?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MAGREB",
+    "countries": [
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.5
+     },
+     {
+      "code": "DZ",
+      "flag": "dz",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.91,
+      "lat": 34.68,
+      "label": "LA FRONTERA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La abrirán algún día?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "nicosia",
+     "label": "Sin paso",
+     "src": "ANIMACIÓN G24",
+     "a": "ma",
+     "b": "dz"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🇲🇦🇩🇿 Marruecos y Argelia son vecinos, y llevan más de 30 años con la frontera cerrada.\n\n• En 1994 hubo un atentado en Marrakech, Marruecos señaló a Argelia y le pidió visado\n• Argelia contestó cerrando la frontera\n• Hay hermanos que viven a pocos kilómetros y llevan media vida sin verse\n• En 2021, Argelia rompió relaciones del todo\n\n¿Crees que la abrirán algún día? 👇\n\nFuentes: Arab News (AFP), El Faro de Melilla, Bladi, Assahifa. Animaciones: G24.\n#marruecos #argelia #fronteras #geopolitica #g24",
+ "cover_text": [
+  "MARRUECOS Y ARGELIA",
+  "LA FRONTERA",
+  "CERRADA DESDE 1994"
+ ],
+ "cover_cast": [
+  {
+   "who": "gendarme_ma",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

@@ -1,0 +1,484 @@
+{
+ "name": "extra_roscon",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    2,
+    41,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El que encuentra el haba del roscón, paga. Pero durante siglos, el que la encontraba era el rey.",
+     "keys": [
+      "haba",
+      "roscón,",
+      "paga.",
+      "rey."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     },
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "ESPAÑA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "roscon",
+     "label": "Roscón de Reyes",
+     "src": "ANIMACIÓN G24",
+     "dentro": "haba",
+     "corta": 2.0
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rom",
+   "cam": [
+    10,
+    40.6,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "rom1",
+     "text": "Se cree que viene de la antigua Roma, que en diciembre hacía tortas con higos, dátiles y miel.",
+     "keys": [
+      "Roma,",
+      "diciembre",
+      "higos,",
+      "miel."
+     ]
+    },
+    {
+     "id": "rom2",
+     "text": "Y en Navarra, ya en mil trescientos sesenta y uno, nombraban rey por un día al niño que encontraba el haba.",
+     "keys": [
+      "Navarra,",
+      "1361,",
+      "rey",
+      "niño",
+      "haba."
+     ],
+     "caption": "Y en Navarra, ya en 1361, nombraban rey por un día al niño que encontraba el haba."
+    }
+   ],
+   "elements": {
+    "pill": "ROMA",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.5,
+      "lat": 41.9,
+      "label": "ROMA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SATURNALES",
+      "headline": "Una torta de los romanos",
+      "note5": "Fuentes: Euronews · El Debate",
+      "at": {
+       "line": "rom1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "roscon",
+     "label": "En la antigua Roma",
+     "src": "ANIMACIÓN G24",
+     "corta": 99,
+     "text": "Hace 2.000 años"
+    },
+    {
+     "scene": "pergamino",
+     "label": "Navarra, siglo XIV",
+     "src": "ANIMACIÓN G24",
+     "titulo": "REY DEL HABA",
+     "sub": "Navarra, 1361",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "POR UN DÍA",
+       "t": 2.6
+      }
+     ],
+     "at": {
+      "line": "rom2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fra",
+   "cam": [
+    1,
+    44,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "fra1",
+     "text": "En Francia cambiaron el haba por una moneda.",
+     "keys": [
+      "Francia",
+      "haba",
+      "moneda."
+     ]
+    },
+    {
+     "id": "fra2",
+     "text": "Y Felipe Quinto, un rey nacido en Versalles, puso de moda el roscón en España.",
+     "keys": [
+      "Felipe",
+      "Versalles,",
+      "moda",
+      "España."
+     ],
+     "caption": "Y Felipe V, un rey nacido en Versalles, puso de moda el roscón en España."
+    }
+   ],
+   "elements": {
+    "pill": "FRANCIA",
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     },
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.35,
+      "lat": 48.86,
+      "label": "PARÍS",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SIGLO XVIII",
+      "headline": "De Francia a España",
+      "note5": "Fuentes: El Debate · El Comercio",
+      "at": {
+       "line": "fra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "roscon",
+     "label": "En Francia",
+     "src": "ANIMACIÓN G24",
+     "dentro": "moneda",
+     "corta": 1.0
+    },
+    {
+     "scene": "atril",
+     "label": "Felipe V",
+     "src": "ANIMACIÓN G24",
+     "who": "felipe_v",
+     "fondo": "liso",
+     "at": {
+      "line": "fra2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "felipe_v",
+     "at": {
+      "line": "fra2",
+      "off": 0.0
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Felipe V",
+     "role": "Rey de España"
+    }
+   ]
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    -3.5,
+    39.6,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Hoy lleva las dos cosas. Si te toca la figura, corona.",
+     "keys": [
+      "2",
+      "figura,",
+      "corona."
+     ],
+     "caption": "Hoy lleva las 2 cosas. Si te toca la figura, corona."
+    },
+    {
+     "id": "hoy2",
+     "text": "Y si te toca el haba, pagas tú el roscón.",
+     "keys": [
+      "haba,",
+      "pagas",
+      "roscón."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "6 DE ENERO",
+      "headline": "Corona o cuenta",
+      "note5": "Fuente: elDiario.es",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "roscon",
+     "label": "La figura",
+     "src": "ANIMACIÓN G24",
+     "dentro": "rey",
+     "corta": 0.8,
+     "text": "Premio"
+    },
+    {
+     "scene": "roscon",
+     "label": "El haba",
+     "src": "ANIMACIÓN G24",
+     "dentro": "haba",
+     "corta": 0.6,
+     "who": "chulapo",
+     "gest": "explica",
+     "text": "Te toca pagar",
+     "at": {
+      "line": "hoy2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.5,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Con nata o sin nada? Te leo en comentarios.",
+     "keys": [
+      "nata",
+      "nada?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Con nata o sin nada?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "roscon",
+     "label": "¿Cómo lo quieres?",
+     "src": "ANIMACIÓN G24",
+     "dentro": "rey",
+     "corta": 1.0
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "👑 El que encuentra el haba del roscón, paga. Pero durante siglos, el que la encontraba era el rey.\n\n• Se cree que viene de las tortas de diciembre de la antigua Roma\n• En Navarra, en 1361, nombraban rey por un día al niño que encontraba el haba\n• En Francia la cambiaron por una moneda\n• Felipe V puso de moda el roscón en España\n\n¿Con nata o sin nada? 👇\n\nFuentes: Euronews, El Debate, elDiario.es, El Comercio. Caricaturas y animaciones: G24.\n#roscondereyes #reyesmagos #navidad #curiosidades #g24",
+ "cover_text": [
+  "ROSCÓN DE REYES",
+  "POR QUÉ HAY",
+  "UN HABA DENTRO"
+ ],
+ "cover_cast": [
+  {
+   "who": "felipe_v",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}
