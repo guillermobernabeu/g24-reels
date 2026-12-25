@@ -52,7 +52,13 @@
     0,
     1.25
    ],
-   "media": [],
+   "media": [
+    {
+     "scene": "malabo",
+     "label": "Malabo, la capital",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
    "cast": []
   },
   {
@@ -569,7 +575,18 @@
     0,
     0.92
    ],
-   "media": [],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Dos países, un idioma",
+     "src": "ANIMACIÓN G24",
+     "a": "fraga_traje",
+     "b": "francisco_macias",
+     "na": "España",
+     "nb": "Guinea",
+     "fondo": "sol"
+    }
+   ],
    "cast": []
   }
  ],
@@ -590,5 +607,6 @@
    "x": 770,
    "gest": "duda"
   }
- ]
+ ],
+ "voz": "lucia"
 }

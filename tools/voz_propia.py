@@ -38,13 +38,13 @@ def letras(n):
     return ("un millon" if m == 1 else letras(m) + " millones") + (" " + letras(n % 10 ** 6) if n % 10 ** 6 else "")
 
 
-ROMANOS = {"ii": "segundo", "iii": "tercero", "iv": "cuarto", "v": "quinto", "vi": "sexto", "vii": "séptimo"}
+ROMANOS = {"ii": "segundo", "iii": "tercero", "iv": "cuarto", "v": "quinto", "vi": "sexto", "vii": "séptimo", "xiv": "catorce", "xv": "quince", "xvi": "dieciséis", "xvii": "diecisiete", "xviii": "dieciocho", "xix": "diecinueve", "xx": "veinte", "xxi": "veintiuno"}
 
 
 def limpio(s):
     """Texto comparable: sin tildes ni signos y con las cifras en letras (Whisper escribe «1.340»)."""
     s = re.sub(r"(?<=\d)[.,](?=\d{3}\b)", "", s.lower()).replace("%", " por ciento ")
-    s = re.sub(r"\b(ii|iii|iv|v|vi|vii)\b", lambda m: ROMANOS[m.group()], s)      # Whisper escribe «Felipe II»
+    s = re.sub(r"\b(ii|iii|iv|v|vi|vii|xiv|xv|xvi|xvii|xviii|xix|xx|xxi)\b", lambda m: ROMANOS[m.group()], s)      # Whisper escribe «Felipe II»
     s = re.sub(r"\d{1,9}", lambda m: " " + letras(int(m.group())) + " ", s)
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
     return " ".join(re.sub(r"[^a-z ]", " ", s).split())
