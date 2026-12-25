@@ -1,0 +1,464 @@
+{
+ "name": "extra_fanta",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    10,
+    50,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "La Fanta nació en la Alemania nazi. Y no llevaba naranja, llevaba sobras.",
+     "keys": [
+      "Fanta",
+      "Alemania",
+      "nazi.",
+      "naranja,",
+      "sobras."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.01,
+      "lat": 51.46,
+      "label": "ESSEN",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "refresco",
+     "label": "La fábrica",
+     "src": "ANIMACIÓN G24",
+     "text": "Alemania, 1940"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "gue",
+   "cam": [
+    -35,
+    46,
+    1250
+   ],
+   "lines": [
+    {
+     "id": "gue1",
+     "text": "En la Segunda Guerra Mundial, a Alemania dejó de llegarle el jarabe de la Coca-Cola.",
+     "keys": [
+      "Guerra",
+      "Alemania",
+      "jarabe",
+      "Coca-Cola."
+     ]
+    },
+    {
+     "id": "gue2",
+     "text": "El jefe de la fábrica, Max Keith, tenía las botellas y las máquinas, pero nada que meter dentro.",
+     "keys": [
+      "Max",
+      "Keith,",
+      "botellas",
+      "nada"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESSEN",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.01,
+      "lat": 51.46,
+      "label": "ESSEN",
+      "at": 0.1
+     },
+     {
+      "lon": -84.39,
+      "lat": 33.75,
+      "label": "ATLANTA",
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1940",
+      "headline": "Alemania se queda sin jarabe",
+      "note5": "Fuentes: The Local · Wikipedia",
+      "at": {
+       "line": "gue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "barcos",
+     "label": "El bloqueo",
+     "src": "ANIMACIÓN G24",
+     "flag": "us"
+    },
+    {
+     "scene": "refresco",
+     "label": "La fábrica alemana",
+     "src": "ANIMACIÓN G24",
+     "who": "max_keith",
+     "vacia": true,
+     "sello": "SIN JARABE",
+     "at": {
+      "line": "gue2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "max_keith",
+     "at": {
+      "line": "gue2",
+      "off": 0.0,
+      "word": "Keith,"
+     },
+     "side": "der",
+     "gest": "duda",
+     "name": "Max Keith",
+     "role": "Jefe de Coca-Cola en Alemania"
+    }
+   ]
+  },
+  {
+   "id": "inv",
+   "cam": [
+    10,
+    50.5,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "inv1",
+     "text": "Así que usó lo que sobraba. Restos de manzana de hacer sidra, y suero de leche de hacer queso.",
+     "keys": [
+      "sobraba.",
+      "manzana",
+      "sidra,",
+      "suero",
+      "queso."
+     ]
+    },
+    {
+     "id": "inv2",
+     "text": "Pidió a sus empleados que usaran la fantasía para ponerle nombre. Y uno gritó, ¡Fanta!",
+     "keys": [
+      "fantasía",
+      "nombre.",
+      "¡Fanta!"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESSEN",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.01,
+      "lat": 51.46,
+      "label": "ESSEN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1940",
+      "headline": "Un refresco hecho con sobras",
+      "note5": "Fuentes: Wikipedia · Infranken",
+      "at": {
+       "line": "inv1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "refresco",
+     "label": "La primera receta",
+     "src": "ANIMACIÓN G24",
+     "who": "max_keith",
+     "ingredientes": [
+      "Restos de manzana",
+      "Suero de leche"
+     ]
+    },
+    {
+     "scene": "lista",
+     "label": "El concurso del nombre",
+     "src": "ANIMACIÓN G24",
+     "who": "max_keith",
+     "titulo": "EL NOMBRE",
+     "filas": [
+      [
+       "Usad la fantasía",
+       0.4
+      ],
+      [
+       "¡Fanta!",
+       1.8
+      ]
+     ],
+     "at": {
+      "line": "inv2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "nar",
+   "cam": [
+    13,
+    44,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "nar1",
+     "text": "La de naranja llegó después. En mil novecientos cincuenta y cinco, en Nápoles.",
+     "keys": [
+      "naranja",
+      "1955,",
+      "Nápoles."
+     ],
+     "caption": "La de naranja llegó después. En 1955, en Nápoles."
+    }
+   ],
+   "elements": {
+    "pill": "NÁPOLES",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 14.27,
+      "lat": 40.85,
+      "label": "NÁPOLES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1955",
+      "headline": "La naranja llegó en Italia",
+      "note5": "Fuentes: The Local · Politecnico di Milano",
+      "at": {
+       "line": "nar1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "refresco",
+     "label": "La Fanta de naranja",
+     "src": "ANIMACIÓN G24",
+     "color": [
+      255,
+      146,
+      40
+     ],
+     "text": "Nápoles, 1955"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    10,
+    48,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú de cuál eres, de naranja o de limón? Te leo en comentarios.",
+     "keys": [
+      "naranja",
+      "limón?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESSEN",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     },
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.75
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Naranja o limón?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "refresco",
+     "label": "Naranja o limón",
+     "src": "ANIMACIÓN G24",
+     "color": [
+      255,
+      146,
+      40
+     ],
+     "who": "max_keith"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🍊 La Fanta nació en la Alemania nazi. Y no llevaba naranja.\n\n• En la guerra, a la fábrica alemana dejó de llegarle el jarabe de Coca-Cola\n• Su jefe, Max Keith, inventó un refresco con restos de manzana y suero de leche\n• El nombre viene de «fantasía»\n• La de naranja llegó en 1955, en Nápoles\n\n¿Naranja o limón? 👇\n\nFuentes: The Local, Infranken, Wikipedia. Animaciones: G24.\n#fanta #alemania #historia #curiosidades #g24",
+ "cover_text": [
+  "LA FANTA",
+  "NACIÓ EN LA",
+  "ALEMANIA NAZI"
+ ],
+ "cover_cast": [
+  {
+   "who": "max_keith",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

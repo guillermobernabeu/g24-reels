@@ -431,16 +431,16 @@ def garita(it, t, w, h):
     d.rectangle((92, 66, 116, 110), fill=(90, 110, 140), outline=INK, width=4)
     d.rectangle((0, 292, w, h), fill=(236, 208, 152))
     d.line((0, 292, w, 292), fill=INK, width=5)
-    bandera(im, "es", 304, 300, 88, t)
-    bandera(im, "ma", 750, 300, 80, t + .4)
-    mu.draw(im, "soldado_es", 170, h, h * .84, t + .3, gest="saluda", seed=1)
-    mu.draw(im, "gendarme_ma", 668, h, h * .84, t + .15, gest="duda", seed=2)
+    bandera(im, it.get("a", "es"), 304, 300, 88, t)
+    bandera(im, it.get("b", "ma"), 750, 300, 80, t + .4)
+    mu.draw(im, it.get("who", "soldado_es"), 170, h, h * .84, t + .3, gest="saluda", seed=1)
+    mu.draw(im, it.get("who2", "gendarme_ma"), 668, h, h * .84, t + .15, gest="duda", seed=2)
     d = ImageDraw.Draw(im)
     for i in range(9):
         y = 296 + i * 26
         d.line((w / 2 - 6, y, w / 2 - 6, y + 14), fill=RED, width=12)
-    tag(im, 170, h - 54, "España", ease((t - .4) / .3))
-    tag(im, 668, h - 54, "Marruecos", ease((t - .6) / .3))
+    tag(im, 170, h - 54, it.get("na", "España"), ease((t - .4) / .3))
+    tag(im, 668, h - 54, it.get("nb", "Marruecos"), ease((t - .6) / .3))
     return im
 
 

@@ -1,0 +1,496 @@
+{
+ "name": "extra_onoda",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    127,
+    22,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este soldado siguió en guerra casi treinta años después de que la guerra acabara. Nadie le convencía.",
+     "keys": [
+      "soldado",
+      "30",
+      "años",
+      "acabara.",
+      "convencía."
+     ],
+     "caption": "Este soldado siguió en guerra casi 30 años después de que la guerra acabara. Nadie le convencía."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "PH",
+      "flag": "ph",
+      "at": 0.5
+     },
+     {
+      "code": "JP",
+      "flag": "jp",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 120.12,
+      "lat": 13.78,
+      "label": "LUBANG",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "selva",
+     "label": "Hiroo Onoda",
+     "src": "ANIMACIÓN G24",
+     "who": "hiroo_onoda",
+     "text": "Filipinas"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "sel",
+   "cam": [
+    121,
+    14,
+    3900
+   ],
+   "lines": [
+    {
+     "id": "sel1",
+     "text": "Hiroo Onoda era un teniente japonés. En mil novecientos cuarenta y cinco se quedó escondido en una isla de Filipinas.",
+     "keys": [
+      "Onoda",
+      "japonés.",
+      "1945",
+      "isla",
+      "Filipinas."
+     ],
+     "caption": "Hiroo Onoda era un teniente japonés. En 1945 se quedó escondido en una isla de Filipinas."
+    },
+    {
+     "id": "sel2",
+     "text": "Le tiraron papeles desde el aire diciendo que la guerra había acabado. Pensó que era una trampa.",
+     "keys": [
+      "papeles",
+      "acabado.",
+      "trampa."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LUBANG",
+    "countries": [
+     {
+      "code": "PH",
+      "flag": "ph",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 120.12,
+      "lat": 13.78,
+      "label": "LUBANG",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1945",
+      "headline": "Escondido en la selva",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "sel1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "selva",
+     "label": "Escondido en la selva",
+     "src": "ANIMACIÓN G24",
+     "who": "hiroo_onoda"
+    },
+    {
+     "scene": "selva",
+     "label": "Los papeles del cielo",
+     "src": "ANIMACIÓN G24",
+     "who": "hiroo_onoda",
+     "folletos": true,
+     "at": {
+      "line": "sel2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "hiroo_onoda",
+     "at": {
+      "line": "sel1",
+      "off": 0.0,
+      "word": "Onoda"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Hiroo Onoda",
+     "role": "Teniente japonés",
+     "until": {
+      "line": "sel2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "suz",
+   "cam": [
+    128,
+    23,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "suz1",
+     "text": "En mil novecientos setenta y cuatro, un joven japonés, Norio Suzuki, se fue a buscarlo. Y lo encontró.",
+     "keys": [
+      "1974,",
+      "Suzuki,",
+      "encontró."
+     ],
+     "caption": "En 1974, un joven japonés, Norio Suzuki, se fue a buscarlo. Y lo encontró."
+    },
+    {
+     "id": "suz2",
+     "text": "Pero Onoda dijo que solo se rendía si se lo ordenaba su jefe.",
+     "keys": [
+      "Onoda",
+      "rendía",
+      "jefe."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LUBANG",
+    "countries": [
+     {
+      "code": "PH",
+      "flag": "ph",
+      "at": 0.5
+     },
+     {
+      "code": "JP",
+      "flag": "jp",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 120.12,
+      "lat": 13.78,
+      "label": "LUBANG",
+      "at": 0.1
+     },
+     {
+      "lon": 139.69,
+      "lat": 35.68,
+      "label": "TOKIO",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "20 FEB 1974",
+      "headline": "Un aventurero lo encuentra",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "suz1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "selva",
+     "label": "El encuentro",
+     "src": "ANIMACIÓN G24",
+     "who": "hiroo_onoda",
+     "b": "norio_suzuki",
+     "text": "Febrero de 1974"
+    }
+   ],
+   "cast": [
+    {
+     "who": "norio_suzuki",
+     "at": {
+      "line": "suz1",
+      "off": 0.0,
+      "word": "Suzuki,"
+     },
+     "side": "der",
+     "gest": "saluda",
+     "name": "Norio Suzuki",
+     "role": "Explorador japonés",
+     "until": {
+      "line": "suz2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "cam": [
+    122,
+    14.5,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Su antiguo jefe era ya librero. Tuvo que viajar hasta la isla para darle la orden.",
+     "keys": [
+      "jefe",
+      "librero.",
+      "isla",
+      "orden."
+     ]
+    },
+    {
+     "id": "fin2",
+     "text": "En esos años también había matado a vecinos de la isla. Filipinas le perdonó.",
+     "keys": [
+      "matado",
+      "vecinos",
+      "Filipinas",
+      "perdonó."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LUBANG",
+    "countries": [
+     {
+      "code": "PH",
+      "flag": "ph",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 120.12,
+      "lat": 13.78,
+      "label": "LUBANG",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "9 MAR 1974",
+      "headline": "El jefe era ya librero",
+      "note5": "Fuentes: Wikipedia · The Week",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "La última orden",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ORDEN",
+     "sub": "Cese de toda actividad",
+     "flags": [
+      "jp"
+     ],
+     "sellos": [
+      {
+       "text": "9 MAR 1974",
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "scene": "selva",
+     "label": "El final",
+     "src": "ANIMACIÓN G24",
+     "who": "hiroo_onoda",
+     "text": "Marzo de 1974",
+     "at": {
+      "line": "fin2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    126,
+    20,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú qué le habrías dicho? Te leo en comentarios.",
+     "keys": [
+      "dicho?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LUBANG",
+    "countries": [
+     {
+      "code": "PH",
+      "flag": "ph",
+      "at": 0.5
+     },
+     {
+      "code": "JP",
+      "flag": "jp",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 120.12,
+      "lat": 13.78,
+      "label": "LUBANG",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Cómo le habrías convencido?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "selva",
+     "label": "Onoda y Suzuki",
+     "src": "ANIMACIÓN G24",
+     "who": "hiroo_onoda",
+     "b": "norio_suzuki"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🌴 Este soldado siguió en guerra casi 30 años después de que la guerra acabara.\n\n• Hiroo Onoda se quedó escondido en la isla filipina de Lubang en 1945\n• Creyó que los avisos del final de la guerra eran una trampa\n• En 1974 lo encontró un joven explorador, Norio Suzuki\n• Solo se rindió cuando su antiguo jefe, que ya era librero, viajó a darle la orden\n• En esos años mató también a vecinos de la isla. Filipinas le perdonó\n\n¿Qué le habrías dicho? 👇\n\nFuentes: Wikipedia, The Week, The Philadelphia Inquirer. Caricaturas y animaciones: G24.\n#japon #filipinas #historia #segundaguerramundial #g24",
+ "cover_text": [
+  "SIGUIÓ EN GUERRA",
+  "29 AÑOS",
+  "Y YA HABÍA ACABADO"
+ ],
+ "cover_cast": [
+  {
+   "who": "hiroo_onoda",
+   "x": 310,
+   "gest": "duda"
+  },
+  {
+   "who": "norio_suzuki",
+   "x": 770,
+   "gest": "saluda"
+  }
+ ]
+}

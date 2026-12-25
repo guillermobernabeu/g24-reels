@@ -1,0 +1,474 @@
+{
+ "name": "extra_kuriles",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    142,
+    42,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Rusia y Japón todavía no han firmado la paz de la Segunda Guerra Mundial. Por cuatro islas.",
+     "keys": [
+      "Rusia",
+      "Japón",
+      "paz",
+      "4",
+      "islas."
+     ],
+     "caption": "Rusia y Japón todavía no han firmado la paz de la Segunda Guerra Mundial. Por 4 islas."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "JP",
+      "flag": "jp",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 146.5,
+      "lat": 44.4,
+      "label": "ISLAS KURILES",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "kuriles",
+     "label": "Las cuatro islas",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ini",
+   "cam": [
+    145,
+    43.5,
+    4300
+   ],
+   "lines": [
+    {
+     "id": "ini1",
+     "text": "En mil novecientos cuarenta y cinco, con Japón ya derrotado, la Unión Soviética ocupó estas islas.",
+     "keys": [
+      "1945,",
+      "Japón",
+      "Soviética",
+      "islas."
+     ],
+     "caption": "En 1945, con Japón ya derrotado, la Unión Soviética ocupó estas islas."
+    },
+    {
+     "id": "ini2",
+     "text": "Japón dice que son suyas. Rusia, que las ganó en la guerra.",
+     "keys": [
+      "Japón",
+      "suyas.",
+      "Rusia,",
+      "ganó"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ISLAS KURILES",
+    "countries": [
+     {
+      "code": "JP",
+      "flag": "jp",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 146.5,
+      "lat": 44.4,
+      "label": "ISLAS KURILES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1945",
+      "headline": "La Unión Soviética toma las islas",
+      "note5": "Fuentes: nippon.com · Wikipedia",
+      "at": {
+       "line": "ini1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "barcos",
+     "label": "La llegada soviética",
+     "src": "ANIMACIÓN G24",
+     "flag": "su"
+    },
+    {
+     "scene": "kuriles",
+     "label": "Las cuatro islas",
+     "src": "ANIMACIÓN G24",
+     "text": "Al norte de Japón",
+     "at": {
+      "line": "ini2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ofe",
+   "cam": [
+    146,
+    44,
+    4700
+   ],
+   "lines": [
+    {
+     "id": "ofe1",
+     "text": "En mil novecientos cincuenta y seis, Moscú ofreció devolver las dos más pequeñas. Japón quería las cuatro.",
+     "keys": [
+      "1956,",
+      "2",
+      "pequeñas.",
+      "Japón",
+      "4."
+     ],
+     "caption": "En 1956, Moscú ofreció devolver las 2 más pequeñas. Japón quería las 4."
+    },
+    {
+     "id": "ofe2",
+     "text": "Dejaron de estar en guerra, pero el tratado de paz se quedó sin firmar.",
+     "keys": [
+      "guerra,",
+      "tratado",
+      "firmar."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ISLAS KURILES",
+    "countries": [
+     {
+      "code": "JP",
+      "flag": "jp",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 146.5,
+      "lat": 44.4,
+      "label": "ISLAS KURILES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1956",
+      "headline": "Dos islas o cuatro",
+      "note5": "Fuentes: Wikipedia · Fundación Sasakawa",
+      "at": {
+       "line": "ofe1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "kuriles",
+     "label": "La oferta",
+     "src": "ANIMACIÓN G24",
+     "dos": true,
+     "text": "Oferta de 1956"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    120,
+    50,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "En dos mil dieciocho, Putin y el primer ministro japonés, Shinzo Abe, prometieron acelerar. Y ahí sigue.",
+     "keys": [
+      "2018,",
+      "Putin",
+      "Abe,",
+      "acelerar.",
+      "sigue."
+     ],
+     "caption": "En 2018, Putin y el primer ministro japonés, Shinzo Abe, prometieron acelerar. Y ahí sigue."
+    }
+   ],
+   "elements": {
+    "pill": "RUSIA Y JAPÓN",
+    "countries": [
+     {
+      "code": "JP",
+      "flag": "jp",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 139.69,
+      "lat": 35.68,
+      "label": "TOKIO",
+      "at": 0.1
+     },
+     {
+      "lon": 146.5,
+      "lat": 44.4,
+      "label": "ISLAS KURILES",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2018",
+      "headline": "El último intento",
+      "note5": "Fuentes: nippon.com · Meduza",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "El último intento",
+     "src": "ANIMACIÓN G24",
+     "a": "vladimir_putin",
+     "b": "shinzo_abe",
+     "na": "Putin",
+     "nb": "Abe",
+     "fondo": "congreso"
+    }
+   ],
+   "cast": [
+    {
+     "who": "vladimir_putin",
+     "at": {
+      "line": "hoy1",
+      "off": 0.0,
+      "word": "Putin"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Vladímir Putin",
+     "role": "Presidente de Rusia",
+     "until": {
+      "line": "hoy1",
+      "off": 0.0,
+      "word": "Shinzo"
+     }
+    },
+    {
+     "who": "shinzo_abe",
+     "at": {
+      "line": "hoy1",
+      "off": 0.0,
+      "word": "Abe,"
+     },
+     "side": "der",
+     "gest": "saluda",
+     "name": "Shinzo Abe",
+     "role": "Primer ministro de Japón"
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "cam": [
+    142,
+    42,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿De quién crees que son? Te leo en comentarios.",
+     "keys": [
+      "quién",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ISLAS KURILES",
+    "countries": [
+     {
+      "code": "JP",
+      "flag": "jp",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 146.5,
+      "lat": 44.4,
+      "label": "ISLAS KURILES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Rusia o Japón?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "kuriles",
+     "label": "Las cuatro islas",
+     "src": "ANIMACIÓN G24",
+     "text": "¿De quién son?"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🇷🇺🇯🇵 Rusia y Japón todavía no han firmado la paz de la Segunda Guerra Mundial.\n\n• En 1945, la Unión Soviética ocupó cuatro islas al norte de Japón\n• En 1956 dejaron de estar en guerra, pero sin tratado de paz\n• Moscú ofreció devolver las dos más pequeñas; Japón quería las cuatro\n• En 2018, Putin y Shinzo Abe prometieron acelerar. Sigue sin firmarse\n\n¿De quién son? 👇\n\nFuentes: nippon.com, Meduza, Fundación Sasakawa, Wikipedia. Caricaturas y animaciones: G24.\n#rusia #japon #geopolitica #fronteras #g24",
+ "cover_text": [
+  "RUSIA Y JAPÓN",
+  "SIN PAZ",
+  "DESDE 1945"
+ ],
+ "cover_cast": [
+  {
+   "who": "vladimir_putin",
+   "x": 310,
+   "gest": "duda"
+  },
+  {
+   "who": "shinzo_abe",
+   "x": 770,
+   "gest": "explica"
+  }
+ ]
+}

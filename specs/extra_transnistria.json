@@ -1,0 +1,425 @@
+{
+ "name": "extra_transnistria",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    28,
+    47.5,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este país tiene gobierno, ejército y monedas de plástico. Pero para el resto del mundo, no existe.",
+     "keys": [
+      "ejército",
+      "monedas",
+      "plástico.",
+      "existe."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "MD",
+      "flag": "md",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 29.63,
+      "lat": 46.84,
+      "label": "TRANSNISTRIA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "fichas",
+     "label": "Las monedas de Transnistria",
+     "src": "ANIMACIÓN G24",
+     "text": "Monedas de plástico"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "don",
+   "cam": [
+    28.8,
+    47.3,
+    5200
+   ],
+   "lines": [
+    {
+     "id": "don1",
+     "text": "Se llama Transnistria. Es una franja muy estrecha entre Moldavia y Ucrania.",
+     "keys": [
+      "Transnistria.",
+      "Moldavia",
+      "Ucrania."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "TRANSNISTRIA",
+    "countries": [
+     {
+      "code": "MD",
+      "flag": "md",
+      "at": 0.5
+     },
+     {
+      "code": "UA",
+      "flag": "ua",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 29.63,
+      "lat": 46.84,
+      "label": "TIRÁSPOL",
+      "at": 0.1
+     },
+     {
+      "lon": 28.86,
+      "lat": 47.01,
+      "label": "CHISINÁU",
+      "at": 0.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "TRANSNISTRIA",
+      "headline": "Una franja entre dos países",
+      "note5": "Fuente: El Orden Mundial",
+      "at": {
+       "line": "don1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "marcha",
+     "label": "Una tierra entre dos países",
+     "src": "ANIMACIÓN G24",
+     "flag": "pmr",
+     "fondo": "ciudad",
+     "text": "Tiráspol, la capital"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "sep",
+   "cam": [
+    29,
+    47,
+    4700
+   ],
+   "lines": [
+    {
+     "id": "sep1",
+     "text": "Cuando la Unión Soviética se rompía, se separó de Moldavia. En mil novecientos noventa y dos hubo una guerra corta.",
+     "keys": [
+      "Soviética",
+      "separó",
+      "Moldavia.",
+      "1992",
+      "guerra"
+     ],
+     "caption": "Cuando la Unión Soviética se rompía, se separó de Moldavia. En 1992 hubo una guerra corta."
+    },
+    {
+     "id": "sep2",
+     "text": "Desde entonces hay unos mil quinientos soldados rusos allí.",
+     "keys": [
+      "1.500",
+      "rusos"
+     ],
+     "caption": "Desde entonces hay unos 1.500 soldados rusos allí."
+    }
+   ],
+   "elements": {
+    "pill": "TIRÁSPOL",
+    "countries": [
+     {
+      "code": "MD",
+      "flag": "md",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 29.63,
+      "lat": 46.84,
+      "label": "TIRÁSPOL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1990-1992",
+      "headline": "Se separa de Moldavia",
+      "note5": "Fuentes: El Orden Mundial · Wikipedia",
+      "at": {
+       "line": "sep1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "La separación",
+     "src": "ANIMACIÓN G24",
+     "titulo": "INDEPENDENCIA",
+     "sub": "Transnistria, 1990",
+     "flags": [
+      "pmr"
+     ],
+     "sellos": [
+      {
+       "text": "SIN RECONOCER",
+       "t": 2.2
+      }
+     ]
+    },
+    {
+     "scene": "garita",
+     "label": "Los soldados rusos",
+     "src": "ANIMACIÓN G24",
+     "a": "pmr",
+     "b": "md",
+     "who": "soldado_azul",
+     "who2": "soldado_azul",
+     "na": "Transnistria",
+     "nb": "Moldavia",
+     "at": {
+      "line": "sep2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "raro",
+   "cam": [
+    29.2,
+    47,
+    5000
+   ],
+   "lines": [
+    {
+     "id": "raro1",
+     "text": "Su bandera aún lleva la hoz y el martillo. Y sus monedas parecen fichas de un juego de mesa.",
+     "keys": [
+      "bandera",
+      "hoz",
+      "martillo.",
+      "fichas"
+     ]
+    },
+    {
+     "id": "raro2",
+     "text": "Pero ningún país de la ONU la reconoce.",
+     "keys": [
+      "ningún",
+      "ONU",
+      "reconoce."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "TIRÁSPOL",
+    "countries": [
+     {
+      "code": "MD",
+      "flag": "md",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 29.63,
+      "lat": 46.84,
+      "label": "TIRÁSPOL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "TIRÁSPOL",
+      "headline": "Como fichas de un juego",
+      "note5": "Fuentes: Coin World · Wikipedia",
+      "at": {
+       "line": "raro1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "fichas",
+     "label": "Rublos de plástico",
+     "src": "ANIMACIÓN G24",
+     "text": "Desde 2014"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    28,
+    47.5,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Irías de vacaciones? Te leo en comentarios.",
+     "keys": [
+      "vacaciones?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "TRANSNISTRIA",
+    "countries": [
+     {
+      "code": "MD",
+      "flag": "md",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 29.63,
+      "lat": 46.84,
+      "label": "TRANSNISTRIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Irías a Transnistria?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "fichas",
+     "label": "Las monedas de Transnistria",
+     "src": "ANIMACIÓN G24",
+     "text": "¿Irías?"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🗺️ Este país tiene gobierno, ejército y monedas de plástico. Pero para el resto del mundo, no existe.\n\n• Transnistria es una franja entre Moldavia y Ucrania\n• Se separó de Moldavia en 1990 y en 1992 hubo una guerra corta\n• Hay unos 1.500 soldados rusos\n• Su bandera conserva la hoz y el martillo\n• Ningún país de la ONU la reconoce\n\n¿Irías? 👇\n\nFuentes: El Orden Mundial, La Nación, Coin World, Wikipedia. Animaciones: G24.\n#transnistria #moldavia #geopolitica #fronteras #g24",
+ "cover_text": [
+  "TIENE EJÉRCITO,",
+  "PERO NO EXISTE",
+  "TRANSNISTRIA"
+ ],
+ "cover_cast": [
+  {
+   "who": "soldado_azul",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

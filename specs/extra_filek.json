@@ -1,0 +1,501 @@
+{
+ "name": "extra_filek",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    41.5,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Un estafador le vendió a Franco gasolina hecha con agua. Y Franco picó.",
+     "keys": [
+      "estafador",
+      "Franco",
+      "gasolina",
+      "agua.",
+      "picó."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "laboratorio",
+     "label": "El inventor",
+     "src": "ANIMACIÓN G24",
+     "who": "albert_von_filek",
+     "text": "España, 1940"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "inv",
+   "cam": [
+    2,
+    44,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "inv1",
+     "text": "Se llamaba Albert von Filek y era austriaco.",
+     "keys": [
+      "Filek",
+      "austriaco."
+     ]
+    },
+    {
+     "id": "inv2",
+     "text": "Decía que sabía hacer gasolina con agua, plantas y un ingrediente secreto. Tan secreto, que solo lo conocía él.",
+     "keys": [
+      "gasolina",
+      "agua,",
+      "plantas",
+      "secreto.",
+      "él."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "AT",
+      "flag": "at",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": 16.37,
+      "lat": 48.21,
+      "label": "VIENA",
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1940",
+      "headline": "Un químico con mucho cuento",
+      "note5": "Fuentes: Qué Leer · coches.com",
+      "at": {
+       "line": "inv1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Albert von Filek",
+     "src": "ANIMACIÓN G24",
+     "who": "albert_von_filek",
+     "fondo": "at"
+    },
+    {
+     "scene": "laboratorio",
+     "label": "La fórmula",
+     "src": "ANIMACIÓN G24",
+     "who": "albert_von_filek",
+     "text": "Agua, plantas y un secreto",
+     "at": {
+      "line": "inv2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "albert_von_filek",
+     "at": {
+      "line": "inv1",
+      "off": 0.0,
+      "word": "Filek"
+     },
+     "side": "der",
+     "gest": "saluda",
+     "name": "Albert von Filek",
+     "role": "Estafador austriaco",
+     "until": {
+      "line": "inv2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "pic",
+   "cam": [
+    -3.7,
+    41,
+    3460
+   ],
+   "lines": [
+    {
+     "id": "pic1",
+     "text": "La guerra acababa de terminar y en España no había gasolina. Así que Franco le creyó.",
+     "keys": [
+      "guerra",
+      "gasolina.",
+      "Franco",
+      "creyó."
+     ]
+    },
+    {
+     "id": "pic2",
+     "text": "La prensa anunció tres millones de litros al día. Con agua del río Jarama.",
+     "keys": [
+      "prensa",
+      "3 millones",
+      "Jarama."
+     ],
+     "caption": "La prensa anunció 3 millones de litros al día. Con agua del río Jarama."
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": -3.52,
+      "lat": 40.36,
+      "label": "RÍO JARAMA",
+      "at": {
+       "line": "pic2",
+       "off": 0.0
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1940",
+      "headline": "España, sin combustible",
+      "note5": "Fuentes: Polifemo · Qué Leer",
+      "at": {
+       "line": "pic1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "El inventor y el dictador",
+     "src": "ANIMACIÓN G24",
+     "a": "albert_von_filek",
+     "b": "franco_1940",
+     "na": "Filek",
+     "nb": "Franco",
+     "fondo": "congreso"
+    },
+    {
+     "scene": "periodico",
+     "label": "Los periódicos",
+     "src": "ANIMACIÓN G24",
+     "titulo": "GASOLINA ESPAÑOLA",
+     "sello": "3 MILLONES DE LITROS",
+     "tachar": false,
+     "at": {
+      "line": "pic2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "franco_1940",
+     "at": {
+      "line": "pic1",
+      "off": 0.0,
+      "word": "Franco"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Francisco Franco",
+     "role": "Dictador de España",
+     "until": {
+      "line": "pic2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3.6,
+    40.8,
+    3900
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Hasta que alguien analizó aquella gasolina en un laboratorio. Era mentira, y Filek acabó en la cárcel.",
+     "keys": [
+      "analizó",
+      "mentira,",
+      "Filek",
+      "cárcel."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": -3.52,
+      "lat": 40.36,
+      "label": "RÍO JARAMA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MADRID",
+      "headline": "Un simple análisis lo descubrió",
+      "note5": "Fuente: Polifemo",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "laboratorio",
+     "label": "El análisis",
+     "src": "ANIMACIÓN G24",
+     "who": "albert_von_filek",
+     "sello": "ERA MENTIRA",
+     "sello_t": 1.6
+    }
+   ],
+   "cast": [
+    {
+     "who": "albert_von_filek",
+     "at": {
+      "line": "fin1",
+      "off": 0.0,
+      "word": "Filek"
+     },
+     "side": "der",
+     "gest": "duda",
+     "name": "Albert von Filek",
+     "role": "Acabó en prisión"
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    42,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Cuál es el mejor timo que conoces? Te leo en comentarios.",
+     "keys": [
+      "timo",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Conocías este timo?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Filek y Franco",
+     "src": "ANIMACIÓN G24",
+     "a": "albert_von_filek",
+     "b": "franco_1940",
+     "na": "Filek",
+     "nb": "Franco",
+     "fondo": "congreso"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "⛽ Un estafador le vendió a Franco gasolina hecha con agua. Y picó.\n\n• Albert von Filek, austriaco, decía hacer gasolina con agua, plantas y un ingrediente secreto\n• España acababa de salir de la guerra y no tenía combustible\n• En febrero de 1940, la prensa anunció 3 millones de litros al día\n• Un análisis químico descubrió el engaño y Filek acabó en prisión\n\n¿Cuál es el mejor timo que conoces? 👇\n\nFuentes: Polifemo y Qué Leer, sobre el libro «Filek», de Ignacio Martínez de Pisón. Caricaturas y animaciones: G24.\n#franco #historia #españa #curiosidades #g24",
+ "cover_text": [
+  "EL HOMBRE QUE",
+  "TIMÓ A FRANCO",
+  "CON GASOLINA DE AGUA"
+ ],
+ "cover_cast": [
+  {
+   "who": "albert_von_filek",
+   "x": 310,
+   "gest": "explica"
+  },
+  {
+   "who": "franco_1940",
+   "x": 770,
+   "gest": "duda"
+  }
+ ]
+}

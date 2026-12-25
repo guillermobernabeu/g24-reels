@@ -1,0 +1,464 @@
+{
+ "name": "extra_arbez",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    6,
+    46.5,
+    3900
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En este hotel duermes con la cabeza en Suiza y los pies en Francia.",
+     "keys": [
+      "hotel",
+      "cabeza",
+      "Suiza",
+      "pies",
+      "Francia."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.073,
+      "lat": 46.464,
+      "label": "HOTEL ARBEZ",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "hotel",
+     "label": "Hotel Arbez",
+     "src": "ANIMACIÓN G24",
+     "foco": "cama"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "raz",
+   "cam": [
+    6,
+    46.6,
+    4700
+   ],
+   "lines": [
+    {
+     "id": "raz1",
+     "text": "En mil ochocientos sesenta y dos, los dos países movieron la frontera. Y pactaron respetar los edificios que ya existían.",
+     "keys": [
+      "1862,",
+      "frontera.",
+      "edificios"
+     ],
+     "caption": "En 1862, los dos países movieron la frontera. Y pactaron respetar los edificios que ya existían."
+    },
+    {
+     "id": "raz2",
+     "text": "Un vecino muy listo construyó una casa a toda prisa, justo encima de la raya.",
+     "keys": [
+      "listo",
+      "casa",
+      "prisa,",
+      "raya."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LA CURE",
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.073,
+      "lat": 46.464,
+      "label": "LA CURE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DIC 1862",
+      "headline": "La frontera se mueve",
+      "note5": "Fuentes: Wikipedia · Amusing Planet",
+      "at": {
+       "line": "raz1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El tratado de 1862",
+     "src": "ANIMACIÓN G24",
+     "titulo": "NUEVA FRONTERA",
+     "sub": "Francia y Suiza, 1862",
+     "flags": [
+      "fr",
+      "ch"
+     ],
+     "sellos": [
+      {
+       "text": "ACORDADO",
+       "t": 1.4
+      }
+     ]
+    },
+    {
+     "scene": "hotel",
+     "label": "La casa de Ponthus",
+     "src": "ANIMACIÓN G24",
+     "text": "Construida a toda prisa",
+     "at": {
+      "line": "raz2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "gue",
+   "cam": [
+    6.1,
+    46.4,
+    5200
+   ],
+   "lines": [
+    {
+     "id": "gue1",
+     "text": "En la Segunda Guerra Mundial, los soldados alemanes ocuparon la parte francesa. Pero no podían subir la escalera, porque a la mitad ya era Suiza.",
+     "keys": [
+      "alemanes",
+      "francesa.",
+      "escalera,",
+      "Suiza."
+     ]
+    },
+    {
+     "id": "gue2",
+     "text": "Arriba, el dueño, Max Arbez, escondió a gente que huía de los nazis.",
+     "keys": [
+      "Max",
+      "Arbez,",
+      "escondió",
+      "nazis."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LA CURE",
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.073,
+      "lat": 46.464,
+      "label": "LA CURE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1940-1944",
+      "headline": "La escalera que no podían subir",
+      "note5": "Fuentes: Wikipedia · Atlas Obscura",
+      "at": {
+       "line": "gue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "hotel",
+     "label": "La escalera del hotel",
+     "src": "ANIMACIÓN G24",
+     "foco": "escalera",
+     "text": "Séptimo escalón: Suiza"
+    },
+    {
+     "scene": "hotel",
+     "label": "Refugio en el piso de arriba",
+     "src": "ANIMACIÓN G24",
+     "who": "max_arbez",
+     "at": {
+      "line": "gue2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "max_arbez",
+     "at": {
+      "line": "gue2",
+      "off": 0.0,
+      "word": "Arbez,"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Max Arbez",
+     "role": "Dueño del hotel"
+    }
+   ]
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    6.1,
+    46.5,
+    4500
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Hoy sigue abierto. La frontera cruza el comedor, el pasillo y hasta algunas camas.",
+     "keys": [
+      "abierto.",
+      "comedor,",
+      "camas."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LA CURE",
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.073,
+      "lat": 46.464,
+      "label": "HOTEL ARBEZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "La frontera pasa por la cama",
+      "note5": "Fuentes: Swissinfo · Amusing Planet",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "hotel",
+     "label": "Una cama, dos países",
+     "src": "ANIMACIÓN G24",
+     "foco": "cama",
+     "text": "Sigue abierto"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    6,
+    46.5,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿En qué lado pondrías la almohada? Te leo en comentarios.",
+     "keys": [
+      "almohada?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LA CURE",
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.073,
+      "lat": 46.464,
+      "label": "HOTEL ARBEZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Francia o Suiza?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "hotel",
+     "label": "Hotel Arbez",
+     "src": "ANIMACIÓN G24",
+     "who": "max_arbez"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🛏️ En este hotel duermes con la cabeza en Suiza y los pies en Francia.\n\n• En 1862, Francia y Suiza movieron la frontera y pactaron respetar los edificios que ya existían\n• Un vecino construyó una casa a toda prisa encima de la raya\n• En la Segunda Guerra Mundial, los alemanes no podían subir la escalera: a mitad ya era Suiza\n• Su dueño, Max Arbez, escondió arriba a gente que huía de los nazis\n\n¿Francia o Suiza? 👇\n\nFuentes: Swissinfo, Atlas Obscura, Amusing Planet, Wikipedia. Animaciones: G24.\n#francia #suiza #fronteras #curiosidades #g24",
+ "cover_text": [
+  "UN HOTEL",
+  "EN DOS PAÍSES",
+  "A LA VEZ"
+ ],
+ "cover_cast": [
+  {
+   "who": "max_arbez",
+   "x": 310,
+   "gest": "saluda"
+  },
+  {
+   "who": "gendarme_ma",
+   "x": 770,
+   "gest": "duda"
+  }
+ ]
+}
