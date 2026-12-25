@@ -784,3 +784,27 @@ CAST.update({
         delante=P("M398,512 Q424,496 450,504 Q476,496 502,512 L450,516Z", "#2a2226", w=5),
         torso=lambda c: suit(c, "#7a2436", None, "#f8f4ea") + P("M450,650 L396,622 L396,682Z M450,650 L504,622 L504,682Z", "#1f1c26", w=6), manga="#f8f4ea", puno="#7a2436"),
 })
+
+CAST.update({
+    "gail_halvorsen": dict(     # piloto, 1948: gorra de plato caqui, sonrisa y cazadora de cuero
+        piel="#f2c6a2", cara=(120, 126, 112, 50, 590), ojos=(58, 366, 31, 22, 0.16), cejas=(13, -6, "#8a6440"), nariz=(32, 470, 92), boca=(536, 72), iris="#5a86a8", colorete="#f0a890",
+        pelo=mirror(P("M316,420 Q304,360 314,306 L340,306 Q332,360 344,424Z", "#9a7048", w=7)) + P("M286,262 Q280,170 450,156 Q620,170 614,262 Q540,236 450,236 Q360,236 286,262Z", "#b09a68") + P("M306,262 Q450,232 594,262 L590,296 Q450,268 310,296Z", "#8a7648") + P("M306,292 Q450,262 594,292 Q560,330 450,326 Q340,330 306,292Z", "#4a3428") + E(450, 214, 24, 20, "#e8c25a", w=5),
+        torso=lambda c: suit(c, "#7a4e32", "#8a7a52", "#cdbb8a"), manga="#7a4e32", puno="#5a3824"),
+
+    "censor": dict(             # censor, años 50, sin parecido con nadie: gafas redondas, bigotillo y traje negro
+        piel="#eabb98", cara=(118, 126, 112, 52, 592), ojos=(58, 364, 25, 15, 0.32), cejas=(14, 10, "#2a2428"), nariz=(36, 472, 98), boca=(546, 46), arrugas=lines(84, 460, 550),
+        pelo=mirror(P("M316,410 Q304,320 322,256 L346,262 Q332,330 344,410Z", "#2a2428", w=7)) + P("M330,262 Q360,186 450,180 Q540,186 570,262 Q500,216 400,224 Q350,232 330,262Z", "#2a2428"),
+        gafas=glasses(58, 364, 40, 38, "#2c2a34"), delante=P("M404,510 Q450,498 496,510 L490,520 Q450,510 410,520Z", "#2a2428", w=4),
+        torso=lambda c: suit(c, "#26242c", "#1a181e", "#f4f2ec"), manga="#26242c"),
+
+    "grace_kelly": dict(        # 1953: melena rubia corta ondulada y camisa de safari
+        piel="#f8d2b8", cara=(112, 120, 104, 46, 580), ojos=(58, 362, 32, 23, 0.18), cejas=(9, -8, "#a47c4c"), nariz=(27, 464, 84), boca=(530, 60), iris="#5a8ab8", colorete="#f4a898", labios="#d23a40",
+        pelo_detras=P(smooth([(310, 230), (274, 330), (280, 450), (326, 500), (574, 500), (620, 450), (626, 330), (590, 230), (450, 160)]), "#e2b660", w=9),
+        pelo=hair([(322, 410), (302, 310), (314, 210), (376, 150), (460, 134), (538, 154), (590, 214), (600, 310), (578, 410), (572, 320), (548, 256), (480, 220), (400, 250), (346, 300)], "#f0ca78", "M362,206 Q460,158 546,214"),
+        torso=lambda c: suit(c, "#c8b080", None, "#f4ecd8"), manga="#c8b080"),
+
+    "casco_azul": dict(         # soldado de la ONU, generico: casco azul claro y chaleco
+        piel="#e4b48c", cara=(122, 128, 114, 54, 588), ojos=(58, 368, 30, 21, 0.18), cejas=(14, -2, "#3a2c26"), nariz=(34, 470, 92), boca=(536, 62),
+        pelo=P("M284,320 Q276,160 450,146 Q624,160 616,320 Q540,284 450,284 Q360,284 284,320Z", "#5aa4dc") + P("M280,300 Q450,262 620,300 L622,330 Q450,290 278,330Z", "#4488c0") + mirror(P("M318,326 L342,328 L372,560 L356,566Z", "#3a4a5a", w=5)),
+        torso=lambda c: suit(c, "#6a7a5a", None, "#6a7a5a") + P("M350,690 L550,690 L560,1100 L340,1100Z", "#5aa4dc", w=8), manga="#6a7a5a"),
+})

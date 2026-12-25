@@ -1,0 +1,571 @@
+{
+ "name": "extra_mogambo",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Para tapar una infidelidad en el cine, en la España de Franco se inventaron un incesto.",
+     "keys": [
+      "infidelidad",
+      "España",
+      "Franco",
+      "incesto."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "rollo",
+     "label": "La tijera",
+     "src": "ANIMACIÓN G24",
+     "corta": 2.2,
+     "rotulos": [
+      "MATRIMONIO",
+      "HERMANOS"
+     ],
+     "cast": [
+      "grace_kelly",
+      "directivo_tv"
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pel",
+   "cam": [
+    18,
+    14,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "pel1",
+     "text": "La película se llama Mogambo, es de mil novecientos cincuenta y tres y pasa en un safari en África.",
+     "keys": [
+      "Mogambo,",
+      "1953",
+      "África."
+     ],
+     "caption": "La película se llama Mogambo, es de 1953 y pasa en un safari en África."
+    },
+    {
+     "id": "pel2",
+     "text": "Grace Kelly hace de mujer casada que se enamora de otro.",
+     "keys": [
+      "Grace",
+      "Kelly",
+      "casada",
+      "otro."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "KENIA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "KE",
+      "flag": "ke",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 36.8,
+      "lat": -1.3,
+      "label": "KENIA",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1953",
+      "headline": "Un lío de amores en África",
+      "note5": "Fuentes: SensaCine · eCartelera",
+      "at": {
+       "line": "pel1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "Estreno",
+     "src": "ANIMACIÓN G24",
+     "titulo": "MOGAMBO",
+     "sub": "1953"
+    },
+    {
+     "scene": "atril",
+     "label": "Grace Kelly",
+     "src": "ANIMACIÓN G24",
+     "who": "grace_kelly",
+     "fondo": "liso",
+     "at": {
+      "line": "pel2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cen",
+   "cam": [
+    -3.7,
+    39.4,
+    3100
+   ],
+   "lines": [
+    {
+     "id": "cen1",
+     "text": "En España, eso no se podía ver.",
+     "keys": [
+      "España,",
+      "no"
+     ]
+    },
+    {
+     "id": "cen2",
+     "text": "Así que cambiaron las voces al doblarla: el marido ya no era su marido. Era su hermano.",
+     "keys": [
+      "voces",
+      "marido.",
+      "hermano."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ESPAÑA",
+      "headline": "Una infidelidad, prohibida",
+      "note5": "Fuentes: SensaCine · Público",
+      "at": {
+       "line": "cen1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El problema",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ADULTERIO",
+     "sub": "En la pantalla, no",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "PROHIBIDO",
+       "t": 1.2
+      }
+     ]
+    },
+    {
+     "scene": "rollo",
+     "label": "La solución",
+     "src": "ANIMACIÓN G24",
+     "corta": 1.8,
+     "rotulos": [
+      "MATRIMONIO",
+      "HERMANOS"
+     ],
+     "cast": [
+      "grace_kelly",
+      "directivo_tv"
+     ],
+     "at": {
+      "line": "cen2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "censor",
+     "at": {
+      "line": "cen1",
+      "off": 0.0
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Un censor",
+     "role": "Años cincuenta",
+     "until": {
+      "line": "cen2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "lio",
+   "cam": [
+    -3.7,
+    39.4,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "lio1",
+     "text": "El problema es que los dos hermanos se comportaban como una pareja.",
+     "keys": [
+      "hermanos",
+      "pareja."
+     ]
+    },
+    {
+     "id": "lio2",
+     "text": "Y hubo que cortar una escena en la que dormían en la misma cama.",
+     "keys": [
+      "cortar",
+      "misma",
+      "cama."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EN EL CINE",
+      "headline": "Peor el remedio",
+      "note5": "Fuentes: SensaCine · eCartelera",
+      "at": {
+       "line": "lio1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Los «hermanos»",
+     "src": "ANIMACIÓN G24",
+     "a": "grace_kelly",
+     "b": "directivo_tv",
+     "na": "Hermana",
+     "nb": "Hermano"
+    },
+    {
+     "scene": "cine",
+     "label": "La escena que falta",
+     "src": "ANIMACIÓN G24",
+     "titulo": "CORTADO",
+     "sub": "Una sola cama",
+     "at": {
+      "line": "lio2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "qui",
+   "cam": [
+    -3.7,
+    39.4,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "qui1",
+     "text": "Unos dicen que fue idea de los censores. Otros, que de la distribuidora, para que la dejaran estrenar.",
+     "keys": [
+      "censores.",
+      "distribuidora,",
+      "estrenar."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SIN ACUERDO",
+      "headline": "¿De quién fue la idea?",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "qui1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "¿De quién fue la idea?",
+     "src": "ANIMACIÓN G24",
+     "a": "censor",
+     "b": "crupier",
+     "na": "Censura",
+     "nb": "Distribuidora"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conoces otra película censurada? Te leo en comentarios.",
+     "keys": [
+      "película",
+      "censurada?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Conoces otra?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "rollo",
+     "label": "Mogambo",
+     "src": "ANIMACIÓN G24",
+     "corta": 1.2,
+     "rotulos": [
+      "MATRIMONIO",
+      "HERMANOS"
+     ],
+     "cast": [
+      "grace_kelly",
+      "directivo_tv"
+     ]
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎬 Para tapar una infidelidad en el cine, en la España de Franco se inventaron un incesto.\n\n• En Mogambo (1953), Grace Kelly hace de mujer casada que se enamora de otro\n• En el doblaje, su marido pasó a ser su hermano\n• Y hubo que cortar una escena en la que dormían en la misma cama\n• Unos culpan a los censores; otros, a la distribuidora\n\n¿Conoces otra película censurada? 👇\n\nFuentes: SensaCine, Público, eCartelera. Caricaturas y animaciones: G24.\n#mogambo #cine #franco #censura #g24",
+ "cover_text": [
+  "LA CENSURA DE FRANCO",
+  "METIÓ LA PATA",
+  "HASTA EL FONDO"
+ ],
+ "cover_cast": [
+  {
+   "who": "grace_kelly",
+   "x": 300,
+   "gest": "brazos"
+  },
+  {
+   "who": "censor",
+   "x": 780,
+   "gest": "explica"
+  }
+ ]
+}

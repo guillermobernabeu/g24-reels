@@ -1,0 +1,480 @@
+{
+ "name": "extra_nicosia",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    31,
+    33.5,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Berlín ya no tiene muro. Pero en Europa queda una capital partida en dos: Nicosia.",
+     "keys": [
+      "Berlín",
+      "muro.",
+      "capital",
+      "2:",
+      "Nicosia."
+     ],
+     "caption": "Berlín ya no tiene muro. Pero en Europa queda una capital partida en 2: Nicosia."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "CY",
+      "flag": "cy",
+      "at": 0.5
+     },
+     {
+      "code": "TR",
+      "flag": "tr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 33.36,
+      "lat": 35.17,
+      "label": "NICOSIA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "nicosia",
+     "label": "Nicosia, Chipre",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "lin",
+   "cam": [
+    32.4,
+    33.6,
+    4600
+   ],
+   "lines": [
+    {
+     "id": "lin1",
+     "text": "En los años sesenta, griegos y turcos de la isla se enfrentaron y se trazó una línea para separarlos.",
+     "keys": [
+      "60,",
+      "griegos",
+      "turcos",
+      "línea"
+     ],
+     "caption": "En los años 60, griegos y turcos de la isla se enfrentaron y se trazó una línea para separarlos."
+    },
+    {
+     "id": "lin2",
+     "text": "En mil novecientos setenta y cuatro, Turquía invadió el norte, y ahí se quedó.",
+     "keys": [
+      "1974,",
+      "Turquía",
+      "norte,",
+      "quedó."
+     ],
+     "caption": "En 1974, Turquía invadió el norte, y ahí se quedó."
+    }
+   ],
+   "elements": {
+    "pill": "CHIPRE",
+    "countries": [
+     {
+      "code": "CY",
+      "flag": "cy",
+      "at": 0.5
+     },
+     {
+      "code": "TR",
+      "flag": "tr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 33.36,
+      "lat": 35.17,
+      "label": "NICOSIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS 60",
+      "headline": "Una línea que iba a ser temporal",
+      "note5": "Fuente: Lonely Planet",
+      "at": {
+       "line": "lin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Una raya en el mapa",
+     "src": "ANIMACIÓN G24",
+     "titulo": "LÍNEA VERDE",
+     "sub": "Nicosia, años 60",
+     "flags": [
+      "cy"
+     ],
+     "sellos": [
+      {
+       "text": "TEMPORAL",
+       "t": 2.6
+      }
+     ]
+    },
+    {
+     "scene": "garita",
+     "label": "Una isla, dos lados",
+     "src": "ANIMACIÓN G24",
+     "a": "cy",
+     "b": "tr",
+     "who": "soldado_azul",
+     "who2": "soldado_es",
+     "na": "Sur",
+     "nb": "Norte",
+     "at": {
+      "line": "lin2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cal",
+   "cam": [
+    32.6,
+    33.9,
+    5200
+   ],
+   "lines": [
+    {
+     "id": "cal1",
+     "text": "La calle principal quedó cortada con un muro. A un lado, una bandera. Al otro, otra.",
+     "keys": [
+      "calle",
+      "cortada",
+      "muro.",
+      "bandera."
+     ]
+    },
+    {
+     "id": "cal2",
+     "text": "En medio, una franja vacía que vigila la ONU.",
+     "keys": [
+      "medio,",
+      "vacía",
+      "ONU."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "NICOSIA",
+    "countries": [
+     {
+      "code": "CY",
+      "flag": "cy",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 33.36,
+      "lat": 35.17,
+      "label": "NICOSIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CALLE LEDRA",
+      "headline": "Una calle con dos banderas",
+      "note5": "Fuentes: Wikipedia · NBC News",
+      "at": {
+       "line": "cal1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "nicosia",
+     "label": "La calle principal",
+     "src": "ANIMACIÓN G24"
+    },
+    {
+     "scene": "lista",
+     "label": "En medio, la ONU",
+     "src": "ANIMACIÓN G24",
+     "who": "casco_azul",
+     "titulo": "EN MEDIO",
+     "filas": [
+      [
+       "Soldados de la ONU",
+       0.6
+      ],
+      [
+       "Casas vacías",
+       1.6
+      ],
+      [
+       "Nadie vive",
+       2.4
+      ]
+     ],
+     "at": {
+      "line": "cal2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "abr",
+   "cam": [
+    32.4,
+    33.6,
+    4300
+   ],
+   "lines": [
+    {
+     "id": "abr1",
+     "text": "Pasaron treinta y cuatro años hasta que abrieron un paso, en dos mil ocho.",
+     "keys": [
+      "34",
+      "años",
+      "paso,",
+      "2008."
+     ],
+     "caption": "Pasaron 34 años hasta que abrieron un paso, en 2008."
+    },
+    {
+     "id": "abr2",
+     "text": "Hoy cruzas andando, pero enseñando el pasaporte en mitad de la calle.",
+     "keys": [
+      "andando,",
+      "pasaporte",
+      "calle."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "NICOSIA",
+    "countries": [
+     {
+      "code": "CY",
+      "flag": "cy",
+      "at": 0.5
+     },
+     {
+      "code": "TR",
+      "flag": "tr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 33.36,
+      "lat": 35.17,
+      "label": "NICOSIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ABR 2008",
+      "headline": "Se abre la calle",
+      "note5": "Fuente: NBC News",
+      "at": {
+       "line": "abr1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "nicosia",
+     "label": "Abril de 2008",
+     "src": "ANIMACIÓN G24",
+     "abre": 1.6
+    },
+    {
+     "scene": "nicosia",
+     "label": "Hoy",
+     "src": "ANIMACIÓN G24",
+     "abre": -3,
+     "text": "Con el pasaporte",
+     "at": {
+      "line": "abr2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    31,
+    33.5,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Sabías que quedaba una? Te leo en comentarios.",
+     "keys": [
+      "quedaba",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CHIPRE",
+    "countries": [
+     {
+      "code": "CY",
+      "flag": "cy",
+      "at": 0.5
+     },
+     {
+      "code": "TR",
+      "flag": "tr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 33.36,
+      "lat": 35.17,
+      "label": "NICOSIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "nicosia",
+     "label": "Nicosia",
+     "src": "ANIMACIÓN G24",
+     "abre": 1.0
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🇨🇾 Berlín ya no tiene muro. Pero en Europa queda una capital partida en dos: Nicosia, en Chipre.\n\n• En los años 60 se trazó una línea para separar a griegos y turcos de la isla\n• En 1974, Turquía invadió el norte\n• La calle principal estuvo cortada hasta 2008\n• En medio hay una franja vacía que vigila la ONU\n\n¿Lo sabías? 👇\n\nFuentes: Lonely Planet, NBC News, Wikipedia. Animaciones: G24.\n#chipre #nicosia #fronteras #geopolitica #g24",
+ "cover_text": [
+  "CHIPRE",
+  "UNA CAPITAL",
+  "PARTIDA EN DOS"
+ ],
+ "cover_cast": [
+  {
+   "who": "casco_azul",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

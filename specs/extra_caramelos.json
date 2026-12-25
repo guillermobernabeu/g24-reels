@@ -1,0 +1,466 @@
+{
+ "name": "extra_caramelos",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    12,
+    49.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este piloto bombardeó Berlín. Pero con chocolate y caramelos.",
+     "keys": [
+      "piloto",
+      "Berlín.",
+      "chocolate",
+      "caramelos."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 13.4,
+      "lat": 52.52,
+      "label": "BERLÍN",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "caramelos",
+     "label": "Berlín, 1948",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "blo",
+   "cam": [
+    12,
+    50,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "blo1",
+     "text": "En mil novecientos cuarenta y ocho, Stalin cerró las carreteras y los trenes a la mitad oeste de Berlín.",
+     "keys": [
+      "1948,",
+      "Stalin",
+      "cerró",
+      "Berlín."
+     ],
+     "caption": "En 1948, Stalin cerró las carreteras y los trenes a la mitad oeste de Berlín."
+    },
+    {
+     "id": "blo2",
+     "text": "Durante más de un año, la comida y el carbón llegaron en avión.",
+     "keys": [
+      "año,",
+      "comida",
+      "carbón",
+      "avión."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BERLÍN",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 13.4,
+      "lat": 52.52,
+      "label": "BERLÍN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUN 1948",
+      "headline": "Berlín se queda aislada",
+      "note5": "Fuentes: NPR · OnCuba",
+      "at": {
+       "line": "blo1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "La pelea por Berlín",
+     "src": "ANIMACIÓN G24",
+     "a": "iosif_stalin",
+     "b": "harry_truman",
+     "na": "Stalin",
+     "nb": "Truman"
+    },
+    {
+     "scene": "caramelos",
+     "label": "Todo por el aire",
+     "src": "ANIMACIÓN G24",
+     "text": "Más de un año",
+     "at": {
+      "line": "blo2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pil",
+   "cam": [
+    12.4,
+    50.4,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "pil1",
+     "text": "Un piloto estadounidense, Gail Halvorsen, vio a los niños junto a la valla y les prometió dulces.",
+     "keys": [
+      "piloto",
+      "Halvorsen,",
+      "niños",
+      "dulces."
+     ]
+    },
+    {
+     "id": "pil2",
+     "text": "Los ataba a un pañuelo, como un paracaídas. Y para avisar, movía las alas del avión.",
+     "keys": [
+      "pañuelo,",
+      "paracaídas.",
+      "alas"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BERLÍN",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 13.4,
+      "lat": 52.52,
+      "label": "BERLÍN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "GAIL HALVORSEN",
+      "headline": "El piloto de los caramelos",
+      "note5": "Fuentes: Military Times · NPR",
+      "at": {
+       "line": "pil1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "caramelos",
+     "label": "Paracaídas de pañuelo",
+     "src": "ANIMACIÓN G24",
+     "cerca": true
+    },
+    {
+     "scene": "lista",
+     "label": "La señal",
+     "src": "ANIMACIÓN G24",
+     "who": "gail_halvorsen",
+     "titulo": "PARA AVISAR",
+     "filas": [
+      [
+       "Mueve las alas",
+       0.8
+      ],
+      [
+       "Caen pañuelos",
+       2.0
+      ],
+      [
+       "¡Chocolate!",
+       3.0
+      ]
+     ],
+     "at": {
+      "line": "pil2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "gail_halvorsen",
+     "at": {
+      "line": "pil1",
+      "off": 0.0,
+      "word": "Gail"
+     },
+     "side": "der",
+     "gest": "brazos",
+     "name": "Gail Halvorsen",
+     "role": "Piloto de Estados Unidos",
+     "until": {
+      "line": "pil2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "cam": [
+    12,
+    50,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Otros pilotos le copiaron. Y en mil novecientos cuarenta y nueve, Stalin abrió el paso.",
+     "keys": [
+      "copiaron.",
+      "1949,",
+      "Stalin",
+      "abrió"
+     ],
+     "caption": "Otros pilotos le copiaron. Y en 1949, Stalin abrió el paso."
+    },
+    {
+     "id": "fin2",
+     "text": "Halvorsen volvió a Berlín ya de abuelo. Murió en dos mil veintidós, con ciento un años.",
+     "keys": [
+      "volvió",
+      "Berlín",
+      "2022,",
+      "101"
+     ],
+     "caption": "Halvorsen volvió a Berlín ya de abuelo. Murió en 2022, con 101 años."
+    }
+   ],
+   "elements": {
+    "pill": "BERLÍN",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 13.4,
+      "lat": 52.52,
+      "label": "BERLÍN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1949",
+      "headline": "Se acaba el bloqueo",
+      "note5": "Fuentes: OnCuba · NPR",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "El final",
+     "src": "ANIMACIÓN G24",
+     "titulo": "BERLÍN, ABIERTA",
+     "sello": "1949",
+     "tachar": false
+    },
+    {
+     "scene": "caramelos",
+     "label": "Otros pilotos se sumaron",
+     "src": "ANIMACIÓN G24",
+     "cerca": true,
+     "who": "gail_halvorsen",
+     "at": {
+      "line": "fin2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    12,
+    49.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías esta historia? Te leo en comentarios.",
+     "keys": [
+      "historia?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BERLÍN",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 13.4,
+      "lat": 52.52,
+      "label": "BERLÍN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "caramelos",
+     "label": "El piloto de los caramelos",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🍫 Este piloto bombardeó Berlín. Pero con chocolate y caramelos.\n\n• En 1948, Stalin cerró carreteras y trenes a la mitad oeste de Berlín, y todo tuvo que llegar en avión\n• Gail Halvorsen ataba dulces a pañuelos y los soltaba para los niños\n• Para avisar, movía las alas del avión\n• Murió en 2022, con 101 años\n\n¿Conocías esta historia? 👇\n\nFuentes: NPR, Military Times, OnCuba. Caricaturas y animaciones: G24.\n#berlin #guerrafria #historia #curiosidades #g24",
+ "cover_text": [
+  "BERLÍN, 1948",
+  "BOMBARDEO",
+  "DE CARAMELOS"
+ ],
+ "cover_cast": [
+  {
+   "who": "gail_halvorsen",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}
