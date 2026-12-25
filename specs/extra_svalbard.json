@@ -1,0 +1,529 @@
+{
+ "name": "extra_svalbard",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    16,
+    74,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En estas islas puede vivir cualquiera, sin visado. Pero no te lleves al gato.",
+     "keys": [
+      "cualquiera,",
+      "visado.",
+      "gato."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "NO",
+      "flag": "no",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 16,
+      "lat": 78.4,
+      "label": "SVALBARD",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "artico",
+     "label": "Svalbard, en el Ártico",
+     "src": "ANIMACIÓN G24",
+     "flag": "no"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "tra",
+   "cam": [
+    16,
+    71,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "tra1",
+     "text": "Se llama Svalbard, está cerca del Polo Norte, y es de Noruega.",
+     "keys": [
+      "Svalbard,",
+      "Polo",
+      "Norte,",
+      "Noruega."
+     ]
+    },
+    {
+     "id": "tra2",
+     "text": "Pero un tratado de mil novecientos veinte deja trabajar allí a gente de muchos países.",
+     "keys": [
+      "1920",
+      "trabajar",
+      "países."
+     ],
+     "caption": "Pero un tratado de 1920 deja trabajar allí a gente de muchos países."
+    }
+   ],
+   "elements": {
+    "pill": "SVALBARD",
+    "countries": [
+     {
+      "code": "NO",
+      "flag": "no",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 16,
+      "lat": 78.4,
+      "label": "SVALBARD",
+      "at": 0.1
+     },
+     {
+      "lon": 10.75,
+      "lat": 59.91,
+      "label": "OSLO",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SVALBARD",
+      "headline": "Islas junto al Polo Norte",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "tra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1920",
+      "headline": "Noruega manda, pero comparte",
+      "note5": "Fuente: Tratado de Svalbard",
+      "at": {
+       "line": "tra2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "artico",
+     "label": "Cerca del Polo Norte",
+     "src": "ANIMACIÓN G24",
+     "flag": "no",
+     "text": "Svalbard"
+    },
+    {
+     "scene": "pergamino",
+     "label": "El trato",
+     "src": "ANIMACIÓN G24",
+     "titulo": "TRATADO DE SVALBARD",
+     "sub": "Firmado en 1920",
+     "flags": [
+      "no"
+     ],
+     "sellos": [
+      {
+       "text": "FIRMADO",
+       "t": 1.6
+      }
+     ],
+     "at": {
+      "line": "tra2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rus",
+   "cam": [
+    15,
+    74,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "rus1",
+     "text": "Por eso hay un pueblo ruso dentro. Vivía del carbón, y le quedan unos cuatrocientos vecinos.",
+     "keys": [
+      "ruso",
+      "carbón,",
+      "400"
+     ],
+     "caption": "Por eso hay un pueblo ruso dentro. Vivía del carbón, y le quedan unos 400 vecinos."
+    }
+   ],
+   "elements": {
+    "pill": "BARENTSBURG",
+    "countries": [
+     {
+      "code": "NO",
+      "flag": "no",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 14.2,
+      "lat": 78.06,
+      "label": "BARENTSBURG",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "BARENTSBURG",
+      "headline": "Un pueblo ruso en Noruega",
+      "note5": "Fuente: Gateway to Russia",
+      "at": {
+       "line": "rus1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "artico",
+     "label": "Barentsburg, el pueblo ruso",
+     "src": "ANIMACIÓN G24",
+     "flag": "ru",
+     "text": "Unos 400 vecinos"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "nor",
+   "cam": [
+    16,
+    73,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "nor1",
+     "text": "Si sales del pueblo, tienes que llevar algo para espantar a los osos polares.",
+     "keys": [
+      "espantar",
+      "osos",
+      "polares."
+     ]
+    },
+    {
+     "id": "nor2",
+     "text": "Y los gatos están prohibidos, para proteger a los animales de allí.",
+     "keys": [
+      "gatos",
+      "prohibidos,",
+      "animales"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SVALBARD",
+    "countries": [
+     {
+      "code": "NO",
+      "flag": "no",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 16,
+      "lat": 78.4,
+      "label": "SVALBARD",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "NORMAS",
+      "headline": "Cuidado con el oso",
+      "note5": "Fuentes: Gobernador de Svalbard · Snopes",
+      "at": {
+       "line": "nor1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "artico",
+     "label": "Osos polares",
+     "src": "ANIMACIÓN G24",
+     "oso": true,
+     "who": "conductora",
+     "gest": "brazos"
+    },
+    {
+     "scene": "lista",
+     "label": "Las normas",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "SVALBARD",
+     "filas": [
+      [
+       "Gatos: prohibidos",
+       0.5
+      ],
+      [
+       "Mejor, un perro",
+       1.8
+      ]
+     ],
+     "at": {
+      "line": "nor2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mor",
+   "cam": [
+    16,
+    74,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "mor1",
+     "text": "¿Y eso de que está prohibido morirse? Es falso. No hay ninguna ley que lo diga.",
+     "keys": [
+      "prohibido",
+      "morirse?",
+      "falso."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SVALBARD",
+    "countries": [
+     {
+      "code": "NO",
+      "flag": "no",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 16,
+      "lat": 78.4,
+      "label": "SVALBARD",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "FALSO",
+      "headline": "Morirse no está prohibido",
+      "note5": "Fuente: Snopes",
+      "at": {
+       "line": "mor1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "El bulo",
+     "src": "ANIMACIÓN G24",
+     "titulo": "PROHIBIDO MORIR",
+     "sello": "FALSO",
+     "sello_t": 2.2
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    16,
+    74,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te irías a vivir allí? Te leo en comentarios.",
+     "keys": [
+      "vivir",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SVALBARD",
+    "countries": [
+     {
+      "code": "NO",
+      "flag": "no",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 16,
+      "lat": 78.4,
+      "label": "SVALBARD",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te irías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "artico",
+     "label": "¿Te irías?",
+     "src": "ANIMACIÓN G24",
+     "oso": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🐻‍❄️ En estas islas puede vivir cualquiera, sin visado. Pero no te lleves al gato.\n\n• Svalbard es de Noruega, pero un tratado de 1920 deja trabajar allí a gente de muchos países\n• Dentro hay un pueblo ruso, Barentsburg, con unos 400 vecinos\n• Los gatos están prohibidos para proteger a los animales de allí\n• Que esté prohibido morirse es falso\n\nOjo: para llegar se suele pasar por Noruega continental, y ahí sí te pueden pedir visado.\n\n¿Te irías a vivir allí? 👇\n\nFuentes: Wikipedia, Snopes, Gateway to Russia, Gobernador de Svalbard. Animaciones: G24.\n#svalbard #noruega #artico #fronteras #g24",
+ "cover_text": [
+  "SVALBARD",
+  "LAS ISLAS",
+  "SIN VISADO"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

@@ -827,3 +827,10 @@ CAST.update({
         delante=mirror(P("M452,508 Q500,488 540,512 Q572,520 576,488 Q590,530 548,536 Q496,540 452,520Z", "#5a3e2c", w=5)),
         torso=lambda c: suit(c, "#f6f4ee", None, "#f6f4ee") + P("M384,604 L516,604 L470,668 L430,668Z", "#c8303a") + mirror("".join(E(490, y, 11, 11, "#2c2a34", w=4) for y in (740, 820, 900))), manga="#f6f4ee"),
 })
+
+CAST.update({
+    "eisenhower": dict(         # presidente de EE. UU., 1959: calvo, sonrisa ancha, ojos claros
+        piel="#f3c8aa", cara=(128, 132, 116, 62, 592), ojos=(60, 366, 27, 18, 0.24), iris="#6e9cc4", cejas=(9, -4, "#d8d0c4"), nariz=(42, 474, 98), boca=(536, 84), colorete="#ee9c88", arrugas=lines(88, 460, 552),
+        pelo=mirror(P("M314,430 Q300,370 312,316 Q322,300 334,312 Q328,370 340,428Z", "#e4ddd2", w=7)),
+        torso=lambda c: suit(c, "#5a6070", "#a83a40"), manga="#5a6070"),
+})

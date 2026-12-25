@@ -1,0 +1,477 @@
+{
+ "name": "extra_market",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    19.5,
+    58.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Dos países movieron su frontera porque alguien construyó un faro en el lado equivocado.",
+     "keys": [
+      "frontera",
+      "faro",
+      "equivocado."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "SE",
+      "flag": "se",
+      "at": 0.5
+     },
+     {
+      "code": "FI",
+      "flag": "fi",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 19.13,
+      "lat": 60.3,
+      "label": "MÄRKET",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "market",
+     "label": "Croquis de la isla",
+     "src": "ANIMACIÓN G24",
+     "mueve": 2.0
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "isl",
+   "cam": [
+    19.5,
+    58.8,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "isl1",
+     "text": "Märket es un islote en el mar Báltico. Media isla es de Suecia, y la otra media, de Finlandia.",
+     "keys": [
+      "Märket",
+      "islote",
+      "Suecia,",
+      "Finlandia."
+     ]
+    },
+    {
+     "id": "isl2",
+     "text": "En mil ochocientos ochenta y cinco, los finlandeses levantaron un faro en el sitio más alto.",
+     "keys": [
+      "1885,",
+      "finlandeses",
+      "faro",
+      "alto."
+     ],
+     "caption": "En 1885, los finlandeses levantaron un faro en el sitio más alto."
+    }
+   ],
+   "elements": {
+    "pill": "MÄRKET",
+    "countries": [
+     {
+      "code": "SE",
+      "flag": "se",
+      "at": 0.5
+     },
+     {
+      "code": "FI",
+      "flag": "fi",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 19.13,
+      "lat": 60.3,
+      "label": "MÄRKET",
+      "at": 0.1
+     },
+     {
+      "lon": 18.07,
+      "lat": 59.33,
+      "label": "ESTOCOLMO",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MÄRKET",
+      "headline": "Media isla para cada uno",
+      "note5": "Fuente: Amusing Planet",
+      "at": {
+       "line": "isl1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1885",
+      "headline": "Un faro en lo más alto",
+      "note5": "Fuente: Atlas Obscura",
+      "at": {
+       "line": "isl2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "market",
+     "label": "Mitad y mitad",
+     "src": "ANIMACIÓN G24",
+     "faro": 99
+    },
+    {
+     "scene": "market",
+     "label": "El faro de 1885",
+     "src": "ANIMACIÓN G24",
+     "at": {
+      "line": "isl2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "err",
+   "cam": [
+    19.5,
+    58.8,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "err1",
+     "text": "El problema: ese sitio era de Suecia.",
+     "keys": [
+      "problema:",
+      "Suecia."
+     ]
+    },
+    {
+     "id": "err2",
+     "text": "Y casi cien años después lo arreglaron. No movieron el faro: movieron la frontera.",
+     "keys": [
+      "100",
+      "faro:",
+      "frontera."
+     ],
+     "caption": "Y casi 100 años después lo arreglaron. No movieron el faro: movieron la frontera."
+    }
+   ],
+   "elements": {
+    "pill": "MÄRKET",
+    "countries": [
+     {
+      "code": "SE",
+      "flag": "se",
+      "at": 0.5
+     },
+     {
+      "code": "FI",
+      "flag": "fi",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 19.13,
+      "lat": 60.3,
+      "label": "MÄRKET",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL ERROR",
+      "headline": "Estaba en Suecia",
+      "note5": "Fuente: Atlas Obscura",
+      "at": {
+       "line": "err1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS 80",
+      "headline": "Movieron la frontera",
+      "note5": "Fuentes: Wikipedia · Amusing Planet",
+      "at": {
+       "line": "err2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "El despiste",
+     "src": "ANIMACIÓN G24",
+     "titulo": "EL FARO, EN SUECIA",
+     "sello": "¡UY!",
+     "sello_t": 1.4,
+     "tachar": false
+    },
+    {
+     "scene": "market",
+     "label": "La solución",
+     "src": "ANIMACIÓN G24",
+     "mueve": 0.8,
+     "text": "Una frontera en forma de S",
+     "at": {
+      "line": "err2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    19.5,
+    58.8,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Ahora hace una curva rara para rodearlo, y nadie perdió terreno: cada país tiene lo mismo que antes.",
+     "keys": [
+      "curva",
+      "nadie",
+      "mismo"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MÄRKET",
+    "countries": [
+     {
+      "code": "SE",
+      "flag": "se",
+      "at": 0.5
+     },
+     {
+      "code": "FI",
+      "flag": "fi",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 19.13,
+      "lat": 60.3,
+      "label": "MÄRKET",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Nadie perdió terreno",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "market",
+     "label": "Así está hoy",
+     "src": "ANIMACIÓN G24",
+     "mueve": -2,
+     "text": "Mismo terreno para los dos"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    19.5,
+    58.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú habrías movido el faro o la frontera? Te leo en comentarios.",
+     "keys": [
+      "faro",
+      "frontera?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MÄRKET",
+    "countries": [
+     {
+      "code": "SE",
+      "flag": "se",
+      "at": 0.5
+     },
+     {
+      "code": "FI",
+      "flag": "fi",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 19.13,
+      "lat": 60.3,
+      "label": "MÄRKET",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿El faro o la frontera?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "market",
+     "label": "Märket",
+     "src": "ANIMACIÓN G24",
+     "mueve": 0.6
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🗼 Dos países movieron su frontera porque alguien construyó un faro en el lado equivocado.\n\n• Märket es un islote del Báltico: media isla sueca, media finlandesa\n• En 1885, los finlandeses levantaron un faro… en la parte de Suecia\n• Casi 100 años después lo arreglaron moviendo la frontera, que ahora hace una S\n• Nadie perdió terreno\n\n¿Tú habrías movido el faro o la frontera? 👇\n\nFuentes: Wikipedia, Amusing Planet, Atlas Obscura. Animaciones: G24.\n#market #suecia #finlandia #fronteras #g24",
+ "cover_text": [
+  "SUECIA Y FINLANDIA",
+  "LA FRONTERA",
+  "QUE MOVIÓ UN FARO"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

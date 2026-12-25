@@ -1,0 +1,475 @@
+{
+ "name": "extra_eisenhower",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.4,
+    39.8,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Un presidente de Estados Unidos y un dictador, juntos en un coche por Madrid.",
+     "keys": [
+      "Estados",
+      "Unidos",
+      "dictador,",
+      "Madrid."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "desfile",
+     "label": "Madrid, diciembre de 1959",
+     "src": "ANIMACIÓN G24",
+     "a": "eisenhower",
+     "b": "franco_mayor",
+     "fa": "us",
+     "fb": "es"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "no",
+   "cam": [
+    -3,
+    39.8,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "no1",
+     "text": "Eisenhower iba a hacer una gran gira, y al principio España no entraba.",
+     "keys": [
+      "Eisenhower",
+      "gira,",
+      "no"
+     ]
+    },
+    {
+     "id": "no2",
+     "text": "Franco había sido amigo de Hitler, y muchos países no querían ni verlo.",
+     "keys": [
+      "Franco",
+      "Hitler,",
+      "verlo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1959",
+      "headline": "España no estaba en la lista",
+      "note5": "Fuente: Departamento de Estado de EE. UU.",
+      "at": {
+       "line": "no1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El primer plan",
+     "src": "ANIMACIÓN G24",
+     "titulo": "GIRA DEL PRESIDENTE",
+     "sub": "España, fuera de la lista",
+     "flags": [
+      "us"
+     ],
+     "sellos": [
+      {
+       "text": "SIN ESPAÑA",
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "scene": "atril",
+     "label": "Eisenhower",
+     "src": "ANIMACIÓN G24",
+     "who": "eisenhower",
+     "fondo": "us",
+     "at": {
+      "line": "no2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "si",
+   "cam": [
+    -3.5,
+    39.6,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "si1",
+     "text": "Pero Estados Unidos ya tenía bases militares aquí. Y al final, vino.",
+     "keys": [
+      "bases",
+      "vino."
+     ]
+    },
+    {
+     "id": "si2",
+     "text": "Casi un millón de personas salió a la calle a verlos pasar.",
+     "keys": [
+      "1",
+      "millón",
+      "calle"
+     ],
+     "caption": "Casi 1 millón de personas salió a la calle a verlos pasar."
+    }
+   ],
+   "elements": {
+    "pill": "TORREJÓN",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.45,
+      "lat": 40.48,
+      "label": "TORREJÓN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "21 DIC 1959",
+      "headline": "Las bases pesaron más",
+      "note5": "Fuente: El Independiente",
+      "at": {
+       "line": "si1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MADRID",
+      "headline": "Casi un millón en la calle",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "si2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "garita",
+     "label": "El motivo",
+     "src": "ANIMACIÓN G24",
+     "a": "us",
+     "b": "es",
+     "who": "eisenhower",
+     "who2": "franco_mayor",
+     "na": "EE. UU.",
+     "nb": "España"
+    },
+    {
+     "scene": "desfile",
+     "label": "21 de diciembre de 1959",
+     "src": "ANIMACIÓN G24",
+     "text": "Casi un millón de personas",
+     "a": "eisenhower",
+     "b": "franco_mayor",
+     "fa": "us",
+     "fb": "es",
+     "at": {
+      "line": "si2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3.4,
+    39.6,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Era la primera vez que un presidente de Estados Unidos visitaba España.",
+     "keys": [
+      "primera",
+      "presidente",
+      "España."
+     ]
+    },
+    {
+     "id": "fin2",
+     "text": "Y para Franco fue el mejor regalo: la foto que decía que ya no estaba solo.",
+     "keys": [
+      "Franco",
+      "regalo:",
+      "foto",
+      "solo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1959",
+      "headline": "La foto que Franco quería",
+      "note5": "Fuentes: El Independiente · Wikipedia",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Franco",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "fondo": "es"
+    },
+    {
+     "scene": "periodico",
+     "label": "La portada",
+     "src": "ANIMACIÓN G24",
+     "titulo": "FRANCO YA NO ESTÁ SOLO",
+     "sello": "1959",
+     "tachar": false,
+     "at": {
+      "line": "fin2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.4,
+    39.8,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Hizo bien en venir? Te leo en comentarios.",
+     "keys": [
+      "venir?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Hizo bien?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "desfile",
+     "label": "Madrid, 1959",
+     "src": "ANIMACIÓN G24",
+     "a": "eisenhower",
+     "b": "franco_mayor",
+     "fa": "us",
+     "fb": "es"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚗 Un presidente de Estados Unidos y un dictador, juntos en un coche por Madrid.\n\n• Al principio, España no entraba en la gira de Eisenhower\n• Pero Estados Unidos ya tenía bases militares aquí, y el 21 de diciembre de 1959 aterrizó en Torrejón\n• Casi un millón de personas salió a la calle\n• Para Franco era la foto que decía que ya no estaba solo\n\n¿Hizo bien en venir? 👇\n\nFuentes: Departamento de Estado de EE. UU., El Independiente, Wikipedia. Caricaturas y animaciones: G24.\n#franco #eisenhower #historiadeespaña #madrid #g24",
+ "cover_text": [
+  "MADRID, 1959",
+  "FRANCO Y EL",
+  "PRESIDENTE DE EE. UU."
+ ],
+ "cover_cast": [
+  {
+   "who": "eisenhower",
+   "x": 300,
+   "gest": "saluda"
+  },
+  {
+   "who": "franco_mayor",
+   "x": 780,
+   "gest": "explica"
+  }
+ ]
+}
