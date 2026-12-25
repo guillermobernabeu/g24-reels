@@ -25,7 +25,7 @@ import escenas7  # noqa: F401
 import escenas8  # noqa: F401
 import escenas9  # noqa: F401
 import escenas10  # noqa: F401
-import escenas11, escenas12, escenas13, escenas14, escenas15, escenas16, escenas17, escenas18, escenas19, escenas20, escenas21, escenas22, escenas23, escenas24, escenas25, escenas26, escenas27  # noqa: F401
+import escenas11, escenas12, escenas13, escenas14, escenas15, escenas16, escenas17, escenas18, escenas19, escenas20, escenas21, escenas22, escenas23, escenas24, escenas25, escenas26, escenas27, escenas28  # noqa: F401
 import munecos as mu
 import voz_corte
 from engine3 import W, H, FPS, F, RED, tw, ease, wrap

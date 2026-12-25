@@ -1,0 +1,471 @@
+{
+ "name": "extra_mercedes",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.5,
+    39.8,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Hitler le regaló a Franco un coche de seis ruedas. Y todavía lo tenemos.",
+     "keys": [
+      "Hitler",
+      "Franco",
+      "6",
+      "ruedas.",
+      "tenemos."
+     ],
+     "caption": "Hitler le regaló a Franco un coche de 6 ruedas. Y todavía lo tenemos."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "seisruedas",
+     "label": "El regalo, 1940",
+     "src": "ANIMACIÓN G24",
+     "lazo": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "reg",
+   "cam": [
+    4,
+    45.5,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "reg1",
+     "text": "Fue en mil novecientos cuarenta. Alemania quería a España de su lado en la guerra.",
+     "keys": [
+      "1940.",
+      "Alemania",
+      "España",
+      "guerra."
+     ],
+     "caption": "Fue en 1940. Alemania quería a España de su lado en la guerra."
+    },
+    {
+     "id": "reg2",
+     "text": "Era un Mercedes enorme, sin techo, pensado para ir por el campo y lucirse en los desfiles.",
+     "keys": [
+      "Mercedes",
+      "campo",
+      "desfiles."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "EUROPA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": 13.4,
+      "lat": 52.52,
+      "label": "BERLÍN",
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1940",
+      "headline": "Un regalo con intención",
+      "note5": "Fuente: El Debate",
+      "at": {
+       "line": "reg1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MERCEDES G4",
+      "headline": "Un Mercedes de seis ruedas",
+      "note5": "Fuente: Diariomotor",
+      "at": {
+       "line": "reg2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "España y Alemania, 1940",
+     "src": "ANIMACIÓN G24",
+     "a": "adolf_hitler",
+     "b": "franco_1940",
+     "na": "HITLER",
+     "nb": "FRANCO"
+    },
+    {
+     "scene": "seisruedas",
+     "label": "Mercedes G4",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "text": "Tres ejes y sin techo",
+     "at": {
+      "line": "reg2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rar",
+   "cam": [
+    -3.7,
+    39.6,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "rar1",
+     "text": "Se hicieron muy pocos, menos de sesenta. Y hoy solo quedan tres en todo el mundo.",
+     "keys": [
+      "60.",
+      "3",
+      "mundo."
+     ],
+     "caption": "Se hicieron muy pocos, menos de 60. Y hoy solo quedan 3 en todo el mundo."
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "EL PARDO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "57 FABRICADOS",
+      "headline": "Solo quedan tres",
+      "note5": "Fuente: Diariomotor",
+      "at": {
+       "line": "rar1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Dónde están",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "QUEDAN TRES",
+     "filas": [
+      [
+       "Alemania",
+       0.6
+      ],
+      [
+       "Hollywood",
+       1.5
+      ],
+      [
+       "Madrid",
+       2.4
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    -3.7,
+    39.6,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "El de Franco está en un cuartel de El Pardo, en Madrid. Lo cuida la Guardia Real.",
+     "keys": [
+      "Franco",
+      "Pardo,",
+      "Guardia",
+      "Real."
+     ]
+    },
+    {
+     "id": "hoy2",
+     "text": "Es del Estado. Y Mercedes lo quiso recuperar.",
+     "keys": [
+      "Estado.",
+      "Mercedes",
+      "recuperar."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "EL PARDO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL PARDO",
+      "headline": "Lo guarda la Guardia Real",
+      "note5": "Fuentes: Xataka · Wikipedia",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Mercedes lo quiso de vuelta",
+      "note5": "Fuente: Xataka",
+      "at": {
+       "line": "hoy2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "seisruedas",
+     "label": "El Pardo, Madrid",
+     "src": "ANIMACIÓN G24",
+     "museo": true,
+     "text": "Patrimonio Nacional"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.5,
+    39.8,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú lo enseñarías en un museo? Te leo en comentarios.",
+     "keys": [
+      "museo?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo enseñarías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "seisruedas",
+     "label": "Mercedes G4",
+     "src": "ANIMACIÓN G24",
+     "museo": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚗 Hitler le regaló a Franco un coche de seis ruedas. Y todavía lo tenemos.\n\n• Fue en 1940, cuando Alemania quería a España de su lado en la guerra\n• Es un Mercedes G4, enorme y sin techo. Se hicieron 57 y quedan tres\n• El de Franco está en un cuartel de El Pardo, a cargo de la Guardia Real\n\n¿Tú lo enseñarías en un museo? 👇\n\nFuentes: El Debate, Diariomotor, Xataka, Wikipedia. Caricaturas y animaciones: G24.\n#mercedes #coches #historiadeespaña #segundaguerramundial #g24",
+ "cover_text": [
+  "MADRID, 1940",
+  "EL COCHE",
+  "QUE HITLER REGALÓ A FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "adolf_hitler",
+   "x": 300,
+   "gest": "explica"
+  },
+  {
+   "who": "franco_1940",
+   "x": 780,
+   "gest": "duda"
+  }
+ ]
+}

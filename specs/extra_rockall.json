@@ -1,0 +1,508 @@
+{
+ "name": "extra_rockall",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -8,
+    52,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Cuatro países discuten por esta roca. Y no cabe ni una casa.",
+     "keys": [
+      "4",
+      "países",
+      "roca.",
+      "casa."
+     ],
+     "caption": "4 países discuten por esta roca. Y no cabe ni una casa."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.5
+     },
+     {
+      "code": "IE",
+      "flag": "ie",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -13.69,
+      "lat": 57.6,
+      "label": "ROCKALL",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "roca",
+     "label": "Rockall",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "esp",
+   "cam": [
+    -8,
+    52.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "esp1",
+     "text": "Se llama Rockall, y está sola en mitad del Atlántico, al oeste de Escocia.",
+     "keys": [
+      "Rockall,",
+      "Atlántico,",
+      "Escocia."
+     ]
+    },
+    {
+     "id": "esp2",
+     "text": "En mil novecientos cincuenta y cinco, los británicos plantaron allí su bandera. Tenían miedo de que la usaran espías.",
+     "keys": [
+      "1955,",
+      "británicos",
+      "bandera.",
+      "espías."
+     ],
+     "caption": "En 1955, los británicos plantaron allí su bandera. Tenían miedo de que la usaran espías."
+    }
+   ],
+   "elements": {
+    "pill": "ROCKALL",
+    "countries": [
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.5
+     },
+     {
+      "code": "IE",
+      "flag": "ie",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -13.69,
+      "lat": 57.6,
+      "label": "ROCKALL",
+      "at": 0.1
+     },
+     {
+      "lon": -0.13,
+      "lat": 51.5,
+      "label": "LONDRES",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ROCKALL",
+      "headline": "Una roca en mitad del mar",
+      "note5": "Fuente: Irish Times",
+      "at": {
+       "line": "esp1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1955",
+      "headline": "Miedo a los espías",
+      "note5": "Fuente: Press and Journal",
+      "at": {
+       "line": "esp2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "roca",
+     "label": "En mitad del Atlántico",
+     "src": "ANIMACIÓN G24",
+     "text": "Sin agua ni tierra"
+    },
+    {
+     "scene": "roca",
+     "label": "Septiembre de 1955",
+     "src": "ANIMACIÓN G24",
+     "who": "marino_uk",
+     "flag": "gb",
+     "at": {
+      "line": "esp2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mar",
+   "cam": [
+    -10,
+    55,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "mar1",
+     "text": "Lo que importa no es la roca, sino lo que hay alrededor: pesca, y quizá petróleo.",
+     "keys": [
+      "roca,",
+      "pesca,",
+      "petróleo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ROCKALL",
+    "countries": [
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.5
+     },
+     {
+      "code": "IE",
+      "flag": "ie",
+      "at": 0.75
+     },
+     {
+      "code": "IS",
+      "flag": "is",
+      "at": 1.0
+     },
+     {
+      "code": "DK",
+      "flag": "dk",
+      "at": 1.25
+     }
+    ],
+    "pins": [
+     {
+      "lon": -13.69,
+      "lat": 57.6,
+      "label": "ROCKALL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "PESCA Y PETRÓLEO",
+      "headline": "Lo valioso está en el mar",
+      "note5": "Fuente: Irish Times",
+      "at": {
+       "line": "mar1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Quién discute",
+     "src": "ANIMACIÓN G24",
+     "who": "marino_uk",
+     "titulo": "QUIÉN DISCUTE",
+     "filas": [
+      [
+       "Reino Unido",
+       0.4
+      ],
+      [
+       "Irlanda",
+       1.1
+      ],
+      [
+       "Islandia",
+       1.8
+      ],
+      [
+       "Dinamarca",
+       2.5
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "viv",
+   "cam": [
+    -8,
+    52.5,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "viv1",
+     "text": "En mil novecientos noventa y siete, unos ecologistas aguantaron allí cuarenta y dos días, para protestar por el petróleo.",
+     "keys": [
+      "1997,",
+      "ecologistas",
+      "42",
+      "días,",
+      "petróleo."
+     ],
+     "caption": "En 1997, unos ecologistas aguantaron allí 42 días, para protestar por el petróleo."
+    },
+    {
+     "id": "viv2",
+     "text": "Y en dos mil catorce, un hombre los superó. Él solo.",
+     "keys": [
+      "2014,",
+      "hombre",
+      "solo."
+     ],
+     "caption": "Y en 2014, un hombre los superó. Él solo."
+    }
+   ],
+   "elements": {
+    "pill": "ROCKALL",
+    "countries": [
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.5
+     },
+     {
+      "code": "IE",
+      "flag": "ie",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -13.69,
+      "lat": 57.6,
+      "label": "ROCKALL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1997",
+      "headline": "42 días en una roca",
+      "note5": "Fuente: The Spectator",
+      "at": {
+       "line": "viv1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2014",
+      "headline": "El récord es de uno solo",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "viv2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "roca",
+     "label": "Vivir en Rockall",
+     "src": "ANIMACIÓN G24",
+     "capsula": true,
+     "text": "42 días"
+    },
+    {
+     "scene": "roca",
+     "label": "El récord",
+     "src": "ANIMACIÓN G24",
+     "capsula": true,
+     "text": "45 días, él solo",
+     "at": {
+      "line": "viv2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -8,
+    52,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Cuánto aguantarías tú ahí? Te leo en comentarios.",
+     "keys": [
+      "aguantarías",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ROCKALL",
+    "countries": [
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.5
+     },
+     {
+      "code": "IE",
+      "flag": "ie",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -13.69,
+      "lat": 57.6,
+      "label": "ROCKALL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Cuánto aguantarías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "roca",
+     "label": "Rockall",
+     "src": "ANIMACIÓN G24",
+     "capsula": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🪨 Cuatro países discuten por esta roca. Y no cabe ni una casa.\n\n• Rockall está sola en mitad del Atlántico, al oeste de Escocia\n• Los británicos la reclamaron en 1955 por miedo a que la usaran espías. Irlanda no lo acepta, e Islandia y Dinamarca reclaman el fondo del mar de alrededor\n• En 1997, tres activistas de Greenpeace vivieron allí 42 días\n• En 2014, Nick Hancock los superó en solitario\n\n¿Cuánto aguantarías tú? 👇\n\nFuentes: Irish Times, Press and Journal, The Spectator, Wikipedia. Animaciones: G24.\n#rockall #reinounido #irlanda #fronteras #g24",
+ "cover_text": [
+  "ATLÁNTICO NORTE",
+  "UNA ROCA",
+  "PARA CUATRO PAÍSES"
+ ],
+ "cover_cast": [
+  {
+   "who": "marino_uk",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}
