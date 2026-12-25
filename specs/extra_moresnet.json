@@ -1,0 +1,593 @@
+{
+ "name": "extra_moresnet",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    6,
+    49,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Dos países se pelearon tanto por una mina, que acabaron dejándola sin dueño.",
+     "keys": [
+      "2",
+      "mina,",
+      "sin",
+      "dueño."
+     ],
+     "caption": "2 países se pelearon tanto por una mina, que acabaron dejándola sin dueño."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "NL",
+      "flag": "nl",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.01,
+      "lat": 50.72,
+      "label": "MORESNET",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "moresnet",
+     "label": "Croquis de la zona",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "min",
+   "cam": [
+    6,
+    49.4,
+    4000
+   ],
+   "lines": [
+    {
+     "id": "min1",
+     "text": "Era una mina de zinc, un metal carísimo entonces. La querían Prusia y los Países Bajos.",
+     "keys": [
+      "zinc,",
+      "Prusia",
+      "Países",
+      "Bajos."
+     ]
+    },
+    {
+     "id": "min2",
+     "text": "Como no había manera, en mil ochocientos dieciséis decidieron que sería de los dos, y de ninguno.",
+     "keys": [
+      "1816",
+      "2,",
+      "ninguno."
+     ],
+     "caption": "Como no había manera, en 1816 decidieron que sería de los 2, y de ninguno."
+    }
+   ],
+   "elements": {
+    "pill": "MORESNET",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "NL",
+      "flag": "nl",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.01,
+      "lat": 50.72,
+      "label": "MORESNET",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1816",
+      "headline": "Todos querían el zinc",
+      "note5": "Fuente: VMZinc",
+      "at": {
+       "line": "min1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1816",
+      "headline": "De los dos y de ninguno",
+      "note5": "Fuente: VMZinc",
+      "at": {
+       "line": "min2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "mina",
+     "label": "La mina de zinc",
+     "src": "ANIMACIÓN G24"
+    },
+    {
+     "scene": "pergamino",
+     "label": "El trato",
+     "src": "ANIMACIÓN G24",
+     "titulo": "TRATADO DE FRONTERAS",
+     "sub": "Moresnet, territorio neutral",
+     "flags": [
+      "nl"
+     ],
+     "sellos": [
+      {
+       "text": "1816",
+       "t": 1.6
+      }
+     ],
+     "at": {
+      "line": "min2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "viv",
+   "cam": [
+    6,
+    49.4,
+    3700
+   ],
+   "lines": [
+    {
+     "id": "viv1",
+     "text": "Y así nació un trocito de tierra neutral, en medio de Europa.",
+     "keys": [
+      "neutral,",
+      "Europa."
+     ]
+    },
+    {
+     "id": "viv2",
+     "text": "Se pagaban pocos impuestos, y mandaba casi más la empresa de la mina que nadie.",
+     "keys": [
+      "pocos",
+      "impuestos,",
+      "empresa"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MORESNET",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "NL",
+      "flag": "nl",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.01,
+      "lat": 50.72,
+      "label": "MORESNET",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MORESNET",
+      "headline": "Un trocito neutral",
+      "note5": "Fuente: The Brussels Times",
+      "at": {
+       "line": "viv1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SIGLO XIX",
+      "headline": "Mandaba la mina",
+      "note5": "Fuente: TheCollector",
+      "at": {
+       "line": "viv2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "moresnet",
+     "label": "Un trocito neutral",
+     "src": "ANIMACIÓN G24",
+     "text": "Moresnet Neutral"
+    },
+    {
+     "scene": "lista",
+     "label": "Se apunta gente",
+     "src": "ANIMACIÓN G24",
+     "who": "burgues",
+     "titulo": "MORESNET",
+     "filas": [
+      [
+       "Pocos impuestos",
+       0.5
+      ],
+      [
+       "Trabajo",
+       1.4
+      ],
+      [
+       "Sin dueño",
+       2.2
+      ]
+     ],
+     "at": {
+      "line": "viv2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "esp",
+   "cam": [
+    6,
+    49.4,
+    3500
+   ],
+   "lines": [
+    {
+     "id": "esp1",
+     "text": "Cuando se acabó el zinc, quisieron hacer un país que hablara esperanto. Tenían hasta himno y bandera.",
+     "keys": [
+      "zinc,",
+      "esperanto.",
+      "himno",
+      "bandera."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MORESNET",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "NL",
+      "flag": "nl",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.01,
+      "lat": 50.72,
+      "label": "MORESNET",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1908",
+      "headline": "El país del esperanto",
+      "note5": "Fuente: TheCollector",
+      "at": {
+       "line": "esp1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "1908",
+     "src": "ANIMACIÓN G24",
+     "titulo": "UN PAÍS EN ESPERANTO",
+     "sello": "AMIKEJO",
+     "sello_t": 2.0,
+     "tachar": false
+    },
+    {
+     "scene": "pergamino",
+     "label": "Himno y bandera",
+     "src": "ANIMACIÓN G24",
+     "titulo": "AMIKEJO",
+     "sub": "«Lugar de amigos»",
+     "flags": [],
+     "sellos": [
+      {
+       "text": "CASI",
+       "t": 1.4
+      }
+     ],
+     "at": {
+      "line": "esp1",
+      "off": 0.0,
+      "word": "himno"
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    6,
+    49.4,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Pero llegó la Primera Guerra Mundial. Alemania lo invadió, y después se lo quedó Bélgica.",
+     "keys": [
+      "Primera",
+      "Guerra",
+      "Alemania",
+      "Bélgica."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BÉLGICA",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "NL",
+      "flag": "nl",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.01,
+      "lat": 50.72,
+      "label": "KELMIS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1914 – 1919",
+      "headline": "Se lo quedó Bélgica",
+      "note5": "Fuente: The Brussels Times",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "mina",
+     "label": "Hoy es Bélgica",
+     "src": "ANIMACIÓN G24",
+     "banderas": [
+      "be"
+     ],
+     "text": "Kelmis, Bélgica"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    6,
+    49,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú te habrías mudado allí? Te leo en comentarios.",
+     "keys": [
+      "mudado",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BÉLGICA",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "NL",
+      "flag": "nl",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.01,
+      "lat": 50.72,
+      "label": "MORESNET",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te habrías mudado?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "moresnet",
+     "label": "Moresnet",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "⛏️ Dos países se pelearon tanto por una mina, que acabaron dejándola sin dueño.\n\n• En 1816, Prusia y los Países Bajos decidieron que Moresnet sería de los dos y de ninguno\n• Se pagaban pocos impuestos y mandaba casi más la empresa de la mina que nadie\n• En 1908 quisieron convertirlo en un país que hablara esperanto, con himno y bandera\n• Tras la Primera Guerra Mundial se lo quedó Bélgica\n\n¿Tú te habrías mudado allí? 👇\n\nFuentes: VMZinc, The Brussels Times, TheCollector. Animaciones: G24.\n#moresnet #belgica #fronteras #historia #g24",
+ "cover_text": [
+  "MORESNET",
+  "EL PAÍS",
+  "QUE NACIÓ POR UNA MINA"
+ ],
+ "cover_cast": [
+  {
+   "who": "burgues",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

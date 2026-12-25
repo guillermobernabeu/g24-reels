@@ -1,0 +1,495 @@
+{
+ "name": "extra_ramon",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.4,
+    39.8,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Franco tenía un hermano republicano, que quiso bombardear el palacio del rey.",
+     "keys": [
+      "Franco",
+      "hermano",
+      "republicano,",
+      "palacio"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Los hermanos Franco",
+     "src": "ANIMACIÓN G24",
+     "a": "ramon_franco",
+     "b": "franco_1940",
+     "na": "Ramón",
+     "nb": "Francisco"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "vue",
+   "cam": [
+    -30,
+    8,
+    780
+   ],
+   "lines": [
+    {
+     "id": "vue1",
+     "text": "Se llamaba Ramón, y en mil novecientos veintiséis voló de España a Argentina en un hidroavión.",
+     "keys": [
+      "Ramón,",
+      "1926",
+      "Argentina",
+      "hidroavión."
+     ],
+     "caption": "Se llamaba Ramón, y en 1926 voló de España a Argentina en un hidroavión."
+    },
+    {
+     "id": "vue2",
+     "text": "Se hizo famosísimo. Por entonces, el famoso de la familia era él.",
+     "keys": [
+      "famosísimo.",
+      "familia",
+      "él."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ATLÁNTICO",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "AR",
+      "flag": "ar",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.89,
+      "lat": 37.23,
+      "label": "PALOS",
+      "at": 0.1
+     },
+     {
+      "lon": -58.38,
+      "lat": -34.6,
+      "label": "BUENOS AIRES",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1926",
+      "headline": "De España a Argentina, volando",
+      "note5": "Fuente: Universidad Int. de Andalucía",
+      "at": {
+       "line": "vue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "hidro",
+     "label": "El Plus Ultra",
+     "src": "ANIMACIÓN G24",
+     "text": "Plus Ultra, 1926"
+    },
+    {
+     "scene": "periodico",
+     "label": "Un héroe",
+     "src": "ANIMACIÓN G24",
+     "titulo": "¡LLEGAN A AMÉRICA!",
+     "sello": "1926",
+     "tachar": false,
+     "at": {
+      "line": "vue2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "oct",
+   "cam": [
+    -3.4,
+    39.6,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "oct1",
+     "text": "En mil novecientos treinta se rebeló contra el rey: cogió un avión, y voló hacia el Palacio Real.",
+     "keys": [
+      "1930",
+      "rey:",
+      "avión,",
+      "Palacio",
+      "Real."
+     ],
+     "caption": "En 1930 se rebeló contra el rey: cogió un avión, y voló hacia el Palacio Real."
+    },
+    {
+     "id": "oct2",
+     "text": "Al final no tiró bombas. Tiró papeles, anunciando la República.",
+     "keys": [
+      "no",
+      "bombas.",
+      "papeles,",
+      "República."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DIC 1930",
+      "headline": "Un avión contra el rey",
+      "note5": "Fuente: Biografías y Vidas",
+      "at": {
+       "line": "oct1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DIC 1930",
+      "headline": "No cayeron bombas, sino papeles",
+      "note5": "Fuente: The Spectator",
+      "at": {
+       "line": "oct2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "hidro",
+     "label": "15 de diciembre de 1930",
+     "src": "ANIMACIÓN G24",
+     "madrid": true
+    },
+    {
+     "scene": "atril",
+     "label": "Ramón Franco",
+     "src": "ANIMACIÓN G24",
+     "who": "ramon_franco",
+     "fondo": "liso",
+     "at": {
+      "line": "oct2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "gue",
+   "cam": [
+    -3,
+    39.8,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "gue1",
+     "text": "Pero en la Guerra Civil acabó en el bando de su hermano.",
+     "keys": [
+      "Guerra",
+      "Civil",
+      "hermano."
+     ]
+    },
+    {
+     "id": "gue2",
+     "text": "Y murió en octubre de mil novecientos treinta y ocho, pilotando un hidroavión.",
+     "keys": [
+      "murió",
+      "1938,",
+      "hidroavión."
+     ],
+     "caption": "Y murió en octubre de 1938, pilotando un hidroavión."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": 2.65,
+      "lat": 39.57,
+      "label": "MALLORCA",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "GUERRA CIVIL",
+      "headline": "Se pasó al bando de Franco",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "gue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "OCT 1938",
+      "headline": "Murió volando",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "gue2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "En el mismo bando",
+     "src": "ANIMACIÓN G24",
+     "a": "ramon_franco",
+     "b": "franco_1940",
+     "na": "Ramón",
+     "nb": "Francisco"
+    },
+    {
+     "scene": "hidro",
+     "label": "Octubre de 1938",
+     "src": "ANIMACIÓN G24",
+     "at": {
+      "line": "gue2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.4,
+    39.8,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Sabías que Franco tenía este hermano? Te leo en comentarios.",
+     "keys": [
+      "Franco",
+      "hermano?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "hidro",
+     "label": "Ramón Franco",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "✈️ Franco tenía un hermano republicano, que quiso bombardear el palacio del rey.\n\n• En 1926, Ramón Franco voló de España a Argentina en el hidroavión Plus Ultra y se hizo famosísimo\n• En diciembre de 1930 se rebeló contra el rey y voló hacia el Palacio Real. No tiró bombas, tiró papeles anunciando la República\n• En la Guerra Civil acabó en el bando de su hermano, y murió en 1938 pilotando un hidroavión\n\n¿Lo sabías? 👇\n\nFuentes: Biografías y Vidas, The Spectator, Universidad Internacional de Andalucía, Wikipedia. Caricaturas y animaciones: G24.\n#franco #ramonfranco #plusultra #historiadeespaña #g24",
+ "cover_text": [
+  "RAMÓN FRANCO",
+  "EL HERMANO",
+  "REPUBLICANO DE FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "ramon_franco",
+   "x": 300,
+   "gest": "brazos"
+  },
+  {
+   "who": "franco_1940",
+   "x": 780,
+   "gest": "explica"
+  }
+ ]
+}

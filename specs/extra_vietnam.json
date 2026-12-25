@@ -1,0 +1,508 @@
+{
+ "name": "extra_vietnam",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    106.5,
+    13,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Hubo militares españoles en la guerra de Vietnam. Los mandó Franco, y en secreto.",
+     "keys": [
+      "españoles",
+      "Vietnam.",
+      "Franco,",
+      "secreto."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "VN",
+      "flag": "vn",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 106.67,
+      "lat": 10.37,
+      "label": "GO CONG",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "arrozal",
+     "label": "Vietnam, 1966",
+     "src": "ANIMACIÓN G24",
+     "who": "medico_es",
+     "flag": "es"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "car",
+   "cam": [
+    -3,
+    39.8,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "car1",
+     "text": "En mil novecientos sesenta y cinco, el presidente Johnson escribió a Franco para pedirle ayuda.",
+     "keys": [
+      "1965,",
+      "Johnson",
+      "Franco",
+      "ayuda."
+     ],
+     "caption": "En 1965, el presidente Johnson escribió a Franco para pedirle ayuda."
+    },
+    {
+     "id": "car2",
+     "text": "Franco le contestó que no mandaba soldados a combatir, y que esa guerra no la iba a ganar.",
+     "keys": [
+      "Franco",
+      "no",
+      "soldados",
+      "ganar."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUL 1965",
+      "headline": "Johnson pide ayuda a Franco",
+      "note5": "Fuente: ACAMI",
+      "at": {
+       "line": "car1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AGO 1965",
+      "headline": "«No la vais a ganar»",
+      "note5": "Fuente: ACAMI",
+      "at": {
+       "line": "car2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Lyndon Johnson",
+     "src": "ANIMACIÓN G24",
+     "who": "lyndon_johnson",
+     "fondo": "us"
+    },
+    {
+     "scene": "atril",
+     "label": "La respuesta",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "fondo": "es",
+     "at": {
+      "line": "car2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "med",
+   "cam": [
+    106.5,
+    9,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "med1",
+     "text": "Lo que sí mandó fueron médicos y enfermeros militares.",
+     "keys": [
+      "médicos",
+      "enfermeros",
+      "militares."
+     ]
+    },
+    {
+     "id": "med2",
+     "text": "Trabajaron en un hospital de Go Cong, al sur de Vietnam, y atendían a la gente de allí.",
+     "keys": [
+      "hospital",
+      "Go",
+      "Cong,",
+      "gente"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "VIETNAM",
+    "countries": [
+     {
+      "code": "VN",
+      "flag": "vn",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 106.67,
+      "lat": 10.37,
+      "label": "GO CONG",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1966",
+      "headline": "Médicos, no soldados",
+      "note5": "Fuente: Valencia Plaza",
+      "at": {
+       "line": "med1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "GO CONG",
+      "headline": "Un hospital en el Mekong",
+      "note5": "Fuentes: ACAMI · defensa.com",
+      "at": {
+       "line": "med2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Lo que sí mandó",
+     "src": "ANIMACIÓN G24",
+     "who": "medico_es",
+     "titulo": "FRANCO MANDA",
+     "filas": [
+      [
+       "Médicos",
+       0.5
+      ],
+      [
+       "Enfermeros",
+       1.2
+      ],
+      [
+       "Soldados: no",
+       2.1
+      ]
+     ]
+    },
+    {
+     "scene": "arrozal",
+     "label": "Hospital de Go Cong",
+     "src": "ANIMACIÓN G24",
+     "who": "medico_es",
+     "flag": "es",
+     "at": {
+      "line": "med2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "sec",
+   "cam": [
+    106.5,
+    9,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "sec1",
+     "text": "En España casi nadie se enteró, porque no se contó.",
+     "keys": [
+      "España",
+      "nadie",
+      "contó."
+     ]
+    },
+    {
+     "id": "sec2",
+     "text": "Estuvieron hasta mil novecientos setenta y uno. Pasaron por allí más de cincuenta.",
+     "keys": [
+      "1971.",
+      "50."
+     ],
+     "caption": "Estuvieron hasta 1971. Pasaron por allí más de 50."
+    }
+   ],
+   "elements": {
+    "pill": "VIETNAM",
+    "countries": [
+     {
+      "code": "VN",
+      "flag": "vn",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 106.67,
+      "lat": 10.37,
+      "label": "GO CONG",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SECRETO",
+      "headline": "Una misión sin contar",
+      "note5": "Fuente: Valencia Plaza",
+      "at": {
+       "line": "sec1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1966 – 1971",
+      "headline": "Cinco años en la guerra",
+      "note5": "Fuente: Valencia Plaza",
+      "at": {
+       "line": "sec2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Casi nadie lo supo",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ESPAÑOLES EN VIETNAM",
+     "sello": "SECRETO",
+     "sello_t": 1.4
+    },
+    {
+     "scene": "arrozal",
+     "label": "Hasta 1971",
+     "src": "ANIMACIÓN G24",
+     "flag": "es",
+     "text": "Más de 50 sanitarios",
+     "at": {
+      "line": "sec2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    106.5,
+    13,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Sabías que hubo españoles en Vietnam? Te leo en comentarios.",
+     "keys": [
+      "españoles",
+      "Vietnam?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "VIETNAM",
+    "countries": [
+     {
+      "code": "VN",
+      "flag": "vn",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 106.67,
+      "lat": 10.37,
+      "label": "GO CONG",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "arrozal",
+     "label": "Go Cong",
+     "src": "ANIMACIÓN G24",
+     "flag": "es"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🩺 Hubo militares españoles en la guerra de Vietnam. Los mandó Franco, y en secreto.\n\n• En 1965, el presidente Johnson le pidió ayuda por carta\n• Franco contestó que no mandaba soldados a combatir y que esa guerra no se iba a ganar\n• Lo que sí mandó fueron médicos y enfermeros militares, a un hospital de Go Cong\n• Estuvieron de 1966 a 1971. Pasaron más de 50\n\n¿Lo sabías? 👇\n\nFuentes: ACAMI, Valencia Plaza, defensa.com. Caricaturas y animaciones: G24.\n#vietnam #franco #historiadeespaña #curiosidades #g24",
+ "cover_text": [
+  "VIETNAM, 1966",
+  "LOS ESPAÑOLES",
+  "QUE MANDÓ FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "medico_es",
+   "x": 300,
+   "gest": "explica"
+  },
+  {
+   "who": "franco_mayor",
+   "x": 780,
+   "gest": "explica"
+  }
+ ]
+}

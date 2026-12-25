@@ -850,3 +850,20 @@ CAST.update({
         delante=mirror(P("M452,508 Q500,490 546,520 Q520,536 452,524Z", "#c4beb6", w=5)) + P("M334,440 Q346,520 402,532 Q420,574 450,574 Q480,574 498,532 Q554,520 566,440 Q590,560 548,660 Q500,740 450,756 Q400,740 352,660 Q310,560 334,440Z", "#c4beb6"),
         torso=lambda c: suit(c, "#2a2a32", None, "#2a2a32"), manga="#2a2a32"),
 })
+
+CAST.update({
+    "ramon_franco": dict(       # aviador, 1926-1930: gorro de cuero y gafas en la frente
+        piel="#ecbc94", cara=(122, 128, 114, 56, 586), ojos=(58, 372, 29, 21, 0.18), cejas=(15, 2, "#2c2220"), nariz=(36, 476, 94), boca=(544, 58),
+        pelo=P("M298,470 L292,300 Q300,150 450,132 Q600,150 608,300 L602,470 Q586,520 566,500 L570,330 Q450,276 330,330 L334,500 Q314,520 298,470Z", "#7a5236") + mirror(E(516, 236, 52, 36, "#c6dee6", w=9)) + '<path d="M470,234 L430,234" stroke="#231b20" stroke-width="12"/>',
+        torso=lambda c: suit(c, "#8a6040", "#f0ece0", "#8a6040"), manga="#8a6040"),
+
+    "lyndon_johnson": dict(     # presidente de EE. UU., años 60: orejas grandes, frente alta, pelo gris hacia atras
+        piel="#eebf9c", cara=(126, 134, 122, 62, 598), ojos=(58, 370, 26, 16, 0.32), iris="#6a5444", cejas=(12, -4, "#8a8078"), nariz=(48, 484, 100), boca=(556, 66), arrugas=lines(92, 456, 560) + lines(60, 300, 320),
+        pelo=hair([(312, 420), (300, 330), (314, 236), (372, 176), (450, 160), (530, 176), (588, 236), (602, 330), (588, 420), (574, 320), (544, 250), (450, 214), (356, 250), (326, 320)], "#a49c94", "M368,206 Q450,172 534,206"),
+        torso=lambda c: suit(c, "#3c4254", "#a83a40"), manga="#3c4254"),
+
+    "medico_es": dict(          # medico militar espanol, 1966: gorra de faena, bata blanca
+        piel="#e6b48c", cara=(122, 128, 112, 54, 586), ojos=(58, 368, 29, 21, 0.16), cejas=(14, 0, "#2c2220"), nariz=(36, 474, 92), boca=(542, 60),
+        pelo=mirror(P("M308,420 Q298,350 310,290 L334,290 Q328,350 338,424Z", "#2c2220", w=6)) + P("M300,300 Q292,190 360,156 Q450,126 540,156 Q608,190 600,300 Q450,256 300,300Z", "#7a8258") + P("M330,292 Q450,250 570,292 Q560,326 450,308 Q340,326 330,292Z", "#69704a"),
+        torso=lambda c: suit(c, "#f4f4f0", "#7a8258", "#f4f4f0") + '<path d="M392,618 Q380,760 440,780 M508,618 Q520,760 460,780" fill="none" stroke="#3a3a44" stroke-width="9"/>' + E(450, 786, 20, 20, "#b8bcc6"), manga="#f4f4f0"),
+})
