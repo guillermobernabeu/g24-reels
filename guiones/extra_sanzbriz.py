@@ -16,7 +16,7 @@ GUION = {
              "lines": [L("Un diplomático español salvó a miles de judíos con un truco de papeles.", ["español", "salvó", "miles", "papeles."])]},
     "stories": [
         story("bud", "Hungría", [17, 45.6, 3000], ["hu"], [pin(BUD, "BUDAPEST")],
-              [sc("protegida", "La legación de España", who=S)],
+              [sc("protegida", "La legación de España", who=S), sc("atril", "Ángel Sanz Briz", at("bud2"), who=S)],
               [L("Se llamaba Ángel Sanz Briz. En mil novecientos cuarenta y cuatro llevaba la embajada en Budapest.", ["Sanz", "Briz.", "1944", "Budapest."], "Se llamaba Ángel Sanz Briz. En 1944 llevaba la embajada en Budapest.", card=title("Un joven diplomático", "Fuente: Yad Vashem", "VERANO DE 1944")),
                L("Los nazis estaban deportando a los judíos de Hungría.", ["nazis", "deportando", "Hungría."])]),
         story("tru", "Hungría", [17, 45.6, 3300], ["hu"], [pin(BUD, "BUDAPEST")],

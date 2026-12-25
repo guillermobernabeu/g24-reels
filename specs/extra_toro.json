@@ -136,6 +136,16 @@
      "label": "Mayo de 1957",
      "src": "ANIMACIÓN G24",
      "text": "El primero era de madera"
+    },
+    {
+     "scene": "toro",
+     "label": "Luego, de chapa",
+     "src": "ANIMACIÓN G24",
+     "text": "De madera a chapa",
+     "at": {
+      "line": "nac2",
+      "off": 0.0
+     }
     }
    ],
    "cast": []

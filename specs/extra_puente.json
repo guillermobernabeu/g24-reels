@@ -14,14 +14,14 @@
    "lines": [
     {
      "id": "intro1",
-     "text": "Este puente hace una curva para no pisar dos países.",
+     "text": "Este puente de África hace una curva enorme, solo para no pisar dos países.",
      "keys": [
       "puente",
+      "África",
       "curva",
-      "2",
       "países."
      ],
-     "caption": "Este puente hace una curva para no pisar 2 países."
+     "caption": "Este puente de África hace una curva enorme, solo para no pisar 2 países."
     }
    ],
    "elements": {
@@ -365,6 +365,27 @@
      "src": "ANIMACIÓN G24",
      "puente": true,
      "text": "Mayo de 2021"
+    },
+    {
+     "scene": "lista",
+     "label": "Lo que costó",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "EL PUENTE",
+     "filas": [
+      [
+       "Curvo",
+       0.3
+      ],
+      [
+       "260 millones",
+       0.9
+      ]
+     ],
+     "at": {
+      "line": "pue2",
+      "off": 0.0
+     }
     }
    ],
    "cast": []

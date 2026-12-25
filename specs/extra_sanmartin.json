@@ -359,6 +359,16 @@
        "t": 1.6
       }
      ]
+    },
+    {
+     "scene": "reparto",
+     "label": "La frontera se mueve",
+     "src": "ANIMACIÓN G24",
+     "text": "Cambió 16 veces",
+     "at": {
+      "line": "ver2",
+      "off": 0.0
+     }
     }
    ],
    "cast": []

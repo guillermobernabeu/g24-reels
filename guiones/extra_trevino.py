@@ -24,7 +24,7 @@ GUION = {
               [L("Viene de la Edad Media. El rey de Castilla se la dio a una familia de nobles, y quedó aparte de Álava.", ["Media.", "rey", "nobles,", "aparte"], card=title("El regalo de un rey", "Fuente: Wikipedia", "EDAD MEDIA")),
                L("En mil ochocientos treinta y tres dibujaron las provincias, y nadie lo cambió.", ["1833", "provincias,", "nadie"], "En 1833 dibujaron las provincias, y nadie lo cambió.")]),
         story("vid", "Treviño", [-3.4, 41, 3600], ["es"], [pin(TRE, "TREVIÑO")],
-              [sc("lista", "Vivir entre dos sitios", who=V, titulo="VIVIR ALLÍ", filas=[["Médico: en Vitoria", .4], ["Colegio: en Vitoria", 1.2], ["Provincia: Burgos", 2]])],
+              [sc("lista", "Vivir entre dos sitios", who=V, titulo="VIVIR ALLÍ", filas=[["Médico: en Vitoria", .4], ["Colegio: en Vitoria", 1.2], ["Provincia: Burgos", 2]]), sc("trozo", "Burgos no lo suelta", at("vid2"), quien="BURGOS")],
               [L("Para muchas cosas, como el médico, van a Vitoria. Pero los papeles son de Burgos.", ["médico,", "Vitoria.", "papeles", "Burgos."], card=title("Médico en un lado, papeles en otro", "Fuente: Wikipedia", "HOY")),
                L("Han pedido varias veces pasarse a Álava. Y ahí siguen, en Burgos.", ["varias", "Álava.", "Burgos."])]),
         story("q", "Treviño", [-3.4, 40.8, 2600], ["es"], [pin(TRE, "TREVIÑO")],

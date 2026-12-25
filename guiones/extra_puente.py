@@ -13,7 +13,7 @@ GUION = {
     "cover_cast": [{"who": C, "x": 540, "gest": "explica"}],
     "hook": {"cam": [25, -21.5, 1900], "drift": [0, 0, 1.12], "countries": ["bw", "zm"], "pins": [pin(KAZ, "KAZUNGULA", 0.3)],
              "media": [sc("esquiva", "Kazungula", puente=True)],
-             "lines": [L("Este puente hace una curva para no pisar dos países.", ["puente", "curva", "2", "países."], "Este puente hace una curva para no pisar 2 países.")]},
+             "lines": [L("Este puente de África hace una curva enorme, solo para no pisar dos países.", ["puente", "África", "curva", "países."], "Este puente de África hace una curva enorme, solo para no pisar 2 países.")]},
     "stories": [
         story("cua", "Zambeze", [25, -21, 2300], ["bw", "zm", "na", "zw"], [pin(KAZ, "KAZUNGULA")],
               [sc("esquiva", "Cuatro países en un río"), sc("esquiva", "La frontera más corta", at("cua2"), text="Unos 150 metros")],
@@ -23,7 +23,7 @@ GUION = {
               [sc("balsa", "Cruzar en balsa", text="Antes del puente")],
               [L("Durante años solo se cruzaba en balsa. Y los camiones hacían colas larguísimas.", ["balsa.", "camiones", "colas"], card=title("Todo pasaba por una balsa", "Fuente: Bloomberg", "ANTES DE 2021"))]),
         story("pue", "Zambeze", [25, -21, 2400], ["bw", "zm"], [pin(KAZ, "KAZUNGULA")],
-              [sc("esquiva", "El puente nuevo", puente=True, text="Mayo de 2021")],
+              [sc("esquiva", "El puente nuevo", puente=True, text="Mayo de 2021"), sc("lista", "Lo que costó", at("pue2"), who=C, titulo="EL PUENTE", filas=[["Curvo", .3], ["260 millones", .9]])],
               [L("El puente se abrió en dos mil veintiuno. Lo hicieron curvo para no entrar en Namibia ni en Zimbabue.", ["2021.", "curvo", "Namibia", "Zimbabue."], "El puente se abrió en 2021. Lo hicieron curvo para no entrar en Namibia ni en Zimbabue.", card=title("Una curva muy cara", "Fuentes: Wikipedia · Bloomberg", "MAYO 2021")),
                L("Costó unos doscientos sesenta millones de dólares.", ["260", "millones", "dólares."], "Costó unos 260 millones de dólares.")]),
         story("q", "Zambeze", [25, -21.5, 1900], ["bw", "zm"], [pin(KAZ, "KAZUNGULA")],

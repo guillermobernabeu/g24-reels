@@ -363,6 +363,16 @@
        2
       ]
      ]
+    },
+    {
+     "scene": "trozo",
+     "label": "Burgos no lo suelta",
+     "src": "ANIMACIÓN G24",
+     "quien": "BURGOS",
+     "at": {
+      "line": "vid2",
+      "off": 0.0
+     }
     }
    ],
    "cast": []

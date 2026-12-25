@@ -137,6 +137,16 @@
      "label": "La legación de España",
      "src": "ANIMACIÓN G24",
      "who": "sanz_briz"
+    },
+    {
+     "scene": "atril",
+     "label": "Ángel Sanz Briz",
+     "src": "ANIMACIÓN G24",
+     "who": "sanz_briz",
+     "at": {
+      "line": "bud2",
+      "off": 0.0
+     }
     }
    ],
    "cast": []

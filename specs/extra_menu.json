@@ -142,6 +142,31 @@
      "who": "franco_1940",
      "titulo": "DÍA SIN CARNE",
      "text": "29 de mayo de 1939"
+    },
+    {
+     "scene": "lista",
+     "label": "La comida de ese día",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "titulo": "EL MENÚ",
+     "filas": [
+      [
+       "Fabada",
+       0.5
+      ],
+      [
+       "Merluza",
+       1.5
+      ],
+      [
+       "Quesos y fruta",
+       2.7
+      ]
+     ],
+     "at": {
+      "line": "men2",
+      "off": 0.0
+     }
     }
    ],
    "cast": []
@@ -243,6 +268,19 @@
      "scene": "cartilla",
      "label": "Mientras tanto, en la calle",
      "src": "ANIMACIÓN G24"
+    },
+    {
+     "scene": "periodico",
+     "label": "Los años del hambre",
+     "src": "ANIMACIÓN G24",
+     "titulo": "SIN PAN",
+     "sello": "HAMBRE",
+     "sello_t": 1.6,
+     "tachar": false,
+     "at": {
+      "line": "cal2",
+      "off": 0.0
+     }
     }
    ],
    "cast": []
@@ -330,6 +368,26 @@
      "b": "guardia_civil",
      "na": "Franco",
      "nb": "Su taquígrafo"
+    },
+    {
+     "scene": "pergamino",
+     "label": "Los menús, al Ministerio",
+     "src": "ANIMACIÓN G24",
+     "titulo": "LOS MENÚS",
+     "sub": "Ministerio de Cultura",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "ENTREGADO",
+       "t": 1.6
+      }
+     ],
+     "at": {
+      "line": "pap2",
+      "off": 0.0
+     }
     }
    ],
    "cast": []

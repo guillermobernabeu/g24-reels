@@ -140,6 +140,27 @@
      "scene": "linea",
      "label": "Partido por la mitad",
      "src": "ANIMACIÓN G24"
+    },
+    {
+     "scene": "lista",
+     "label": "El mismo día",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "¿QUÉ DÍA ES?",
+     "filas": [
+      [
+       "Al oeste: lunes",
+       0.3
+      ],
+      [
+       "Al este: domingo",
+       1.4
+      ]
+     ],
+     "at": {
+      "line": "lin2",
+      "off": 0.0
+     }
     }
    ],
    "cast": []

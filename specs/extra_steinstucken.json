@@ -251,6 +251,17 @@
      "src": "ANIMACIÓN G24",
      "heli": true,
      "text": "21 de septiembre de 1961"
+    },
+    {
+     "scene": "aldea_muro",
+     "label": "Los relevos, por el aire",
+     "src": "ANIMACIÓN G24",
+     "heli": true,
+     "text": "Soldados en helicóptero",
+     "at": {
+      "line": "mur2",
+      "off": 0.0
+     }
     }
    ],
    "cast": [

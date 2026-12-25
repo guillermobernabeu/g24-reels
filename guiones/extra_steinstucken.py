@@ -20,7 +20,7 @@ GUION = {
               [L("Se llama Steinstücken. Era de Berlín Oeste, pero quedaba fuera, metida en la Alemania comunista.", ["Steinstücken.", "Oeste,", "comunista."], card=title("Una isla en tierra firme", "Fuentes: Wikipedia · Big Think", "BERLÍN")),
                L("Para ir a comprar a su propia ciudad, los vecinos pasaban controles de otro país.", ["comprar", "ciudad,", "controles", "país."])]),
         story("mur", "Berlín", [12, 50.8, 3600], ["de"], [pin(STE, "STEINSTÜCKEN"), pin(BER, "BERLÍN", .4)],
-              [sc("aldea_muro", "Septiembre de 1961", heli=True, text="21 de septiembre de 1961")],
+              [sc("aldea_muro", "Septiembre de 1961", heli=True, text="21 de septiembre de 1961"), sc("aldea_muro", "Los relevos, por el aire", at("mur2"), heli=True, text="Soldados en helicóptero")],
               [L("En mil novecientos sesenta y uno llegó el Muro. Y un general de Estados Unidos fue a verlos en helicóptero.", ["1961", "Muro.", "general", "helicóptero."], "En 1961 llegó el Muro. Y un general de Estados Unidos fue a verlos en helicóptero.", card=title("El general que llegó volando", "Fuente: Wikipedia", "21 SEP 1961")),
                L("Dejó allí unos pocos soldados, y desde entonces los relevaban por el aire.", ["soldados,", "relevaban", "aire."])],
               [who(C, at("mur1") , "Lucius Clay", "General de EE. UU.", "der", "explica", until=at("mur2"))]),

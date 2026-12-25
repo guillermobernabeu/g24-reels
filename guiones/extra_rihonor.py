@@ -20,7 +20,7 @@ GUION = {
               [L("Medio pueblo es de Zamora, y el otro medio de Portugal. La frontera pasa por en medio.", ["Zamora,", "Portugal.", "frontera"], card=title("Medio pueblo en cada país", "Fuente: Wikipedia", "RIHONOR")),
                L("Entre los dos lados no llegan a cincuenta vecinos. Para quedar a comer, tienen que decir en qué hora.", ["50", "vecinos.", "comer,", "hora."], "Entre los 2 lados no llegan a 50 vecinos. Para quedar a comer, tienen que decir en qué hora.", card=title("¿En tu hora o en la mía?", "Fuentes: The Objective · Escapada Rural", "MENOS DE 50"))]),
         story("vid", "Rihonor", [-6, 40, 3500], ["es", "pt"], [pin(RIH, "RIHONOR")],
-              [sc("dospaises", "Arriba y abajo", who=C, text="Pueblo de arriba, pueblo de abajo")],
+              [sc("dospaises", "Arriba y abajo", who=C, text="Pueblo de arriba, pueblo de abajo"), sc("duo", "Su propia forma de hablar", at("vid2"), a=C, b="pescador", na="Una vecina", nb="Un vecino")],
               [L("Ellos ni lo llaman frontera. Dicen pueblo de arriba y pueblo de abajo.", ["frontera.", "arriba", "abajo."], card=title("Arriba y abajo", "Fuente: Wikipedia", "UN SOLO PUEBLO")),
                L("Y hasta tenían su propia forma de hablar, mezcla de los dos lados.", ["hablar,", "2", "lados."], "Y hasta tenían su propia forma de hablar, mezcla de los 2 lados.")]),
         story("pan", "Rihonor", [-6, 40, 3200], ["es", "pt"], [pin(RIH, "RIHONOR")],

@@ -24,7 +24,7 @@ GUION = {
               [L("Francia se llevó el trozo más grande. Los holandeses dicen que el francés hizo trampa y corrió.", ["Francia", "grande.", "trampa", "corrió."], card=title("Uno hizo trampa", "Fuente: Wikipedia", "¿QUIÉN?")),
                L("Y los franceses, que el otro bebió ginebra y se echó una siesta.", ["franceses,", "ginebra", "siesta."])]),
         story("ver", "Caribe", [-64, 11, 1900], ["mf", "sx"], [pin(SM, "SAN MARTÍN")],
-              [sc("pergamino", "Lo que pasó de verdad", titulo="TRATADO", sub="23 de marzo de 1648", flags=["fr", "nl"], sellos=[{"text": "FIRMADO", "t": 1.6}])],
+              [sc("pergamino", "Lo que pasó de verdad", titulo="TRATADO", sub="23 de marzo de 1648", flags=["fr", "nl"], sellos=[{"text": "FIRMADO", "t": 1.6}]), sc("reparto", "La frontera se mueve", at("ver2"), text="Cambió 16 veces")],
               [L("La verdad es más aburrida. Firmaron un tratado en mil seiscientos cuarenta y ocho.", ["verdad", "tratado", "1648."], "La verdad es más aburrida. Firmaron un tratado en 1648.", card=title("En realidad, un tratado", "Fuente: Wikipedia", "1648")),
                L("Y luego la frontera cambió dieciséis veces, a base de peleas.", ["frontera", "16", "peleas."], "Y luego la frontera cambió 16 veces, a base de peleas.")]),
         story("hoy", "Caribe", [-64, 11, 2100], ["mf", "sx"], [pin(SM, "SAN MARTÍN")],

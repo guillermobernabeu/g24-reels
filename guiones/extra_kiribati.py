@@ -16,7 +16,7 @@ GUION = {
              "lines": [L("Este país movió el calendario, y ahora es el primero del mundo en celebrar el Año Nuevo.", ["calendario,", "primero", "Año", "Nuevo."])]},
     "stories": [
         story("lin", "Kiribati", [-172, -5, 1900], ["ki"], [pin(KIR, "KIRITIMATI"), pin(TAR, "TARAWA", 0.5)],
-              [sc("linea", "Partido por la mitad")],
+              [sc("linea", "Partido por la mitad"), sc("lista", "El mismo día", at("lin2"), who="conductora", titulo="¿QUÉ DÍA ES?", filas=[["Al oeste: lunes", .3], ["Al este: domingo", 1.4]])],
               [L("Es Kiribati, un montón de islas en mitad del Pacífico. Y la línea que cambia el día lo partía en dos.", ["Kiribati,", "Pacífico.", "línea", "2."], "Es Kiribati, un montón de islas en mitad del Pacífico. Y la línea que cambia el día lo partía en 2.", card=title("Un país, dos días distintos", "Fuente: Deccan Herald", "ANTES DE 1995")),
                L("En unas islas era lunes, y en otras todavía domingo.", ["lunes,", "domingo."])]),
         story("mov", "Kiribati", [-172, -5, 2100], ["ki"], [pin(KIR, "KIRITIMATI")],

@@ -285,6 +285,19 @@
      "src": "ANIMACIÓN G24",
      "who": "conductora",
      "text": "Pueblo de arriba, pueblo de abajo"
+    },
+    {
+     "scene": "duo",
+     "label": "Su propia forma de hablar",
+     "src": "ANIMACIÓN G24",
+     "a": "conductora",
+     "b": "pescador",
+     "na": "Una vecina",
+     "nb": "Un vecino",
+     "at": {
+      "line": "vid2",
+      "off": 0.0
+     }
     }
    ],
    "cast": []

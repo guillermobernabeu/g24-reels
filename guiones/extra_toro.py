@@ -16,7 +16,7 @@ GUION = {
              "lines": [L("El toro de las carreteras era un anuncio de brandy, y estuvo a punto de desaparecer.", ["toro", "anuncio", "brandy,", "desaparecer."])]},
     "stories": [
         story("nac", "España", [-3.7, 39.4, 3000], ["es"], [pin(CAB, "CABANILLAS DE LA SIERRA")],
-              [sc("toro", "Mayo de 1957", text="El primero era de madera")],
+              [sc("toro", "Mayo de 1957", text="El primero era de madera"), sc("toro", "Luego, de chapa", at("nac2"), text="De madera a chapa")],
               [L("El primero lo pusieron en mil novecientos cincuenta y siete, cerca de Madrid. Lo dibujó Manolo Prieto.", ["primero", "1957,", "Manolo", "Prieto."], "El primero lo pusieron en 1957, cerca de Madrid. Lo dibujó Manolo Prieto.", card=title("El primer toro", "Fuentes: Escapada Rural · The Objective", "MAYO 1957")),
                L("Era de madera. Luego los hicieron de chapa, y muy grandes.", ["madera.", "chapa,", "grandes."])]),
         story("ley", "España", [-3.7, 39.4, 2800], ["es"], [pin(MAD, "MADRID")],
