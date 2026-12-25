@@ -1,0 +1,586 @@
+{
+ "name": "extra_heredero",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40.2,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Franco eligió quién sería el rey de España. Y se saltó al padre para poner al hijo.",
+     "keys": [
+      "Franco",
+      "rey",
+      "saltó",
+      "padre",
+      "hijo."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "ESPAÑA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "salto",
+     "label": "La corona que saltó",
+     "src": "ANIMACIÓN G24",
+     "t0": 2.0,
+     "a": "don_juan",
+     "b": "juan_carlos_69",
+     "na": "DON JUAN, EL PADRE",
+     "nb": "JUAN CARLOS, EL HIJO"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pad",
+   "cam": [
+    -6,
+    40,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "pad1",
+     "text": "El heredero era don Juan de Borbón, hijo del último rey. Vivía en Portugal y se llevaba mal con Franco.",
+     "keys": [
+      "heredero",
+      "Juan",
+      "Borbón,",
+      "Portugal",
+      "mal",
+      "Franco."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTORIL, PORTUGAL",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -9.4,
+      "lat": 38.7,
+      "label": "ESTORIL",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS 40",
+      "headline": "El heredero, fuera de España",
+      "note5": "Fuentes: CIDOB · Público",
+      "at": {
+       "line": "pad1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Don Juan de Borbón",
+     "src": "ANIMACIÓN G24",
+     "who": "don_juan",
+     "fondo": "es"
+    }
+   ],
+   "cast": [
+    {
+     "who": "don_juan",
+     "at": {
+      "line": "pad1",
+      "off": 0.0,
+      "word": "Juan"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Don Juan de Borbón",
+     "role": "Hijo de Alfonso XIII"
+    }
+   ]
+  },
+  {
+   "id": "bar",
+   "cam": [
+    -4,
+    41,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "bar1",
+     "text": "En mil novecientos cuarenta y ocho se vieron en un barco.",
+     "keys": [
+      "1948",
+      "barco."
+     ],
+     "caption": "En 1948 se vieron en un barco."
+    },
+    {
+     "id": "bar2",
+     "text": "Acordaron que su hijo Juan Carlos, de diez años, estudiara en España.",
+     "keys": [
+      "Juan",
+      "Carlos,",
+      "10",
+      "España."
+     ],
+     "caption": "Acordaron que su hijo Juan Carlos, de 10 años, estudiara en España."
+    }
+   ],
+   "elements": {
+    "pill": "SAN SEBASTIÁN",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.98,
+      "lat": 43.32,
+      "label": "SAN SEBASTIÁN",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AGO 1948",
+      "headline": "El trato: el niño estudia aquí",
+      "note5": "Fuentes: Fundación Juan March · CIDOB",
+      "at": {
+       "line": "bar1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "barcos",
+     "label": "Una cita en el mar",
+     "src": "ANIMACIÓN G24",
+     "flag": "es"
+    },
+    {
+     "scene": "duo",
+     "label": "El trato de 1948",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_mayor",
+     "b": "don_juan",
+     "na": "Franco",
+     "nb": "Don Juan",
+     "at": {
+      "line": "bar2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "eli",
+   "cam": [
+    -3.7,
+    40,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "eli1",
+     "text": "Veintiún años después, Franco anunció quién mandaría tras él.",
+     "keys": [
+      "21",
+      "Franco",
+      "mandaría"
+     ],
+     "caption": "21 años después, Franco anunció quién mandaría tras él."
+    },
+    {
+     "id": "eli2",
+     "text": "El padre, no. El hijo. Estuvieron seis meses sin hablarse.",
+     "keys": [
+      "padre,",
+      "hijo.",
+      "6",
+      "hablarse."
+     ],
+     "caption": "El padre, no. El hijo. Estuvieron 6 meses sin hablarse."
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "22 JUL 1969",
+      "headline": "Sucesor «a título de rey»",
+      "note5": "Fuente: El Independiente",
+      "at": {
+       "line": "eli1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Franco anuncia su elección",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "fondo": "es"
+    },
+    {
+     "scene": "salto",
+     "label": "Del padre al hijo",
+     "src": "ANIMACIÓN G24",
+     "t0": 0.5,
+     "a": "don_juan",
+     "b": "juan_carlos_69",
+     "na": "DON JUAN, EL PADRE",
+     "nb": "JUAN CARLOS, EL HIJO",
+     "at": {
+      "line": "eli2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "franco_mayor",
+     "at": {
+      "line": "eli1",
+      "off": 0.0,
+      "word": "Franco"
+     },
+     "side": "der",
+     "gest": "senala",
+     "name": "Francisco Franco",
+     "role": "Dictador de España",
+     "until": {
+      "line": "eli2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3.7,
+    40.2,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Franco murió en mil novecientos setenta y cinco y Juan Carlos fue rey.",
+     "keys": [
+      "1975",
+      "Juan",
+      "Carlos",
+      "rey."
+     ],
+     "caption": "Franco murió en 1975 y Juan Carlos fue rey."
+    },
+    {
+     "id": "fin2",
+     "text": "Pero no siguió su plan. Dos años después, España votó.",
+     "keys": [
+      "no",
+      "plan.",
+      "2",
+      "votó."
+     ],
+     "caption": "Pero no siguió su plan. 2 años después, España votó."
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1975 – 1977",
+      "headline": "Del dictador a las urnas",
+      "note5": "Fuentes: CIDOB · El Debate",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "El nuevo rey, 1975",
+     "src": "ANIMACIÓN G24",
+     "who": "juan_carlos",
+     "fondo": "es"
+    },
+    {
+     "scene": "periodico",
+     "label": "Las elecciones de 1977",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ESPAÑA VOTA",
+     "sello": "1977",
+     "tachar": false,
+     "at": {
+      "line": "fin2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40.2,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "Si fueras el padre, ¿se lo habrías perdonado? Te leo en comentarios.",
+     "keys": [
+      "padre,",
+      "perdonado?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Se lo habrías perdonado?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "salto",
+     "label": "La corona que saltó",
+     "src": "ANIMACIÓN G24",
+     "t0": 0.8,
+     "a": "don_juan",
+     "b": "juan_carlos_69",
+     "na": "DON JUAN, EL PADRE",
+     "nb": "JUAN CARLOS, EL HIJO"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "👑 Franco eligió quién sería el rey de España. Y se saltó al padre para poner al hijo.\n\n• El heredero era don Juan de Borbón, hijo de Alfonso XIII\n• En 1948, Franco y él acordaron en un barco que Juan Carlos, de 10 años, estudiara en España\n• El 22 de julio de 1969 Franco nombró sucesor al hijo. Padre e hijo estuvieron seis meses sin hablarse\n• Juan Carlos fue rey en 1975 y en 1977 hubo elecciones\n\n¿Se lo habrías perdonado? 👇\n\nFuentes: El Independiente, CIDOB, Fundación Juan March, El Debate, Público. Caricaturas y animaciones: G24.\n#franco #historiadeespaña #juancarlos #transicion #g24",
+ "cover_text": [
+  "FRANCO ELIGIÓ REY",
+  "Y SE SALTÓ",
+  "AL PADRE"
+ ],
+ "cover_cast": [
+  {
+   "who": "don_juan",
+   "x": 210,
+   "gest": "brazos"
+  },
+  {
+   "who": "franco_mayor",
+   "x": 540,
+   "gest": "senala"
+  },
+  {
+   "who": "juan_carlos_69",
+   "x": 870,
+   "gest": "explica"
+  }
+ ]
+}

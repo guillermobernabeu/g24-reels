@@ -51,14 +51,14 @@ def canal(it, t, w, h):
     if it.get("ar"):
         tv = it.get("vuelve"); atras = tv and t > tv
         for i, y in enumerate((176, 316, 450)):
-            x = 960 + i * 14 - 250 * ease(min(t, tv or 99) / 3.2) + (280 * ease((t - tv) / 5) if atras else 0)
+            x = 960 + i * 14 - 250 * (1 if tv else ease(t / 3.2)) + (280 * ease((t - tv) / 5) if atras else 0)
             _buque(im, x, y, t, "ar", 1 if atras else -1)
     if g:
         d = ImageDraw.Draw(im)
         for i in range(90):
-            x = (i * 97 + t * -520) % (w + 80) - 40; y = (i * 61 + t * 900) % (h + 60) - 30
+            x = (i * 197 % 911 + t * -520) % (w + 80) - 40; y = (i * 373 % 577 + t * 900) % (h + 60) - 30
             d.line((x, y, x - 12, y + 26), fill=(196, 212, 226), width=3)
-    if it.get("text"): tag(im, w / 2, 40, it["text"], ease((t - .8) / .3))
+    if it.get("text"): tag(im, 190, h - 40, it["text"], ease((t - .8) / .3))
     return im
 
 

@@ -694,4 +694,19 @@ CAST = {
         pelo=mirror(P("M306,430 Q292,360 306,290 L334,290 Q324,360 336,430Z", "#dcd8d2", w=7)) + P("M288,264 Q280,150 450,136 Q636,140 630,250 Q540,232 450,236 Q350,238 288,264Z", "#3a4048") + P("M452,138 L456,112", stroke=INK, w=12),
         gafas=glasses(58, 362, 42, 34, "#5a4a3a"),
         torso=lambda c: suit(c, "#8a5a44", None, "#e8e0cc") + "".join(P(f"M{x},760 l24,30 l-24,30 l-24,-30Z", "#c89a5a", w=5) for x in (320, 450, 580)), manga="#8a5a44"),
+
+    "don_juan": dict(           # Juan de Borbon, 1948-1969: ancho, entradas, pelo peinado atras, cejas gruesas y chaqueta marinera
+        piel="#e2a986", cara=(134, 146, 134, 74, 596), ojos=(58, 360, 27, 17, 0.28), cejas=(17, 2, "#3a3030"), nariz=(42, 478, 112), boca=(546, 58), arrugas=lines(92, 466, 558) + P("M396,286 Q450,274 504,286", stroke="SH", w=5),
+        pelo=hair([(304, 390), (294, 300), (308, 210), (366, 150), (450, 132), (534, 150), (592, 210), (606, 300), (596, 390), (580, 300), (562, 238), (530, 196), (450, 206), (370, 196), (338, 238), (320, 300)], "#4c4242", "M368,216 Q450,180 532,216"),
+        torso=lambda c: suit(c, "#22304e", "#8a2a34", "#ffffff") + "".join(E(x, y, 11, 11, "#e8c25a", w=5) for y in (850, 930, 1010) for x in (400, 500)), manga="#22304e", puno="#ffffff"),
+
+    "juan_carlos_69": dict(     # 31 anos: cara alargada, pelo rubio oscuro con raya, nariz larga y traje
+        piel="#f0c4a2", cara=(114, 120, 106, 50, 598), ojos=(55, 358, 28, 18, 0.24), cejas=(13, 0, "#8a6a42"), nariz=(37, 478, 112), boca=(548, 60), iris="#5a86a8", arrugas=lines(74, 470, 560),
+        pelo=hair([(318, 400), (302, 300), (316, 206), (372, 146), (460, 124), (546, 148), (594, 214), (604, 300), (584, 400), (572, 310), (556, 250), (520, 206), (440, 218), (370, 200), (342, 250), (328, 310)], "#a8834e", "M372,190 Q460,150 556,204"),
+        torso=lambda c: suit(c, "#39465c", "#2a5a9a", "#ffffff"), manga="#39465c"),
+
+    "escolar_us": dict(         # estudiante, generico: gorra y chaqueta de instituto
+        piel="#d69a72", cara=(120, 128, 112, 48, 576), ojos=(58, 362, 32, 25, 0.08), cejas=(12, -4, "#2e221e"), nariz=(30, 462, 80), boca=(526, 60),
+        pelo=mirror(P("M312,410 Q302,340 312,280 L342,280 Q334,350 344,410Z", "#2e221e", w=7)) + P("M316,278 Q310,136 450,130 Q590,136 584,278Z", "#c8303a") + P("M300,270 Q450,226 600,270 Q610,304 580,306 Q450,266 320,306 Q290,304 300,270Z", "#a0222c") + E(450, 204, 34, 30, "#ffffff", w=6),
+        torso=lambda c: suit(c, "#2a4a8a", None, "#f2f0ea") + mirror(P("M560,690 L596,684 L600,1100 L566,1100Z", "#f0d060", w=6)), manga="#f2f0ea", puno="#2a4a8a"),
 }

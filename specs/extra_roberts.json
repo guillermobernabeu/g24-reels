@@ -1,0 +1,491 @@
+{
+ "name": "extra_roberts",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -121,
+    46,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este pueblo es de Estados Unidos. Pero para ir en coche al resto de su país, tienes que cruzar Canadá.",
+     "keys": [
+      "pueblo",
+      "Estados",
+      "Unidos.",
+      "cruzar",
+      "Canadá."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -123.06,
+      "lat": 48.99,
+      "label": "POINT ROBERTS",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "autobus",
+     "label": "Rumbo a su propio país",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ray",
+   "cam": [
+    -122,
+    46.5,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "ray1",
+     "text": "Se llama Point Roberts. En mil ochocientos cuarenta y seis, Estados Unidos y el Reino Unido se repartieron estas tierras.",
+     "keys": [
+      "Point",
+      "Roberts.",
+      "1846,",
+      "repartieron"
+     ],
+     "caption": "Se llama Point Roberts. En 1846, Estados Unidos y el Reino Unido se repartieron estas tierras."
+    },
+    {
+     "id": "ray2",
+     "text": "Trazaron una línea recta, y la línea cortó la punta de una península. Esa punta se quedó sola.",
+     "keys": [
+      "recta,",
+      "cortó",
+      "península.",
+      "sola."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "POINT ROBERTS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -123.06,
+      "lat": 48.99,
+      "label": "POINT ROBERTS",
+      "at": 0.1
+     },
+     {
+      "lon": -122.33,
+      "lat": 47.6,
+      "label": "SEATTLE",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1846",
+      "headline": "Una frontera en línea recta",
+      "note5": "Fuente: HistoryLink",
+      "at": {
+       "line": "ray1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "roberts",
+     "label": "Una península de Canadá",
+     "src": "ANIMACIÓN G24",
+     "raya": 99
+    },
+    {
+     "scene": "pergamino",
+     "label": "El reparto",
+     "src": "ANIMACIÓN G24",
+     "titulo": "TRATADO DE OREGÓN",
+     "sub": "1846",
+     "flags": [
+      "us",
+      "gb"
+     ],
+     "at": {
+      "line": "ray1",
+      "off": 0.0,
+      "word": "Unidos"
+     }
+    },
+    {
+     "scene": "roberts",
+     "label": "La raya de 1846",
+     "src": "ANIMACIÓN G24",
+     "raya": 0.2,
+     "at": {
+      "line": "ray2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "bus",
+   "cam": [
+    -122,
+    47,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "bus1",
+     "text": "El colegio del pueblo solo tiene clase para los más pequeños. Y no hay hospital.",
+     "keys": [
+      "colegio",
+      "pequeños.",
+      "hospital."
+     ]
+    },
+    {
+     "id": "bus2",
+     "text": "Los demás alumnos van en autobús. Entre ir y volver, cruzan la frontera cuatro veces al día.",
+     "keys": [
+      "autobús.",
+      "frontera",
+      "4",
+      "veces"
+     ],
+     "caption": "Los demás alumnos van en autobús. Entre ir y volver, cruzan la frontera 4 veces al día."
+    }
+   ],
+   "elements": {
+    "pill": "POINT ROBERTS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -123.06,
+      "lat": 48.99,
+      "label": "POINT ROBERTS",
+      "at": 0.1
+     },
+     {
+      "lon": -123.12,
+      "lat": 49.28,
+      "label": "VANCOUVER",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Cuatro fronteras para ir a clase",
+      "note5": "Fuentes: High Country News · CTV News",
+      "at": {
+       "line": "bus1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Lo que no tiene",
+     "src": "ANIMACIÓN G24",
+     "who": "escolar_us",
+     "titulo": "EN EL PUEBLO",
+     "filas": [
+      [
+       "Colegio: solo pequeños",
+       1.4
+      ],
+      [
+       "Hospital: no",
+       2.6
+      ],
+      [
+       "Médicos: no",
+       3.2
+      ]
+     ]
+    },
+    {
+     "scene": "autobus",
+     "label": "El camino al colegio",
+     "src": "ANIMACIÓN G24",
+     "at": {
+      "line": "bus2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "escolar_us",
+     "at": {
+      "line": "bus1",
+      "off": 0.0,
+      "word": "colegio"
+     },
+     "side": "der",
+     "gest": "duda",
+     "name": "Los alumnos",
+     "role": "Point Roberts",
+     "until": {
+      "line": "bus2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "no",
+   "cam": [
+    -122,
+    46.5,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "no1",
+     "text": "Los británicos pidieron quedarse con ese trocito. Estados Unidos dijo que no.",
+     "keys": [
+      "británicos",
+      "trocito.",
+      "no."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "POINT ROBERTS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -123.06,
+      "lat": 48.99,
+      "label": "POINT ROBERTS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SIGLO XIX",
+      "headline": "Estados Unidos no lo soltó",
+      "note5": "Fuente: HistoryLink",
+      "at": {
+       "line": "no1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "roberts",
+     "label": "La punta que nadie cedió",
+     "src": "ANIMACIÓN G24",
+     "raya": -3
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -121,
+    46,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú vivirías ahí? Te leo en comentarios.",
+     "keys": [
+      "vivirías",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "POINT ROBERTS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -123.06,
+      "lat": 48.99,
+      "label": "POINT ROBERTS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Vivirías ahí?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "autobus",
+     "label": "Otra vez a la frontera",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚌 Este pueblo es de Estados Unidos, pero para ir en coche al resto de su país hay que cruzar Canadá.\n\n• En 1846 la frontera se trazó en línea recta por el paralelo 49\n• La línea cortó la punta de una península, y esa punta se quedó sola\n• El colegio del pueblo solo tiene clase para los más pequeños\n• Los demás alumnos cruzan la frontera cuatro veces al día\n\n¿Vivirías ahí? 👇\n\nFuentes: HistoryLink, High Country News, CTV News. Caricaturas y animaciones: G24.\n#geografia #fronteras #estadosunidos #canada #g24",
+ "cover_text": [
+  "POINT ROBERTS",
+  "EL PUEBLO",
+  "QUE SE QUEDÓ FUERA"
+ ],
+ "cover_cast": [
+  {
+   "who": "escolar_us",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

@@ -27,7 +27,7 @@ GUION = {
         story("paz", "Isla de Hans", [-62, 76, 3330], ["ca", "gl"], [pin(HAN, "ISLA DE HANS")],
               [sc("hans", "Mitad y mitad", mitad=True, text="14 de junio de 2022")],
               [L("En dos mil veintidós lo arreglaron. Media isla para cada uno. Y ahora Canadá tiene frontera por tierra con Dinamarca.", ["2022", "Media", "frontera", "Dinamarca."], "En 2022 lo arreglaron. Media isla para cada uno. Y ahora Canadá tiene frontera por tierra con Dinamarca.", title("Media isla para cada uno", "Fuentes: Euronews · The Drinks Business", "14 JUN 2022"))]),
-        story("q", "Isla de Hans", [-62, 72, 2570], ["ca", "gl"], [pin(HAN, "ISLA DE HANS")],
+        story("q", "Isla de Hans", [-72, 72, 2400], ["ca", "gl"], [pin(HAN, "ISLA DE HANS")],
               [sc("duo", "Los dos bandos", a="militar_ca", b="militar_dk", na="Canadá", nb="Dinamarca", fondo="nieve")],
               [L("¿Qué botella dejaría España? Te leo en comentarios.", ["botella", "España?", "comentarios."], card=title("¿Qué botella dejaría España?", "G24"))], drift=(0, 0, .92)),
     ],
