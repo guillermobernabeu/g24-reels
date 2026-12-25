@@ -709,4 +709,28 @@ CAST = {
         piel="#d69a72", cara=(120, 128, 112, 48, 576), ojos=(58, 362, 32, 25, 0.08), cejas=(12, -4, "#2e221e"), nariz=(30, 462, 80), boca=(526, 60),
         pelo=mirror(P("M312,410 Q302,340 312,280 L342,280 Q334,350 344,410Z", "#2e221e", w=7)) + P("M316,278 Q310,136 450,130 Q590,136 584,278Z", "#c8303a") + P("M300,270 Q450,226 600,270 Q610,304 580,306 Q450,266 320,306 Q290,304 300,270Z", "#a0222c") + E(450, 204, 34, 30, "#ffffff", w=6),
         torso=lambda c: suit(c, "#2a4a8a", None, "#f2f0ea") + mirror(P("M560,690 L596,684 L600,1100 L566,1100Z", "#f0d060", w=6)), manga="#f2f0ea", puno="#2a4a8a"),
+
+    "emilia_pardo_bazan": dict( # escritora, hacia 1900: cara redonda, mono alto oscuro, quevedos y vestido con cuello alto
+        piel="#f2cbb0", cara=(138, 150, 144, 84, 582), ojos=(58, 364, 27, 18, 0.24), cejas=(12, 1, "#4a3a34"), nariz=(36, 466, 88), boca=(530, 54), colorete="#f0a090", arrugas=lines(94, 458, 546),
+        pelo_detras=E(450, 130, 84, 66, "#3e302c"),
+        pelo=hair([(304, 390), (290, 300), (304, 206), (364, 150), (450, 134), (536, 150), (596, 206), (610, 300), (596, 390), (584, 300), (548, 234), (490, 208), (450, 204), (410, 208), (352, 234), (316, 300)], "#4a3a34", "M356,204 Q450,156 544,204"),
+        gafas=glasses(58, 364, 36, 28, "#c8a04a"),
+        torso=lambda c: suit(c, "#5a2a4a", None, "#f4ecdc") + P("M380,600 Q450,640 520,600 L526,660 Q450,700 374,660Z", "#f4ecdc") + E(450, 684, 18, 22, "#5a9a8a", w=6), manga="#5a2a4a", puno="#f4ecdc"),
+
+    "juez_coto": dict(          # juez del Coto Mixto, siglo XIX, generico: sombrero de ala, patillas y capa
+        piel="#e6b28e", cara=(128, 138, 124, 60, 586), ojos=(60, 362, 29, 20, 0.2), cejas=(16, 0, "#6a625c"), nariz=(40, 470, 98), boca=(536, 56), arrugas=lines(88, 458, 546),
+        pelo=mirror(P("M302,470 Q286,380 304,286 L336,286 Q326,380 352,476 Q330,500 302,470Z", "#8a8078", w=7)) + P("M328,266 L342,130 Q450,104 558,130 L572,266Z", "#2c2a34") + P("M331,236 L569,236 L572,268 L328,268Z", "#7a2a34") + P("M222,280 Q450,222 678,280 Q560,312 450,306 Q340,312 222,280Z", "#2c2a34"),
+        torso=lambda c: suit(c, "#4a3a2e", "#7a2a34", "#efe6d0") + mirror(P("M590,640 Q700,700 690,1100 L600,1100 Q640,860 560,660Z", "#33404e", w=7)), manga="#4a3a2e"),
+
+    "miguel_gila": dict(        # humorista, 1957: boina, cara larga, bigotillo no; camisa roja y telefono al lado
+        piel="#eebc98", cara=(118, 124, 108, 50, 598), ojos=(58, 362, 31, 21, 0.2), cejas=(16, -8, "#2a2220"), nariz=(40, 478, 116), boca=(548, 66), arrugas=lines(78, 470, 566),
+        pelo=mirror(P("M316,430 Q302,350 316,280 L342,280 Q332,360 344,430Z", "#2a2220", w=7)) + P("M296,262 Q286,156 450,142 Q628,144 624,250 Q540,232 450,238 Q350,240 296,262Z", "#1f1f28") + P("M452,144 L456,116", stroke=INK, w=12),
+        torso=lambda c: suit(c, "#c8303a", None, "#c8303a") + "".join(E(450, y, 9, 9, "#ffffff", w=5) for y in (740, 830, 920, 1010)), manga="#c8303a"),
+
+    "carmen_sevilla": dict(     # actriz y cantante, 1957: melena morena ondulada, labios rojos y vestido de lunares
+        piel="#f4c8a8", cara=(114, 122, 106, 46, 578), ojos=(60, 360, 33, 25, 0.12), cejas=(11, -8, "#2a1c1a"), nariz=(28, 460, 76), boca=(526, 62), iris="#5a3a24", colorete="#f09a8a", labios="#d02a34",
+        pelo_detras=P(smooth([(300, 260), (262, 400), (276, 540), (340, 600), (560, 600), (626, 540), (640, 400), (600, 260), (450, 200)]), "#2a1c1a", w=9),
+        pelo=hair([(320, 400), (304, 300), (314, 206), (372, 146), (450, 128), (530, 146), (590, 206), (600, 300), (582, 400), (574, 316), (556, 250), (500, 214), (420, 232), (360, 270), (332, 330)], "#3a2622", "M356,206 Q450,150 548,212"),
+        delante=mirror(E(576, 482, 14, 20, "#e8c25a", w=5)),
+        torso=lambda c: suit(c, "#2f6fae", None, "#f4c8a8") + "".join(E(x, y, 15, 15, "#ffffff", w=4) for x, y in ((330, 760), (400, 840), (330, 920), (400, 1000), (500, 840), (570, 760), (570, 920), (500, 1000))), manga="#2f6fae"),
 }

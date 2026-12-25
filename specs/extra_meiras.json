@@ -1,0 +1,478 @@
+{
+ "name": "extra_meiras",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -5,
+    41,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "A Franco le regalaron un palacio. Y mucha gente lo pagó a la fuerza.",
+     "keys": [
+      "Franco",
+      "palacio.",
+      "fuerza."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.28,
+      "lat": 43.35,
+      "label": "PAZO DE MEIRÁS",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "pazo",
+     "label": "El Pazo de Meirás",
+     "src": "ANIMACIÓN G24",
+     "monedas": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "paz",
+   "cam": [
+    -6,
+    42,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "paz1",
+     "text": "Es el Pazo de Meirás, en Galicia. Era de la familia de la escritora Emilia Pardo Bazán.",
+     "keys": [
+      "Pazo",
+      "Meirás,",
+      "Galicia.",
+      "Emilia",
+      "Pardo",
+      "Bazán."
+     ]
+    },
+    {
+     "id": "paz2",
+     "text": "En mil novecientos treinta y ocho, en plena guerra, se lo dieron a Franco.",
+     "keys": [
+      "1938,",
+      "guerra,",
+      "Franco."
+     ],
+     "caption": "En 1938, en plena guerra, se lo dieron a Franco."
+    }
+   ],
+   "elements": {
+    "pill": "GALICIA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.28,
+      "lat": 43.35,
+      "label": "PAZO DE MEIRÁS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1938",
+      "headline": "Un regalo en plena guerra",
+      "note5": "Fuente: BOE, 14-08-2026",
+      "at": {
+       "line": "paz1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pazo",
+     "label": "Emilia Pardo Bazán",
+     "src": "ANIMACIÓN G24",
+     "who": "emilia_pardo_bazan"
+    },
+    {
+     "scene": "pazo",
+     "label": "El regalo de 1938",
+     "src": "ANIMACIÓN G24",
+     "cartel": "PARA FRANCO",
+     "text": "Diciembre de 1938",
+     "at": {
+      "line": "paz2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "franco_1940",
+     "at": {
+      "line": "paz2",
+      "off": 0.0,
+      "word": "Franco"
+     },
+     "side": "der",
+     "gest": "brazos",
+     "name": "Francisco Franco",
+     "role": "Dictador de España"
+    }
+   ]
+  },
+  {
+   "id": "pag",
+   "cam": [
+    -6,
+    42,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "pag1",
+     "text": "Lo pagaron ayuntamientos, funcionarios y vecinos, obligados.",
+     "keys": [
+      "ayuntamientos,",
+      "funcionarios",
+      "vecinos,",
+      "obligados."
+     ]
+    },
+    {
+     "id": "pag2",
+     "text": "Y en mil novecientos cuarenta y uno firmaron una compra falsa, para ponerlo a su nombre.",
+     "keys": [
+      "1941",
+      "falsa,",
+      "nombre."
+     ],
+     "caption": "Y en 1941 firmaron una compra falsa, para ponerlo a su nombre."
+    }
+   ],
+   "elements": {
+    "pill": "GALICIA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.28,
+      "lat": 43.35,
+      "label": "PAZO DE MEIRÁS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1938 – 1941",
+      "headline": "Dinero sacado a la fuerza",
+      "note5": "Fuente: BOE, 14-08-2026",
+      "at": {
+       "line": "pag1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "¿Quién lo pagó?",
+     "src": "ANIMACIÓN G24",
+     "who": "archivero",
+     "titulo": "QUIÉN PAGÓ",
+     "filas": [
+      [
+       "Ayuntamientos",
+       0.8
+      ],
+      [
+       "Funcionarios",
+       1.8
+      ],
+      [
+       "Vecinos",
+       2.6
+      ]
+     ]
+    },
+    {
+     "scene": "pazo",
+     "label": "La segunda escritura",
+     "src": "ANIMACIÓN G24",
+     "cartel": "COMPRA FALSA",
+     "text": "1941",
+     "at": {
+      "line": "pag2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "dev",
+   "cam": [
+    -5.5,
+    41.8,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "dev1",
+     "text": "Su familia lo tuvo hasta dos mil veinte. Ese año, un juez se lo devolvió al Estado.",
+     "keys": [
+      "2020.",
+      "juez",
+      "Estado."
+     ],
+     "caption": "Su familia lo tuvo hasta 2020. Ese año, un juez se lo devolvió al Estado."
+    },
+    {
+     "id": "dev2",
+     "text": "En dos mil veintiséis, el Supremo lo confirmó. Eso sí, a la familia hay que pagarle los gastos.",
+     "keys": [
+      "2026,",
+      "Supremo",
+      "confirmó.",
+      "pagarle",
+      "gastos."
+     ],
+     "caption": "En 2026, el Supremo lo confirmó. Eso sí, a la familia hay que pagarle los gastos."
+    }
+   ],
+   "elements": {
+    "pill": "GALICIA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.28,
+      "lat": 43.35,
+      "label": "PAZO DE MEIRÁS",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2020 – 2026",
+      "headline": "El palacio vuelve al Estado",
+      "note5": "Fuentes: NPR · eldiario.es",
+      "at": {
+       "line": "dev1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pazo",
+     "label": "Vuelve al Estado",
+     "src": "ANIMACIÓN G24",
+     "cartel": "ES DE TODOS",
+     "text": "Diciembre de 2020"
+    },
+    {
+     "scene": "pergamino",
+     "label": "El Tribunal Supremo",
+     "src": "ANIMACIÓN G24",
+     "titulo": "SENTENCIA",
+     "sub": "Tribunal Supremo, 12 de marzo de 2026",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "CONFIRMADO",
+       "t": 1.4,
+       "color": "verde"
+      }
+     ],
+     "at": {
+      "line": "dev2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -5,
+    41,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Qué harías tú con este palacio? Te leo en comentarios.",
+     "keys": [
+      "palacio?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GALICIA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.28,
+      "lat": 43.35,
+      "label": "PAZO DE MEIRÁS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Qué harías con el palacio?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "pazo",
+     "label": "¿Qué harías con él?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏰 A Franco le regalaron un palacio. Y mucha gente lo pagó a la fuerza.\n\n• El Pazo de Meirás era de la familia de la escritora Emilia Pardo Bazán\n• En 1938 se lo entregaron a Franco, con dinero de ayuntamientos, funcionarios y vecinos obligados a pagar\n• En 1941 se firmó una compra falsa para ponerlo a su nombre\n• Volvió al Estado en 2020 y el Supremo lo confirmó en marzo de 2026. A la familia hay que pagarle los gastos\n\n¿Qué harías tú con el palacio? 👇\n\nFuentes: BOE, La Moncloa, eldiario.es, NPR. Caricaturas y animaciones: G24.\n#franco #galicia #pazodemeiras #historiadeespaña #g24",
+ "cover_text": [
+  "A FRANCO LE REGALARON",
+  "UN PALACIO",
+  "¿QUIÉN LO PAGÓ?"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

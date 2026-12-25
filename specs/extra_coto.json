@@ -1,0 +1,499 @@
+{
+ "name": "extra_coto",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -6,
+    40.4,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Entre España y Portugal hubo un país diminuto que no obedecía a ningún rey.",
+     "keys": [
+      "España",
+      "Portugal",
+      "país",
+      "diminuto",
+      "ningún",
+      "rey."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -7.8,
+      "lat": 41.87,
+      "label": "COTO MIXTO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "tabaco",
+     "label": "Un país de tres pueblos",
+     "src": "ANIMACIÓN G24",
+     "who": "juez_coto"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pue",
+   "cam": [
+    -7,
+    41,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "pue1",
+     "text": "Se llamaba Coto Mixto y eran tres pueblos, en lo que hoy es Ourense.",
+     "keys": [
+      "Coto",
+      "Mixto",
+      "3",
+      "Ourense."
+     ],
+     "caption": "Se llamaba Coto Mixto y eran 3 pueblos, en lo que hoy es Ourense."
+    },
+    {
+     "id": "pue2",
+     "text": "No pagaban impuestos, no hacían el servicio militar y plantaban tabaco libremente.",
+     "keys": [
+      "impuestos,",
+      "militar",
+      "tabaco"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "OURENSE",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -7.8,
+      "lat": 41.87,
+      "label": "COTO MIXTO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HASTA 1864",
+      "headline": "Tres pueblos, ningún rey",
+      "note5": "Fuentes: Wikipedia · Universidad de Vigo",
+      "at": {
+       "line": "pue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tabaco",
+     "label": "El Coto Mixto",
+     "src": "ANIMACIÓN G24",
+     "text": "Tres pueblos"
+    },
+    {
+     "scene": "lista",
+     "label": "La vida en el Coto",
+     "src": "ANIMACIÓN G24",
+     "who": "juez_coto",
+     "titulo": "EN EL COTO",
+     "filas": [
+      [
+       "Sin impuestos",
+       0.4
+      ],
+      [
+       "Sin ir a la mili",
+       1.6
+      ],
+      [
+       "Tabaco libre",
+       3.0
+      ]
+     ],
+     "at": {
+      "line": "pue2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "juez_coto",
+     "at": {
+      "line": "pue2",
+      "off": 0.0
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "El juez del Coto",
+     "role": "Mandaba en los tres pueblos"
+    }
+   ]
+  },
+  {
+   "id": "nac",
+   "cam": [
+    -7,
+    41,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "nac1",
+     "text": "Cada vecino elegía si era español, portugués o ninguna de las dos cosas.",
+     "keys": [
+      "elegía",
+      "español,",
+      "portugués",
+      "ninguna"
+     ]
+    },
+    {
+     "id": "nac2",
+     "text": "Sus papeles los guardaban en un arca con tres llaves, una por pueblo.",
+     "keys": [
+      "arca",
+      "3",
+      "llaves,"
+     ],
+     "caption": "Sus papeles los guardaban en un arca con 3 llaves, una por pueblo."
+    }
+   ],
+   "elements": {
+    "pill": "COTO MIXTO",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -7.8,
+      "lat": 41.87,
+      "label": "COTO MIXTO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "COTO MIXTO",
+      "headline": "La nacionalidad, a elegir",
+      "note5": "Fuentes: Executive Digest · Wikipedia",
+      "at": {
+       "line": "nac1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "garita",
+     "label": "¿Español o portugués?",
+     "src": "ANIMACIÓN G24",
+     "a": "es",
+     "b": "pt",
+     "who": "guardia_civil",
+     "who2": "juez_coto",
+     "na": "España",
+     "nb": "Portugal"
+    },
+    {
+     "scene": "arca",
+     "label": "El arca de las tres llaves",
+     "src": "ANIMACIÓN G24",
+     "text": "Una llave por pueblo",
+     "at": {
+      "line": "nac2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -6.5,
+    40.6,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Duró siglos. Pero en mil ochocientos sesenta y cuatro, los dos países se lo repartieron.",
+     "keys": [
+      "siglos.",
+      "1864,",
+      "repartieron."
+     ],
+     "caption": "Duró siglos. Pero en 1864, los dos países se lo repartieron."
+    },
+    {
+     "id": "fin2",
+     "text": "Los tres pueblos se quedaron en España.",
+     "keys": [
+      "3",
+      "España."
+     ],
+     "caption": "Los 3 pueblos se quedaron en España."
+    }
+   ],
+   "elements": {
+    "pill": "COTO MIXTO",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -7.8,
+      "lat": 41.87,
+      "label": "COTO MIXTO",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.5
+     },
+     {
+      "lon": -9.14,
+      "lat": 38.72,
+      "label": "LISBOA",
+      "at": 0.7
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1864",
+      "headline": "El fin de un país diminuto",
+      "note5": "Fuentes: Universidad de Vigo · Wikipedia",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El reparto",
+     "src": "ANIMACIÓN G24",
+     "titulo": "TRATADO DE LISBOA",
+     "sub": "29 de septiembre de 1864",
+     "flags": [
+      "es",
+      "pt"
+     ],
+     "sellos": [
+      {
+       "text": "SE ACABÓ",
+       "t": 2.2
+      }
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -6,
+    40.4,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te habrías mudado allí? Te leo en comentarios.",
+     "keys": [
+      "mudado",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "COTO MIXTO",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -7.8,
+      "lat": 41.87,
+      "label": "COTO MIXTO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te habrías mudado?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "tabaco",
+     "label": "Un país de tres pueblos",
+     "src": "ANIMACIÓN G24",
+     "who": "juez_coto"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🗝️ Entre España y Portugal hubo un país diminuto que no obedecía a ningún rey.\n\n• Se llamaba Coto Mixto: tres pueblos en lo que hoy es Ourense\n• Sin impuestos, sin servicio militar y con tabaco libre\n• Cada vecino elegía si era español, portugués o ninguna de las dos cosas\n• En 1864, España y Portugal se lo repartieron\n\n¿Te habrías mudado allí? 👇\n\nFuentes: Wikipedia, revista Minius (Universidad de Vigo), Executive Digest. Caricaturas y animaciones: G24.\n#cotomixto #galicia #portugal #historia #g24",
+ "cover_text": [
+  "ESPAÑA Y PORTUGAL",
+  "EL PAÍS PERDIDO",
+  "QUE HUBO EN MEDIO"
+ ],
+ "cover_cast": [
+  {
+   "who": "juez_coto",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

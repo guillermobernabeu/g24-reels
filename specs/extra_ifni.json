@@ -1,0 +1,510 @@
+{
+ "name": "extra_ifni",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -6,
+    33,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Franco tuvo una guerra en África. Y en España se contó muy poco de lo que pasaba.",
+     "keys": [
+      "Franco",
+      "guerra",
+      "África.",
+      "poco"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -10.17,
+      "lat": 29.38,
+      "label": "IFNI",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Lo que no se contaba",
+     "src": "ANIMACIÓN G24",
+     "titulo": "TODO TRANQUILO",
+     "sello": "CENSURADO",
+     "sello_t": 1.6
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ata",
+   "cam": [
+    -8,
+    31,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "ata1",
+     "text": "Ifni era una colonia española, en la costa de Marruecos.",
+     "keys": [
+      "Ifni",
+      "española,",
+      "Marruecos."
+     ]
+    },
+    {
+     "id": "ata2",
+     "text": "En mil novecientos cincuenta y siete la atacaron combatientes marroquíes. España perdió casi todo y se encerró en la capital.",
+     "keys": [
+      "1957",
+      "marroquíes.",
+      "casi",
+      "todo",
+      "capital."
+     ],
+     "caption": "En 1957 la atacaron combatientes marroquíes. España perdió casi todo y se encerró en la capital."
+    }
+   ],
+   "elements": {
+    "pill": "IFNI",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -10.17,
+      "lat": 29.38,
+      "label": "IFNI",
+      "at": 0.1
+     },
+     {
+      "lon": -6.85,
+      "lat": 34.02,
+      "label": "RABAT",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "NOV 1957",
+      "headline": "Un ataque en noviembre de 1957",
+      "note5": "Fuente: Wikipedia, guerra de Ifni",
+      "at": {
+       "line": "ata1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cerco",
+     "label": "Ifni, colonia española",
+     "src": "ANIMACIÓN G24"
+    },
+    {
+     "scene": "cerco",
+     "label": "Solo queda la capital",
+     "src": "ANIMACIÓN G24",
+     "encoge": 0.4,
+     "text": "Noviembre de 1957",
+     "at": {
+      "line": "ata2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cal",
+   "cam": [
+    -6,
+    34,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "cal1",
+     "text": "Franco controló lo que contaban los periódicos.",
+     "keys": [
+      "Franco",
+      "controló",
+      "periódicos."
+     ]
+    },
+    {
+     "id": "cal2",
+     "text": "Y hasta allí volaron el humorista Gila y la actriz Carmen Sevilla, para animar a los soldados.",
+     "keys": [
+      "Gila",
+      "Carmen",
+      "Sevilla,",
+      "soldados."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": -10.17,
+      "lat": 29.38,
+      "label": "SIDI IFNI",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1957 – 1958",
+      "headline": "Pocas noticias y dos famosos",
+      "note5": "Fuentes: Universidad de Sevilla · Lecturalia",
+      "at": {
+       "line": "cal1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Franco controla la noticia",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "fondo": "es"
+    },
+    {
+     "scene": "duo",
+     "label": "Risas para los soldados",
+     "src": "ANIMACIÓN G24",
+     "a": "miguel_gila",
+     "b": "carmen_sevilla",
+     "na": "Gila",
+     "nb": "Carmen Sevilla",
+     "at": {
+      "line": "cal2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "franco_mayor",
+     "at": {
+      "line": "cal1",
+      "off": 0.0,
+      "word": "Franco"
+     },
+     "side": "der",
+     "gest": "senala",
+     "name": "Francisco Franco",
+     "role": "Dictador de España",
+     "until": {
+      "line": "cal2",
+      "off": 0.0
+     }
+    },
+    {
+     "who": "miguel_gila",
+     "at": {
+      "line": "cal2",
+      "off": 0.0,
+      "word": "Gila"
+     },
+     "side": "der",
+     "gest": "brazos",
+     "name": "Miguel Gila",
+     "role": "Humorista"
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -8,
+    31,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "La capital aguantó. Pero en mil novecientos sesenta y nueve, España se la entregó a Marruecos.",
+     "keys": [
+      "aguantó.",
+      "1969,",
+      "Marruecos."
+     ],
+     "caption": "La capital aguantó. Pero en 1969, España se la entregó a Marruecos."
+    },
+    {
+     "id": "fin2",
+     "text": "Hoy la llaman la guerra olvidada.",
+     "keys": [
+      "guerra",
+      "olvidada."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SIDI IFNI",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -10.17,
+      "lat": 29.38,
+      "label": "SIDI IFNI",
+      "at": 0.1
+     },
+     {
+      "lon": -6.85,
+      "lat": 34.02,
+      "label": "RABAT",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1969",
+      "headline": "La guerra olvidada",
+      "note5": "Fuente: Wikipedia, guerra de Ifni",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El final",
+     "src": "ANIMACIÓN G24",
+     "titulo": "IFNI, PARA MARRUECOS",
+     "sub": "1969",
+     "flags": [
+      "es",
+      "ma"
+     ],
+     "sellos": [
+      {
+       "text": "ENTREGADA",
+       "t": 1.8
+      }
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -6,
+    33,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Alguien de tu familia estuvo allí? Te leo en comentarios.",
+     "keys": [
+      "familia",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "IFNI",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -10.17,
+      "lat": 29.38,
+      "label": "IFNI",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Estuvo alguien de tu familia?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cerco",
+     "label": "Ifni, 1957",
+     "src": "ANIMACIÓN G24",
+     "encoge": 0.6
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "📰 Franco tuvo una guerra en África. Y en España se contó muy poco de lo que pasaba.\n\n• Ifni era una colonia española en la costa de Marruecos\n• En noviembre de 1957 la atacaron combatientes marroquíes y España se replegó a la capital, Sidi Ifni\n• El régimen controló lo que contaba la prensa. Gila y Carmen Sevilla viajaron para animar a los soldados\n• En 1969 España entregó Ifni a Marruecos\n\n¿Alguien de tu familia estuvo allí? 👇\n\nFuentes: Wikipedia, Universidad de Sevilla, revista Zer, Lecturalia. Caricaturas y animaciones: G24.\n#ifni #franco #historiadeespaña #marruecos #g24",
+ "cover_text": [
+  "IFNI, 1957",
+  "LA GUERRA",
+  "QUE FRANCO CALLÓ"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_mayor",
+   "x": 320,
+   "gest": "explica"
+  },
+  {
+   "who": "soldado_es",
+   "x": 760,
+   "gest": "duda"
+  }
+ ]
+}
