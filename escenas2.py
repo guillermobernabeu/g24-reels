@@ -1082,7 +1082,7 @@ def oro(it, t, w, h):
         f = F(64, "Black"); s = f"{v} t"
         d = ImageDraw.Draw(im)
         d.text((300, 40), s, font=f, fill=(255, 212, 80), stroke_width=6, stroke_fill=INK)
-    tag(im, 510, 474, it.get("text"), ease((t - 1.2) / .3))
+    tag(im, 510, 446, it.get("text"), ease((t - 1.2) / .3))
     return im
 
 

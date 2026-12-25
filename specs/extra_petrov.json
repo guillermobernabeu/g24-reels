@@ -26,8 +26,8 @@
    "elements": {
     "countries": [
      {
-      "code": "RU",
-      "flag": "ru",
+      "code": "SU",
+      "flag": "su",
       "at": 0.5
      }
     ],
@@ -81,8 +81,8 @@
     "pill": "CERCA DE MOSCÚ",
     "countries": [
      {
-      "code": "RU",
-      "flag": "ru",
+      "code": "SU",
+      "flag": "su",
       "at": 0.5
      }
     ],
@@ -128,7 +128,7 @@
      "label": "Stanislav Petrov",
      "src": "ANIMACIÓN G24",
      "who": "stanislav_petrov",
-     "fondo": "ru"
+     "fondo": "su"
     },
     {
      "scene": "bunker",
@@ -183,8 +183,8 @@
     "pill": "LA ALARMA",
     "countries": [
      {
-      "code": "RU",
-      "flag": "ru",
+      "code": "SU",
+      "flag": "su",
       "at": 0.5
      },
      {
@@ -287,8 +287,8 @@
     "pill": "LA DUDA",
     "countries": [
      {
-      "code": "RU",
-      "flag": "ru",
+      "code": "SU",
+      "flag": "su",
       "at": 0.5
      }
     ],
@@ -383,8 +383,8 @@
     "pill": "RUSIA",
     "countries": [
      {
-      "code": "RU",
-      "flag": "ru",
+      "code": "SU",
+      "flag": "su",
       "at": 0.5
      }
     ],
@@ -432,7 +432,7 @@
      "titulo": "STANISLAV PETROV",
      "sub": "Expediente",
      "flags": [
-      "ru"
+      "su"
      ],
      "sellos": [
       {
@@ -446,7 +446,7 @@
      "label": "Stanislav Petrov",
      "src": "ANIMACIÓN G24",
      "who": "stanislav_petrov",
-     "fondo": "ru",
+     "fondo": "su",
      "at": {
       "line": "des1",
       "off": -0.4,
@@ -491,8 +491,8 @@
     "pill": "MOSCÚ",
     "countries": [
      {
-      "code": "RU",
-      "flag": "ru",
+      "code": "SU",
+      "flag": "su",
       "at": 0.5
      }
     ],

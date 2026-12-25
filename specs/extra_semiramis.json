@@ -31,8 +31,8 @@
       "at": 0.5
      },
      {
-      "code": "RU",
-      "flag": "ru",
+      "code": "SU",
+      "flag": "su",
       "at": 0.75
      }
     ],
@@ -91,8 +91,8 @@
       "at": 0.5
      },
      {
-      "code": "RU",
-      "flag": "ru",
+      "code": "SU",
+      "flag": "su",
       "at": 0.75
      }
     ],
@@ -194,8 +194,8 @@
     "pill": "UNIÓN SOVIÉTICA",
     "countries": [
      {
-      "code": "RU",
-      "flag": "ru",
+      "code": "SU",
+      "flag": "su",
       "at": 0.5
      }
     ],
@@ -293,8 +293,8 @@
     "pill": "MOSCÚ",
     "countries": [
      {
-      "code": "RU",
-      "flag": "ru",
+      "code": "SU",
+      "flag": "su",
       "at": 0.5
      }
     ],
@@ -340,7 +340,7 @@
      "label": "Iósif Stalin",
      "src": "ANIMACIÓN G24",
      "who": "iosif_stalin",
-     "fondo": "ru"
+     "fondo": "su"
     },
     {
      "scene": "pergamino",
@@ -349,7 +349,7 @@
      "titulo": "REPATRIACIÓN",
      "sub": "Tras la muerte de Stalin",
      "flags": [
-      "ru"
+      "su"
      ],
      "sellos": [
       {
