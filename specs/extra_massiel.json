@@ -359,6 +359,15 @@
    ],
    "media": [
     {
+     "scene": "periodico",
+     "label": "El documental de 2008",
+     "src": "ANIMACIÓN G24",
+     "titulo": "¿VOTOS COMPRADOS?",
+     "sello": "SOSPECHA",
+     "tachar": false,
+     "sello_t": 1.0
+    },
+    {
      "scene": "pase",
      "label": "Lo que contó el documental",
      "src": "ANIMACIÓN G24",
@@ -367,7 +376,12 @@
      "na": "España",
      "nb": "Las teles",
      "obj": "dolares",
-     "fondo": "congreso"
+     "fondo": "congreso",
+     "at": {
+      "line": "doc1",
+      "off": 0.0,
+      "word": "Franco"
+     }
     }
    ],
    "cast": [

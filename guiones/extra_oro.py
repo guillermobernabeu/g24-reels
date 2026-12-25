@@ -15,7 +15,7 @@ GUION = {
              "lines": [L("España mandó a Moscú quinientas diez toneladas de oro. Y nunca volvieron.", ["Moscú", "510", "nunca"], "España mandó a Moscú 510 toneladas de oro. Y nunca volvieron.")]},
     "stories": [
         story("gue", "Madrid", [-3.0, 39.6, 2600], ["es"], [pin([-3.7, 40.42], "MADRID"), pin(CAR, "CARTAGENA", at("gue2"))],
-              [sc("oro", "Juan Negrín", who="juan_negrin"), sc("oro", "Más del 70 % de la reserva", at("gue2"), n=510, text="Más del 70 %")],
+              [sc("periodico", "España, 1936", titulo="GUERRA CIVIL", sello="1936", tachar=False, sello_t=1.0), sc("oro", "Juan Negrín", at("gue1", "ministro"), who="juan_negrin"), sc("oro", "Más del 70 % de la reserva", at("gue2"), n=510, text="Más del 70 %")],
               [L("Era mil novecientos treinta y seis, en plena Guerra Civil. El ministro de Hacienda, Juan Negrín, sacó el oro de Madrid.", ["1936,", "Negrín,", "oro"],
                  "Era 1936, en plena Guerra Civil. El ministro de Hacienda, Juan Negrín, sacó el oro de Madrid.", title("El oro sale de Madrid", "Fuentes: Fundación March · Viñas", "1936")),
                L("Era más del setenta por ciento de la reserva del Banco de España.", ["70", "reserva"], "Era más del 70 % de la reserva del Banco de España.")],
@@ -26,7 +26,7 @@ GUION = {
                  "En octubre, 4 barcos soviéticos lo cargaron en Cartagena y lo llevaron a Odesa. De ahí, a Moscú.", title("Cuatro barcos cargados de oro", "Fuentes: Fundación March · El Faro de Ceuta", "OCT 1936"))],
               arcs=[{"from": CAR, "to": ODE, "at": 1.2, "dur": 2.4}, {"from": ODE, "to": MOS, "at": 4.6, "dur": 1.2}]),
         story("arm", "Moscú", [34, 53, 1700], ["ru"], [pin(MOS, "MOSCÚ")],
-              [sc("oro", "El oro se acaba", n=510, vacio=True, who="iosif_stalin")],
+              [sc("atril", "Iósif Stalin", who="iosif_stalin", fondo="ru"), sc("oro", "El oro se acaba", at("arm2"), n=510, vacio=True, who="iosif_stalin")],
               [L("A cambio, Stalin vendió a la República aviones, tanques y armas.", ["Stalin", "aviones,", "armas."], card=title("Oro a cambio de armas", "Fuente: Á. Viñas", "1936 – 1938")),
                L("Y en el verano de mil novecientos treinta y ocho ya no quedaba nada.", ["1938", "nada."], "Y en el verano de 1938 ya no quedaba nada.")],
               [who("iosif_stalin", at("arm1", "Stalin"), "Iósif Stalin", "Líder de la Unión Soviética", "der", "explica")]),

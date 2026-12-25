@@ -148,6 +148,16 @@
      "label": "Croquis de Baarle",
      "src": "ANIMACIÓN G24",
      "text": "22 trozos belgas"
+    },
+    {
+     "scene": "raya",
+     "label": "La frontera, en la acera",
+     "src": "ANIMACIÓN G24",
+     "text": "La raya está en el suelo",
+     "at": {
+      "line": "don2",
+      "off": 0.0
+     }
     }
    ],
    "cast": []

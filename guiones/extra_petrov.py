@@ -15,7 +15,7 @@ GUION = {
              "lines": [L("Una noche, el mundo estuvo muy cerca de una guerra nuclear. Y este hombre no hizo caso a la máquina.", ["guerra", "nuclear.", "hombre", "máquina."])]},
     "stories": [
         story("pet", "Cerca de Moscú", [37.4, 55.6, 3000], ["ru"], [pin(MOS, "MOSCÚ")],
-              [sc("bunker", "Stanislav Petrov, de guardia", n=0, who="stanislav_petrov")],
+              [sc("atril", "Stanislav Petrov", who="stanislav_petrov", fondo="ru"), sc("bunker", "Stanislav Petrov, de guardia", at("pet1", "vigilaba", -0.8), n=0, who="stanislav_petrov")],
               [L("Se llamaba Stanislav Petrov. En septiembre de mil novecientos ochenta y tres vigilaba el cielo para la Unión Soviética.", ["Stanislav", "Petrov.", "1983", "Soviética."],
                  "Se llamaba Stanislav Petrov. En septiembre de 1983 vigilaba el cielo para la Unión Soviética.", title("El oficial de guardia aquella noche", "Fuentes: NPS · APS", "SEP 1983"))],
               [who("stanislav_petrov", at("pet1", "Stanislav"), "Stanislav Petrov", "Oficial soviético", "der", "saluda")]),
@@ -30,7 +30,7 @@ GUION = {
                  title("Algo no le cuadraba", "Fuentes: APS · NPS", "1983")),
                L("Así que dijo que era un fallo. Y acertó: el satélite se había equivocado.", ["fallo.", "acertó:", "satélite"])]),
         story("des", "Rusia", [38, 56, 2200], ["ru"], [pin(MOS, "MOSCÚ")],
-              [sc("pergamino", "Lo que recibió", titulo="STANISLAV PETROV", sub="Expediente", flags=["ru"], sellos=[{"text": "SIN PREMIO", "t": 1.4}])],
+              [sc("pergamino", "Lo que recibió", titulo="STANISLAV PETROV", sub="Expediente", flags=["ru"], sellos=[{"text": "SIN PREMIO", "t": 1.4}]), sc("atril", "Stanislav Petrov", at("des1", "jubiló", -0.4), who="stanislav_petrov", fondo="ru")],
               [L("Su país no le dio ninguna medalla. Se jubiló antes de tiempo y casi nadie supo su historia hasta años después.", ["medalla.", "jubiló", "años"], card=title("Un héroe sin medalla", "Fuentes: NPS · EFE", "1983 – 2017"))],
               [who("stanislav_petrov", at("des1", "medalla"), "Stanislav Petrov", "Murió en 2017", "der", "duda")]),
         story("q", "Moscú", [37, 56, 1700], ["ru"], [pin(MOS, "MOSCÚ")],

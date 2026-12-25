@@ -129,10 +129,30 @@
    "media": [
     {
      "scene": "hemiciclo",
+     "label": "El Congreso, 23 de febrero de 1981",
+     "src": "ANIMACIÓN G24",
+     "sit": [
+      "adolfo_suarez",
+      "felipe_gonzalez",
+      "santiago_carrillo"
+     ],
+     "nn": [
+      "Suárez",
+      "González",
+      "Carrillo"
+     ]
+    },
+    {
+     "scene": "hemiciclo",
      "label": "18:23 horas",
      "src": "ANIMACIÓN G24",
      "who": "antonio_tejero",
-     "text": "18:23"
+     "text": "18:23",
+     "at": {
+      "line": "tej1",
+      "off": 0.0,
+      "word": "Antonio"
+     }
     }
    ],
    "cast": [

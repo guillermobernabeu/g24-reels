@@ -18,7 +18,7 @@ GUION = {
               [sc("caravana", "Desierto de Nubia")],
               [L("Se llama Bir Tawil. Está entre Egipto y Sudán, y es más grande que toda Guipúzcoa.", ["Bir", "Tawil.", "Egipto", "Sudán,", "Guipúzcoa."], card=title("Más de 2.000 km² sin dueño", "Fuente: Wikipedia"))]),
         story("lin", "La primera raya", [34.4, 22.2, 3600], ["eg", "sd"], [pin(BIR, "BIR TAWIL"), pin(HAL, "HALA'IB", at("lin2", "Halaib"))],
-              [sc("lineas", "La raya de 1899", modo="eg"), sc("lineas", "La raya de 1902", at("lin2"), modo="sd")],
+              [sc("caravana", "La frontera de Egipto y Sudán"), sc("lineas", "La raya de 1899", at("lin1", "primera"), modo="eg"), sc("lineas", "La raya de 1902", at("lin2"), modo="sd")],
               [L("Los británicos dibujaron aquí dos fronteras. La primera, en mil ochocientos noventa y nueve, era una línea recta.", ["británicos", "2", "1899,", "recta."],
                  "Los británicos dibujaron aquí 2 fronteras. La primera, en 1899, era una línea recta.", title("Dos rayas para la misma frontera", "Fuentes: Wikipedia · Diario Uno", "1899 – 1902")),
                L("Tres años después hicieron otra con curvas. Y cambió de manos una zona llamada Halaib.", ["3", "curvas.", "Halaib."], "3 años después hicieron otra con curvas. Y cambió de manos una zona llamada Halaib.")]),

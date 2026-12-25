@@ -18,7 +18,7 @@ GUION = {
               [L("El primer gran plan de pantanos es de mil novecientos dos. Franco tenía nueve años.", ["primer", "1902.", "Franco", "9"], "El primer gran plan de pantanos es de 1902. Franco tenía 9 años.",
                  title("El primer plan ya es de 1902", "Fuente: Público", "1902"))]),
         story("rep", "España", [-2.5, 39.8, 2400], ["es"], [],
-              [sc("planos", "El plan de la República", titulo="PLAN DE 1933", sub="Obras hidráulicas", n=8, text="Segunda República")],
+              [sc("planos", "El plan de la República", titulo="PLAN DE 1933", sub="Obras hidráulicas", n=8, text="Segunda República"), sc("periodico", "Todo se paró", at("rep2"), titulo="GUERRA CIVIL", sello="OBRAS PARADAS", tachar=False, sello_t=0.6)],
               [L("En mil novecientos treinta y tres, la República hizo otro mucho mayor, para llevar agua a las tierras secas.", ["1933,", "República", "agua", "secas."], "En 1933, la República hizo otro mucho mayor, para llevar agua a las tierras secas.",
                  title("La República diseña el gran plan", "Fuentes: Público · Univ. de València", "1933")),
                L("Pero llegó la guerra y todo se paró.", ["guerra", "paró."])]),

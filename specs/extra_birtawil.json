@@ -232,10 +232,20 @@
    ],
    "media": [
     {
+     "scene": "caravana",
+     "label": "La frontera de Egipto y Sudán",
+     "src": "ANIMACIÓN G24"
+    },
+    {
      "scene": "lineas",
      "label": "La raya de 1899",
      "src": "ANIMACIÓN G24",
-     "modo": "eg"
+     "modo": "eg",
+     "at": {
+      "line": "lin1",
+      "off": 0.0,
+      "word": "primera"
+     }
     },
     {
      "scene": "lineas",

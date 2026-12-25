@@ -123,6 +123,13 @@
    ],
    "media": [
     {
+     "scene": "atril",
+     "label": "Francisco Franco, 1969",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "fondo": "es"
+    },
+    {
      "scene": "pergamino",
      "label": "La orden de Franco",
      "src": "ANIMACIÓN G24",
@@ -136,7 +143,12 @@
        "text": "CERRADA",
        "t": 1.6
       }
-     ]
+     ],
+     "at": {
+      "line": "cie1",
+      "off": 0.6,
+      "word": "junio"
+     }
     }
    ],
    "cast": [
@@ -229,10 +241,23 @@
    ],
    "media": [
     {
+     "scene": "periodico",
+     "label": "Sin trabajo",
+     "src": "ANIMACIÓN G24",
+     "titulo": "5.000 SIN TRABAJO",
+     "sello": "CERRADA",
+     "tachar": false,
+     "sello_t": 1.0
+    },
+    {
      "scene": "verja",
      "label": "Se hablaban a gritos",
      "src": "ANIMACIÓN G24",
-     "fase": "cerrada"
+     "fase": "cerrada",
+     "at": {
+      "line": "fam2",
+      "off": 0.0
+     }
     }
    ],
    "cast": []
@@ -397,11 +422,23 @@
    ],
    "media": [
     {
+     "scene": "atril",
+     "label": "Felipe González, 1982",
+     "src": "ANIMACIÓN G24",
+     "who": "felipe_gonzalez",
+     "fondo": "es"
+    },
+    {
      "scene": "verja",
      "label": "Diciembre de 1982",
      "src": "ANIMACIÓN G24",
      "fase": "abierta",
-     "c": "felipe_gonzalez"
+     "c": "felipe_gonzalez",
+     "at": {
+      "line": "abr1",
+      "off": 0.0,
+      "word": "abrió"
+     }
     }
    ],
    "cast": [

@@ -180,6 +180,17 @@
        "t": 2.2
       }
      ]
+    },
+    {
+     "scene": "atril",
+     "label": "El obispo de Urgell",
+     "src": "ANIMACIÓN G24",
+     "who": "obispo_urgell",
+     "fondo": "ad",
+     "at": {
+      "line": "pri2",
+      "off": 0.0
+     }
     }
    ],
    "cast": [

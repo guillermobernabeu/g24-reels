@@ -14,7 +14,7 @@ GUION = {
              "lines": [L("En este pueblo, la frontera pasa por dentro de las casas. Y tu país depende de dónde esté tu puerta.", ["frontera", "casas.", "país", "puerta."])]},
     "stories": [
         story("don", "Baarle", [4.93, 51.4, 4200], ["be", "nl"], [pin(BAA, "BAARLE")],
-              [sc("parches", "Croquis de Baarle", text="22 trozos belgas")],
+              [sc("parches", "Croquis de Baarle", text="22 trozos belgas"), sc("raya", "La frontera, en la acera", at("don2"), text="La raya está en el suelo")],
               [L("Se llama Baarle. Está en Países Bajos, pero dentro hay veintidós trozos de Bélgica.", ["Baarle.", "Bajos,", "22", "Bélgica."], "Se llama Baarle. Está en Países Bajos, pero dentro hay 22 trozos de Bélgica.",
                  title("22 trozos de Bélgica en Países Bajos", "Fuentes: Wikipedia · Atlas Obscura")),
                L("Y dentro de esos trozos hay otros siete que vuelven a ser de Países Bajos.", ["dentro", "7", "Bajos."], "Y dentro de esos trozos hay otros 7 que vuelven a ser de Países Bajos.")]),

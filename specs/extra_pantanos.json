@@ -195,6 +195,19 @@
      "sub": "Obras hidráulicas",
      "n": 8,
      "text": "Segunda República"
+    },
+    {
+     "scene": "periodico",
+     "label": "Todo se paró",
+     "src": "ANIMACIÓN G24",
+     "titulo": "GUERRA CIVIL",
+     "sello": "OBRAS PARADAS",
+     "tachar": false,
+     "sello_t": 0.6,
+     "at": {
+      "line": "rep2",
+      "off": 0.0
+     }
     }
    ],
    "cast": []

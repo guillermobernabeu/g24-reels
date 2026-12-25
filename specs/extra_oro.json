@@ -152,10 +152,24 @@
    ],
    "media": [
     {
+     "scene": "periodico",
+     "label": "España, 1936",
+     "src": "ANIMACIÓN G24",
+     "titulo": "GUERRA CIVIL",
+     "sello": "1936",
+     "tachar": false,
+     "sello_t": 1.0
+    },
+    {
      "scene": "oro",
      "label": "Juan Negrín",
      "src": "ANIMACIÓN G24",
-     "who": "juan_negrin"
+     "who": "juan_negrin",
+     "at": {
+      "line": "gue1",
+      "off": 0.0,
+      "word": "ministro"
+     }
     },
     {
      "scene": "oro",
@@ -373,12 +387,23 @@
    ],
    "media": [
     {
+     "scene": "atril",
+     "label": "Iósif Stalin",
+     "src": "ANIMACIÓN G24",
+     "who": "iosif_stalin",
+     "fondo": "ru"
+    },
+    {
      "scene": "oro",
      "label": "El oro se acaba",
      "src": "ANIMACIÓN G24",
      "n": 510,
      "vacio": true,
-     "who": "iosif_stalin"
+     "who": "iosif_stalin",
+     "at": {
+      "line": "arm2",
+      "off": 0.0
+     }
     }
    ],
    "cast": [

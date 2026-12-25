@@ -15,7 +15,7 @@ GUION = {
              "lines": [L("Hubo tiros en el Congreso y todos se tiraron al suelo. Todos menos tres.", ["Congreso", "suelo.", "3."], "Hubo tiros en el Congreso y todos se tiraron al suelo. Todos menos 3.")]},
     "stories": [
         story("tej", "Madrid", [-3.7, 40.3, 3400], ["es"], [pin(MAD, "MADRID")],
-              [sc("hemiciclo", "18:23 horas", who="antonio_tejero", text="18:23")],
+              [sc("hemiciclo", "El Congreso, 23 de febrero de 1981", sit=["adolfo_suarez", "felipe_gonzalez", "santiago_carrillo"], nn=["Suárez", "González", "Carrillo"]), sc("hemiciclo", "18:23 horas", at("tej1", "Antonio"), who="antonio_tejero", text="18:23")],
               [L("Era el veintitrés de febrero de mil novecientos ochenta y uno. El teniente coronel Antonio Tejero entró con más de doscientos guardias civiles.", ["23", "1981.", "Tejero", "200"],
                  "Era el 23 de febrero de 1981. El teniente coronel Antonio Tejero entró con más de 200 guardias civiles.", title("Un golpe de Estado en directo", "Fuentes: Ara · EFE", "23 FEB 1981"))],
               [who("antonio_tejero", at("tej1", "Antonio"), "Antonio Tejero", "Teniente coronel", "der", "senala")]),

@@ -134,6 +134,13 @@
    ],
    "media": [
     {
+     "scene": "atril",
+     "label": "Francisco Franco, 1941",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "fondo": "es"
+    },
+    {
      "scene": "duo",
      "label": "La División Azul",
      "src": "ANIMACIÓN G24",
@@ -141,7 +148,12 @@
      "b": "soldado_azul",
      "na": "Franco",
      "nb": "División Azul",
-     "fondo": "nieve"
+     "fondo": "nieve",
+     "at": {
+      "line": "div1",
+      "off": 0.0,
+      "word": "mandó"
+     }
     }
    ],
    "cast": [
@@ -219,13 +231,28 @@
    "media": [
     {
      "scene": "duo",
+     "label": "La retirada de 1943",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_1940",
+     "b": "soldado_azul",
+     "na": "Franco",
+     "nb": "División Azul",
+     "fondo": "vagon"
+    },
+    {
+     "scene": "duo",
      "label": "Prisioneros de Stalin",
      "src": "ANIMACIÓN G24",
      "a": "iosif_stalin",
      "b": "soldado_azul",
      "na": "Stalin",
      "nb": "Prisioneros",
-     "fondo": "nieve"
+     "fondo": "nieve",
+     "at": {
+      "line": "pre1",
+      "off": 0.0,
+      "word": "Pero"
+     }
     }
    ],
    "cast": [
@@ -309,6 +336,13 @@
    ],
    "media": [
     {
+     "scene": "atril",
+     "label": "Iósif Stalin",
+     "src": "ANIMACIÓN G24",
+     "who": "iosif_stalin",
+     "fondo": "ru"
+    },
+    {
      "scene": "pergamino",
      "label": "La orden de salida",
      "src": "ANIMACIÓN G24",
@@ -323,7 +357,12 @@
        "t": 1.6,
        "color": "verde"
       }
-     ]
+     ],
+     "at": {
+      "line": "mue1",
+      "off": 0,
+      "word": "y"
+     }
     }
    ],
    "cast": []
@@ -418,6 +457,19 @@
      "label": "De Odesa a Barcelona",
      "src": "ANIMACIÓN G24",
      "flag": "lr"
+    },
+    {
+     "scene": "marcha",
+     "label": "El puerto de Barcelona",
+     "src": "ANIMACIÓN G24",
+     "flag": "es",
+     "puerto": true,
+     "text": "2 de abril de 1954",
+     "at": {
+      "line": "bar1",
+      "off": -0.6,
+      "word": "puerto"
+     }
     }
    ],
    "cast": []

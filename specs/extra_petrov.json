@@ -124,11 +124,23 @@
    ],
    "media": [
     {
+     "scene": "atril",
+     "label": "Stanislav Petrov",
+     "src": "ANIMACIÓN G24",
+     "who": "stanislav_petrov",
+     "fondo": "ru"
+    },
+    {
      "scene": "bunker",
      "label": "Stanislav Petrov, de guardia",
      "src": "ANIMACIÓN G24",
      "n": 0,
-     "who": "stanislav_petrov"
+     "who": "stanislav_petrov",
+     "at": {
+      "line": "pet1",
+      "off": -0.8,
+      "word": "vigilaba"
+     }
     }
    ],
    "cast": [
@@ -428,6 +440,18 @@
        "t": 1.4
       }
      ]
+    },
+    {
+     "scene": "atril",
+     "label": "Stanislav Petrov",
+     "src": "ANIMACIÓN G24",
+     "who": "stanislav_petrov",
+     "fondo": "ru",
+     "at": {
+      "line": "des1",
+      "off": -0.4,
+      "word": "jubiló"
+     }
     }
    ],
    "cast": [

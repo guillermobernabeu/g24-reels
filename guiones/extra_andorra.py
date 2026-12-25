@@ -15,7 +15,7 @@ GUION = {
              "lines": [L("En mil novecientos treinta y cuatro, un estafador se proclamó rey de Andorra. Y duró menos de dos semanas.", ["1934,", "estafador", "Andorra.", "semanas."], "En 1934, un estafador se proclamó rey de Andorra. Y duró menos de 2 semanas.")]},
     "stories": [
         story("pri", "Andorra", [1.55, 42.5, 6000], ["ad", "es", "fr"], [pin(AND, "ANDORRA"), pin(SEU, "LA SEU", at("pri2", "obispo"))],
-              [sc("pergamino", "El pacto de 1278", titulo="PACTO DE 1278", sub="Andorra se comparte", flags=["ad"], sellos=[{"text": "DOS JEFES", "t": 2.2}])],
+              [sc("pergamino", "El pacto de 1278", titulo="PACTO DE 1278", sub="Andorra se comparte", flags=["ad"], sellos=[{"text": "DOS JEFES", "t": 2.2}]), sc("atril", "El obispo de Urgell", at("pri2"), who="obispo_urgell", fondo="ad")],
               [L("Andorra no tiene rey. Tiene dos príncipes, y ninguno es andorrano.", ["rey.", "2", "príncipes,", "andorrano."], "Andorra no tiene rey. Tiene 2 príncipes, y ninguno es andorrano.",
                  title("Un país con dos príncipes", "Fuente: enciclopedia.cat", "DESDE 1278")),
                L("Son el obispo de Urgell, en Lleida, y el presidente de Francia.", ["obispo", "Urgell,", "presidente", "Francia."])],
