@@ -1,0 +1,562 @@
+{
+ "name": "extra_pasteles",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -100,
+    19.5,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Francia atacó México, y la culpa se la echaron a unos pasteles.",
+     "keys": [
+      "Francia",
+      "México,",
+      "pasteles."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "MX",
+      "flag": "mx",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -99.13,
+      "lat": 19.43,
+      "label": "MÉXICO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "pasteleria",
+     "label": "El origen del lío",
+     "src": "ANIMACIÓN G24",
+     "rompe": 1.6
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pas",
+   "cam": [
+    -100,
+    20,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "pas1",
+     "text": "Un cocinero francés se quejó de que unos soldados mexicanos le habían destrozado el local.",
+     "keys": [
+      "cocinero",
+      "soldados",
+      "destrozado",
+      "local."
+     ]
+    },
+    {
+     "id": "pas2",
+     "text": "Y pidió ochocientos pesos por los daños.",
+     "keys": [
+      "800",
+      "pesos"
+     ],
+     "caption": "Y pidió 800 pesos por los daños."
+    }
+   ],
+   "elements": {
+    "pill": "MÉXICO",
+    "countries": [
+     {
+      "code": "MX",
+      "flag": "mx",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -99.13,
+      "lat": 19.43,
+      "label": "CIUDAD DE MÉXICO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS 1830",
+      "headline": "Un cocinero muy enfadado",
+      "note5": "Fuente: BBC Mundo",
+      "at": {
+       "line": "pas1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pasteleria",
+     "label": "Un local francés",
+     "src": "ANIMACIÓN G24",
+     "who": "pastelero"
+    },
+    {
+     "scene": "lista",
+     "label": "La factura",
+     "src": "ANIMACIÓN G24",
+     "who": "pastelero",
+     "titulo": "ME DEBÉIS",
+     "filas": [
+      [
+       "Pasteles rotos",
+       0.5
+      ],
+      [
+       "El local",
+       1.2
+      ],
+      [
+       "800 pesos",
+       2.0
+      ]
+     ],
+     "at": {
+      "line": "pas2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fra",
+   "cam": [
+    -98,
+    19.6,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "fra1",
+     "text": "Francia lo juntó con otras quejas y pidió seiscientos mil. México dijo que no.",
+     "keys": [
+      "Francia",
+      "quejas",
+      "600.000.",
+      "no."
+     ],
+     "caption": "Francia lo juntó con otras quejas y pidió 600.000. México dijo que no."
+    },
+    {
+     "id": "fra2",
+     "text": "Así que mandó sus barcos, cerró el puerto de Veracruz y lo bombardeó.",
+     "keys": [
+      "barcos,",
+      "Veracruz",
+      "bombardeó."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "VERACRUZ",
+    "countries": [
+     {
+      "code": "MX",
+      "flag": "mx",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -96.13,
+      "lat": 19.2,
+      "label": "VERACRUZ",
+      "at": 0.1
+     },
+     {
+      "lon": -99.13,
+      "lat": 19.43,
+      "label": "MÉXICO",
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1838",
+      "headline": "De 800 pesos a 600.000",
+      "note5": "Fuentes: BBC Mundo · INEHRM",
+      "at": {
+       "line": "fra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "nomina",
+     "label": "La cuenta de Francia",
+     "src": "ANIMACIÓN G24",
+     "who": "marino_fr",
+     "titulo": "PAGAD",
+     "antes": "Cocinero",
+     "de": 800,
+     "a": 600000,
+     "unit": "$",
+     "nota": "Pesos de la época",
+     "bueno": false
+    },
+    {
+     "scene": "velero",
+     "label": "Los barcos franceses",
+     "src": "ANIMACIÓN G24",
+     "flag": "fr",
+     "at": {
+      "line": "fra2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "san",
+   "cam": [
+    -98.5,
+    19.6,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "san1",
+     "text": "El general Santa Anna perdió una pierna en el combate.",
+     "keys": [
+      "general",
+      "Santa",
+      "Anna",
+      "pierna"
+     ]
+    },
+    {
+     "id": "san2",
+     "text": "Y al final, México prometió pagar.",
+     "keys": [
+      "México",
+      "pagar."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "VERACRUZ",
+    "countries": [
+     {
+      "code": "MX",
+      "flag": "mx",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -96.13,
+      "lat": 19.2,
+      "label": "VERACRUZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1838 – 1839",
+      "headline": "Una pierna y mucho dinero",
+      "note5": "Fuente: BBC Mundo",
+      "at": {
+       "line": "san1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Santa Anna",
+     "src": "ANIMACIÓN G24",
+     "who": "santa_anna",
+     "fondo": "mx"
+    },
+    {
+     "scene": "pergamino",
+     "label": "La paz",
+     "src": "ANIMACIÓN G24",
+     "titulo": "TRATADO DE PAZ",
+     "sub": "9 de marzo de 1839",
+     "flags": [
+      "mx",
+      "fr"
+     ],
+     "sellos": [
+      {
+       "text": "FIRMADO",
+       "t": 1.6
+      }
+     ],
+     "at": {
+      "line": "san2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "santa_anna",
+     "at": {
+      "line": "san1",
+      "off": 0.0
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Santa Anna",
+     "role": "General mexicano",
+     "until": {
+      "line": "san2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "dud",
+   "cam": [
+    -100,
+    20,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "dud1",
+     "text": "¿Y los pasteles? Los historiadores no están seguros ni de que fuera pastelero.",
+     "keys": [
+      "pasteles?",
+      "historiadores",
+      "no",
+      "pastelero."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MÉXICO",
+    "countries": [
+     {
+      "code": "MX",
+      "flag": "mx",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -99.13,
+      "lat": 19.43,
+      "label": "MÉXICO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SIN PRUEBAS",
+      "headline": "¿Hubo pasteles?",
+      "note5": "Fuente: BBC Mundo",
+      "at": {
+       "line": "dud1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "La duda",
+     "src": "ANIMACIÓN G24",
+     "titulo": "¿HUBO PASTELES?",
+     "sello": "NO ESTÁ CLARO",
+     "sello_t": 1.6,
+     "tachar": false
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -100,
+    19.5,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías esta guerra? Te leo en comentarios.",
+     "keys": [
+      "guerra?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MÉXICO",
+    "countries": [
+     {
+      "code": "MX",
+      "flag": "mx",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -99.13,
+      "lat": 19.43,
+      "label": "MÉXICO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "pasteleria",
+     "label": "La guerra de los pasteles",
+     "src": "ANIMACIÓN G24",
+     "rompe": 1.2
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🧁 Francia atacó México, y la culpa se la echaron a unos pasteles.\n\n• Un cocinero francés pidió 800 pesos por su local destrozado\n• Francia lo juntó con otras quejas y pidió 600.000\n• En 1838, sus barcos cerraron el puerto de Veracruz y lo bombardearon\n• Los historiadores no están seguros ni de que fuera pastelero\n\n¿Conocías esta guerra? 👇\n\nFuentes: BBC Mundo, INEHRM. Caricaturas y animaciones: G24.\n#mexico #francia #historia #curiosidades #g24",
+ "cover_text": [
+  "FRANCIA CONTRA MÉXICO",
+  "LA GUERRA",
+  "DE LOS PASTELES"
+ ],
+ "cover_cast": [
+  {
+   "who": "pastelero",
+   "x": 300,
+   "gest": "brazos"
+  },
+  {
+   "who": "santa_anna",
+   "x": 780,
+   "gest": "explica"
+  }
+ ]
+}

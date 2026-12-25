@@ -186,11 +186,12 @@
     },
     {
      "id": "esc2",
-     "text": "Cuando se supo, el escándalo ayudó a tumbar al gobierno de Lerroux.",
+     "text": "El escándalo salpicó a Lerroux, y ayudó a tumbar su gobierno.",
      "keys": [
       "escándalo",
+      "Lerroux,",
       "tumbar",
-      "Lerroux."
+      "gobierno."
      ]
     }
    ],

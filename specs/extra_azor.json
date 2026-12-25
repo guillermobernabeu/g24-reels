@@ -1,0 +1,485 @@
+{
+ "name": "extra_azor",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.4,
+    39.8,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El yate de Franco acabó en mitad del campo. Y luego, hecho cubos de chatarra.",
+     "keys": [
+      "yate",
+      "Franco",
+      "campo.",
+      "cubos",
+      "chatarra."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "yate",
+     "label": "El yate de Franco",
+     "src": "ANIMACIÓN G24",
+     "text": "El Azor"
+    },
+    {
+     "scene": "yate",
+     "label": "Lo que queda",
+     "src": "ANIMACIÓN G24",
+     "modo": "cubos",
+     "at": {
+      "line": "intro1",
+      "off": 0.0,
+      "word": "cubos"
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "usa",
+   "cam": [
+    -2,
+    39.6,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "usa1",
+     "text": "Se llamaba Azor, y Franco lo usaba para veranear y pescar atunes.",
+     "keys": [
+      "Azor,",
+      "Franco",
+      "pescar",
+      "atunes."
+     ]
+    },
+    {
+     "id": "usa2",
+     "text": "Casi diez años después de su muerte, Felipe González se fue en él de vacaciones. Y se lio una buena.",
+     "keys": [
+      "10",
+      "Felipe",
+      "González",
+      "vacaciones.",
+      "buena."
+     ],
+     "caption": "Casi 10 años después de su muerte, Felipe González se fue en él de vacaciones. Y se lio una buena."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": 2.65,
+      "lat": 39.57,
+      "label": "MALLORCA",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL AZOR",
+      "headline": "Un yate para pescar",
+      "note5": "Fuente: elDiario.es",
+      "at": {
+       "line": "usa1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AGO 1985",
+      "headline": "El verano de Felipe González",
+      "note5": "Fuente: Última Hora",
+      "at": {
+       "line": "usa2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "yate",
+     "label": "Vacaciones en el mar",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor"
+    },
+    {
+     "scene": "yate",
+     "label": "Agosto de 1985",
+     "src": "ANIMACIÓN G24",
+     "who": "felipe_gonzalez",
+     "at": {
+      "line": "usa2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cam",
+   "cam": [
+    -3.6,
+    40.4,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "cam1",
+     "text": "En los noventa, el Estado lo subastó para desguazarlo.",
+     "keys": [
+      "90,",
+      "subastó",
+      "desguazarlo."
+     ],
+     "caption": "En los 90, el Estado lo subastó para desguazarlo."
+    },
+    {
+     "id": "cam2",
+     "text": "Pero el que lo compró se lo llevó a un pueblo de Burgos, sin mar, para montar un negocio. Y nunca funcionó.",
+     "keys": [
+      "Burgos,",
+      "sin",
+      "mar,",
+      "negocio.",
+      "nunca"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BURGOS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 42.2,
+      "label": "COGOLLOS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS 90",
+      "headline": "Un barco en tierra seca",
+      "note5": "Fuentes: Canarias7 · elDiario.es",
+      "at": {
+       "line": "cam1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "La subasta",
+     "src": "ANIMACIÓN G24",
+     "titulo": "SE VENDE YATE",
+     "sub": "Solo para desguace",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "VENDIDO",
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "scene": "yate",
+     "label": "Cogollos, Burgos",
+     "src": "ANIMACIÓN G24",
+     "modo": "campo",
+     "text": "Aquí no hay mar",
+     "at": {
+      "line": "cam2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cub",
+   "cam": [
+    -3.7,
+    39.6,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "cub1",
+     "text": "Allí se quedó años, oxidándose entre campos de trigo.",
+     "keys": [
+      "años,",
+      "oxidándose",
+      "trigo."
+     ]
+    },
+    {
+     "id": "cub2",
+     "text": "Hasta que un artista lo compró, lo prensó y expuso los cubos en Madrid.",
+     "keys": [
+      "artista",
+      "prensó",
+      "cubos",
+      "Madrid."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 42.2,
+      "label": "COGOLLOS",
+      "at": 0.3
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "COGOLLOS",
+      "headline": "De yate a obra de arte",
+      "note5": "Fuente: Canarias7",
+      "at": {
+       "line": "cub1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "yate",
+     "label": "Años y años así",
+     "src": "ANIMACIÓN G24",
+     "modo": "campo"
+    },
+    {
+     "scene": "yate",
+     "label": "«Síndrome de Guernica»",
+     "src": "ANIMACIÓN G24",
+     "modo": "cubos",
+     "text": "Matadero, Madrid",
+     "at": {
+      "line": "cub2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.4,
+    39.8,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Arte o chatarra? Te leo en comentarios.",
+     "keys": [
+      "Arte",
+      "chatarra?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Arte o chatarra?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "yate",
+     "label": "¿Arte o chatarra?",
+     "src": "ANIMACIÓN G24",
+     "modo": "cubos"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🛥️ El yate de Franco acabó en mitad del campo. Y luego, hecho cubos de chatarra.\n\n• Franco usaba el Azor para veranear y pescar atunes\n• En 1985, Felipe González se fue en él de vacaciones y se lio una buena\n• En los 90 se subastó, y el comprador se lo llevó a Cogollos, un pueblo de Burgos sin mar\n• El artista Fernando Sánchez Castillo lo prensó y expuso los cubos en Matadero Madrid\n\n¿Arte o chatarra? 👇\n\nFuentes: elDiario.es, Canarias7, Última Hora. Caricaturas y animaciones: G24.\n#franco #azor #historiadeespaña #curiosidades #g24",
+ "cover_text": [
+  "EL YATE DE FRANCO",
+  "HECHO CUBOS",
+  "DE CHATARRA"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_mayor",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

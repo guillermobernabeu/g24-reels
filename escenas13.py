@@ -39,7 +39,7 @@ def numeros(it, t, w, h):
         if a <= 0: continue
         cx, cy = 100 + (i % 5) * 160, 86 + (i // 5) * 136; r = int(60 * a); n = str(i + 1); o = own.get(n)
         d.rounded_rectangle((cx - r, cy - r, cx + r, cy + r), 16, fill=(252, 246, 226) if o else (150, 170, 190), outline=INK, width=6)
-        d.text((cx, cy - (14 if o else 0)), n, font=F(int(62 * a), "Black"), fill=INK if o else (92, 108, 130), anchor="mm")
+        d.text((cx, cy - (14 if o else 0)), n, font=F(max(8, int(62 * a)), "Black"), fill=INK if o else (92, 108, 130), anchor="mm")
         if o:
             s = 22
             while d.textlength(o, font=F(s, "Black")) > 108: s -= 1

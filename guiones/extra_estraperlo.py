@@ -22,7 +22,7 @@ GUION = {
         story("esc", "Madrid", [-3.7, 39.6, 3100], ["es"], [pin(MAD, "MADRID")],
               [sc("ruleta", "El truco", who=C, truco=.9), sc("periodico", "El escándalo", at("esc2"), titulo="SOBORNOS EN MADRID", sello="1935", tachar=False)],
               [L("Estaba trucada. Y para que la dejaran funcionar, pagaron sobornos a políticos.", ["trucada.", "sobornos", "políticos."], card=title("Sobornos para dejarla girar", "Fuentes: Congreso de los Diputados · Wikipedia", "1935")),
-               L("Cuando se supo, el escándalo ayudó a tumbar al gobierno de Lerroux.", ["escándalo", "tumbar", "Lerroux."])],
+               L("El escándalo salpicó a Lerroux, y ayudó a tumbar su gobierno.", ["escándalo", "Lerroux,", "tumbar", "gobierno."])],
               [who(LE, at("esc2"), "Alejandro Lerroux", "Presidente del Gobierno en 1935", "der", "brazos")]),
         story("ham", "España", [-3.7, 39.6, 2900], ["es"], [pin(MAD, "MADRID")],
               [sc("lista", "La cartilla", who="conductora", titulo="RACIONAMIENTO", filas=[["Pan", .8], ["Aceite", 1.5], ["Azúcar", 2.2]]), sc("nomina", "El litro de aceite", at("ham2"), who="conductora", titulo="ACEITE", antes="Cartilla", de=3.75, a=30, dec=2, unit="ptas", nota="El litro, a escondidas", bueno=False)],

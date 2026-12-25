@@ -814,3 +814,16 @@ CAST["felipe_v"] = dict(        # nieto de Luis XIV: peluca empolvada, cara larg
     _l14, cara=(112, 118, 102, 44, 598), ojos=(56, 358, 31, 23, 0.24), cejas=(12, -2, "#8a7a6a"), nariz=(36, 474, 116), boca=(538, 48), iris="#5a80a8", manga="#a8323a",
     pelo_detras=_l14["pelo_detras"].replace("#4a2f1e", "#cfc8bc"), pelo=_l14["pelo"].replace("#5a3a26", "#e8e2d6"), delante="",
     torso=lambda c: king_fr(c).replace("#2b4bb0", "#a8323a"))
+
+CAST.update({
+    "santa_anna": dict(         # general mexicano, 1838: pelo oscuro con tupé, casaca azul con charreteras
+        piel="#e8b890", cara=(116, 122, 108, 48, 594), ojos=(58, 364, 29, 18, 0.3), cejas=(14, 2, "#2c2222"), nariz=(34, 472, 104), boca=(542, 54), arrugas=lines(82, 460, 550),
+        pelo=hair([(318, 440), (300, 330), (308, 220), (370, 146), (450, 126), (534, 144), (592, 216), (602, 330), (582, 440), (572, 330), (540, 236), (470, 206), (398, 232), (342, 300)], "#2c2222", "M362,206 Q430,150 546,200"),
+        torso=lambda c: suit(c, "#26406e", None, "#26406e") + P("M392,606 L508,606 L520,660 Q450,684 380,660Z", "#b02a34") + mirror(E(610, 680, 56, 26, "#e8c25a") + "".join(P(f"M{566 + i * 18},690 l0,40", stroke="#e8c25a", w=10) for i in range(6))) + mirror("".join(E(500, y, 10, 10, "#e8c25a", w=5) for y in (740, 820, 900))), manga="#26406e", puno="#b02a34"),
+
+    "pastelero": dict(          # cocinero frances, siglo XIX, generico: gorro alto y bigote rizado
+        piel="#f4c6a4", cara=(130, 140, 130, 72, 590), ojos=(60, 366, 29, 21, 0.18), cejas=(14, -6, "#5a3e2c"), nariz=(40, 474, 94), boca=(546, 58), colorete="#f09a88",
+        pelo=mirror(P("M308,430 Q298,350 312,280 L338,280 Q328,360 342,436Z", "#5a3e2c", w=7)) + P("M326,250 Q250,210 296,140 Q320,84 390,100 Q450,50 512,100 Q584,84 606,140 Q650,210 574,250Z", "#fbfaf6") + P("M322,238 L578,238 L584,300 Q450,276 316,300Z", "#f0ede4"),
+        delante=mirror(P("M452,508 Q500,488 540,512 Q572,520 576,488 Q590,530 548,536 Q496,540 452,520Z", "#5a3e2c", w=5)),
+        torso=lambda c: suit(c, "#f6f4ee", None, "#f6f4ee") + P("M384,604 L516,604 L470,668 L430,668Z", "#c8303a") + mirror("".join(E(490, y, 11, 11, "#2c2a34", w=4) for y in (740, 820, 900))), manga="#f6f4ee"),
+})

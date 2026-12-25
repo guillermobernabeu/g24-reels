@@ -1,0 +1,506 @@
+{
+ "name": "extra_busingen",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    9,
+    46.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este pueblo es de Alemania, pero no puedes salir de él sin pisar Suiza.",
+     "keys": [
+      "Alemania,",
+      "salir",
+      "Suiza."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 8.69,
+      "lat": 47.7,
+      "label": "BÜSINGEN",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "busingen",
+     "label": "Croquis del pueblo",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "vot",
+   "cam": [
+    8.8,
+    46.6,
+    4600
+   ],
+   "lines": [
+    {
+     "id": "vot1",
+     "text": "Se llama Büsingen, y está a unos setecientos metros del resto de Alemania.",
+     "keys": [
+      "Büsingen,",
+      "700",
+      "metros",
+      "Alemania."
+     ],
+     "caption": "Se llama Büsingen, y está a unos 700 metros del resto de Alemania."
+    },
+    {
+     "id": "vot2",
+     "text": "En mil novecientos dieciocho votaron. Noventa y seis de cada cien querían ser suizos.",
+     "keys": [
+      "1918",
+      "votaron.",
+      "96",
+      "100",
+      "suizos."
+     ],
+     "caption": "En 1918 votaron. 96 de cada 100 querían ser suizos."
+    }
+   ],
+   "elements": {
+    "pill": "BÜSINGEN",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 8.69,
+      "lat": 47.7,
+      "label": "BÜSINGEN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "BÜSINGEN",
+      "headline": "Alemania, a 700 metros",
+      "note5": "Fuente: Swissinfo",
+      "at": {
+       "line": "vot1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1918",
+      "headline": "El 96 % quería ser suizo",
+      "note5": "Fuentes: Amusing Planet · Billiken",
+      "at": {
+       "line": "vot2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "busingen",
+     "label": "A 700 metros de casa",
+     "src": "ANIMACIÓN G24",
+     "text": "Suiza por todos lados"
+    },
+    {
+     "scene": "periodico",
+     "label": "La votación",
+     "src": "ANIMACIÓN G24",
+     "titulo": "QUEREMOS SER SUIZOS",
+     "sello": "96 %",
+     "sello_t": 1.6,
+     "tachar": false,
+     "at": {
+      "line": "vot2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "no",
+   "cam": [
+    8.8,
+    46.6,
+    4300
+   ],
+   "lines": [
+    {
+     "id": "no1",
+     "text": "Pero Suiza no tenía nada que dar a cambio, y se quedó en Alemania.",
+     "keys": [
+      "Suiza",
+      "cambio,",
+      "Alemania."
+     ]
+    },
+    {
+     "id": "no2",
+     "text": "En la guerra, los soldados alemanes que volvían a casa guardaban el arma y el casco para poder cruzar.",
+     "keys": [
+      "guerra,",
+      "soldados",
+      "arma",
+      "casco",
+      "cruzar."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BÜSINGEN",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 8.69,
+      "lat": 47.7,
+      "label": "BÜSINGEN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1918",
+      "headline": "Sin trato",
+      "note5": "Fuente: Amusing Planet",
+      "at": {
+       "line": "no1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "GUERRA",
+      "headline": "A casa, sin casco",
+      "note5": "Fuente: Amusing Planet",
+      "at": {
+       "line": "no2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El cambio que no salió",
+     "src": "ANIMACIÓN G24",
+     "titulo": "CAMBIO DE PAÍS",
+     "sub": "Büsingen, a Suiza",
+     "flags": [
+      "de",
+      "ch"
+     ],
+     "sellos": [
+      {
+       "text": "SIN TRATO",
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "scene": "garita",
+     "label": "Para volver a casa",
+     "src": "ANIMACIÓN G24",
+     "a": "ch",
+     "b": "de",
+     "who": "soldado_suizo",
+     "who2": "soldado_azul",
+     "na": "Suiza",
+     "nb": "Alemania",
+     "at": {
+      "line": "no2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    8.8,
+    46.6,
+    4000
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Hoy tiene dos códigos postales, teléfonos de los dos países, y se paga en euros o en francos.",
+     "keys": [
+      "2",
+      "postales,",
+      "teléfonos",
+      "euros",
+      "francos."
+     ],
+     "caption": "Hoy tiene 2 códigos postales, teléfonos de los 2 países, y se paga en euros o en francos."
+    }
+   ],
+   "elements": {
+    "pill": "BÜSINGEN",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 8.69,
+      "lat": 47.7,
+      "label": "BÜSINGEN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Un pueblo, todo doble",
+      "note5": "Fuentes: Swissinfo · Wikipedia",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Todo por dos",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "TODO POR DOS",
+     "filas": [
+      [
+       "2 códigos postales",
+       0.5
+      ],
+      [
+       "2 teléfonos",
+       1.6
+      ],
+      [
+       "2 monedas",
+       2.6
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    9,
+    46.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú serías alemán o suizo? Te leo en comentarios.",
+     "keys": [
+      "alemán",
+      "suizo?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BÜSINGEN",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 8.69,
+      "lat": 47.7,
+      "label": "BÜSINGEN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Alemán o suizo?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "busingen",
+     "label": "Croquis del pueblo",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🇩🇪🇨🇭 Este pueblo es de Alemania, pero no puedes salir de él sin pisar Suiza.\n\n• Büsingen está a unos 700 metros del resto de Alemania\n• En 1918, el 96 % votó por ser suizo, pero no hubo trato\n• En la guerra, los soldados alemanes guardaban el arma y el casco para cruzar\n• Tiene dos códigos postales y teléfonos de los dos países\n\n¿Tú serías alemán o suizo? 👇\n\nFuentes: Swissinfo, Wikipedia, Amusing Planet, Billiken. Animaciones: G24.\n#busingen #alemania #suiza #fronteras #g24",
+ "cover_text": [
+  "ALEMANIA",
+  "UN PUEBLO",
+  "ATRAPADO EN SUIZA"
+ ],
+ "cover_cast": [
+  {
+   "who": "soldado_suizo",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}
