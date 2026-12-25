@@ -965,3 +965,11 @@ CAST.update({
         pelo=mirror(P("M304,300 Q276,380 292,480 Q300,520 330,520 Q322,440 334,390Z", "#dcae5c", w=8)) + P("M308,276 L330,130 Q450,108 570,130 L592,276Z", "#2a2a30") + P("M314,236 Q450,208 586,236 L590,268 Q450,240 310,268Z", "#c89a3c", w=6) + P("M250,284 Q450,232 650,284 Q560,314 450,296 Q340,314 250,284Z", "#2a2a30"),
         torso=lambda c: suit(c, "#e07a2c", None, "#ffffff"), manga="#e07a2c"),
 })
+
+CAST.update({
+    "erich_honecker": dict(     # Erich Honecker, 1972: gafas de pasta, pelo gris peinado a un lado, traje gris claro
+        piel="#eec2a4", cara=(116, 124, 108, 50, 592), ojos=(56, 366, 25, 16, 0.28), iris="#5a7a94", cejas=(12, 0, "#8a8480"), nariz=(36, 480, 108), boca=(550, 56), arrugas=lines(80, 460, 552),
+        pelo=hair([(320, 404), (308, 316), (318, 226), (372, 166), (452, 150), (530, 164), (584, 226), (594, 316), (582, 404), (570, 312), (546, 262), (470, 216), (396, 214), (340, 262), (330, 312)], "#a8a29c", "M372,196 Q450,160 540,206"),
+        gafas=glasses(56, 366, 45, 36, "#2c2a30"),
+        torso=lambda c: suit(c, "#8a8e98", "#7a2a34", "#f4f2ec"), manga="#8a8e98"),
+})

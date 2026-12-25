@@ -1,0 +1,518 @@
+{
+ "name": "extra_cayo",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -82,
+    24.5,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Fidel Castro regaló esta isla a un país que ya no existe.",
+     "keys": [
+      "Fidel",
+      "Castro",
+      "isla",
+      "no",
+      "existe."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "CU",
+      "flag": "cu",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -81.6,
+      "lat": 21.95,
+      "label": "LA ISLA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.1
+   ],
+   "media": [
+    {
+     "scene": "regalo",
+     "label": "Un cayo al sur de Cuba",
+     "src": "ANIMACIÓN G24",
+     "flag": "ddr"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "reg",
+   "cam": [
+    -82,
+    25,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "reg1",
+     "text": "En mil novecientos setenta y dos fue a verlo Honecker, de la Alemania comunista.",
+     "keys": [
+      "1972",
+      "Honecker,",
+      "Alemania",
+      "comunista."
+     ],
+     "caption": "En 1972 fue a verlo Honecker, de la Alemania comunista."
+    },
+    {
+     "id": "reg2",
+     "text": "Y Castro le puso a una isla el nombre de un comunista alemán.",
+     "keys": [
+      "Castro",
+      "isla",
+      "nombre",
+      "alemán."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CUBA",
+    "countries": [
+     {
+      "code": "CU",
+      "flag": "cu",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -81.6,
+      "lat": 21.95,
+      "label": "LA ISLA",
+      "at": 0.1
+     },
+     {
+      "lon": -82.37,
+      "lat": 23.11,
+      "label": "LA HABANA",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUNIO 1972",
+      "headline": "Una visita y un regalo",
+      "note5": "Fuentes: BBC Mundo · Wikipedia",
+      "at": {
+       "line": "reg1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "La Habana, 1972",
+     "src": "ANIMACIÓN G24",
+     "a": "fidel_castro",
+     "b": "erich_honecker",
+     "na": "Castro",
+     "nb": "Honecker",
+     "fondo": "mar"
+    },
+    {
+     "scene": "regalo",
+     "label": "El regalo",
+     "src": "ANIMACIÓN G24",
+     "flag": "ddr",
+     "text": "Isla Ernst Thälmann",
+     "at": {
+      "line": "reg2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "sue",
+   "cam": [
+    11,
+    50,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "sue1",
+     "text": "En la tele alemana lo contaron como un regalo: una playa en el Caribe.",
+     "keys": [
+      "tele",
+      "regalo:",
+      "playa",
+      "Caribe."
+     ]
+    },
+    {
+     "id": "sue2",
+     "text": "Pero casi ningún alemán pudo pisarla.",
+     "keys": [
+      "ningún",
+      "alemán",
+      "pisarla."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ALEMANIA",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 13.4,
+      "lat": 52.52,
+      "label": "BERLÍN ESTE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AGOSTO 1972",
+      "headline": "Una playa en el Caribe",
+      "note5": "Fuente: BBC Mundo",
+      "at": {
+       "line": "sue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tele",
+     "label": "El telediario de la RDA",
+     "src": "ANIMACIÓN G24",
+     "peli": {
+      "scene": "regalo",
+      "flag": "ddr"
+     }
+    },
+    {
+     "scene": "atril",
+     "label": "Erich Honecker",
+     "src": "ANIMACIÓN G24",
+     "who": "erich_honecker",
+     "fondo": "ddr",
+     "at": {
+      "line": "sue2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mur",
+   "cam": [
+    11,
+    50,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "mur1",
+     "text": "Luego cayó el Muro, y la Alemania comunista desapareció. En el tratado nadie se acordó de la isla.",
+     "keys": [
+      "Muro,",
+      "desapareció.",
+      "nadie",
+      "isla."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ALEMANIA",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 13.4,
+      "lat": 52.52,
+      "label": "BERLÍN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1990",
+      "headline": "Nadie se acordó",
+      "note5": "Fuente: Big Think",
+      "at": {
+       "line": "mur1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "1990",
+     "src": "ANIMACIÓN G24",
+     "titulo": "REUNIFICACIÓN",
+     "sub": "Alemania, un solo país",
+     "flags": [
+      "de"
+     ],
+     "sellos": [
+      {
+       "text": "¿Y LA ISLA?",
+       "t": 2.2,
+       "color": "rojo"
+      }
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cub",
+   "cam": [
+    -82,
+    25,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "cub1",
+     "text": "En dos mil uno un periódico preguntó de quién era. Y Cuba contestó: nuestra. Aquello fue simbólico.",
+     "keys": [
+      "2001",
+      "Cuba",
+      "nuestra.",
+      "simbólico."
+     ],
+     "caption": "En 2001 un periódico preguntó de quién era. Y Cuba contestó: nuestra. Aquello fue simbólico."
+    }
+   ],
+   "elements": {
+    "pill": "CUBA",
+    "countries": [
+     {
+      "code": "CU",
+      "flag": "cu",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -81.6,
+      "lat": 21.95,
+      "label": "LA ISLA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2001",
+      "headline": "Cuba: fue simbólico",
+      "note5": "Fuente: Big Think",
+      "at": {
+       "line": "cub1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "regalo",
+     "label": "La respuesta de Cuba",
+     "src": "ANIMACIÓN G24",
+     "flag": "ddr",
+     "quita": true,
+     "text": "Fue un gesto simbólico"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -82,
+    24.5,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Un regalo así se puede quitar? Te leo en comentarios.",
+     "keys": [
+      "regalo",
+      "quitar?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CUBA",
+    "countries": [
+     {
+      "code": "CU",
+      "flag": "cu",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -81.6,
+      "lat": 21.95,
+      "label": "LA ISLA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Se puede quitar?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.05
+   ],
+   "media": [
+    {
+     "scene": "regalo",
+     "label": "¿De quién es?",
+     "src": "ANIMACIÓN G24",
+     "flag": "ddr"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎁 Fidel Castro regaló esta isla a un país que ya no existe.\n\n• En 1972, durante la visita de Erich Honecker, Cuba le puso a un cayo el nombre del comunista alemán Ernst Thälmann\n• La tele de la Alemania comunista lo contó como un regalo\n• En la reunificación, nadie mencionó la isla\n• En 2001 Cuba dijo que aquello fue solo un gesto simbólico\n\n¿Un regalo se puede quitar? 👇\n\nFuentes: BBC Mundo, Big Think, Wikipedia. Caricaturas y animaciones: G24.\n#cuba #alemania #islas #guerrafria #g24",
+ "cover_text": [
+  "CUBA REGALÓ UNA ISLA",
+  "A UN PAÍS",
+  "QUE YA NO EXISTE"
+ ],
+ "cover_cast": [
+  {
+   "who": "fidel_castro",
+   "x": 300,
+   "gest": "brazos"
+  },
+  {
+   "who": "erich_honecker",
+   "x": 780,
+   "gest": "explica"
+  }
+ ]
+}

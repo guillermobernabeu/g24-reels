@@ -1,0 +1,435 @@
+{
+ "name": "extra_menu",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Era el día sin carne, y a Franco le pusieron fabada.",
+     "keys": [
+      "día",
+      "sin",
+      "carne,",
+      "Franco",
+      "fabada."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "mesa",
+     "label": "La mesa de Franco",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "titulo": "DÍA SIN CARNE"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "men",
+   "cam": [
+    -3.7,
+    39.4,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "men1",
+     "text": "Mayo de mil novecientos treinta y nueve. La guerra ha acabado hace menos de dos meses.",
+     "keys": [
+      "1939.",
+      "guerra",
+      "2",
+      "meses."
+     ],
+     "caption": "Mayo de 1939. La guerra ha acabado hace menos de 2 meses."
+    },
+    {
+     "id": "men2",
+     "text": "De primero, fabada. De segundo, merluza. Y luego, quesos y fruta.",
+     "keys": [
+      "fabada.",
+      "merluza.",
+      "quesos",
+      "fruta."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MAYO 1939",
+      "headline": "El menú del 29 de mayo",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "men1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "mesa",
+     "label": "29 de mayo de 1939",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "titulo": "DÍA SIN CARNE",
+     "text": "29 de mayo de 1939"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cal",
+   "cam": [
+    -3.7,
+    39.4,
+    3100
+   ],
+   "lines": [
+    {
+     "id": "cal1",
+     "text": "Dos semanas antes, su gobierno había puesto la cartilla de racionamiento.",
+     "keys": [
+      "2",
+      "semanas",
+      "cartilla",
+      "racionamiento."
+     ],
+     "caption": "2 semanas antes, su gobierno había puesto la cartilla de racionamiento."
+    },
+    {
+     "id": "cal2",
+     "text": "La gente comía con cupones, y muchos ni eso. Aquellos años, miles de personas murieron de hambre.",
+     "keys": [
+      "cupones,",
+      "miles",
+      "hambre."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MAYO 1939",
+      "headline": "Cupones para comer",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "cal1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1939 – 1942",
+      "headline": "Los años del hambre",
+      "note5": "Fuentes: Ara · M. Á. del Arco",
+      "at": {
+       "line": "cal2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cartilla",
+     "label": "Mientras tanto, en la calle",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pap",
+   "cam": [
+    -3.7,
+    39.4,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "pap1",
+     "text": "Lo sabemos porque un guardia civil que trabajaba con él, guardó los menús.",
+     "keys": [
+      "guardia",
+      "civil",
+      "guardó",
+      "menús."
+     ]
+    },
+    {
+     "id": "pap2",
+     "text": "Su familia los entregó al Ministerio de Cultura, setenta años después.",
+     "keys": [
+      "familia",
+      "Cultura,",
+      "70"
+     ],
+     "caption": "Su familia los entregó al Ministerio de Cultura, 70 años después."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL TAQUÍGRAFO",
+      "headline": "Un guardia guardó los papeles",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "pap1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Quién guardó los menús",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_1940",
+     "b": "guardia_civil",
+     "na": "Franco",
+     "nb": "Su taquígrafo"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Qué comían tus abuelos en la posguerra? Te leo en comentarios.",
+     "keys": [
+      "abuelos",
+      "posguerra?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Qué comían los tuyos?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "¿Y en tu casa?",
+     "src": "ANIMACIÓN G24",
+     "who": "pensionista",
+     "titulo": "LA POSGUERRA",
+     "filas": [
+      [
+       "¿Qué se comía?",
+       0.4
+      ],
+      [
+       "¿Quién te lo contó?",
+       1.3
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🍲 Era el día sin carne, y a Franco le pusieron fabada.\n\n• 29 de mayo de 1939: el menú decía «día sin carne» y hubo fabada, merluza, quesos y fruta\n• Dos semanas antes, su gobierno había puesto la cartilla de racionamiento\n• En los años del hambre murieron miles de personas\n• Los menús los guardó un guardia civil que era su taquígrafo\n\n¿Qué comían tus abuelos en la posguerra? 👇\n\nFuentes: Público, The Telegraph, Ara. Caricaturas y animaciones: G24.\n#franco #posguerra #historiadeespaña #racionamiento #g24",
+ "cover_text": [
+  "ESPAÑA, 1939",
+  "EL MENÚ DE FRANCO",
+  "EL DÍA SIN CARNE"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

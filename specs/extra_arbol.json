@@ -1,0 +1,513 @@
+{
+ "name": "extra_arbol",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    126,
+    37.2,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Para cortar este árbol, Estados Unidos mandó helicópteros y bombarderos.",
+     "keys": [
+      "árbol,",
+      "helicópteros",
+      "bombarderos."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "KR",
+      "flag": "kr",
+      "at": 0.5
+     },
+     {
+      "code": "KP",
+      "flag": "kp",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 126.68,
+      "lat": 37.96,
+      "label": "PANMUNJOM",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "fuerza",
+     "label": "Corea, agosto de 1976",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "arb",
+   "cam": [
+    126,
+    37.2,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "arb1",
+     "text": "Estaba en la frontera de las dos Coreas, y tapaba la vista entre dos puestos de vigilancia.",
+     "keys": [
+      "frontera",
+      "Coreas,",
+      "tapaba",
+      "vigilancia."
+     ],
+     "caption": "Estaba en la frontera de las 2 Coreas, y tapaba la vista entre 2 puestos de vigilancia."
+    },
+    {
+     "id": "arb2",
+     "text": "Así que un grupo fue a podarlo.",
+     "keys": [
+      "grupo",
+      "podarlo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "COREA",
+    "countries": [
+     {
+      "code": "KR",
+      "flag": "kr",
+      "at": 0.5
+     },
+     {
+      "code": "KP",
+      "flag": "kp",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 126.68,
+      "lat": 37.96,
+      "label": "PANMUNJOM",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AGOSTO 1976",
+      "headline": "Un árbol en medio",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "arb1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "arbol",
+     "label": "La frontera de las dos Coreas",
+     "src": "ANIMACIÓN G24",
+     "text": "Dos puestos que no se veían"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ata",
+   "cam": [
+    126,
+    37.2,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "ata1",
+     "text": "Soldados de Corea del Norte los atacaron, y mataron a dos oficiales de Estados Unidos.",
+     "keys": [
+      "Norte",
+      "atacaron,",
+      "2",
+      "oficiales"
+     ],
+     "caption": "Soldados de Corea del Norte los atacaron, y mataron a 2 oficiales de Estados Unidos."
+    }
+   ],
+   "elements": {
+    "pill": "COREA",
+    "countries": [
+     {
+      "code": "KR",
+      "flag": "kr",
+      "at": 0.5
+     },
+     {
+      "code": "KP",
+      "flag": "kp",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 126.68,
+      "lat": 37.96,
+      "label": "PANMUNJOM",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "18 AGO 1976",
+      "headline": "Mueren dos oficiales",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "ata1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "18 de agosto de 1976",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ATAQUE EN LA FRONTERA",
+     "sello": "COREA",
+     "sello_t": 1.6,
+     "tachar": false
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "vue",
+   "cam": [
+    126,
+    37.2,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "vue1",
+     "text": "Tres días después volvieron a por el árbol. Con soldados, helicópteros y aviones que podían llevar bombas nucleares.",
+     "keys": [
+      "3",
+      "árbol.",
+      "aviones",
+      "nucleares."
+     ],
+     "caption": "3 días después volvieron a por el árbol. Con soldados, helicópteros y aviones que podían llevar bombas nucleares."
+    },
+    {
+     "id": "vue2",
+     "text": "Lo cortaron en menos de una hora, y nadie disparó.",
+     "keys": [
+      "cortaron",
+      "hora,",
+      "nadie"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "COREA",
+    "countries": [
+     {
+      "code": "KR",
+      "flag": "kr",
+      "at": 0.5
+     },
+     {
+      "code": "KP",
+      "flag": "kp",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 126.68,
+      "lat": 37.96,
+      "label": "PANMUNJOM",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "21 AGO 1976",
+      "headline": "Todo por un árbol",
+      "note5": "Fuentes: Wikipedia · Ford Library",
+      "at": {
+       "line": "vue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "fuerza",
+     "label": "Tres días después",
+     "src": "ANIMACIÓN G24",
+     "text": "Operación Paul Bunyan"
+    },
+    {
+     "scene": "arbol",
+     "label": "Menos de una hora",
+     "src": "ANIMACIÓN G24",
+     "cae": true,
+     "text": "Sin un solo disparo",
+     "at": {
+      "line": "vue2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    126,
+    37.2,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "El líder de Corea del Norte mandó un mensaje para calmar las cosas. Y ahí se quedó.",
+     "keys": [
+      "Norte",
+      "mensaje",
+      "calmar"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "COREA",
+    "countries": [
+     {
+      "code": "KR",
+      "flag": "kr",
+      "at": 0.5
+     },
+     {
+      "code": "KP",
+      "flag": "kp",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 126.68,
+      "lat": 37.96,
+      "label": "PANMUNJOM",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "KIM IL SUNG",
+      "headline": "Un mensaje para calmar",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El mensaje del norte",
+     "src": "ANIMACIÓN G24",
+     "titulo": "COREA DEL NORTE",
+     "sub": "Mensaje de Kim Il Sung",
+     "flags": [
+      "kp"
+     ],
+     "sellos": [
+      {
+       "text": "SIN GUERRA",
+       "t": 1.6
+      }
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    126,
+    37.2,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías la historia de este árbol? Te leo en comentarios.",
+     "keys": [
+      "historia",
+      "árbol?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "COREA",
+    "countries": [
+     {
+      "code": "KR",
+      "flag": "kr",
+      "at": 0.5
+     },
+     {
+      "code": "KP",
+      "flag": "kp",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 126.68,
+      "lat": 37.96,
+      "label": "PANMUNJOM",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "arbol",
+     "label": "Panmunjom, 1976",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🌳 Para cortar este árbol, Estados Unidos mandó helicópteros y bombarderos.\n\n• Estaba en la frontera de las dos Coreas y tapaba la vista entre dos puestos de vigilancia\n• El 18 de agosto de 1976, soldados norcoreanos atacaron al grupo que iba a podarlo: murieron dos oficiales estadounidenses\n• Tres días después volvieron con soldados, helicópteros y aviones, y lo cortaron en menos de una hora, sin un disparo\n\n¿Conocías esta historia? 👇\n\nFuentes: Wikipedia, Ford Library Museum. Animaciones: G24.\n#corea #fronteras #guerrafria #historia #g24",
+ "cover_text": [
+  "COREA, 1976",
+  "CASI UNA GUERRA",
+  "POR UN ÁRBOL"
+ ],
+ "cover_cast": [
+  {
+   "who": "soldado_azul",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}
