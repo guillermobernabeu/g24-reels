@@ -1,0 +1,439 @@
+{
+ "name": "extra_lesoto",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    26,
+    -32,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este país está metido entero dentro de otro. Y le vende el agua.",
+     "keys": [
+      "país",
+      "dentro",
+      "otro.",
+      "agua."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "LS",
+      "flag": "ls",
+      "at": 0.5
+     },
+     {
+      "code": "ZA",
+      "flag": "za",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 28.2,
+      "lat": -29.5,
+      "label": "LESOTO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "lesoto",
+     "label": "Lesoto",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "don",
+   "cam": [
+    26,
+    -32,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "don1",
+     "text": "Es Lesoto. Mires donde mires, alrededor solo está Sudáfrica.",
+     "keys": [
+      "Lesoto.",
+      "alrededor",
+      "Sudáfrica."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LESOTO",
+    "countries": [
+     {
+      "code": "LS",
+      "flag": "ls",
+      "at": 0.5
+     },
+     {
+      "code": "ZA",
+      "flag": "za",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 28.2,
+      "lat": -29.5,
+      "label": "LESOTO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LESOTO",
+      "headline": "Rodeado por Sudáfrica",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "don1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lesoto",
+     "label": "Un país rodeado",
+     "src": "ANIMACIÓN G24",
+     "text": "Rodeado por todas partes"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "his",
+   "cam": [
+    26,
+    -32,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "his1",
+     "text": "Hace siglo y medio, sus vecinos le estaban quitando las tierras. Y su rey pidió ayuda a los británicos.",
+     "keys": [
+      "vecinos",
+      "tierras.",
+      "rey",
+      "británicos."
+     ]
+    },
+    {
+     "id": "his2",
+     "text": "Por eso nunca llegó a ser parte de Sudáfrica.",
+     "keys": [
+      "nunca",
+      "parte",
+      "Sudáfrica."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LESOTO",
+    "countries": [
+     {
+      "code": "LS",
+      "flag": "ls",
+      "at": 0.5
+     },
+     {
+      "code": "ZA",
+      "flag": "za",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 28.2,
+      "lat": -29.5,
+      "label": "LESOTO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1868",
+      "headline": "El rey que pidió ayuda",
+      "note5": "Fuente: SA History Online",
+      "at": {
+       "line": "his1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "12 de marzo de 1868",
+     "src": "ANIMACIÓN G24",
+     "titulo": "PROTECTORADO",
+     "sub": "El rey pide ayuda a Londres",
+     "flags": [
+      "gb"
+     ],
+     "sellos": [
+      {
+       "text": "1868",
+       "t": 2
+      }
+     ]
+    },
+    {
+     "scene": "lista",
+     "label": "Por eso sigue ahí",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "LESOTO",
+     "filas": [
+      [
+       "1868: protegido",
+       0.3
+      ],
+      [
+       "1966: independiente",
+       1.3
+      ]
+     ],
+     "at": {
+      "line": "his2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "agu",
+   "cam": [
+    26,
+    -31,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "agu1",
+     "text": "Tiene montañas y mucha agua. Y buena parte de lo que beben en Johannesburgo sale de allí.",
+     "keys": [
+      "montañas",
+      "agua.",
+      "beben",
+      "Johannesburgo"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LESOTO",
+    "countries": [
+     {
+      "code": "LS",
+      "flag": "ls",
+      "at": 0.5
+     },
+     {
+      "code": "ZA",
+      "flag": "za",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 28.2,
+      "lat": -29.5,
+      "label": "LESOTO",
+      "at": 0.1
+     },
+     {
+      "lon": 28.05,
+      "lat": -26.2,
+      "label": "JOHANNESBURGO",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 1986",
+      "headline": "Vive de vender agua",
+      "note5": "Fuente: AP",
+      "at": {
+       "line": "agu1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lesoto",
+     "label": "El agua baja a Sudáfrica",
+     "src": "ANIMACIÓN G24",
+     "agua": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    26,
+    -32,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "Hay otros dos países así, y están en Italia. ¿Sabes cuáles son? Te leo en comentarios.",
+     "keys": [
+      "2",
+      "Italia.",
+      "cuáles",
+      "comentarios."
+     ],
+     "caption": "Hay otros 2 países así, y están en Italia. ¿Sabes cuáles son? Te leo en comentarios."
+    }
+   ],
+   "elements": {
+    "pill": "LESOTO",
+    "countries": [
+     {
+      "code": "LS",
+      "flag": "ls",
+      "at": 0.5
+     },
+     {
+      "code": "ZA",
+      "flag": "za",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 28.2,
+      "lat": -29.5,
+      "label": "LESOTO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Sabes los otros dos?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "lesoto",
+     "label": "Hay otros dos",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏔️ Este país está metido entero dentro de otro. Y le vende el agua.\n\n• Lesoto está rodeado por completo por Sudáfrica\n• En 1868, su rey Moshoeshoe I pidió protección británica frente a los colonos que le quitaban tierras. Por eso no acabó siendo parte de Sudáfrica\n• Buena parte del agua que beben en Johannesburgo llega de sus montañas, gracias a un tratado de 1986\n\nHay otros dos países así, en Italia. ¿Sabes cuáles son? 👇\n\nFuentes: Wikipedia, South African History Online, AP. Animaciones: G24.\n#lesoto #sudafrica #africa #geografia #g24",
+ "cover_text": [
+  "LESOTO, ÁFRICA",
+  "UN PAÍS",
+  "DENTRO DE OTRO PAÍS"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

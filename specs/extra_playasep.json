@@ -1,0 +1,485 @@
+{
+ "name": "extra_playasep",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    0.5,
+    38.6,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Hubo playas en España donde los hombres y las mujeres no se podían bañar juntos.",
+     "keys": [
+      "playas",
+      "hombres",
+      "mujeres",
+      "juntos."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.65,
+      "lat": 39.57,
+      "label": "MALLORCA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "playasep",
+     "label": "Verano de 1938",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ban",
+   "cam": [
+    0.5,
+    38.6,
+    3100
+   ],
+   "lines": [
+    {
+     "id": "ban1",
+     "text": "En mil novecientos treinta y ocho, en plena guerra, un bando de Baleares lo dejó por escrito.",
+     "keys": [
+      "1938,",
+      "guerra,",
+      "bando",
+      "escrito."
+     ],
+     "caption": "En 1938, en plena guerra, un bando de Baleares lo dejó por escrito."
+    },
+    {
+     "id": "ban2",
+     "text": "Ellos a un lado, y ellas al otro. En la arena y en el agua.",
+     "keys": [
+      "Ellos",
+      "ellas",
+      "arena",
+      "agua."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BALEARES",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.65,
+      "lat": 39.57,
+      "label": "MALLORCA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUNIO 1938",
+      "headline": "La moralidad en la playa",
+      "note5": "Fuente: eldiario.es",
+      "at": {
+       "line": "ban1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El bando de la playa",
+     "src": "ANIMACIÓN G24",
+     "titulo": "MORAL EN LA PLAYA",
+     "sub": "Baleares, junio de 1938",
+     "flags": [],
+     "sellos": [
+      {
+       "text": "SEPARADOS",
+       "t": 2
+      }
+     ]
+    },
+    {
+     "scene": "playasep",
+     "label": "También dentro del agua",
+     "src": "ANIMACIÓN G24",
+     "at": {
+      "line": "ban2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "tra",
+   "cam": [
+    0.5,
+    38.6,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "tra1",
+     "text": "El bañador tenía que tapar el pecho y la espalda. Y al salir del agua, albornoz.",
+     "keys": [
+      "bañador",
+      "pecho",
+      "espalda.",
+      "albornoz."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BALEARES",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.65,
+      "lat": 39.57,
+      "label": "MALLORCA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LAS NORMAS",
+      "headline": "Y con albornoz",
+      "note5": "Fuente: eldiario.es",
+      "at": {
+       "line": "tra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Las normas del bando",
+     "src": "ANIMACIÓN G24",
+     "who": "censor",
+     "titulo": "PROHIBIDO",
+     "filas": [
+      [
+       "Enseñar la espalda",
+       0.5
+      ],
+      [
+       "Enseñar el pecho",
+       1.2
+      ],
+      [
+       "Salir sin albornoz",
+       2.8
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "con",
+   "cam": [
+    -0.6,
+    38.6,
+    3100
+   ],
+   "lines": [
+    {
+     "id": "con1",
+     "text": "Y en mil novecientos cincuenta y uno hicieron un congreso, solo para hablar de la moral en playas y piscinas.",
+     "keys": [
+      "1951",
+      "congreso,",
+      "moral",
+      "piscinas."
+     ],
+     "caption": "Y en 1951 hicieron un congreso, solo para hablar de la moral en playas y piscinas."
+    }
+   ],
+   "elements": {
+    "pill": "VALENCIA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.38,
+      "lat": 39.47,
+      "label": "VALENCIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "VALENCIA, 1951",
+      "headline": "Un congreso de playas",
+      "note5": "Fuente: El Salto",
+      "at": {
+       "line": "con1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Valencia, 1951",
+     "src": "ANIMACIÓN G24",
+     "who": "obispo_urgell"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    0.5,
+    38.6,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Luego llegaron los turistas, con sus bikinis y su dinero. Y las normas se fueron olvidando.",
+     "keys": [
+      "turistas,",
+      "bikinis",
+      "dinero.",
+      "olvidando."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.13,
+      "lat": 38.54,
+      "label": "BENIDORM",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS 60",
+      "headline": "Y llegó el turismo",
+      "note5": "G24",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "benidorm",
+     "label": "Llegan los turistas",
+     "src": "ANIMACIÓN G24",
+     "torres": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    0.5,
+    38.6,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te lo han contado en casa? Te leo en comentarios.",
+     "keys": [
+      "contado",
+      "casa?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.65,
+      "lat": 39.57,
+      "label": "MALLORCA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te lo han contado?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "playasep",
+     "label": "¿Te lo han contado?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏖️ Hubo playas en España donde los hombres y las mujeres no se podían bañar juntos.\n\n• En junio de 1938, un bando en Baleares ordenó separarlos, en la arena y en el agua\n• El bañador debía tapar pecho, espalda y costados, y había que llevar albornoz fuera del agua\n• En 1951 se celebró en Valencia un congreso de moralidad en playas, piscinas y márgenes de ríos\n• Con el turismo, aquellas normas se fueron olvidando\n\n¿Te lo han contado en casa? 👇\n\nFuentes: eldiario.es, El Salto. Caricaturas y animaciones: G24.\n#playa #franco #historia #españa #g24",
+ "cover_text": [
+  "LA PLAYA CON FRANCO",
+  "ELLOS A UN LADO",
+  "ELLAS AL OTRO"
+ ],
+ "cover_cast": [
+  {
+   "who": "censor",
+   "x": 540,
+   "gest": "senala"
+  }
+ ]
+}

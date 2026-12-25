@@ -1,0 +1,497 @@
+{
+ "name": "extra_debod",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En Madrid hay un templo egipcio de verdad. Y llegó en la época de Franco.",
+     "keys": [
+      "Madrid",
+      "templo",
+      "egipcio",
+      "Franco."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "debod",
+     "label": "Templo de Debod, Madrid",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pre",
+   "cam": [
+    30,
+    24,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "pre1",
+     "text": "Egipto estaba haciendo una presa enorme. El agua iba a tapar un montón de templos.",
+     "keys": [
+      "Egipto",
+      "presa",
+      "agua",
+      "templos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "EGIPTO",
+    "countries": [
+     {
+      "code": "EG",
+      "flag": "eg",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 32.9,
+      "lat": 24.09,
+      "label": "ASUÁN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS 60",
+      "headline": "La presa de Asuán",
+      "note5": "Fuente: spain.info",
+      "at": {
+       "line": "pre1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "debod",
+     "label": "Egipto, años sesenta",
+     "src": "ANIMACIÓN G24",
+     "egipto": true,
+     "agua": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ayu",
+   "cam": [
+    14,
+    30,
+    950
+   ],
+   "lines": [
+    {
+     "id": "ayu1",
+     "text": "Pidieron ayuda a todo el mundo, y España mandó arqueólogos y dinero.",
+     "keys": [
+      "ayuda",
+      "mundo,",
+      "España",
+      "dinero."
+     ]
+    },
+    {
+     "id": "ayu2",
+     "text": "Como gracias, en mil novecientos sesenta y ocho, Egipto le regaló un templo entero.",
+     "keys": [
+      "1968,",
+      "Egipto",
+      "regaló",
+      "templo"
+     ],
+     "caption": "Como gracias, en 1968, Egipto le regaló un templo entero."
+    }
+   ],
+   "elements": {
+    "pill": "EGIPTO",
+    "countries": [
+     {
+      "code": "EG",
+      "flag": "eg",
+      "at": 0.5
+     },
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 32.9,
+      "lat": 24.09,
+      "label": "ASUÁN",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA UNESCO",
+      "headline": "España echa una mano",
+      "note5": "Fuente: qué.es",
+      "at": {
+       "line": "ayu1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "La llamada de la UNESCO",
+     "src": "ANIMACIÓN G24",
+     "titulo": "¡AYUDA!",
+     "sub": "Hay que salvar los templos",
+     "flags": [
+      "eg",
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "ESPAÑA VA",
+       "t": 2.2
+      }
+     ]
+    },
+    {
+     "scene": "atril",
+     "label": "El regalo, en 1968",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "at": {
+      "line": "ayu2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "via",
+   "cam": [
+    14,
+    32,
+    1100
+   ],
+   "lines": [
+    {
+     "id": "via1",
+     "text": "Lo desmontaron piedra a piedra, y vino en barco hasta Valencia. Y luego en camión a Madrid.",
+     "keys": [
+      "piedra,",
+      "barco",
+      "Valencia.",
+      "Madrid."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MEDITERRÁNEO",
+    "countries": [
+     {
+      "code": "EG",
+      "flag": "eg",
+      "at": 0.5
+     },
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 32.9,
+      "lat": 24.09,
+      "label": "ASUÁN",
+      "at": 0.1
+     },
+     {
+      "lon": -0.38,
+      "lat": 39.47,
+      "label": "VALENCIA",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUNIO 1970",
+      "headline": "Piedra a piedra",
+      "note5": "Fuente: Kiddle",
+      "at": {
+       "line": "via1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cajas",
+     "label": "Junio de 1970",
+     "src": "ANIMACIÓN G24",
+     "text": "Rumbo a Valencia"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "abr",
+   "cam": [
+    -3.7,
+    39.4,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "abr1",
+     "text": "Tardaron dos años en montarlo, como un puzle. Tiene más de dos mil años.",
+     "keys": [
+      "2",
+      "años",
+      "puzle.",
+      "2.000"
+     ],
+     "caption": "Tardaron 2 años en montarlo, como un puzle. Tiene más de 2.000 años."
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "20 JUL 1972",
+      "headline": "Un puzle de 2.000 años",
+      "note5": "Fuentes: qué.es · IFEMA",
+      "at": {
+       "line": "abr1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "debod",
+     "label": "Madrid, 1972",
+     "src": "ANIMACIÓN G24",
+     "text": "20 de julio de 1972"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Has estado allí? Te leo en comentarios.",
+     "keys": [
+      "estado",
+      "allí?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Has estado?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "debod",
+     "label": "¿Has estado?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏛️ En Madrid hay un templo egipcio de verdad. Y llegó en la época de Franco.\n\n• Egipto construía la presa de Asuán, y el agua iba a cubrir muchos templos\n• España ayudó a salvarlos, y en 1968 Egipto le regaló el de Debod\n• Viajó desmontado, en barco hasta Valencia, en junio de 1970\n• Abrió al público en Madrid el 20 de julio de 1972\n\n¿Has estado allí? 👇\n\nFuentes: spain.info, IFEMA, qué.es, Kiddle. Caricaturas y animaciones: G24.\n#debod #madrid #egipto #historia #g24",
+ "cover_text": [
+  "MADRID",
+  "UN TEMPLO EGIPCIO",
+  "¿QUÉ HACE AQUÍ?"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}
