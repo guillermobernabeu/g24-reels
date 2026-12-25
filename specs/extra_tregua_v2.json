@@ -1,0 +1,377 @@
+{
+ "name": "extra_tregua_v2",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    4,
+    50.5,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "¿Jugarías al fútbol con tu enemigo en plena guerra? En mil novecientos catorce, algunos lo hicieron.",
+     "keys": [
+      "fútbol",
+      "enemigo",
+      "guerra?",
+      "1914,"
+     ],
+     "caption": "¿Jugarías al fútbol con tu enemigo en plena guerra? En 1914, algunos lo hicieron."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.89,
+      "lat": 50.85,
+      "label": "IPRÉS",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "tregua",
+     "label": "El partido de 1914",
+     "src": "ANIMACIÓN G24",
+     "fase": "balon"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "nav",
+   "cam": [
+    4.5,
+    50.5,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "nav1",
+     "text": "Era Navidad, en la Primera Guerra Mundial. Alemanes y británicos dejaron de disparar y salieron de las trincheras.",
+     "keys": [
+      "Navidad,",
+      "Alemanes",
+      "británicos",
+      "disparar"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "IPRÉS, BÉLGICA",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.89,
+      "lat": 50.85,
+      "label": "IPRÉS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DIC 1914",
+      "headline": "Alemanes y británicos dejan de disparar",
+      "note5": "Fuentes: Deutsche Welle · El Orden Mundial",
+      "at": {
+       "line": "nav1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tregua",
+     "label": "Navidad en las trincheras",
+     "src": "ANIMACIÓN G24",
+     "fase": "canto",
+     "text": "Primera Guerra Mundial"
+    },
+    {
+     "scene": "tregua",
+     "label": "Salen de las trincheras",
+     "src": "ANIMACIÓN G24",
+     "fase": "regalos",
+     "at": {
+      "line": "nav1",
+      "off": 0.0,
+      "word": "disparar"
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "soldado_de14",
+     "at": {
+      "line": "nav1",
+      "off": 0.0,
+      "word": "Alemanes"
+     },
+     "side": "der",
+     "gest": "brazos",
+     "name": "Los alemanes",
+     "role": "Frente occidental"
+    }
+   ]
+  },
+  {
+   "id": "reg",
+   "cam": [
+    3.5,
+    50.6,
+    4300
+   ],
+   "lines": [
+    {
+     "id": "reg1",
+     "text": "Se dieron la mano. Se regalaron comida, tabaco y botones.",
+     "keys": [
+      "mano.",
+      "comida,",
+      "tabaco",
+      "botones."
+     ]
+    },
+    {
+     "id": "reg2",
+     "text": "Y en algunos sitios apareció un balón. Y se pusieron a jugar, sin más, con el enemigo.",
+     "keys": [
+      "balón.",
+      "jugar,",
+      "enemigo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "IPRÉS, BÉLGICA",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.89,
+      "lat": 50.85,
+      "label": "IPRÉS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "25 DIC 1914",
+      "headline": "Regalos entre enemigos",
+      "note5": "Fuentes: Deutsche Welle · El Orden Mundial",
+      "at": {
+       "line": "reg1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tregua",
+     "label": "Los regalos",
+     "src": "ANIMACIÓN G24",
+     "fase": "regalos",
+     "text": "Tierra de nadie"
+    },
+    {
+     "scene": "tregua",
+     "label": "El balón",
+     "src": "ANIMACIÓN G24",
+     "fase": "balon",
+     "at": {
+      "line": "reg2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    4,
+    50.5,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "A los pocos días volvieron los disparos. ¿Tú habrías salido a jugar?",
+     "keys": [
+      "disparos.",
+      "salido",
+      "jugar?"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "IPRÉS, BÉLGICA",
+    "countries": [
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.89,
+      "lat": 50.85,
+      "label": "IPRÉS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Habrías salido a jugar?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "tregua",
+     "label": "El partido de 1914",
+     "src": "ANIMACIÓN G24",
+     "fase": "balon"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "⚽ En plena guerra, jugaron al fútbol con el enemigo.\n\nNavidad de 1914, cerca de Iprés, en Bélgica. Alemanes y británicos dejaron de disparar, se hicieron regalos y en algunos sitios hasta sacaron un balón.\n\n¿Tú habrías salido a jugar? 👇\n\nFuentes: Deutsche Welle, El Orden Mundial. Animaciones: G24.\n#futbol #navidad #historia #g24",
+ "cover_text": [
+  "EN PLENA GUERRA",
+  "JUGARON AL FÚTBOL",
+  "CON EL ENEMIGO"
+ ],
+ "cover_cast": [
+  {
+   "who": "soldado_uk14",
+   "x": 310,
+   "gest": "brazos"
+  },
+  {
+   "who": "soldado_de14",
+   "x": 770,
+   "gest": "saluda"
+  }
+ ],
+ "voz": "lucia"
+}

@@ -1,0 +1,506 @@
+{
+ "name": "extra_tregua_v5",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    2.89,
+    50.85,
+    4200
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Imagina que estás en una trinchera, de noche, con frío. Y de repente oyes cantar al enemigo.",
+     "keys": [
+      "trinchera,",
+      "noche,",
+      "frío.",
+      "cantar",
+      "enemigo."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.89,
+      "lat": 50.85,
+      "label": "TÚ ESTÁS AQUÍ",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.18
+   ],
+   "media": [
+    {
+     "scene": "tregua",
+     "label": "Enfrente, el enemigo",
+     "src": "ANIMACIÓN G24",
+     "fase": "canto",
+     "a": ""
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "bri",
+   "cam": [
+    4.5,
+    50.5,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "bri1",
+     "text": "Eso les pasó a los británicos en la Nochebuena de mil novecientos catorce. Enfrente, los alemanes habían puesto arbolitos y cantaban villancicos.",
+     "keys": [
+      "británicos",
+      "Nochebuena",
+      "1914.",
+      "alemanes",
+      "arbolitos"
+     ],
+     "caption": "Eso les pasó a los británicos en la Nochebuena de 1914. Enfrente, los alemanes habían puesto arbolitos y cantaban villancicos."
+    },
+    {
+     "id": "bri2",
+     "text": "¿Y qué hicieron? Contestar con otro villancico.",
+     "keys": [
+      "hicieron?",
+      "Contestar",
+      "villancico."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "IPRÉS, BÉLGICA",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.89,
+      "lat": 50.85,
+      "label": "IPRÉS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "24 DIC 1914",
+      "headline": "Villancicos en la trinchera de enfrente",
+      "note5": "Fuentes: Deutsche Welle · El Orden Mundial",
+      "at": {
+       "line": "bri1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tregua",
+     "label": "Un británico escucha",
+     "src": "ANIMACIÓN G24",
+     "fase": "canto",
+     "b": "",
+     "text": "Nochebuena de 1914"
+    },
+    {
+     "scene": "tregua",
+     "label": "Las trincheras alemanas",
+     "src": "ANIMACIÓN G24",
+     "fase": "canto",
+     "a": "",
+     "at": {
+      "line": "bri1",
+      "off": 0.0,
+      "word": "alemanes"
+     }
+    },
+    {
+     "scene": "tregua",
+     "label": "Los dos bandos cantan",
+     "src": "ANIMACIÓN G24",
+     "fase": "canto",
+     "text": "Noche de paz",
+     "at": {
+      "line": "bri2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "soldado_uk14",
+     "at": {
+      "line": "bri1",
+      "off": 0.0,
+      "word": "británicos"
+     },
+     "side": "der",
+     "gest": "duda",
+     "name": "Los británicos",
+     "role": "Frente occidental",
+     "until": {
+      "line": "bri1",
+      "off": 0.0,
+      "word": "alemanes"
+     }
+    },
+    {
+     "who": "soldado_uk14",
+     "at": {
+      "line": "bri2",
+      "off": 0.0,
+      "word": "Contestar"
+     },
+     "side": "der",
+     "gest": "brazos",
+     "name": "Los británicos",
+     "role": "Frente occidental"
+    }
+   ]
+  },
+  {
+   "id": "sal",
+   "cam": [
+    3.5,
+    50.6,
+    4300
+   ],
+   "lines": [
+    {
+     "id": "sal1",
+     "text": "Y luego empezaron a salir sin armas, de los dos lados.",
+     "keys": [
+      "salir",
+      "armas,",
+      "dos",
+      "lados."
+     ]
+    },
+    {
+     "id": "sal2",
+     "text": "Se dieron la mano, se hicieron regalos y algunos hasta jugaron al fútbol.",
+     "keys": [
+      "mano,",
+      "regalos",
+      "fútbol."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "IPRÉS, BÉLGICA",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.89,
+      "lat": 50.85,
+      "label": "IPRÉS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "25 DIC 1914",
+      "headline": "Salieron sin armas",
+      "note5": "Fuentes: Deutsche Welle · El Orden Mundial",
+      "at": {
+       "line": "sal1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tregua",
+     "label": "Los regalos",
+     "src": "ANIMACIÓN G24",
+     "fase": "regalos",
+     "text": "Tierra de nadie"
+    },
+    {
+     "scene": "tregua",
+     "label": "El balón",
+     "src": "ANIMACIÓN G24",
+     "fase": "balon",
+     "at": {
+      "line": "sal2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    5,
+    49.5,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Se calcula que participaron unos cien mil soldados. A los pocos días volvieron los disparos.",
+     "keys": [
+      "100.000",
+      "soldados.",
+      "disparos."
+     ],
+     "caption": "Se calcula que participaron unos 100.000 soldados. A los pocos días volvieron los disparos."
+    }
+   ],
+   "elements": {
+    "pill": "FRENTE OCCIDENTAL",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 1.0
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 1.25
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.89,
+      "lat": 50.85,
+      "label": "IPRÉS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "NAVIDAD DE 1914",
+      "headline": "Unos 100.000 soldados",
+      "note5": "Fuentes: Deutsche Welle · El Orden Mundial",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tregua",
+     "label": "La tregua de Navidad",
+     "src": "ANIMACIÓN G24",
+     "fase": "regalos",
+     "a": "soldado_uk14",
+     "b": "soldado_de14"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    4,
+    50.5,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "Y tú, ¿habrías salido el primero?",
+     "keys": [
+      "tú,",
+      "salido",
+      "primero?"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "IPRÉS, BÉLGICA",
+    "countries": [
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.89,
+      "lat": 50.85,
+      "label": "IPRÉS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Habrías salido el primero?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "tregua",
+     "label": "Navidad de 1914",
+     "src": "ANIMACIÓN G24",
+     "fase": "canto"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "Estás en una trinchera, de noche, y oyes cantar al enemigo. ¿Qué haces? 🎶\n\nLes pasó a los soldados británicos en la Nochebuena de 1914. Contestaron con otro villancico y acabaron saliendo sin armas a darse la mano.\n\n¿Habrías salido el primero? 👇\n\nFuentes: Deutsche Welle, El Orden Mundial. Animaciones: G24.\n#historia #nochebuena #navidad #primeraguerramundial #g24",
+ "cover_text": [
+  "ESTÁS EN LA GUERRA",
+  "Y EL ENEMIGO CANTA",
+  "¿QUÉ HACES?"
+ ],
+ "cover_cast": [
+  {
+   "who": "soldado_de14",
+   "x": 540,
+   "gest": "brazos",
+   "mouth": "o"
+  }
+ ],
+ "voz": "lucia"
+}

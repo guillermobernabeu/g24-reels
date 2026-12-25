@@ -1,0 +1,256 @@
+{
+ "name": "extra_tregua_v3",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    3.5,
+    50.5,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Unos cien mil soldados dejaron de disparar por Navidad. Y nadie se lo había ordenado.",
+     "keys": [
+      "100.000",
+      "soldados",
+      "nadie",
+      "ordenado."
+     ],
+     "caption": "Unos 100.000 soldados dejaron de disparar por Navidad. Y nadie se lo había ordenado."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.89,
+      "lat": 50.85,
+      "label": "FRENTE OCCIDENTAL",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.15
+   ],
+   "media": [
+    {
+     "scene": "tregua",
+     "label": "Navidad de 1914",
+     "src": "ANIMACIÓN G24",
+     "fase": "regalos"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "can",
+   "cam": [
+    4.5,
+    50.5,
+    3800
+   ],
+   "lines": [
+    {
+     "id": "can1",
+     "text": "Nochebuena de mil novecientos catorce. Unos empezaron a cantar villancicos, y los de enfrente contestaron.",
+     "keys": [
+      "Nochebuena",
+      "1914.",
+      "villancicos,",
+      "contestaron."
+     ],
+     "caption": "Nochebuena de 1914. Unos empezaron a cantar villancicos, y los de enfrente contestaron."
+    }
+   ],
+   "elements": {
+    "pill": "IPRÉS, BÉLGICA",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.89,
+      "lat": 50.85,
+      "label": "IPRÉS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "24 DIC 1914",
+      "headline": "La tregua que nadie ordenó",
+      "note5": "Fuentes: Deutsche Welle · El Orden Mundial",
+      "at": {
+       "line": "can1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tregua",
+     "label": "Los dos bandos cantan",
+     "src": "ANIMACIÓN G24",
+     "fase": "canto",
+     "text": "Nochebuena de 1914"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    4,
+    50.5,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "La guerra duró casi cuatro años más. ¿Podría pasar hoy?",
+     "keys": [
+      "4",
+      "años",
+      "hoy?"
+     ],
+     "caption": "La guerra duró casi 4 años más. ¿Podría pasar hoy?"
+    }
+   ],
+   "elements": {
+    "pill": "IPRÉS, BÉLGICA",
+    "countries": [
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.89,
+      "lat": 50.85,
+      "label": "IPRÉS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Podría pasar hoy?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "tregua",
+     "label": "Los regalos",
+     "src": "ANIMACIÓN G24",
+     "fase": "regalos"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "Unos 100.000 soldados dejaron de disparar por Navidad, y nadie se lo había ordenado 🕊️\n\nFue en 1914. ¿Podría pasar hoy? 👇\n\n(La cifra es una estimación.) Fuentes: Deutsche Welle, El Orden Mundial. Animaciones: G24.\n#historia #paz #navidad #sabiasque #g24",
+ "cover_text": [
+  "SIN ÓRDENES",
+  "100.000 SOLDADOS",
+  "DEJARON DE DISPARAR"
+ ],
+ "cover_cast": [
+  {
+   "who": "soldado_de14",
+   "x": 310,
+   "gest": "explica"
+  },
+  {
+   "who": "soldado_uk14",
+   "x": 770,
+   "gest": "saluda"
+  }
+ ],
+ "voz": "lucia"
+}
