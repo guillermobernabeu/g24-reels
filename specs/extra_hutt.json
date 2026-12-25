@@ -7,9 +7,9 @@
   {
    "id": "intro",
    "cam": [
-    126,
-    -27,
-    1500
+    127,
+    -26,
+    1800
    ],
    "lines": [
     {
@@ -180,9 +180,9 @@
   {
    "id": "pai",
    "cam": [
-    119,
+    122,
     -28,
-    2400
+    2100
    ],
    "lines": [
     {
@@ -344,12 +344,6 @@
       "lat": -28.09,
       "label": "HUTT RIVER",
       "at": 0.1
-     },
-     {
-      "lon": 149.13,
-      "lat": -35.28,
-      "label": "CANBERRA",
-      "at": 0.5
      }
     ],
     "cards": [
@@ -400,13 +394,25 @@
    ],
    "media": [
     {
+     "scene": "trigal",
+     "label": "Cincuenta años",
+     "src": "ANIMACIÓN G24",
+     "who": "casley_rey",
+     "flag": true,
+     "text": "Sin que nadie lo reconociera"
+    },
+    {
      "scene": "periodico",
      "label": "Agosto de 2020",
      "src": "ANIMACIÓN G24",
      "titulo": "ADIÓS AL PAÍS",
      "sello": "AGOSTO 2020",
-     "sello_t": 2.2,
-     "tachar": false
+     "sello_t": 1.8,
+     "tachar": false,
+     "at": {
+      "line": "fin2",
+      "off": 0.0
+     }
     }
    ],
    "cast": []
@@ -414,9 +420,9 @@
   {
    "id": "q",
    "cam": [
-    126,
-    -27,
-    1500
+    127,
+    -26,
+    1900
    ],
    "lines": [
     {

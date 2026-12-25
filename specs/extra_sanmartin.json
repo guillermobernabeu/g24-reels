@@ -1,0 +1,545 @@
+{
+ "name": "extra_sanmartin",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -64,
+    11,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Cuentan que esta isla se la repartieron dos países, con una caminata.",
+     "keys": [
+      "isla",
+      "2",
+      "países,",
+      "caminata."
+     ],
+     "caption": "Cuentan que esta isla se la repartieron 2 países, con una caminata."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "MF",
+      "flag": "mf",
+      "at": 0.5
+     },
+     {
+      "code": "SX",
+      "flag": "sx",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -63.06,
+      "lat": 18.07,
+      "label": "SAN MARTÍN",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "reparto",
+     "label": "Isla de San Martín",
+     "src": "ANIMACIÓN G24",
+     "anda": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ley",
+   "cam": [
+    -64,
+    11,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "ley1",
+     "text": "Dice la leyenda que un francés y un holandés salieron andando por la playa, cada uno por un lado.",
+     "keys": [
+      "leyenda",
+      "francés",
+      "holandés",
+      "lado."
+     ]
+    },
+    {
+     "id": "ley2",
+     "text": "Donde se encontraran, ahí iría la frontera.",
+     "keys": [
+      "encontraran,",
+      "frontera."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CARIBE",
+    "countries": [
+     {
+      "code": "MF",
+      "flag": "mf",
+      "at": 0.5
+     },
+     {
+      "code": "SX",
+      "flag": "sx",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -63.06,
+      "lat": 18.07,
+      "label": "SAN MARTÍN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA LEYENDA",
+      "headline": "Un francés y un holandés",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "ley1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "La leyenda",
+     "src": "ANIMACIÓN G24",
+     "a": "frances_1648",
+     "b": "holandes_1648",
+     "na": "Francia",
+     "nb": "Holanda",
+     "fondo": "mar"
+    },
+    {
+     "scene": "reparto",
+     "label": "Donde se encuentren",
+     "src": "ANIMACIÓN G24",
+     "anda": true,
+     "at": {
+      "line": "ley2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "tra",
+   "cam": [
+    -64,
+    11,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "tra1",
+     "text": "Francia se llevó el trozo más grande. Los holandeses dicen que el francés hizo trampa y corrió.",
+     "keys": [
+      "Francia",
+      "grande.",
+      "trampa",
+      "corrió."
+     ]
+    },
+    {
+     "id": "tra2",
+     "text": "Y los franceses, que el otro bebió ginebra y se echó una siesta.",
+     "keys": [
+      "franceses,",
+      "ginebra",
+      "siesta."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CARIBE",
+    "countries": [
+     {
+      "code": "MF",
+      "flag": "mf",
+      "at": 0.5
+     },
+     {
+      "code": "SX",
+      "flag": "sx",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -63.06,
+      "lat": 18.07,
+      "label": "SAN MARTÍN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "¿QUIÉN?",
+      "headline": "Uno hizo trampa",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "tra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "reparto",
+     "label": "Seis partes de cada diez",
+     "src": "ANIMACIÓN G24",
+     "text": "Francia se quedó con más"
+    },
+    {
+     "scene": "siesta",
+     "label": "Versión francesa",
+     "src": "ANIMACIÓN G24",
+     "who": "holandes_1648",
+     "text": "El holandés, según los franceses",
+     "at": {
+      "line": "tra2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ver",
+   "cam": [
+    -64,
+    11,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "ver1",
+     "text": "La verdad es más aburrida. Firmaron un tratado en mil seiscientos cuarenta y ocho.",
+     "keys": [
+      "verdad",
+      "tratado",
+      "1648."
+     ],
+     "caption": "La verdad es más aburrida. Firmaron un tratado en 1648."
+    },
+    {
+     "id": "ver2",
+     "text": "Y luego la frontera cambió dieciséis veces, a base de peleas.",
+     "keys": [
+      "frontera",
+      "16",
+      "peleas."
+     ],
+     "caption": "Y luego la frontera cambió 16 veces, a base de peleas."
+    }
+   ],
+   "elements": {
+    "pill": "CARIBE",
+    "countries": [
+     {
+      "code": "MF",
+      "flag": "mf",
+      "at": 0.5
+     },
+     {
+      "code": "SX",
+      "flag": "sx",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -63.06,
+      "lat": 18.07,
+      "label": "SAN MARTÍN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1648",
+      "headline": "En realidad, un tratado",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "ver1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Lo que pasó de verdad",
+     "src": "ANIMACIÓN G24",
+     "titulo": "TRATADO",
+     "sub": "23 de marzo de 1648",
+     "flags": [
+      "fr",
+      "nl"
+     ],
+     "sellos": [
+      {
+       "text": "FIRMADO",
+       "t": 1.6
+      }
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    -64,
+    11,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Hoy la isla sigue partida, y cruzas de un país a otro sin que nadie te pare.",
+     "keys": [
+      "hoy",
+      "partida,",
+      "país",
+      "pare."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CARIBE",
+    "countries": [
+     {
+      "code": "MF",
+      "flag": "mf",
+      "at": 0.5
+     },
+     {
+      "code": "SX",
+      "flag": "sx",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -63.06,
+      "lat": 18.07,
+      "label": "SAN MARTÍN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Se cruza sin parar",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "reparto",
+     "label": "Hoy",
+     "src": "ANIMACIÓN G24",
+     "text": "16 kilómetros de frontera"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -64,
+    11,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú a quién crees? Te leo en comentarios.",
+     "keys": [
+      "quién",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CARIBE",
+    "countries": [
+     {
+      "code": "MF",
+      "flag": "mf",
+      "at": 0.5
+     },
+     {
+      "code": "SX",
+      "flag": "sx",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -63.06,
+      "lat": 18.07,
+      "label": "SAN MARTÍN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿A quién crees?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.95
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "¿A quién crees?",
+     "src": "ANIMACIÓN G24",
+     "a": "frances_1648",
+     "b": "holandes_1648",
+     "na": "Corrió",
+     "nb": "Se durmió",
+     "fondo": "mar"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏝️ Cuentan que esta isla se la repartieron dos países, con una caminata.\n\n• La leyenda: un francés y un holandés salieron andando por la costa en sentidos opuestos, y donde se encontraron pusieron la frontera\n• Francia se quedó con el trozo más grande, y cada lado acusa al otro\n• La realidad: un tratado firmado el 23 de marzo de 1648, y una frontera que cambió 16 veces\n• Hoy se cruza sin controles\n\n¿Tú a quién crees? 👇\n\nFuente: Wikipedia. Caricaturas y animaciones: G24.\n#sanmartin #caribe #fronteras #curiosidades #g24",
+ "cover_text": [
+  "UNA ISLA, DOS PAÍSES",
+  "SE LA JUGARON",
+  "ANDANDO"
+ ],
+ "cover_cast": [
+  {
+   "who": "frances_1648",
+   "x": 300,
+   "gest": "brazos"
+  },
+  {
+   "who": "holandes_1648",
+   "x": 780,
+   "gest": "duda"
+  }
+ ]
+}

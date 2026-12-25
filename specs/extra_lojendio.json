@@ -1,0 +1,529 @@
+{
+ "name": "extra_lojendio",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -82,
+    24.5,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El embajador de Franco se coló en la tele, en directo, para gritarle a Fidel Castro.",
+     "keys": [
+      "embajador",
+      "Franco",
+      "directo,",
+      "Fidel",
+      "Castro."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "CU",
+      "flag": "cu",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -82.37,
+      "lat": 23.11,
+      "label": "LA HABANA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.1
+   ],
+   "media": [
+    {
+     "scene": "plato",
+     "label": "La Habana, 1960",
+     "src": "ANIMACIÓN G24",
+     "who": "fidel_castro",
+     "entra": "lojendio"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pro",
+   "cam": [
+    -82,
+    25,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "pro1",
+     "text": "Enero de mil novecientos sesenta. Castro lleva un año en el poder, y habla por televisión.",
+     "keys": [
+      "1960.",
+      "Castro",
+      "poder,",
+      "televisión."
+     ],
+     "caption": "Enero de 1960. Castro lleva 1 año en el poder, y habla por televisión."
+    },
+    {
+     "id": "pro2",
+     "text": "Critica a la embajada española. Y el embajador lo está oyendo.",
+     "keys": [
+      "embajada",
+      "española.",
+      "oyendo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CUBA",
+    "countries": [
+     {
+      "code": "CU",
+      "flag": "cu",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -82.37,
+      "lat": 23.11,
+      "label": "LA HABANA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "20 ENE 1960",
+      "headline": "Castro, en directo",
+      "note5": "Fuente: El Independiente",
+      "at": {
+       "line": "pro1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "plato",
+     "label": "20 de enero de 1960",
+     "src": "ANIMACIÓN G24",
+     "who": "fidel_castro"
+    },
+    {
+     "scene": "tele",
+     "label": "En la embajada",
+     "src": "ANIMACIÓN G24",
+     "peli": {
+      "scene": "plato",
+      "who": "fidel_castro"
+     },
+     "at": {
+      "line": "pro2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ent",
+   "cam": [
+    -82,
+    25,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "ent1",
+     "text": "Se llamaba Juan Pablo de Lojendio. Se fue al estudio, entró, y pidió la palabra a voces.",
+     "keys": [
+      "Lojendio.",
+      "estudio,",
+      "voces."
+     ]
+    },
+    {
+     "id": "ent2",
+     "text": "Se montó tal lío, que lo tuvieron que sacar de allí.",
+     "keys": [
+      "lío,",
+      "sacar"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CUBA",
+    "countries": [
+     {
+      "code": "CU",
+      "flag": "cu",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -82.37,
+      "lat": 23.11,
+      "label": "LA HABANA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EN DIRECTO",
+      "headline": "Entró en pleno discurso",
+      "note5": "Fuentes: El Independiente · CubaNet",
+      "at": {
+       "line": "ent1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "plato",
+     "label": "La interrupción",
+     "src": "ANIMACIÓN G24",
+     "who": "fidel_castro",
+     "entra": "lojendio"
+    },
+    {
+     "scene": "duo",
+     "label": "Cara a cara",
+     "src": "ANIMACIÓN G24",
+     "a": "fidel_castro",
+     "b": "lojendio",
+     "na": "Fidel Castro",
+     "nb": "Lojendio",
+     "at": {
+      "line": "ent2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "exp",
+   "cam": [
+    -82,
+    25,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "exp1",
+     "text": "Castro le dio veinticuatro horas para irse de Cuba.",
+     "keys": [
+      "Castro",
+      "24",
+      "horas",
+      "Cuba."
+     ],
+     "caption": "Castro le dio 24 horas para irse de Cuba."
+    }
+   ],
+   "elements": {
+    "pill": "CUBA",
+    "countries": [
+     {
+      "code": "CU",
+      "flag": "cu",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -82.37,
+      "lat": 23.11,
+      "label": "LA HABANA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "21 ENE 1960",
+      "headline": "24 horas para irse",
+      "note5": "Fuente: Departamento de Estado",
+      "at": {
+       "line": "exp1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "La respuesta",
+     "src": "ANIMACIÓN G24",
+     "titulo": "EXPULSADO",
+     "sub": "Embajador de España",
+     "flags": [
+      "cu"
+     ],
+     "sellos": [
+      {
+       "text": "24 HORAS",
+       "t": 1.4
+      }
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "esp",
+   "cam": [
+    -3.7,
+    39.4,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "esp1",
+     "text": "Y ahora lo raro. Franco, tan anticomunista, no rompió con él.",
+     "keys": [
+      "raro.",
+      "Franco,",
+      "anticomunista,",
+      "no"
+     ]
+    },
+    {
+     "id": "esp2",
+     "text": "Los dos países siguieron hablándose, aunque sin embajadores, hasta los años setenta.",
+     "keys": [
+      "2",
+      "embajadores,",
+      "70."
+     ],
+     "caption": "Los 2 países siguieron hablándose, aunque sin embajadores, hasta los años 70."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MADRID",
+      "headline": "Franco no rompió con Cuba",
+      "note5": "Fuentes: CubaNet · ABC",
+      "at": {
+       "line": "esp1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Francisco Franco",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor"
+    },
+    {
+     "scene": "duo",
+     "label": "Sin romper del todo",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_mayor",
+     "b": "fidel_castro",
+     "na": "Franco",
+     "nb": "Castro",
+     "at": {
+      "line": "esp2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -82,
+    24.5,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Hizo bien el embajador? Te leo en comentarios.",
+     "keys": [
+      "bien",
+      "embajador?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CUBA",
+    "countries": [
+     {
+      "code": "CU",
+      "flag": "cu",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -82.37,
+      "lat": 23.11,
+      "label": "LA HABANA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Hizo bien?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.05
+   ],
+   "media": [
+    {
+     "scene": "plato",
+     "label": "La Habana, 1960",
+     "src": "ANIMACIÓN G24",
+     "who": "fidel_castro",
+     "entra": "lojendio"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "📺 El embajador de Franco se coló en la tele, en directo, para gritarle a Fidel Castro.\n\n• La Habana, 20 de enero de 1960: Castro hablaba por televisión y criticaba a la embajada española\n• Juan Pablo de Lojendio se presentó en el estudio y lo interrumpió en pleno discurso\n• Castro le dio 24 horas para salir del país\n• Pero Franco no rompió con Cuba: las relaciones siguieron, sin embajadores, hasta los años 70\n\n¿Hizo bien? 👇\n\nFuentes: El Independiente, CubaNet, Departamento de Estado de EE. UU., ABC. Caricaturas y animaciones: G24.\n#cuba #fidelcastro #franco #historia #g24",
+ "cover_text": [
+  "LA HABANA, 1960",
+  "SE COLÓ EN LA TELE",
+  "A GRITARLE A FIDEL"
+ ],
+ "cover_cast": [
+  {
+   "who": "fidel_castro",
+   "x": 300,
+   "gest": "explica"
+  },
+  {
+   "who": "lojendio",
+   "x": 780,
+   "gest": "brazos"
+  }
+ ]
+}

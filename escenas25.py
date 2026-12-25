@@ -71,7 +71,7 @@ def trigal(it, t, w, h):
         u = 5 * math.sin(t * 5); q = [(446, y), (600, y + u), (600, y + 94 + u), (446, y + 94)]; d.polygon(q, fill=(250, 250, 246)); d.polygon([(446, y + 32), (600, y + 32 + u), (600, y + 62 + u), (446, y + 62)], fill=(48, 96, 168)); d.line(q + [q[0]], fill=INK, width=5); d.text((523, y + 47 + u / 2), "HUTT", font=F(26, "Black"), fill="white", anchor="mm")
     if it.get("tope"):
         k = ease((t - .8) / .4)
-        if k > 0: x = 560; y = 520 - 190 * k; d.rectangle((x - 9, y + 60, x + 9, h), fill=(130, 92, 62), outline=INK, width=5); d.rounded_rectangle((x - 176, y - 40, x + 176, y + 70), 12, fill=(250, 246, 232), outline=INK, width=7); d.text((x, y - 6), "CUOTA DE TRIGO", font=F(32, "Black"), fill=RED, anchor="mm"); d.text((x, y + 38), "Solo una parte", font=F(27, "Bold"), fill=INK, anchor="mm")
+        if k > 0: x = 560; y = 520 - 190 * k; d.rectangle((x - 9, min(h, y + 60), x + 9, h), fill=(130, 92, 62), outline=INK, width=5); d.rounded_rectangle((x - 176, y - 40, x + 176, y + 70), 12, fill=(250, 246, 232), outline=INK, width=7); d.text((x, y - 6), "CUOTA DE TRIGO", font=F(32, "Black"), fill=RED, anchor="mm"); d.text((x, y + 38), "Solo una parte", font=F(27, "Bold"), fill=INK, anchor="mm")
     mu.draw(im, it.get("who", "casley"), 190, h, h * .88, t + .3, gest=it.get("gest", "brazos" if it.get("flag") else "explica"), talk=t % 3 < 1.8, seed=3)
     if it.get("text"): tag(im, 590, 446, it["text"], ease((t - .5) / .3))
     return im
