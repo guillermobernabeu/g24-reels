@@ -1,0 +1,444 @@
+{
+ "name": "extra_liberland",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    17,
+    45,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este hombre encontró un trozo de Europa sin dueño. Clavó una bandera y se hizo presidente.",
+     "keys": [
+      "Europa",
+      "dueño.",
+      "bandera",
+      "presidente."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "HR",
+      "flag": "hr",
+      "at": 0.5
+     },
+     {
+      "code": "RS",
+      "flag": "rs",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 18.87,
+      "lat": 45.77,
+      "label": "LIBERLAND",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "liberland",
+     "label": "Liberland, junto al Danubio",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "don",
+   "cam": [
+    18,
+    45.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "don1",
+     "text": "Croacia y Serbia no se ponen de acuerdo con la frontera del Danubio.",
+     "keys": [
+      "Croacia",
+      "Serbia",
+      "frontera",
+      "Danubio."
+     ]
+    },
+    {
+     "id": "don2",
+     "text": "Y quedó un bosque de siete kilómetros cuadrados que no reclamaba ninguno.",
+     "keys": [
+      "bosque",
+      "7",
+      "no",
+      "ninguno."
+     ],
+     "caption": "Y quedó un bosque de 7 kilómetros cuadrados que no reclamaba ninguno."
+    }
+   ],
+   "elements": {
+    "pill": "DANUBIO",
+    "countries": [
+     {
+      "code": "HR",
+      "flag": "hr",
+      "at": 0.5
+     },
+     {
+      "code": "RS",
+      "flag": "rs",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 18.87,
+      "lat": 45.77,
+      "label": "LIBERLAND",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "RÍO DANUBIO",
+      "headline": "Una frontera sin acuerdo",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "don1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "liberland",
+     "label": "La orilla del Danubio",
+     "src": "ANIMACIÓN G24",
+     "bandera": false,
+     "text": "Croacia | Serbia"
+    },
+    {
+     "scene": "liberland",
+     "label": "Nadie lo reclamaba",
+     "src": "ANIMACIÓN G24",
+     "bandera": false,
+     "text": "7 km² de bosque",
+     "at": {
+      "line": "don2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pre",
+   "cam": [
+    17,
+    46,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "pre1",
+     "text": "En dos mil quince, un político checo fundó allí Liberland. Un país donde pagar impuestos es voluntario.",
+     "keys": [
+      "2015,",
+      "checo",
+      "Liberland.",
+      "voluntario."
+     ],
+     "caption": "En 2015, un político checo fundó allí Liberland. Un país donde pagar impuestos es voluntario."
+    }
+   ],
+   "elements": {
+    "pill": "LIBERLAND",
+    "countries": [
+     {
+      "code": "HR",
+      "flag": "hr",
+      "at": 0.5
+     },
+     {
+      "code": "RS",
+      "flag": "rs",
+      "at": 0.75
+     },
+     {
+      "code": "CZ",
+      "flag": "cz",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 18.87,
+      "lat": 45.77,
+      "label": "LIBERLAND",
+      "at": 0.1
+     },
+     {
+      "lon": 14.42,
+      "lat": 50.09,
+      "label": "PRAGA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "13 ABRIL 2015",
+      "headline": "Nace Liberland",
+      "note5": "Fuente: Vice",
+      "at": {
+       "line": "pre1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Su país",
+     "src": "ANIMACIÓN G24",
+     "who": "vit_jedlicka",
+     "titulo": "LIBERLAND",
+     "filas": [
+      [
+       "Bandera",
+       0.4
+      ],
+      [
+       "Presidente",
+       1.4
+      ],
+      [
+       "Impuestos: si quieres",
+       2.8
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pol",
+   "cam": [
+    18,
+    45.4,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "pol1",
+     "text": "El problema es entrar. La policía croata lo vigila, y hasta detuvo al presidente.",
+     "keys": [
+      "entrar.",
+      "policía",
+      "detuvo",
+      "presidente."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CROACIA",
+    "countries": [
+     {
+      "code": "HR",
+      "flag": "hr",
+      "at": 0.5
+     },
+     {
+      "code": "RS",
+      "flag": "rs",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 18.87,
+      "lat": 45.77,
+      "label": "LIBERLAND",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 2015",
+      "headline": "El presidente, detenido",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "pol1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "liberland",
+     "label": "Llega la policía",
+     "src": "ANIMACIÓN G24",
+     "lancha": 1,
+     "text": "Prohibido pasar"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    17,
+    45,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "Ningún país lo reconoce. ¿Tú te harías ciudadano? Te leo en comentarios.",
+     "keys": [
+      "Ningún",
+      "ciudadano?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LIBERLAND",
+    "countries": [
+     {
+      "code": "HR",
+      "flag": "hr",
+      "at": 0.5
+     },
+     {
+      "code": "RS",
+      "flag": "rs",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 18.87,
+      "lat": 45.77,
+      "label": "LIBERLAND",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te harías ciudadano?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "liberland",
+     "label": "¿Un país de verdad?",
+     "src": "ANIMACIÓN G24",
+     "text": "Reconocido por: nadie"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏴 Encontró un trozo de Europa sin dueño. Clavó una bandera y se hizo presidente.\n\n• Croacia y Serbia discuten su frontera en el Danubio, y un bosque de unos 7 km² quedó sin que nadie lo reclamara\n• En abril de 2015, el político checo Vít Jedlička fundó allí Liberland\n• Croacia vigila la zona y ha detenido a varias personas, también a él\n• No lo reconoce ningún país\n\n¿Te harías ciudadano? 👇\n\nFuentes: Wikipedia, Vice. Caricaturas y animaciones: G24.\n#liberland #fronteras #danubio #geografia #g24",
+ "cover_text": [
+  "CROACIA Y SERBIA",
+  "SE INVENTÓ UN PAÍS",
+  "EN UN TROZO SIN DUEÑO"
+ ],
+ "cover_cast": [
+  {
+   "who": "vit_jedlicka",
+   "x": 540,
+   "gest": "saluda"
+  }
+ ]
+}

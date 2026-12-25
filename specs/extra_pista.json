@@ -1,0 +1,424 @@
+{
+ "name": "extra_pista",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -5,
+    37.5,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En este aeropuerto la gente cruza la pista andando. Y tiene semáforo.",
+     "keys": [
+      "aeropuerto",
+      "pista",
+      "andando.",
+      "semáforo."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.35,
+      "lat": 36.15,
+      "label": "GIBRALTAR",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "pista",
+     "label": "El aeropuerto de Gibraltar",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "sit",
+   "cam": [
+    -5,
+    38,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "sit1",
+     "text": "Es Gibraltar. Es tan pequeño que la pista ocupa todo el paso hacia España.",
+     "keys": [
+      "Gibraltar.",
+      "pequeño",
+      "pista",
+      "España."
+     ]
+    },
+    {
+     "id": "sit2",
+     "text": "Cuando viene un avión, bajan las barreras, como en un paso de tren.",
+     "keys": [
+      "avión,",
+      "barreras,",
+      "tren."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GIBRALTAR",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.35,
+      "lat": 36.15,
+      "label": "GIBRALTAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "GIBRALTAR",
+      "headline": "La pista corta el paso",
+      "note5": "Fuente: Atlas Obscura",
+      "at": {
+       "line": "sit1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "penon",
+     "label": "Gibraltar",
+     "src": "ANIMACIÓN G24",
+     "flag": "gb",
+     "text": "No cabía en otro sitio"
+    },
+    {
+     "scene": "pista",
+     "label": "Barrera bajada",
+     "src": "ANIMACIÓN G24",
+     "text": "Que viene el avión",
+     "at": {
+      "line": "sit2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "tun",
+   "cam": [
+    -5,
+    37.8,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "tun1",
+     "text": "Durante años cruzaron también los coches. Hasta que en dos mil veintitrés abrieron un túnel.",
+     "keys": [
+      "años",
+      "coches.",
+      "2023",
+      "túnel."
+     ],
+     "caption": "Durante años cruzaron también los coches. Hasta que en 2023 abrieron un túnel."
+    }
+   ],
+   "elements": {
+    "pill": "GIBRALTAR",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.35,
+      "lat": 36.15,
+      "label": "GIBRALTAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MARZO 2023",
+      "headline": "Los coches, por debajo",
+      "note5": "Fuente: Gobierno de Gibraltar",
+      "at": {
+       "line": "tun1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El túnel",
+     "src": "ANIMACIÓN G24",
+     "titulo": "TÚNEL KINGSWAY",
+     "sub": "Abierto el 31 de marzo de 2023",
+     "flags": [
+      "gb"
+     ],
+     "sellos": [
+      {
+       "text": "14 AÑOS DE OBRA",
+       "t": 1.8
+      }
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pie",
+   "cam": [
+    -5,
+    38,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "pie1",
+     "text": "Pero a pie o en bici se puede seguir cruzando por arriba, cuando no hay aviones.",
+     "keys": [
+      "pie",
+      "bici",
+      "cruzando",
+      "aviones."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GIBRALTAR",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.35,
+      "lat": 36.15,
+      "label": "GIBRALTAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 2023",
+      "headline": "A pie, por la pista",
+      "note5": "Fuente: British Aviation Group",
+      "at": {
+       "line": "pie1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pista",
+     "label": "Semáforo en verde",
+     "src": "ANIMACIÓN G24",
+     "avion": false,
+     "text": "A pie o en bici"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -5,
+    37.5,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Has cruzado alguna vez? Te leo en comentarios.",
+     "keys": [
+      "cruzado",
+      "vez?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GIBRALTAR",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.35,
+      "lat": 36.15,
+      "label": "GIBRALTAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo has cruzado?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "pista",
+     "label": "¿Tú cruzarías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "✈️ En este aeropuerto la gente cruza la pista andando. Y tiene semáforo.\n\n• En Gibraltar, la pista ocupa todo el paso hacia España\n• Cuando viene un avión, se bajan las barreras, como en un paso a nivel\n• Desde marzo de 2023 los coches van por un túnel, tras más de catorce años de obra\n• A pie, en bici o en patinete se puede seguir cruzando por la pista\n\n¿Lo has cruzado? 👇\n\nFuentes: Gobierno de Gibraltar, British Aviation Group, Atlas Obscura. Caricaturas y animaciones: G24.\n#gibraltar #aeropuerto #avion #curiosidades #g24",
+ "cover_text": [
+  "GIBRALTAR",
+  "SE CRUZA A PIE",
+  "LA PISTA DEL AEROPUERTO"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

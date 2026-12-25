@@ -1,0 +1,443 @@
+{
+ "name": "extra_ensaladilla",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Con Franco, la ensaladilla rusa dejó de ser rusa.",
+     "keys": [
+      "Franco,",
+      "ensaladilla",
+      "dejó",
+      "rusa."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "ensaladilla",
+     "label": "En la carta del bar",
+     "src": "ANIMACIÓN G24",
+     "nombres": [
+      "ENSALADILLA\nRUSA",
+      "ENSALADILLA\nNACIONAL"
+     ],
+     "paso": 1.8
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mot",
+   "cam": [
+    -3.7,
+    39.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "mot1",
+     "text": "Acababa la guerra civil, y lo ruso sonaba a comunismo.",
+     "keys": [
+      "guerra",
+      "ruso",
+      "comunismo."
+     ]
+    },
+    {
+     "id": "mot2",
+     "text": "Así que le pusieron ensaladilla nacional. Y en otros sitios, ensaladilla imperial.",
+     "keys": [
+      "ensaladilla",
+      "nacional.",
+      "ensaladilla",
+      "imperial."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "POSGUERRA",
+      "headline": "Lo ruso sonaba a comunismo",
+      "note5": "Fuente: esdiario",
+      "at": {
+       "line": "mot1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Francisco Franco",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940"
+    },
+    {
+     "scene": "ensaladilla",
+     "label": "Nada de «rusa»",
+     "src": "ANIMACIÓN G24",
+     "who": "camarera",
+     "nombres": [
+      "ENSALADILLA\nRUSA",
+      "ENSALADILLA\nNACIONAL",
+      "ENSALADILLA\nIMPERIAL"
+     ],
+     "paso": 1.5,
+     "at": {
+      "line": "mot2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fil",
+   "cam": [
+    -3.7,
+    39.4,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "fil1",
+     "text": "Y no fue la única. En un cuartel, el filete ruso pasó a ser filete empanado.",
+     "keys": [
+      "única.",
+      "cuartel,",
+      "filete",
+      "empanado."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EN EL CUARTEL",
+      "headline": "Y el filete ruso, también",
+      "note5": "Fuente: Diario de León",
+      "at": {
+       "line": "fil1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "También el filete",
+     "src": "ANIMACIÓN G24",
+     "who": "censor",
+     "titulo": "NUEVA CARTA",
+     "filas": [
+      [
+       "Ensaladilla nacional",
+       0.4
+      ],
+      [
+       "Filete empanado",
+       1.8
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "olv",
+   "cam": [
+    30,
+    52,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "olv1",
+     "text": "La inventó un cocinero en Moscú, hace más de siglo y medio.",
+     "keys": [
+      "cocinero",
+      "Moscú,",
+      "siglo",
+      "medio."
+     ]
+    },
+    {
+     "id": "olv2",
+     "text": "Y el nombre nuevo no cuajó. La gente la siguió llamando rusa.",
+     "keys": [
+      "no",
+      "cuajó.",
+      "gente",
+      "rusa."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MOSCÚ",
+    "countries": [
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.5
+     },
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 37.62,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HACIA 1860",
+      "headline": "Nacida en Moscú",
+      "note5": "Fuente: Gastronosfera",
+      "at": {
+       "line": "olv1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "ensaladilla",
+     "label": "Nacida en Moscú",
+     "src": "ANIMACIÓN G24",
+     "nombres": [
+      "ENSALADA\nOLIVIER"
+     ],
+     "text": "Moscú, hacia 1860"
+    },
+    {
+     "scene": "ensaladilla",
+     "label": "Y volvió su nombre",
+     "src": "ANIMACIÓN G24",
+     "nombres": [
+      "ENSALADILLA\nNACIONAL",
+      "ENSALADILLA\nRUSA"
+     ],
+     "paso": 1.4,
+     "at": {
+      "line": "olv2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú qué le echas a la ensaladilla? Te leo en comentarios.",
+     "keys": [
+      "qué",
+      "ensaladilla?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Tú qué le echas?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "ensaladilla",
+     "label": "¿Con qué la haces tú?",
+     "src": "ANIMACIÓN G24",
+     "nombres": [
+      "ENSALADILLA\nRUSA"
+     ]
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🥗 Con Franco, la ensaladilla rusa dejó de ser rusa.\n\n• Tras la guerra civil, lo ruso sonaba a comunismo\n• Se intentó llamarla «ensaladilla nacional» o «ensaladilla imperial»\n• En un cuartel, hasta el filete ruso pasó a ser «filete empanado»\n• El cambio no cuajó, y volvió a ser rusa. La receta se atribuye a un cocinero de Moscú, hacia 1860\n\n¿Tú qué le echas? 👇\n\nFuentes: esdiario, Diario de León, Gastronosfera, El Corte Inglés. Caricaturas y animaciones: G24.\n#ensaladilla #cocina #franco #historia #g24",
+ "cover_text": [
+  "ESPAÑA, POSGUERRA",
+  "LA ENSALADILLA RUSA",
+  "CAMBIÓ DE NOMBRE"
+ ],
+ "cover_cast": [
+  {
+   "who": "camarera",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}
