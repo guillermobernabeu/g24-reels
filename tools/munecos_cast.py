@@ -1021,3 +1021,12 @@ CAST.update({
         + P("M306,236 L296,110 L352,166 L398,88 L450,156 L502,88 L548,166 L604,110 L594,236 Q450,196 306,236Z", "#efc244") + E(450, 188, 15, 15, "#c8323a", w=6) + E(372, 200, 11, 11, "#3a7ac0", w=5) + E(528, 200, 11, 11, "#3a7ac0", w=5),
         torso=lambda c: suit(c, "#f0c23c", None, "#c8323a") + "".join(P(f"M{x},{700} L{x},1130", stroke="#c8323a", w=26) for x in (360, 420, 480, 540)), manga="#c8323a", puno="#efc244"),
 })
+
+CAST.update({
+    "salome": dict(             # Salome, Madrid 1969: morena, pelo recogido con flequillo, mono turquesa de flecos y collares
+        piel="#eebb96", cara=(124, 132, 106, 40, 582), ojos=(64, 358, 38, 31, 0.08), cejas=(11, -4, "#3a2620"), nariz=(28, 462, 74), boca=(518, 60), iris="#4a3020", labio="#d8505a",
+        pelo_detras=hair([(306, 380), (290, 250), (330, 130), (380, 74), (450, 50), (520, 74), (570, 130), (610, 250), (594, 380)], "#3a2822"),
+        pelo=hair([(312, 420), (292, 290), (320, 170), (450, 112), (580, 170), (608, 290), (588, 420), (574, 316), (548, 262), (450, 284), (352, 262), (326, 316)], "#3a2822", "M350,220 Q440,150 550,220 M400,150 Q450,130 500,150"),
+        torso=lambda c: suit(dict(c), "#3ec0c8", None, "#3ec0c8") + P("M330,650 Q450,860 570,650", stroke="#f4f2ec", w=16) + P("M350,650 Q450,780 550,650", stroke="#f4f2ec", w=12) + "".join(P(f"M{x},{y} L{x},{y + 58}", stroke="#d8f6f6", w=8) for y in (800, 890, 980, 1060) for x in range(290, 630, 30)),
+        manga="#3ec0c8", puno="#d8f6f6"),
+})

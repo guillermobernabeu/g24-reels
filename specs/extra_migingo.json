@@ -1,0 +1,436 @@
+{
+ "name": "extra_migingo",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    34,
+    -4,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Dos países casi se pelean por esta roca. Y es más pequeña que un campo de fútbol.",
+     "keys": [
+      "2",
+      "países",
+      "roca.",
+      "fútbol."
+     ],
+     "caption": "2 países casi se pelean por esta roca. Y es más pequeña que un campo de fútbol."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "KE",
+      "flag": "ke",
+      "at": 0.5
+     },
+     {
+      "code": "UG",
+      "flag": "ug",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 33.94,
+      "lat": -0.88,
+      "label": "MIGINGO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "migingo",
+     "label": "Isla de Migingo",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "don",
+   "cam": [
+    34,
+    -3,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "don1",
+     "text": "Es Migingo, en el lago Victoria. Han llegado a vivir allí unas quinientas personas, casi todas pescadores.",
+     "keys": [
+      "Migingo,",
+      "Victoria.",
+      "500",
+      "pescadores."
+     ],
+     "caption": "Es Migingo, en el lago Victoria. Han llegado a vivir allí unas 500 personas, casi todas pescadores."
+    }
+   ],
+   "elements": {
+    "pill": "LAGO VICTORIA",
+    "countries": [
+     {
+      "code": "KE",
+      "flag": "ke",
+      "at": 0.5
+     },
+     {
+      "code": "UG",
+      "flag": "ug",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 33.94,
+      "lat": -0.88,
+      "label": "MIGINGO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LAGO VICTORIA",
+      "headline": "Quinientas personas en una roca",
+      "note5": "Fuente: The World",
+      "at": {
+       "line": "don1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "migingo",
+     "label": "Todo casetas de chapa",
+     "src": "ANIMACIÓN G24",
+     "text": "2.000 metros cuadrados"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pez",
+   "cam": [
+    34,
+    -3,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "pez1",
+     "text": "¿Por qué ahí? Porque alrededor hay muchísimo pescado, y se vende caro.",
+     "keys": [
+      "¿Por",
+      "muchísimo",
+      "pescado,",
+      "caro."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LAGO VICTORIA",
+    "countries": [
+     {
+      "code": "KE",
+      "flag": "ke",
+      "at": 0.5
+     },
+     {
+      "code": "UG",
+      "flag": "ug",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 33.94,
+      "lat": -0.88,
+      "label": "MIGINGO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "PERCA DEL NILO",
+      "headline": "Rodeada de pescado",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "pez1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "migingo",
+     "label": "El tesoro está debajo",
+     "src": "ANIMACIÓN G24",
+     "pesca": true,
+     "text": "Perca del Nilo"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pel",
+   "cam": [
+    34,
+    -3,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "pel1",
+     "text": "Uganda mandó policías en dos mil cuatro, y Kenia protestó.",
+     "keys": [
+      "Uganda",
+      "policías",
+      "2004,",
+      "Kenia"
+     ],
+     "caption": "Uganda mandó policías en 2004, y Kenia protestó."
+    },
+    {
+     "id": "pel2",
+     "text": "Los mapas dicen que es de Kenia, por quinientos diez metros.",
+     "keys": [
+      "mapas",
+      "Kenia,",
+      "510",
+      "metros."
+     ],
+     "caption": "Los mapas dicen que es de Kenia, por 510 metros."
+    }
+   ],
+   "elements": {
+    "pill": "KENIA Y UGANDA",
+    "countries": [
+     {
+      "code": "KE",
+      "flag": "ke",
+      "at": 0.5
+     },
+     {
+      "code": "UG",
+      "flag": "ug",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 33.94,
+      "lat": -0.88,
+      "label": "MIGINGO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2004",
+      "headline": "Llega la policía",
+      "note5": "Fuente: ISS Africa",
+      "at": {
+       "line": "pel1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "migingo",
+     "label": "Dos banderas",
+     "src": "ANIMACIÓN G24",
+     "policia": [
+      "ug",
+      "ke"
+     ]
+    },
+    {
+     "scene": "lista",
+     "label": "¿De quién es?",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "LOS MAPAS DICEN",
+     "filas": [
+      [
+       "Desde 1926: Kenia",
+       0.4
+      ],
+      [
+       "A 510 metros",
+       1.8
+      ],
+      [
+       "de la frontera",
+       2.2
+      ]
+     ],
+     "at": {
+      "line": "pel2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    34,
+    -4,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Vivirías en una isla así? Te leo en comentarios.",
+     "keys": [
+      "Vivirías",
+      "isla",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MIGINGO",
+    "countries": [
+     {
+      "code": "KE",
+      "flag": "ke",
+      "at": 0.5
+     },
+     {
+      "code": "UG",
+      "flag": "ug",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 33.94,
+      "lat": -0.88,
+      "label": "MIGINGO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Vivirías aquí?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "migingo",
+     "label": "¿Vivirías aquí?",
+     "src": "ANIMACIÓN G24",
+     "pesca": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🐟 Dos países casi se pelean por esta roca. Y es más pequeña que un campo de fútbol.\n\n• Migingo está en el lago Victoria y mide unos 2.000 metros cuadrados\n• En 2009 vivían allí unas 500 personas\n• La razón: las aguas de alrededor están llenas de perca del Nilo\n• Uganda mandó policías en 2004. Los mapas la sitúan en Kenia, a 510 metros de la frontera\n\n¿Vivirías en una isla así? 👇\n\nFuentes: Wikipedia, The World, ISS Africa. Caricaturas y animaciones: G24.\n#kenia #uganda #islas #fronteras #g24",
+ "cover_text": [
+  "KENIA Y UGANDA",
+  "PELEA POR UNA ROCA",
+  "LLENA DE GENTE"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

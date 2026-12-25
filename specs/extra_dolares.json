@@ -1,0 +1,440 @@
+{
+ "name": "extra_dolares",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En mil novecientos cincuenta y nueve, España estuvo a punto de quebrar.",
+     "keys": [
+      "1959,",
+      "España",
+      "punto",
+      "quebrar."
+     ],
+     "caption": "En 1959, España estuvo a punto de quebrar."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "ESPAÑA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "caja",
+     "label": "La caja del Estado",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "aut",
+   "cam": [
+    -3.7,
+    39.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "aut1",
+     "text": "Franco quería que España lo fabricara todo ella sola, sin depender de nadie.",
+     "keys": [
+      "Franco",
+      "todo",
+      "sola,",
+      "nadie."
+     ]
+    },
+    {
+     "id": "aut2",
+     "text": "Pero casi todo lo importante se compraba fuera, en dólares. Y los dólares se acababan.",
+     "keys": [
+      "fuera,",
+      "dólares.",
+      "acababan."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA AUTARQUÍA",
+      "headline": "Todo hecho en casa",
+      "note5": "Fuente: Universidad de Zaragoza",
+      "at": {
+       "line": "aut1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Francisco Franco",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor"
+    },
+    {
+     "scene": "caja",
+     "label": "Se acaban los dólares",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "at": {
+      "line": "aut2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pla",
+   "cam": [
+    -3.7,
+    39.4,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "pla1",
+     "text": "Sus ministros le dijeron que había que abrirse al mundo. A él no le gustaba nada.",
+     "keys": [
+      "ministros",
+      "abrirse",
+      "mundo.",
+      "nada."
+     ]
+    },
+    {
+     "id": "pla2",
+     "text": "Pero al final firmó. Se podía invertir, comprar y vender fuera.",
+     "keys": [
+      "firmó.",
+      "invertir,",
+      "vender",
+      "fuera."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1959",
+      "headline": "Franco no lo veía",
+      "note5": "Fuentes: UCM · Zaragoza",
+      "at": {
+       "line": "pla1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Franco no lo veía claro",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_mayor",
+     "b": "directivo_tv",
+     "na": "Franco",
+     "nb": "Su ministro"
+    },
+    {
+     "scene": "pergamino",
+     "label": "21 de julio de 1959",
+     "src": "ANIMACIÓN G24",
+     "titulo": "NUEVO PLAN",
+     "sub": "El dólar, a 60 pesetas",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "APROBADO",
+       "t": 1.6
+      }
+     ],
+     "at": {
+      "line": "pla2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "efe",
+   "cam": [
+    -3.7,
+    39.4,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "efe1",
+     "text": "Al principio fue duro. Hubo paro, y muchísima gente se marchó a trabajar a otros países.",
+     "keys": [
+      "duro.",
+      "paro,",
+      "marchó",
+      "países."
+     ]
+    },
+    {
+     "id": "efe2",
+     "text": "Después, España creció como nunca.",
+     "keys": [
+      "España",
+      "creció",
+      "nunca."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA EMIGRACIÓN",
+      "headline": "Primero, la maleta",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "efe1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "maletas",
+     "label": "Primero, la maleta",
+     "src": "ANIMACIÓN G24"
+    },
+    {
+     "scene": "caja",
+     "label": "Después, el dinero",
+     "src": "ANIMACIÓN G24",
+     "llena": true,
+     "text": "Vuelven los dólares",
+     "at": {
+      "line": "efe2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Alguien de tu familia se fue a trabajar fuera? Te leo en comentarios.",
+     "keys": [
+      "familia",
+      "fuera?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Alguien de tu familia?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "maletas",
+     "label": "¿Alguien de tu familia?",
+     "src": "ANIMACIÓN G24",
+     "destino": "FUERA"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "💵 En 1959, España estuvo a punto de quebrar.\n\n• La dictadura quería que España lo fabricara todo sola, pero los dólares para comprar fuera se acababan\n• Franco era reticente a cambiar, y sus ministros insistieron\n• El 21 de julio de 1959 se aprobó el Plan de Estabilización, con el dólar a 60 pesetas\n• Primero hubo paro y emigración. Después, un crecimiento enorme\n\n¿Alguien de tu familia se fue a trabajar fuera? 👇\n\nFuentes: Banco de España, UCM, BBVA. Caricaturas y animaciones: G24.\n#historia #españa #economia #franco #g24",
+ "cover_text": [
+  "ESPAÑA, 1959",
+  "SIN DÓLARES",
+  "Y CASI EN QUIEBRA"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_mayor",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

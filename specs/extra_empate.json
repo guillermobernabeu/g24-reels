@@ -1,0 +1,488 @@
+{
+ "name": "extra_empate",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Una Eurovisión la ganaron cuatro países a la vez. Y fue en Madrid.",
+     "keys": [
+      "Eurovisión",
+      "4",
+      "países",
+      "Madrid."
+     ],
+     "caption": "Una Eurovisión la ganaron 4 países a la vez. Y fue en Madrid."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "empate",
+     "label": "Eurovisión 1969",
+     "src": "ANIMACIÓN G24",
+     "filas": [
+      [
+       "España",
+       "es",
+       18
+      ],
+      [
+       "Reino Unido",
+       "gb",
+       18
+      ],
+      [
+       "Países Bajos",
+       "nl",
+       18
+      ],
+      [
+       "Francia",
+       "fr",
+       18
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mad",
+   "cam": [
+    -3.7,
+    39.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "mad1",
+     "text": "España había ganado el año anterior. Así que en mil novecientos sesenta y nueve le tocó organizarla a la dictadura.",
+     "keys": [
+      "ganado",
+      "1969",
+      "organizarla",
+      "dictadura."
+     ],
+     "caption": "España había ganado el año anterior. Así que en 1969 le tocó organizarla a la dictadura."
+    },
+    {
+     "id": "mad2",
+     "text": "Por España salió Salomé, con «Vivo cantando».",
+     "keys": [
+      "Salomé,",
+      "«Vivo",
+      "cantando»."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "TEATRO REAL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "29 MARZO 1969",
+      "headline": "Le toca a Madrid",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "mad1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "La España de Franco",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor"
+    },
+    {
+     "scene": "concurso",
+     "label": "Salomé, por España",
+     "src": "ANIMACIÓN G24",
+     "who": "salome",
+     "canta": true,
+     "at": {
+      "line": "mad2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "aus",
+   "cam": [
+    6,
+    43.6,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "aus1",
+     "text": "Austria no fue. Se dijo que no quería cantar en el país de Franco.",
+     "keys": [
+      "Austria",
+      "no",
+      "cantar",
+      "Franco."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "AUSTRIA",
+    "countries": [
+     {
+      "code": "AT",
+      "flag": "at",
+      "at": 0.5
+     },
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 16.37,
+      "lat": 48.21,
+      "label": "VIENA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "UN RUMOR",
+      "headline": "Austria no va",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "aus1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Austria se queda en casa",
+     "src": "ANIMACIÓN G24",
+     "titulo": "AUSTRIA NO VA",
+     "sello": "RUMOR",
+     "sello_t": 2.2,
+     "tachar": false
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "vot",
+   "cam": [
+    1,
+    45,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "vot1",
+     "text": "Y al contar los votos, empate a dieciocho entre España, Reino Unido, Países Bajos y Francia.",
+     "keys": [
+      "votos,",
+      "empate",
+      "18",
+      "Francia."
+     ],
+     "caption": "Y al contar los votos, empate a 18 entre España, Reino Unido, Países Bajos y Francia."
+    },
+    {
+     "id": "vot2",
+     "text": "Nadie había pensado qué hacer si pasaba eso. Así que ganaron los cuatro.",
+     "keys": [
+      "Nadie",
+      "pensado",
+      "ganaron",
+      "4."
+     ],
+     "caption": "Nadie había pensado qué hacer si pasaba eso. Así que ganaron los 4."
+    }
+   ],
+   "elements": {
+    "pill": "EUROPA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     },
+     {
+      "code": "NL",
+      "flag": "nl",
+      "at": 1.0
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 1.25
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "18 PUNTOS",
+      "headline": "Empate a dieciocho",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "vot1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "empate",
+     "label": "El recuento final",
+     "src": "ANIMACIÓN G24",
+     "filas": [
+      [
+       "España",
+       "es",
+       18
+      ],
+      [
+       "Reino Unido",
+       "gb",
+       18
+      ],
+      [
+       "Países Bajos",
+       "nl",
+       18
+      ],
+      [
+       "Francia",
+       "fr",
+       18
+      ]
+     ],
+     "sello": "¡EMPATE!"
+    },
+    {
+     "scene": "pergamino",
+     "label": "Las normas",
+     "src": "ANIMACIÓN G24",
+     "titulo": "NORMAS",
+     "sub": "¿Qué pasa si hay empate?",
+     "flags": [],
+     "sellos": [
+      {
+       "text": "NO LO PONE",
+       "t": 1.6
+      }
+     ],
+     "at": {
+      "line": "vot2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te sabes la canción de Salomé? Te leo en comentarios.",
+     "keys": [
+      "canción",
+      "Salomé?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te la sabes?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "concurso",
+     "label": "¿Te la sabes?",
+     "src": "ANIMACIÓN G24",
+     "who": "salome",
+     "canta": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎤 Una Eurovisión la ganaron cuatro países a la vez. Y fue en Madrid.\n\n• El 29 de marzo de 1969, la España de Franco organizó el festival en el Teatro Real\n• Austria no participó. Se rumoreó que no quería cantar en una dictadura\n• España, Reino Unido, Países Bajos y Francia empataron a 18 puntos\n• No había ninguna norma para desempatar, así que ganaron los cuatro\n\n¿Te sabes la canción de Salomé? 👇\n\nFuentes: Wikipedia, The World. Caricaturas y animaciones: G24.\n#eurovision #salome #madrid #historia #g24",
+ "cover_text": [
+  "MADRID, 1969",
+  "CUATRO GANADORES",
+  "EN UNA EUROVISIÓN"
+ ],
+ "cover_cast": [
+  {
+   "who": "salome",
+   "x": 540,
+   "gest": "saluda"
+  }
+ ]
+}
