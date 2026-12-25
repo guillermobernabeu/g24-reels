@@ -294,7 +294,7 @@ def corona(it, t, w, h):
 
 
 @functools.lru_cache(None)
-def _nieve(w, h):
+def _nieve(w, h, arb=True):
     im = grad(w, h, (142, 176, 214), (232, 238, 244)).copy()
 
     def f(d, s):
@@ -304,7 +304,7 @@ def _nieve(w, h):
             poly([(x - r, 330), (x, y), (x + r, 330)], (120, 136, 166))
             poly([(x - r * .45, y + (330 - y) * .45), (x, y), (x + r * .45, y + (330 - y) * .45), (x + r * .2, y + (330 - y) * .36), (x, y + (330 - y) * .52), (x - r * .2, y + (330 - y) * .36)], (255, 255, 255))
         poly([(-10, 330), (200, 300), (480, 326), (w + 10, 296), (w + 10, h + 10), (-10, h + 10)], (246, 249, 252))
-        for x, y in ((60, 370), (120, 400), (720, 360), (790, 392)):
+        for x, y in ((60, 370), (120, 400), (720, 360), (790, 392)) if arb else ():
             for j in range(3):
                 poly([(x - 44 + j * 8, y - j * 34), (x, y - 62 - j * 34), (x + 44 - j * 8, y - j * 34)], (58, 104, 86))
         d.rectangle((330 * s, 280 * s, 560 * s, 420 * s), fill=(142, 92, 56), outline=INK, width=6 * s)
@@ -320,7 +320,7 @@ def _nieve(w, h):
 
 def cabana(it, t, w, h):
     """Cabaña en la nieve con bandera que puede cambiar: {"flag", "flag2", "cambia": segundo, "text"}."""
-    im = _nieve(w, h).copy()
+    im = _nieve(w, h, not it.get("sin_arboles")).copy()
     c = it.get("cambia")
     if c and t > c:
         bandera(im, it["flag2"], 640, 430, 96, t, ease((t - c - .2) / .8))

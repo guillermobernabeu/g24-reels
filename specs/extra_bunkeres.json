@@ -1,0 +1,413 @@
+{
+ "name": "extra_bunkeres",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    8.2,
+    47.5,
+    4300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Si mañana cae una bomba nuclear, hay un país con sitio para todos bajo tierra. Suiza.",
+     "keys": [
+      "bomba",
+      "nuclear,",
+      "todos",
+      "Suiza."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.45,
+      "lat": 46.95,
+      "label": "SUIZA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "refugio",
+     "label": "Debajo de la casa",
+     "src": "ANIMACIÓN G24",
+     "text": "Suiza"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ley",
+   "cam": [
+    8.2,
+    47.2,
+    5400
+   ],
+   "lines": [
+    {
+     "id": "ley1",
+     "text": "Desde mil novecientos sesenta y tres, la ley suiza le guarda a cada persona una plaza en un refugio.",
+     "keys": [
+      "1963,",
+      "ley",
+      "plaza",
+      "refugio."
+     ],
+     "caption": "Desde 1963, la ley suiza le guarda a cada persona una plaza en un refugio."
+    },
+    {
+     "id": "ley2",
+     "text": "Un metro cuadrado por cabeza. Y a menos de media hora andando de tu casa.",
+     "keys": [
+      "1",
+      "metro",
+      "media",
+      "hora",
+      "casa."
+     ],
+     "caption": "1 metro cuadrado por cabeza. Y a menos de media hora andando de tu casa."
+    }
+   ],
+   "elements": {
+    "pill": "BERNA",
+    "countries": [
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.45,
+      "lat": 46.95,
+      "label": "BERNA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LEY DE 1963",
+      "headline": "Una plaza para cada persona",
+      "note5": "Fuentes: Swissinfo · BBC Mundo",
+      "at": {
+       "line": "ley1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "La ley de los búnkeres",
+     "src": "ANIMACIÓN G24",
+     "titulo": "LEY DE 1963",
+     "sub": "Una plaza para cada persona",
+     "flags": [
+      "ch"
+     ],
+     "sellos": [
+      {
+       "text": "OBLIGATORIO",
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "scene": "refugio",
+     "label": "Un sitio por persona",
+     "src": "ANIMACIÓN G24",
+     "text": "1 metro cuadrado cada uno",
+     "at": {
+      "line": "ley2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "soldado_suizo",
+     "at": {
+      "line": "ley1",
+      "off": 0.0,
+      "word": "suiza"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Suiza",
+     "role": "Neutral, pero preparada",
+     "until": {
+      "line": "ley2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "num",
+   "cam": [
+    8.2,
+    47.2,
+    6000
+   ],
+   "lines": [
+    {
+     "id": "num1",
+     "text": "Tiene unos trescientos setenta mil búnkeres. Hay más plazas que habitantes.",
+     "keys": [
+      "370.000",
+      "búnkeres.",
+      "plazas",
+      "habitantes."
+     ],
+     "caption": "Tiene unos 370.000 búnkeres. Hay más plazas que habitantes."
+    }
+   ],
+   "elements": {
+    "pill": "SUIZA",
+    "countries": [
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.5
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Sobran plazas",
+      "note5": "Fuente: BBC Mundo",
+      "at": {
+       "line": "num1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Los búnkeres suizos",
+     "src": "ANIMACIÓN G24",
+     "who": "soldado_suizo",
+     "titulo": "SUIZA",
+     "filas": [
+      [
+       "Unos 370.000 refugios",
+       0.5
+      ],
+      [
+       "8,8 millones de vecinos",
+       2.0
+      ],
+      [
+       "Y sobran plazas",
+       3.6
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "uso",
+   "cam": [
+    8.2,
+    47,
+    4700
+   ],
+   "lines": [
+    {
+     "id": "uso1",
+     "text": "Y mientras no hay guerra, muchos los usan de trastero o para guardar el vino.",
+     "keys": [
+      "guerra,",
+      "trastero",
+      "vino."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SUIZA",
+    "countries": [
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.5
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SUIZA",
+      "headline": "De búnker a trastero",
+      "note5": "Fuente: BBC Mundo",
+      "at": {
+       "line": "uso1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "refugio",
+     "label": "Mientras tanto, de trastero",
+     "src": "ANIMACIÓN G24",
+     "gente": false,
+     "text": "Mientras tanto, de trastero"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    8.2,
+    47.5,
+    4000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú dónde te meterías? Te leo en comentarios.",
+     "keys": [
+      "dónde",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SUIZA",
+    "countries": [
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.5
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Dónde te meterías tú?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "refugio",
+     "label": "Debajo de la casa",
+     "src": "ANIMACIÓN G24",
+     "text": "¿Y tú?"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🇨🇭 Si mañana cae una bomba nuclear, hay un país con sitio para todos bajo tierra.\n\n• Desde 1963, la ley suiza garantiza a cada persona una plaza en un refugio\n• 1 metro cuadrado por cabeza, a menos de media hora andando de casa\n• Hay unos 370.000 búnkeres y más plazas que habitantes\n• Mientras tanto, muchos los usan de trastero\n\n¿Tú dónde te meterías? 👇\n\nFuentes: Swissinfo, BBC Mundo. Animaciones: G24.\n#suiza #bunker #geopolitica #curiosidades #g24",
+ "cover_text": [
+  "SUIZA",
+  "UN BÚNKER",
+  "PARA CADA VECINO"
+ ],
+ "cover_cast": [
+  {
+   "who": "soldado_suizo",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

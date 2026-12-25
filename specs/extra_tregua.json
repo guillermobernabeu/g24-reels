@@ -1,0 +1,498 @@
+{
+ "name": "extra_tregua",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    4,
+    50.5,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Una Navidad, los soldados pararon la guerra ellos solos. Para cantar villancicos con el enemigo.",
+     "keys": [
+      "Navidad,",
+      "pararon",
+      "guerra",
+      "villancicos",
+      "enemigo."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.89,
+      "lat": 50.85,
+      "label": "IPRÉS",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "tregua",
+     "label": "Navidad de 1914",
+     "src": "ANIMACIÓN G24",
+     "fase": "canto"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "can",
+   "cam": [
+    4.5,
+    50.5,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "can1",
+     "text": "Era mil novecientos catorce, en la Primera Guerra Mundial. En Nochebuena, los alemanes pusieron arbolitos en sus trincheras y empezaron a cantar.",
+     "keys": [
+      "1914,",
+      "Nochebuena,",
+      "alemanes",
+      "arbolitos",
+      "cantar."
+     ],
+     "caption": "Era 1914, en la Primera Guerra Mundial. En Nochebuena, los alemanes pusieron arbolitos en sus trincheras y empezaron a cantar."
+    },
+    {
+     "id": "can2",
+     "text": "Y desde el otro lado, los británicos les contestaron cantando.",
+     "keys": [
+      "británicos",
+      "contestaron",
+      "cantando."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "IPRÉS, BÉLGICA",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.89,
+      "lat": 50.85,
+      "label": "IPRÉS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "24 DIC 1914",
+      "headline": "Noche de paz en las trincheras",
+      "note5": "Fuentes: Deutsche Welle · BBC",
+      "at": {
+       "line": "can1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tregua",
+     "label": "Las trincheras alemanas",
+     "src": "ANIMACIÓN G24",
+     "fase": "canto",
+     "a": "",
+     "text": "Nochebuena de 1914"
+    },
+    {
+     "scene": "tregua",
+     "label": "Los dos bandos cantan",
+     "src": "ANIMACIÓN G24",
+     "fase": "canto",
+     "text": "Noche de paz",
+     "at": {
+      "line": "can2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "soldado_de14",
+     "at": {
+      "line": "can1",
+      "off": 0.0,
+      "word": "alemanes"
+     },
+     "side": "der",
+     "gest": "brazos",
+     "name": "Los alemanes",
+     "role": "Frente occidental",
+     "until": {
+      "line": "can2",
+      "off": 0.0
+     }
+    },
+    {
+     "who": "soldado_uk14",
+     "at": {
+      "line": "can2",
+      "off": 0.0,
+      "word": "británicos"
+     },
+     "side": "der",
+     "gest": "saluda",
+     "name": "Los británicos",
+     "role": "Frente occidental"
+    }
+   ]
+  },
+  {
+   "id": "reg",
+   "cam": [
+    3.5,
+    50.6,
+    4300
+   ],
+   "lines": [
+    {
+     "id": "reg1",
+     "text": "Salieron sin armas y se dieron la mano. Se regalaron comida, tabaco y botones.",
+     "keys": [
+      "armas",
+      "mano.",
+      "comida,",
+      "tabaco"
+     ]
+    },
+    {
+     "id": "reg2",
+     "text": "Algunos hasta jugaron al fútbol. Dicen que participaron unos cien mil soldados.",
+     "keys": [
+      "fútbol.",
+      "100.000",
+      "soldados."
+     ],
+     "caption": "Algunos hasta jugaron al fútbol. Dicen que participaron unos 100.000 soldados."
+    }
+   ],
+   "elements": {
+    "pill": "IPRÉS, BÉLGICA",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.89,
+      "lat": 50.85,
+      "label": "IPRÉS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "25 DIC 1914",
+      "headline": "Regalos entre enemigos",
+      "note5": "Fuentes: Deutsche Welle · El Orden Mundial",
+      "at": {
+       "line": "reg1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tregua",
+     "label": "Los regalos",
+     "src": "ANIMACIÓN G24",
+     "fase": "regalos",
+     "text": "Tierra de nadie"
+    },
+    {
+     "scene": "tregua",
+     "label": "El balón",
+     "src": "ANIMACIÓN G24",
+     "fase": "balon",
+     "at": {
+      "line": "reg2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    5,
+    49.5,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Nadie se lo había ordenado. A los pocos días volvieron los disparos, y la guerra duró casi cuatro años más.",
+     "keys": [
+      "Nadie",
+      "disparos,",
+      "4",
+      "años"
+     ],
+     "caption": "Nadie se lo había ordenado. A los pocos días volvieron los disparos, y la guerra duró casi 4 años más."
+    }
+   ],
+   "elements": {
+    "pill": "FRENTE OCCIDENTAL",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 1.0
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 1.25
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.89,
+      "lat": 50.85,
+      "label": "IPRÉS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1914-1918",
+      "headline": "La guerra siguió casi 4 años",
+      "note5": "Fuentes: El Orden Mundial · Billiken",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tregua",
+     "label": "Se acaba la tregua",
+     "src": "ANIMACIÓN G24",
+     "fase": "regalos",
+     "a": "soldado_uk14",
+     "b": "soldado_de14"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    4,
+    50.5,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿A quién le darías tú una tregua hoy? Te leo en comentarios.",
+     "keys": [
+      "tregua",
+      "hoy?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "IPRÉS, BÉLGICA",
+    "countries": [
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.89,
+      "lat": 50.85,
+      "label": "IPRÉS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿A quién le darías una tregua?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "tregua",
+     "label": "Navidad de 1914",
+     "src": "ANIMACIÓN G24",
+     "fase": "canto"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎄 Una Navidad, los soldados pararon la guerra ellos solos.\n\n• Nochebuena de 1914, Primera Guerra Mundial, cerca de Iprés, en Bélgica\n• Los alemanes empezaron a cantar villancicos y los británicos les contestaron\n• Salieron de las trincheras sin armas y se intercambiaron regalos\n• Se calcula que participaron unos 100.000 soldados. Nadie se lo había ordenado\n\n¿A quién le darías una tregua hoy? 👇\n\nFuentes: Deutsche Welle, El Orden Mundial, BBC. Animaciones: G24.\n#navidad #historia #primeraguerramundial #paz #g24",
+ "cover_text": [
+  "NAVIDAD DE 1914",
+  "PARARON LA GUERRA",
+  "PARA CANTAR"
+ ],
+ "cover_cast": [
+  {
+   "who": "soldado_uk14",
+   "x": 310,
+   "gest": "saluda"
+  },
+  {
+   "who": "soldado_de14",
+   "x": 770,
+   "gest": "brazos"
+  }
+ ],
+ "voz": "lucia"
+}

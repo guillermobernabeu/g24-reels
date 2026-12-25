@@ -1,0 +1,405 @@
+{
+ "name": "extra_seiscientos",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3,
+    41,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este coche costaba una fortuna, medía tres metros, y había que esperar hasta dos años para tenerlo.",
+     "keys": [
+      "coche",
+      "fortuna,",
+      "3",
+      "2",
+      "años"
+     ],
+     "caption": "Este coche costaba una fortuna, medía 3 metros, y había que esperar hasta 2 años para tenerlo."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "seiscientos",
+     "label": "El Seiscientos",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "nac",
+   "cam": [
+    0,
+    41,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "nac1",
+     "text": "El Seiscientos salió a la venta en mil novecientos cincuenta y siete, en plena dictadura de Franco.",
+     "keys": [
+      "Seiscientos",
+      "1957,",
+      "Franco."
+     ],
+     "caption": "El 600 salió a la venta en 1957, en plena dictadura de Franco."
+    },
+    {
+     "id": "nac2",
+     "text": "Costaba unas sesenta y cinco mil pesetas. Y solo para apuntarte tenías que dejar veinte mil.",
+     "keys": [
+      "65.000",
+      "pesetas.",
+      "20.000."
+     ],
+     "caption": "Costaba unas 65.000 pesetas. Y solo para apuntarte tenías que dejar 20.000."
+    }
+   ],
+   "elements": {
+    "pill": "BARCELONA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "27 JUN 1957",
+      "headline": "Nace el Seiscientos",
+      "note5": "Fuente: Autofácil",
+      "at": {
+       "line": "nac1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "seiscientos",
+     "label": "Sale a la venta",
+     "src": "ANIMACIÓN G24",
+     "text": "Junio de 1957"
+    },
+    {
+     "scene": "lista",
+     "label": "El precio",
+     "src": "ANIMACIÓN G24",
+     "who": "directivo_tv",
+     "titulo": "PARA TENERLO",
+     "filas": [
+      [
+       "Unas 65.000 pesetas",
+       0.4
+      ],
+      [
+       "20.000 por adelantado",
+       2.4
+      ]
+     ],
+     "at": {
+      "line": "nac2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "franco_mayor",
+     "at": {
+      "line": "nac1",
+      "off": 0.0,
+      "word": "Franco."
+     },
+     "side": "der",
+     "gest": "senala",
+     "name": "Francisco Franco",
+     "role": "Dictador de España",
+     "until": {
+      "line": "nac2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "esp",
+   "cam": [
+    -3,
+    41,
+    3460
+   ],
+   "lines": [
+    {
+     "id": "esp1",
+     "text": "Lo quería todo el mundo, y la fábrica no daba abasto. Se apuntaron treinta mil personas.",
+     "keys": [
+      "mundo,",
+      "fábrica",
+      "30.000"
+     ],
+     "caption": "Lo quería todo el mundo, y la fábrica no daba abasto. Se apuntaron 30.000 personas."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1957-1960",
+      "headline": "Todo el mundo quiere uno",
+      "note5": "Fuentes: Tinsa · Mapfre",
+      "at": {
+       "line": "esp1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "seiscientos",
+     "label": "La lista de espera",
+     "src": "ANIMACIÓN G24",
+     "fase": "cola",
+     "text": "Hasta 2 años de espera"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cam",
+   "cam": [
+    -2,
+    39.5,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "cam1",
+     "text": "Pero cuando llegaba, cabían los padres, los hijos, la abuela y las maletas. Y muchos vieron el mar por primera vez.",
+     "keys": [
+      "padres,",
+      "hijos,",
+      "abuela",
+      "maletas.",
+      "mar"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS 60",
+      "headline": "Toda la familia dentro",
+      "note5": "Fuente: Mapfre",
+      "at": {
+       "line": "cam1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "seiscientos",
+     "label": "Las primeras vacaciones",
+     "src": "ANIMACIÓN G24",
+     "text": "Rumbo a la playa"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3,
+    41,
+    3100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Hubo un Seiscientos en tu casa? Te leo en comentarios.",
+     "keys": [
+      "Seiscientos",
+      "casa?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Hubo un 600 en tu casa?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "seiscientos",
+     "label": "El Seiscientos",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚗 Costaba una fortuna, medía 3 metros y había que esperar hasta 2 años.\n\n• El Seat 600 salió a la venta el 27 de junio de 1957\n• Costaba unas 65.000 pesetas (hay fuentes que dicen 70.000) y para apuntarse había que adelantar 20.000\n• Llegó a haber 30.000 personas en lista de espera\n• Fue el primer coche de muchísimas familias\n\n¿Hubo un 600 en tu casa? 👇\n\nFuentes: Tinsa, Autofácil, Mapfre. Animaciones: G24.\n#seat600 #españa #historia #nostalgia #g24",
+ "cover_text": [
+  "EL COCHE QUE",
+  "CAMBIÓ ESPAÑA",
+  "CON 2 AÑOS DE ESPERA"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_mayor",
+   "x": 540,
+   "gest": "senala"
+  }
+ ]
+}

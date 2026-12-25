@@ -1,0 +1,475 @@
+{
+ "name": "extra_evita",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -28,
+    8,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Cuando España pasaba hambre, el pan llegó en barco. Desde Argentina, y con Evita.",
+     "keys": [
+      "España",
+      "hambre,",
+      "pan",
+      "Argentina,",
+      "Evita."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "AR",
+      "flag": "ar",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     },
+     {
+      "lon": -58.38,
+      "lat": -34.6,
+      "label": "BUENOS AIRES",
+      "at": 0.9
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "sacos",
+     "label": "Los barcos argentinos",
+     "src": "ANIMACIÓN G24",
+     "text": "Trigo argentino"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "sol",
+   "cam": [
+    -3.7,
+    41,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "sol1",
+     "text": "Después de la guerra mundial, casi nadie quería tratos con Franco. Los embajadores se habían ido.",
+     "keys": [
+      "guerra",
+      "nadie",
+      "Franco.",
+      "embajadores"
+     ]
+    },
+    {
+     "id": "sol2",
+     "text": "Pero Argentina sí. Su presidente, Perón, prometió cuatrocientas mil toneladas de trigo en un año.",
+     "keys": [
+      "Argentina",
+      "Perón,",
+      "400.000",
+      "trigo"
+     ],
+     "caption": "Pero Argentina sí. Su presidente, Perón, prometió 400.000 toneladas de trigo en un año."
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1946",
+      "headline": "España se queda sola",
+      "note5": "Fuentes: Canal 26 · ABC Color",
+      "at": {
+       "line": "sol1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "puerta",
+     "label": "Los embajadores se van",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940"
+    },
+    {
+     "scene": "duo",
+     "label": "El acuerdo",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_1940",
+     "b": "juan_peron",
+     "na": "Franco",
+     "nb": "Perón",
+     "fondo": "congreso",
+     "at": {
+      "line": "sol2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "vis",
+   "cam": [
+    -3.7,
+    40.8,
+    3460
+   ],
+   "lines": [
+    {
+     "id": "vis1",
+     "text": "Franco invitó a Perón, pero vino su mujer. Eva Perón tenía veintiocho años.",
+     "keys": [
+      "Franco",
+      "Perón,",
+      "Eva",
+      "28"
+     ],
+     "caption": "Franco invitó a Perón, pero vino su mujer. Eva Perón tenía 28 años."
+    },
+    {
+     "id": "vis2",
+     "text": "La gente llenó las calles para verla. Franco le puso una de las medallas más altas del país.",
+     "keys": [
+      "calles",
+      "Franco",
+      "medallas"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUN 1947",
+      "headline": "Viene Evita",
+      "note5": "Fuentes: LM Neuquén · ABC Color",
+      "at": {
+       "line": "vis1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Eva Perón, 1947",
+     "src": "ANIMACIÓN G24",
+     "who": "eva_peron",
+     "fondo": "ar"
+    },
+    {
+     "scene": "marcha",
+     "label": "Las calles llenas",
+     "src": "ANIMACIÓN G24",
+     "flag": "ar",
+     "fondo": "ciudad",
+     "text": "Junio de 1947",
+     "at": {
+      "line": "vis2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "eva_peron",
+     "at": {
+      "line": "vis1",
+      "off": 0.0,
+      "word": "Eva"
+     },
+     "side": "der",
+     "gest": "saluda",
+     "name": "Eva Perón",
+     "role": "Primera dama de Argentina",
+     "until": {
+      "line": "vis2",
+      "off": 0.0
+     }
+    },
+    {
+     "who": "franco_1940",
+     "at": {
+      "line": "vis2",
+      "off": 0.0,
+      "word": "Franco"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Francisco Franco",
+     "role": "Dictador de España"
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -20,
+    15,
+    1200
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Aquel trigo quitó mucha hambre. Y también ayudó a Franco a seguir en el poder.",
+     "keys": [
+      "trigo",
+      "hambre.",
+      "Franco",
+      "poder."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "AR",
+      "flag": "ar",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": -58.38,
+      "lat": -34.6,
+      "label": "BUENOS AIRES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1947-1948",
+      "headline": "Pan para la gente, aire para Franco",
+      "note5": "Fuente: ABC Color",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "sacos",
+     "label": "El trigo",
+     "src": "ANIMACIÓN G24",
+     "text": "Comida para España"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -28,
+    8,
+    1050
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te lo contaron en casa? Te leo en comentarios.",
+     "keys": [
+      "casa?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "AR",
+      "flag": "ar",
+      "at": 0.75
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te contaron esta historia?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Evita y Franco",
+     "src": "ANIMACIÓN G24",
+     "a": "eva_peron",
+     "b": "franco_1940",
+     "na": "Evita",
+     "nb": "Franco",
+     "fondo": "congreso"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🌾 Cuando España pasaba hambre, el pan llegó en barco desde Argentina.\n\n• Tras la guerra mundial, casi nadie quería tratos con Franco\n• Perón prometió 400.000 toneladas de trigo para 1947\n• Franco invitó a Perón, pero vino su mujer, Eva Perón, en junio de 1947\n• El trigo alivió el hambre y también ayudó a Franco a seguir en el poder\n\n¿Te lo contaron en casa? 👇\n\nFuentes: Canal 26, LM Neuquén, ABC Color. Caricaturas y animaciones: G24.\n#evita #franco #argentina #historia #g24",
+ "cover_text": [
+  "ESPAÑA, 1947",
+  "EVITA TRAJO EL PAN",
+  "A LA ESPAÑA DE FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "eva_peron",
+   "x": 310,
+   "gest": "saluda"
+  },
+  {
+   "who": "franco_1940",
+   "x": 770,
+   "gest": "explica"
+  }
+ ]
+}

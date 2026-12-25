@@ -1,0 +1,561 @@
+{
+ "name": "extra_maletin",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    0,
+    41,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Un maletín encontrado en Huelva engañó a Hitler y cambió la Segunda Guerra Mundial.",
+     "keys": [
+      "maletín",
+      "Huelva",
+      "Hitler",
+      "Guerra"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.95,
+      "lat": 37.26,
+      "label": "HUELVA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "maletin",
+     "label": "La playa",
+     "src": "ANIMACIÓN G24",
+     "text": "Huelva, 1943"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hal",
+   "cam": [
+    -6,
+    38.8,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "hal1",
+     "text": "Un pescador encontró en el mar el cuerpo de un militar británico. Llevaba un maletín atado.",
+     "keys": [
+      "pescador",
+      "militar",
+      "británico.",
+      "maletín"
+     ]
+    },
+    {
+     "id": "hal2",
+     "text": "Dentro había cartas secretas. Decían que los aliados iban a atacar Grecia y Cerdeña.",
+     "keys": [
+      "cartas",
+      "secretas.",
+      "Grecia",
+      "Cerdeña."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "HUELVA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.95,
+      "lat": 37.26,
+      "label": "HUELVA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "30 ABR 1943",
+      "headline": "Aparece un oficial británico",
+      "note5": "Fuentes: Wikipedia · Hosteltur",
+      "at": {
+       "line": "hal1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "maletin",
+     "label": "Costa de Huelva",
+     "src": "ANIMACIÓN G24",
+     "text": "30 de abril de 1943"
+    },
+    {
+     "scene": "maletin",
+     "label": "Los papeles secretos",
+     "src": "ANIMACIÓN G24",
+     "abre": 0.6,
+     "at": {
+      "line": "hal2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "men",
+   "cam": [
+    0,
+    45,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "men1",
+     "text": "Pero todo era mentira. Los espías británicos se inventaron a ese oficial, y dejaron el cuerpo allí a propósito.",
+     "keys": [
+      "mentira.",
+      "espías",
+      "inventaron",
+      "propósito."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LONDRES",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.13,
+      "lat": 51.51,
+      "label": "LONDRES",
+      "at": 0.1
+     },
+     {
+      "lon": -6.95,
+      "lat": 37.26,
+      "label": "HUELVA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LONDRES",
+      "headline": "Todo era un montaje británico",
+      "note5": "Fuentes: BBC · Wikipedia",
+      "at": {
+       "line": "men1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Una identidad falsa",
+     "src": "ANIMACIÓN G24",
+     "titulo": "WILLIAM MARTIN",
+     "sub": "Oficial de los Marines Reales",
+     "flags": [
+      "gb"
+     ],
+     "sellos": [
+      {
+       "text": "INVENTADO",
+       "t": 1.6
+      }
+     ]
+    }
+   ],
+   "cast": [
+    {
+     "who": "marino_uk",
+     "at": {
+      "line": "men1",
+      "off": 0.0,
+      "word": "británicos"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "La inteligencia británica",
+     "role": "Operación Mincemeat"
+    }
+   ]
+  },
+  {
+   "id": "pic",
+   "cam": [
+    12,
+    41,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "pic1",
+     "text": "Las cartas llegaron a los alemanes, y Hitler mandó tropas a Grecia.",
+     "keys": [
+      "alemanes,",
+      "Hitler",
+      "Grecia."
+     ]
+    },
+    {
+     "id": "pic2",
+     "text": "Los aliados desembarcaron en Sicilia.",
+     "keys": [
+      "aliados",
+      "Sicilia."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MEDITERRÁNEO",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "GR",
+      "flag": "gr",
+      "at": 0.75
+     },
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 22.5,
+      "lat": 38.5,
+      "label": "GRECIA",
+      "at": 0.1
+     },
+     {
+      "lon": 14.0,
+      "lat": 37.5,
+      "label": "SICILIA",
+      "at": {
+       "line": "pic2",
+       "off": 0.0
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1943",
+      "headline": "Hitler mira al sitio equivocado",
+      "note5": "Fuentes: Mental Floss · BBC",
+      "at": {
+       "line": "pic1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Adolf Hitler",
+     "src": "ANIMACIÓN G24",
+     "who": "adolf_hitler",
+     "fondo": "de"
+    },
+    {
+     "scene": "barcos",
+     "label": "El desembarco",
+     "src": "ANIMACIÓN G24",
+     "flag": "gb",
+     "tierra": "arena",
+     "at": {
+      "line": "pic2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "adolf_hitler",
+     "at": {
+      "line": "pic1",
+      "off": 0.0,
+      "word": "Hitler"
+     },
+     "side": "der",
+     "gest": "duda",
+     "name": "Adolf Hitler",
+     "role": "Dictador de Alemania",
+     "until": {
+      "line": "pic2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -6,
+    38.8,
+    3900
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "El hombre era en realidad un galés sin hogar, Glyndwr Michael. Sigue enterrado en Huelva, con los dos nombres.",
+     "keys": [
+      "galés",
+      "Michael.",
+      "Huelva,"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "HUELVA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.95,
+      "lat": 37.26,
+      "label": "HUELVA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HUELVA",
+      "headline": "Su nombre se supo en 1996",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Su nombre de verdad",
+     "src": "ANIMACIÓN G24",
+     "titulo": "GLYNDWR MICHAEL",
+     "sub": "Cementerio de la Soledad, Huelva",
+     "flags": [
+      "gb",
+      "es"
+     ],
+     "sellos": []
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    0,
+    41,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías esta historia? Te leo en comentarios.",
+     "keys": [
+      "Conocías",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "HUELVA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.95,
+      "lat": 37.26,
+      "label": "HUELVA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Conocías esta historia?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "maletin",
+     "label": "El maletín de Huelva",
+     "src": "ANIMACIÓN G24",
+     "abre": 0.4
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "💼 Un maletín encontrado en Huelva engañó a Hitler.\n\n• El 30 de abril de 1943, un pescador encontró el cuerpo de un militar británico con un maletín\n• Las cartas decían que los aliados atacarían Grecia y Cerdeña. Era un montaje de los espías británicos\n• Hitler movió tropas a Grecia y los aliados desembarcaron en Sicilia\n• El hombre era Glyndwr Michael, un galés sin hogar. Está enterrado en Huelva\n\n¿Conocías esta historia? 👇\n\nFuentes: BBC, Wikipedia, Mental Floss, Hosteltur. Caricaturas y animaciones: G24.\n#huelva #historia #segundaguerramundial #espias #g24",
+ "cover_text": [
+  "EL MALETÍN",
+  "DE HUELVA",
+  "QUE ENGAÑÓ A HITLER"
+ ],
+ "cover_cast": [
+  {
+   "who": "marino_uk",
+   "x": 310,
+   "gest": "explica"
+  },
+  {
+   "who": "adolf_hitler",
+   "x": 770,
+   "gest": "duda"
+  }
+ ]
+}

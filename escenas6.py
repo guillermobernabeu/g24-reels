@@ -5,6 +5,7 @@ hotel        hotel cortado por una frontera              {"a": "fr", "b": "ch", 
 selva        soldado escondido entre las hojas           {"who", "folletos": bool, "text"}
 refresco     cinta de fábrica con botellas y cajas       {"color": (r,g,b), "vacia": bool, "ingredientes": [..], "text"}
 fichas       monedas de plástico de formas distintas     {"text"}
+tregua       tierra de nadie nevada, de noche o de día  {"fase": "canto|regalos|balon", "a", "b", "text"}
 kuriles      cuatro islas entre dos banderas             {"dos": bool, "text"}
 """
 import functools, math
@@ -231,5 +232,58 @@ def kuriles(it, t, w, h):
     return im
 
 
-for _n in ("laboratorio", "hotel", "selva", "refresco", "fichas", "kuriles"):
+@functools.lru_cache(None)
+def _nadie(w, h, dia):
+    im = grad(w, h, (150, 184, 212) if dia else (16, 22, 52), (232, 238, 242) if dia else (70, 78, 124)).copy()
+
+    def f(d, s):
+        p, R, E = _tr(s, d)
+        if not dia:
+            for i in range(60):
+                x, y = (i * i * 137 + i * 61) % w, (i * i * 53 + i * 29) % 230; r = 1.5 + i % 3 * .7
+                d.ellipse(((x - r) * s, (y - r) * s, (x + r) * s, (y + r) * s), fill=(246, 240, 214))
+        c = (244, 248, 252) if dia else (190, 204, 232)
+        p([(-10, 300), (160, 262), (420, 292), (660, 256), (w + 10, 290), (w + 10, h + 10), (-10, h + 10)], c)
+        for x in (300, 420, 540):                             # estacas y alambre
+            d.line((x * s, 262 * s, (x + 6) * s, 326 * s), fill=INK, width=int(9 * s))
+        d.line([(230 * s, 296 * s), (300 * s, 278 * s), (420 * s, 290 * s), (540 * s, 276 * s), (620 * s, 296 * s)], fill=(90, 84, 92), width=int(4 * s))
+        for x0 in (-20, 620):                                 # sacos terreros
+            for j in range(3):
+                for i in range(4 - j):
+                    x = x0 + i * 64 + j * 32; y = 352 - j * 30
+                    d.rounded_rectangle((x * s, y * s, (x + 66) * s, (y + 34) * s), int(14 * s), fill=(176, 152, 112) if dia else (120, 108, 104), outline=INK, width=int(5 * s))
+        d.line((0, 386 * s, w * s, 386 * s), fill=(206, 216, 228) if dia else (160, 176, 210), width=int(5 * s))
+    l = S(w, h, f); im.paste(l, (0, 0), l)
+    return im
+
+
+def tregua(it, t, w, h):
+    fase = it.get("fase", "canto"); im = _nadie(w, h, fase != "canto").copy(); d = ImageDraw.Draw(im)
+    if fase == "canto":                                       # arbolitos con velas sobre las trincheras
+        for x in (36, 128, 690, 790):
+            for j in range(3): d.polygon([(x - 36 + j * 8, 292 - j * 26), (x, 246 - j * 26), (x + 36 - j * 8, 292 - j * 26)], fill=(40, 96, 68), outline=INK, width=4)
+            for k, (a, b) in enumerate(((-20, 284), (14, 272), (-8, 248), (10, 228))):
+                r = 5 + 2 * math.sin(t * 6 + k + x); d.ellipse((x + a - r, b - r, x + a + r, b + r), fill=(255, 216, 96), outline=(210, 120, 40), width=2)
+    n = it.get("a", "soldado_uk14"), it.get("b", "soldado_de14")
+    g = {"canto": ("brazos", "explica"), "regalos": ("senala", "senala"), "balon": ("brazos", "saluda")}[fase]
+    if n[0]: mu.draw(im, n[0], 226, h + 8, h * .82, t + .3, gest=g[0], talk=t % 3 < 2, seed=1)
+    if n[1]: mu.draw(im, n[1], 614, h + 8, h * .82, t + .1, gest=g[1], talk=t % 3 > 1, seed=2)
+    d = ImageDraw.Draw(im)
+    if fase == "canto":
+        for i in range(5):                                    # notas musicales
+            a = (t * .28 + i / 5) % 1; x = 300 + i * 60 + 16 * math.sin(t * 2 + i); y = 260 - 210 * a
+            d.ellipse((x - 12, y - 8, x + 8, y + 8), fill=(255, 232, 150), outline=INK, width=3); d.line((x + 7, y, x + 7, y - 38), fill=(255, 232, 150), width=6); d.line((x + 7, y - 38, x + 24, y - 28), fill=(255, 232, 150), width=6)
+    elif fase == "regalos":                                   # el regalo va y viene
+        u = .5 - .5 * math.cos(t * 1.6); x = 340 + 160 * u; y = 350 - 40 * math.sin(math.pi * u)
+        d.rectangle((x - 34, y - 28, x + 34, y + 30), fill=(200, 52, 56), outline=INK, width=6); d.rectangle((x - 7, y - 28, x + 7, y + 30), fill=(250, 220, 120)); d.ellipse((x - 26, y - 50, x, y - 26), fill=(250, 220, 120), outline=INK, width=4); d.ellipse((x, y - 50, x + 26, y - 26), fill=(250, 220, 120), outline=INK, width=4)
+    else:
+        u = .5 - .5 * math.cos(t * 2.2); x = 320 + 200 * u; y = 456 - 110 * abs(math.sin(t * 2.2)); r = 26
+        d.ellipse((320 + 200 * u - 24, 470, 320 + 200 * u + 24, 482), fill=(190, 202, 216)); d.ellipse((x - r, y - r, x + r, y + r), fill=(164, 100, 58), outline=INK, width=6); d.arc((x - r + 6, y - r - 10, x + r - 6, y + 8), 20, 160, fill=INK, width=4); d.arc((x - r + 6, y - 8, x + r - 6, y + r + 10), 200, 340, fill=INK, width=4)
+    for i in range(36):
+        x = (i * 97 + 22 * math.sin(t + i) - t * 20) % w; y = (i * 61 + t * (46 + i % 5 * 12)) % h; r = 3 + i % 2; d.ellipse((x - r, y - r, x + r, y + r), fill=(255, 255, 255))
+    if it.get("text"): tag(im, w / 2, 40, it["text"], ease((t - .7) / .3))
+    return im
+
+
+for _n in ("tregua", "laboratorio", "hotel", "selva", "refresco", "fichas", "kuriles"):
     es.SC[_n] = globals()[_n]

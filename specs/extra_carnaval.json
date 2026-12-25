@@ -1,0 +1,471 @@
+{
+ "name": "extra_carnaval",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -5,
+    39.5,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Franco prohibió el carnaval cuarenta años. Pero en Cádiz le buscaron la vuelta.",
+     "keys": [
+      "Franco",
+      "prohibió",
+      "carnaval",
+      "40",
+      "Cádiz"
+     ],
+     "caption": "Franco prohibió el carnaval 40 años. Pero en Cádiz le buscaron la vuelta."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.29,
+      "lat": 36.53,
+      "label": "CÁDIZ",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "coplas",
+     "label": "El carnaval",
+     "src": "ANIMACIÓN G24",
+     "sello": "PROHIBIDO",
+     "sello_t": 1.0
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pro",
+   "cam": [
+    -4,
+    40,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "pro1",
+     "text": "En plena Guerra Civil, en mil novecientos treinta y siete, el bando de Franco suspendió el carnaval.",
+     "keys": [
+      "Guerra",
+      "1937,",
+      "Franco",
+      "carnaval."
+     ],
+     "caption": "En plena Guerra Civil, en 1937, el bando de Franco suspendió el carnaval."
+    },
+    {
+     "id": "pro2",
+     "text": "Máscaras, coplas y burlas al que manda no le hacían ninguna gracia.",
+     "keys": [
+      "Máscaras,",
+      "burlas",
+      "gracia."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.29,
+      "lat": 36.53,
+      "label": "CÁDIZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "3 FEB 1937",
+      "headline": "Una orden acaba con la fiesta",
+      "note5": "Fuente: Xataka",
+      "at": {
+       "line": "pro1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "La orden de 1937",
+     "src": "ANIMACIÓN G24",
+     "titulo": "SIN CARNAVAL",
+     "sub": "3 de febrero de 1937",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "PROHIBIDO",
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "scene": "atril",
+     "label": "Francisco Franco",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "fondo": "es",
+     "at": {
+      "line": "pro2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "franco_1940",
+     "at": {
+      "line": "pro1",
+      "off": 0.0,
+      "word": "Franco"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Francisco Franco",
+     "role": "Dictador de España",
+     "until": {
+      "line": "pro2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "cad",
+   "cam": [
+    -5.8,
+    37.8,
+    4300
+   ],
+   "lines": [
+    {
+     "id": "cad1",
+     "text": "En Cádiz siguieron cantando a puerta cerrada.",
+     "keys": [
+      "Cádiz",
+      "cantando",
+      "cerrada."
+     ]
+    },
+    {
+     "id": "cad2",
+     "text": "En mil novecientos cuarenta y ocho les dejaron salir a la calle, con una condición. No podían decir la palabra carnaval.",
+     "keys": [
+      "1948",
+      "calle,",
+      "condición.",
+      "carnaval."
+     ],
+     "caption": "En 1948 les dejaron salir a la calle, con una condición. No podían decir la palabra carnaval."
+    },
+    {
+     "id": "cad3",
+     "text": "Así que lo llamaron Fiestas Típicas Gaditanas. Y colaban las burlas entre líneas.",
+     "keys": [
+      "Fiestas",
+      "Típicas",
+      "burlas"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CÁDIZ",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.29,
+      "lat": 36.53,
+      "label": "CÁDIZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CÁDIZ",
+      "headline": "Todo menos llamarlo carnaval",
+      "note5": "Fuente: andalucia.com",
+      "at": {
+       "line": "cad1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "coplas",
+     "label": "A escondidas",
+     "src": "ANIMACIÓN G24",
+     "solo": true,
+     "text": "A puerta cerrada"
+    },
+    {
+     "scene": "coplas",
+     "label": "Las coplas vuelven a la calle",
+     "src": "ANIMACIÓN G24",
+     "text": "Fiestas Típicas Gaditanas",
+     "at": {
+      "line": "cad2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "chirigotero",
+     "at": {
+      "line": "cad1",
+      "off": 0.0,
+      "word": "cantando"
+     },
+     "side": "der",
+     "gest": "brazos",
+     "name": "Los copleros",
+     "role": "Cádiz",
+     "until": {
+      "line": "cad2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "vue",
+   "cam": [
+    -5.5,
+    38,
+    3900
+   ],
+   "lines": [
+    {
+     "id": "vue1",
+     "text": "El carnaval volvió con su nombre en mil novecientos setenta y siete.",
+     "keys": [
+      "carnaval",
+      "nombre",
+      "1977."
+     ],
+     "caption": "El carnaval volvió con su nombre en 1977."
+    }
+   ],
+   "elements": {
+    "pill": "CÁDIZ",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.29,
+      "lat": 36.53,
+      "label": "CÁDIZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1977",
+      "headline": "Vuelve con su nombre",
+      "note5": "Fuente: andalucia.com",
+      "at": {
+       "line": "vue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "coplas",
+     "label": "Vuelve el carnaval",
+     "src": "ANIMACIÓN G24",
+     "text": "1977"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -5,
+    39.5,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Cádiz o Tenerife? Te leo en comentarios.",
+     "keys": [
+      "Cádiz",
+      "Tenerife?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CÁDIZ",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.29,
+      "lat": 36.53,
+      "label": "CÁDIZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Cádiz o Tenerife?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "coplas",
+     "label": "El carnaval de Cádiz",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎭 Franco prohibió el carnaval 40 años. En Cádiz le buscaron la vuelta.\n\n• En febrero de 1937, el bando de Franco suspendió el carnaval\n• En Cádiz siguieron cantando a puerta cerrada\n• En 1948 volvieron a la calle, sin poder usar la palabra «carnaval»: se llamaron Fiestas Típicas Gaditanas\n• En 1977 recuperó su nombre\n\n¿Cádiz o Tenerife? 👇\n\nFuentes: Xataka, andalucia.com. Caricaturas y animaciones: G24.\n#carnaval #cadiz #franco #historia #g24",
+ "cover_text": [
+  "FRANCO PROHIBIÓ",
+  "EL CARNAVAL",
+  "Y CÁDIZ SE LA COLÓ"
+ ],
+ "cover_cast": [
+  {
+   "who": "chirigotero",
+   "x": 310,
+   "gest": "brazos"
+  },
+  {
+   "who": "franco_1940",
+   "x": 770,
+   "gest": "duda"
+  }
+ ]
+}

@@ -1,0 +1,442 @@
+{
+ "name": "extra_groenlandia",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -30,
+    60,
+    1150
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El primero en irse de la Unión Europea no fue Reino Unido. Fue Groenlandia. Y por el pescado.",
+     "keys": [
+      "Unión",
+      "Europea",
+      "Reino",
+      "Groenlandia.",
+      "pescado."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "GL",
+      "flag": "gl",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -51.74,
+      "lat": 64.18,
+      "label": "GROENLANDIA",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "cabana",
+     "label": "Groenlandia",
+     "src": "ANIMACIÓN G24",
+     "flag": "eu",
+     "flag2": "gl",
+     "sin_arboles": true,
+     "cambia": 2.0
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ent",
+   "cam": [
+    -32,
+    60,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "ent1",
+     "text": "En mil novecientos setenta y tres, Dinamarca entró en la Comunidad Europea. Y Groenlandia, que era suya, entró detrás.",
+     "keys": [
+      "1973,",
+      "Dinamarca",
+      "Groenlandia,"
+     ],
+     "caption": "En 1973, Dinamarca entró en la Comunidad Europea. Y Groenlandia, que era suya, entró detrás."
+    },
+    {
+     "id": "ent2",
+     "text": "Siete de cada diez groenlandeses habían votado que no.",
+     "keys": [
+      "7",
+      "10",
+      "no."
+     ],
+     "caption": "7 de cada 10 groenlandeses habían votado que no."
+    }
+   ],
+   "elements": {
+    "pill": "GROENLANDIA",
+    "countries": [
+     {
+      "code": "GL",
+      "flag": "gl",
+      "at": 0.5
+     },
+     {
+      "code": "DK",
+      "flag": "dk",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -51.74,
+      "lat": 64.18,
+      "label": "NUUK",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1973",
+      "headline": "Entra sin quererlo",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "ent1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cabana",
+     "label": "Entran sin querer",
+     "src": "ANIMACIÓN G24",
+     "flag": "gl",
+     "flag2": "eu",
+     "sin_arboles": true,
+     "cambia": 2.2,
+     "text": "1973"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pes",
+   "cam": [
+    -44,
+    66,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "pes1",
+     "text": "El problema era el pescado. Los barcos europeos podían pescar en sus aguas.",
+     "keys": [
+      "pescado.",
+      "barcos",
+      "aguas."
+     ]
+    },
+    {
+     "id": "pes2",
+     "text": "Así que votaron otra vez. El cincuenta y tres por ciento quiso marcharse.",
+     "keys": [
+      "votaron",
+      "53 %",
+      "marcharse."
+     ],
+     "caption": "Así que votaron otra vez. El 53 % quiso marcharse."
+    }
+   ],
+   "elements": {
+    "pill": "GROENLANDIA",
+    "countries": [
+     {
+      "code": "GL",
+      "flag": "gl",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -51.74,
+      "lat": 64.18,
+      "label": "NUUK",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1982",
+      "headline": "La pelea era por la pesca",
+      "note5": "Fuentes: Bloomberg · Wikipedia",
+      "at": {
+       "line": "pes1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "barcos",
+     "label": "Los barcos europeos",
+     "src": "ANIMACIÓN G24",
+     "flag": "eu"
+    },
+    {
+     "scene": "lista",
+     "label": "El referéndum de 1982",
+     "src": "ANIMACIÓN G24",
+     "who": "yupik",
+     "titulo": "¿NOS VAMOS?",
+     "filas": [
+      [
+       "Sí: 53 %",
+       1.6
+      ],
+      [
+       "No: 47 %",
+       2.6
+      ]
+     ],
+     "at": {
+      "line": "pes2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "sal",
+   "cam": [
+    -25,
+    60,
+    1200
+   ],
+   "lines": [
+    {
+     "id": "sal1",
+     "text": "Se fueron en mil novecientos ochenta y cinco. Treinta y cinco años antes que los británicos.",
+     "keys": [
+      "1985.",
+      "35",
+      "británicos."
+     ],
+     "caption": "Se fueron en 1985. 35 años antes que los británicos."
+    }
+   ],
+   "elements": {
+    "pill": "BRUSELAS",
+    "countries": [
+     {
+      "code": "GL",
+      "flag": "gl",
+      "at": 0.5
+     },
+     {
+      "code": "DK",
+      "flag": "dk",
+      "at": 0.75
+     },
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": -51.74,
+      "lat": 64.18,
+      "label": "NUUK",
+      "at": 0.1
+     },
+     {
+      "lon": 4.35,
+      "lat": 50.85,
+      "label": "BRUSELAS",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1 FEB 1985",
+      "headline": "Fuera desde 1985",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "sal1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cabana",
+     "label": "Se marchan",
+     "src": "ANIMACIÓN G24",
+     "flag": "eu",
+     "flag2": "gl",
+     "sin_arboles": true,
+     "cambia": 1.6,
+     "text": "1 de febrero de 1985"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -30,
+    60,
+    1150
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Lo sabías? Te leo en comentarios.",
+     "keys": [
+      "sabías?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GROENLANDIA",
+    "countries": [
+     {
+      "code": "GL",
+      "flag": "gl",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -51.74,
+      "lat": 64.18,
+      "label": "GROENLANDIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Sabías que fue la primera?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cabana",
+     "label": "Groenlandia",
+     "src": "ANIMACIÓN G24",
+     "flag": "gl",
+     "sin_arboles": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🇬🇱 El primero en irse de Europa no fue Reino Unido. Fue Groenlandia.\n\n• Entró en 1973 arrastrada por Dinamarca, aunque 7 de cada 10 groenlandeses votaron que no\n• No querían barcos europeos pescando en sus aguas\n• En 1982 votaron irse: 53 % a favor\n• Salieron el 1 de febrero de 1985, 35 años antes que los británicos\n\n¿Lo sabías? 👇\n\nFuentes: Bloomberg, Wikipedia. Animaciones: G24.\n#groenlandia #unioneuropea #brexit #geopolitica #g24",
+ "cover_text": [
+  "EL PRIMERO",
+  "EN IRSE DE EUROPA",
+  "NO FUE REINO UNIDO"
+ ],
+ "cover_cast": [
+  {
+   "who": "yupik",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}
