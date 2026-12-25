@@ -18,7 +18,7 @@ GUION = {
               [sc("duo", "La pelea", a="marinero_is", b="marino_uk", na="Islandia", nb="Reino Unido", fondo="mar")],
               [L("Los islandeses vivían de la pesca. Y los barcos británicos pescaban en su puerta.", ["pesca.", "británicos", "puerta."], card=title("Una pelea por el pescado", "Fuente: Wikipedia", "1958 – 1976"))]),
         story("mil", "Aguas de Islandia", [-18, 63.6, 1900], ["is", "gb"], [],
-              [sc("pergamino", "La nueva norma", titulo="200 MILLAS", sub="Solo pesca Islandia", flags=["is"], sellos=[{"text": "PROHIBIDO", "t": 2.2}]), sc("redes", "Los guardacostas cortan las redes", at("mil2"), corta=1.8, text="Aguas de Islandia")],
+              [sc("pergamino", "La nueva norma", titulo="200 MILLAS", sub="Solo pesca Islandia", flags=["is"], sellos=[{"text": "PROHIBIDO", "t": 2.2}]), sc("redes", "Cortando las redes", at("mil2"), corta=1.8, text="Aguas de Islandia")],
               [L("En mil novecientos setenta y cinco, Islandia dijo que nadie más pescaba a menos de doscientas millas.", ["1975,", "Islandia", "200", "millas."], "En 1975, Islandia dijo que nadie más pescaba a menos de 200 millas.", title("Tijeras contra barcos de guerra", "Fuentes: nat.is · Wikipedia", "1975")),
                L("Y al que entraba, los guardacostas le cortaban las redes.", ["guardacostas", "cortaban", "redes."])]),
         story("gue", "Atlántico Norte", [-12, 61, 1700], ["is", "gb"], [],

@@ -413,7 +413,7 @@ def meridiano(it, t, w, h):
     E_ = [(650, -10), (690, 24), (760, 10), (w + 10, 14), (w + 10, -10)]
     for q in (A, F_, E_):
         d.polygon(q, fill=(238, 220, 172), outline=INK, width=6)
-    m = ease((t - 1.0) / 1.2) if it.get("mueve") else 1
+    m = 0 if it.get("antes") else ease((t - 1.0) / 1.2) if it.get("mueve") else 1
     x = 520 - 130 * m
     lay = Image.new("RGBA", (w, h)); e = ImageDraw.Draw(lay)
     e.rectangle((0, 0, x, h), fill=(232, 176, 40, 74)); e.rectangle((x, 0, w, h), fill=(40, 150, 80, 84))

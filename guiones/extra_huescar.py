@@ -15,7 +15,7 @@ GUION = {
              "lines": [L("Un pueblo de Granada estuvo ciento setenta y dos años en guerra con Dinamarca. Y se les había olvidado.", ["Granada", "172", "Dinamarca.", "olvidado."], "Un pueblo de Granada estuvo 172 años en guerra con Dinamarca. Y se les había olvidado.")]},
     "stories": [
         story("nap", "Dinamarca", [8, 49, 8000], ["es", "dk", "fr"], [pin(COP, "DINAMARCA"), pin(HUE, "HUÉSCAR", at("nap2"))],
-              [sc("barcos", "El viaje al norte", flag="es"), sc("pergamino", "Napoleón y sus aliados", at("nap2"), titulo="ALIANZA", sub="Francia y Dinamarca", flags=["fr", "dk"], sellos=[{"text": "CONTRA ESPAÑA", "t": 1.0}])],
+              [sc("velero", "El viaje al norte", flag="es", tierra=True), sc("pergamino", "Napoleón y sus aliados", at("nap2"), titulo="ALIANZA", sub="Francia y Dinamarca", flags=["fr", "dk"], sellos=[{"text": "CONTRA ESPAÑA", "t": 1.0}])],
               [L("En mil ochocientos ocho, miles de soldados españoles estaban destinados en Dinamarca.", ["1808,", "soldados", "Dinamarca."], "En 1808, miles de soldados españoles estaban destinados en Dinamarca.",
                  title("Miles de soldados, atrapados", "Fuentes: El Debate · Muy Interesante", "1808")),
                L("Cuando Napoleón invadió España, los daneses, que eran sus aliados, retuvieron a una parte.", ["Napoleón", "España,", "aliados,", "retuvieron"])]),

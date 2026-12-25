@@ -1,0 +1,455 @@
+{
+ "name": "extra_uvas",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    41.5,
+    6000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Las doce uvas de Nochevieja empezaron como una burla a los ricos.",
+     "keys": [
+      "12",
+      "uvas",
+      "Nochevieja",
+      "burla",
+      "ricos."
+     ],
+     "caption": "Las 12 uvas de Nochevieja empezaron como una burla a los ricos."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "PUERTA DEL SOL",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.15
+   ],
+   "media": [
+    {
+     "scene": "uvas",
+     "label": "Las doce uvas",
+     "src": "ANIMACIÓN G24",
+     "cuenta": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ric",
+   "cam": [
+    -2,
+    43.5,
+    6800
+   ],
+   "lines": [
+    {
+     "id": "ric1",
+     "text": "A finales del siglo diecinueve, los ricos de Madrid copiaban a los franceses. Cenaban con uvas y champán.",
+     "keys": [
+      "XIX,",
+      "ricos",
+      "franceses.",
+      "champán."
+     ],
+     "caption": "A finales del siglo XIX, los ricos de Madrid copiaban a los franceses. Cenaban con uvas y champán."
+    },
+    {
+     "id": "ric2",
+     "text": "La gente de la calle no tenía champán. Pero se fue a la Puerta del Sol, a comer uvas con las campanadas y reírse de ellos.",
+     "keys": [
+      "calle",
+      "Puerta",
+      "Sol,",
+      "campanadas",
+      "reírse"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HACIA 1882",
+      "headline": "Una moda que vino de Francia",
+      "note5": "Fuentes: Público · Directo al Paladar",
+      "at": {
+       "line": "ric1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "uvas",
+     "label": "La moda de París",
+     "src": "ANIMACIÓN G24",
+     "who": "burgues",
+     "text": "Uvas y champán"
+    },
+    {
+     "scene": "reloj",
+     "label": "La Puerta del Sol",
+     "src": "ANIMACIÓN G24",
+     "who": "chulapo",
+     "text": "Madrid, 1882",
+     "at": {
+      "line": "ric2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "burgues",
+     "at": {
+      "line": "ric1",
+      "off": 0.0,
+      "word": "ricos"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Los ricos de Madrid",
+     "role": "Siglo XIX",
+     "until": {
+      "line": "ric2",
+      "off": 0.0
+     }
+    },
+    {
+     "who": "chulapo",
+     "at": {
+      "line": "ric2",
+      "off": 0.0,
+      "word": "calle"
+     },
+     "side": "der",
+     "gest": "brazos",
+     "name": "La gente de la calle",
+     "role": "Siglo XIX"
+    }
+   ]
+  },
+  {
+   "id": "pre",
+   "cam": [
+    -3.7,
+    41.2,
+    5200
+   ],
+   "lines": [
+    {
+     "id": "pre1",
+     "text": "Es la versión más contada. Y en mil ochocientos noventa y ocho ya había anuncios de las uvas de la suerte.",
+     "keys": [
+      "versión",
+      "1898",
+      "uvas",
+      "suerte."
+     ],
+     "caption": "Es la versión más contada. Y en 1898 ya había anuncios de las uvas de la suerte."
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "29 DIC 1898",
+      "headline": "El anuncio de 1898",
+      "note5": "Fuente: Directo al Paladar",
+      "at": {
+       "line": "pre1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "La prensa de 1898",
+     "src": "ANIMACIÓN G24",
+     "titulo": "UVAS DE LA SUERTE",
+     "sello": "29 DIC 1898",
+     "tachar": false,
+     "sello_t": 1.2
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ali",
+   "cam": [
+    -1.5,
+    39.6,
+    4600
+   ],
+   "lines": [
+    {
+     "id": "ali1",
+     "text": "En mil novecientos nueve, en Alicante sobraban uvas. Las vendieron de doce en doce, y la costumbre llegó a toda España.",
+     "keys": [
+      "1909,",
+      "Alicante",
+      "12",
+      "España."
+     ],
+     "caption": "En 1909, en Alicante sobraban uvas. Las vendieron de 12 en 12, y la costumbre llegó a toda España."
+    }
+   ],
+   "elements": {
+    "pill": "ALICANTE",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.75,
+      "lat": 38.35,
+      "label": "ALICANTE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1909",
+      "headline": "Alicante las llevó a toda España",
+      "note5": "Fuentes: Infobae · Directo al Paladar",
+      "at": {
+       "line": "ali1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Los agricultores",
+     "src": "ANIMACIÓN G24",
+     "a": "granjero_it",
+     "b": "chulapo",
+     "na": "Alicante",
+     "nb": "Madrid",
+     "fondo": "sol"
+    },
+    {
+     "scene": "uvas",
+     "label": "De doce en doce",
+     "src": "ANIMACIÓN G24",
+     "cuenta": true,
+     "text": "Una por campanada",
+     "at": {
+      "line": "ali1",
+      "off": 0.0,
+      "word": "vendieron"
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    42,
+    6200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Con pepitas o sin pepitas? Te leo en comentarios.",
+     "keys": [
+      "pepitas",
+      "pepitas?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "PUERTA DEL SOL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Con pepitas o sin pepitas?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "reloj",
+     "label": "La Puerta del Sol",
+     "src": "ANIMACIÓN G24",
+     "text": "Feliz año"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🍇 Las 12 uvas de Nochevieja empezaron como una burla a los ricos.\n\n• A finales del siglo XIX, los ricos de Madrid cenaban con uvas y champán, a la francesa\n• La gente se fue a la Puerta del Sol a comer uvas con las campanadas para reírse de ellos (es la versión más contada)\n• En 1898 ya se anunciaban las uvas de la suerte\n• En 1909, los agricultores de Alicante las llevaron a toda España\n\n¿Con pepitas o sin pepitas? 👇\n\nFuentes: Público, Directo al Paladar, Infobae. Animaciones: G24.\n#nochevieja #uvas #puertadelsol #historia #g24",
+ "cover_text": [
+  "NOCHEVIEJA",
+  "LAS 12 UVAS",
+  "ERAN UNA BURLA"
+ ],
+ "cover_cast": [
+  {
+   "who": "chulapo",
+   "x": 310,
+   "gest": "brazos"
+  },
+  {
+   "who": "burgues",
+   "x": 770,
+   "gest": "duda"
+  }
+ ]
+}

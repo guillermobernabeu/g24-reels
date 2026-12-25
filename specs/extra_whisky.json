@@ -1,0 +1,485 @@
+{
+ "name": "extra_whisky",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -62,
+    72,
+    7500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Canadá y Dinamarca se pelearon casi cuarenta años por una piedra. A botellazos. Pero de los buenos.",
+     "keys": [
+      "Canadá",
+      "Dinamarca",
+      "40",
+      "piedra.",
+      "botellazos."
+     ],
+     "caption": "Canadá y Dinamarca se pelearon casi 40 años por una piedra. A botellazos. Pero de los buenos."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     },
+     {
+      "code": "GL",
+      "flag": "gl",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -66.46,
+      "lat": 80.83,
+      "label": "ISLA DE HANS",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "hans",
+     "label": "La isla de Hans",
+     "src": "ANIMACIÓN G24",
+     "cambia": 1.6
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "isl",
+   "cam": [
+    -62,
+    77,
+    5200
+   ],
+   "lines": [
+    {
+     "id": "isl1",
+     "text": "La isla de Hans mide poco más de un kilómetro, y está justo entre Canadá y Groenlandia, que es de Dinamarca.",
+     "keys": [
+      "Hans",
+      "1",
+      "Canadá",
+      "Groenlandia,",
+      "Dinamarca."
+     ],
+     "caption": "La isla de Hans mide poco más de 1 kilómetro, y está justo entre Canadá y Groenlandia, que es de Dinamarca."
+    }
+   ],
+   "elements": {
+    "pill": "ISLA DE HANS",
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     },
+     {
+      "code": "GL",
+      "flag": "gl",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -66.46,
+      "lat": 80.83,
+      "label": "ISLA DE HANS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ÁRTICO",
+      "headline": "Una roca justo en medio",
+      "note5": "Fuentes: National Geographic · Euronews",
+      "at": {
+       "line": "isl1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "hans",
+     "label": "Una roca en el Ártico",
+     "src": "ANIMACIÓN G24",
+     "text": "No vive nadie"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "bot",
+   "cam": [
+    -64,
+    78,
+    4600
+   ],
+   "lines": [
+    {
+     "id": "bot1",
+     "text": "En mil novecientos ochenta y cuatro, los canadienses pusieron su bandera y dejaron una botella de whisky.",
+     "keys": [
+      "1984,",
+      "canadienses",
+      "bandera",
+      "whisky."
+     ],
+     "caption": "En 1984, los canadienses pusieron su bandera y dejaron una botella de whisky."
+    },
+    {
+     "id": "bot2",
+     "text": "Luego fue un ministro danés. Cambió la bandera, dejó su botella y una nota. Bienvenidos a la isla danesa.",
+     "keys": [
+      "ministro",
+      "danés.",
+      "botella",
+      "nota.",
+      "danesa."
+     ]
+    },
+    {
+     "id": "bot3",
+     "text": "Y así durante años, por turnos.",
+     "keys": [
+      "años,",
+      "turnos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ISLA DE HANS",
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     },
+     {
+      "code": "GL",
+      "flag": "gl",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -66.46,
+      "lat": 80.83,
+      "label": "ISLA DE HANS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1984",
+      "headline": "Una botella por cada bandera",
+      "note5": "Fuentes: National Geographic · Wikipedia",
+      "at": {
+       "line": "bot1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "hans",
+     "label": "Canadá deja whisky",
+     "src": "ANIMACIÓN G24"
+    },
+    {
+     "scene": "hans",
+     "label": "Dinamarca deja licor",
+     "src": "ANIMACIÓN G24",
+     "cambia": 0.5,
+     "at": {
+      "line": "bot2",
+      "off": 0.0
+     }
+    },
+    {
+     "scene": "duo",
+     "label": "Los dos bandos",
+     "src": "ANIMACIÓN G24",
+     "a": "militar_ca",
+     "b": "militar_dk",
+     "na": "Canadá",
+     "nb": "Dinamarca",
+     "fondo": "nieve",
+     "at": {
+      "line": "bot3",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "militar_ca",
+     "at": {
+      "line": "bot1",
+      "off": 0.0,
+      "word": "canadienses"
+     },
+     "side": "der",
+     "gest": "saluda",
+     "name": "Los canadienses",
+     "role": "Isla de Hans",
+     "until": {
+      "line": "bot2",
+      "off": 0.0
+     }
+    },
+    {
+     "who": "embajador_dk",
+     "at": {
+      "line": "bot2",
+      "off": 0.0,
+      "word": "ministro"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "El ministro danés",
+     "role": "Isla de Hans",
+     "until": {
+      "line": "bot3",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "paz",
+   "cam": [
+    -62,
+    76,
+    5400
+   ],
+   "lines": [
+    {
+     "id": "paz1",
+     "text": "En dos mil veintidós lo arreglaron. Media isla para cada uno. Y ahora Canadá tiene frontera por tierra con Dinamarca.",
+     "keys": [
+      "2022",
+      "Media",
+      "frontera",
+      "Dinamarca."
+     ],
+     "caption": "En 2022 lo arreglaron. Media isla para cada uno. Y ahora Canadá tiene frontera por tierra con Dinamarca."
+    }
+   ],
+   "elements": {
+    "pill": "ISLA DE HANS",
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     },
+     {
+      "code": "GL",
+      "flag": "gl",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -66.46,
+      "lat": 80.83,
+      "label": "ISLA DE HANS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "14 JUN 2022",
+      "headline": "Media isla para cada uno",
+      "note5": "Fuentes: Euronews · The Drinks Business",
+      "at": {
+       "line": "paz1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "hans",
+     "label": "Mitad y mitad",
+     "src": "ANIMACIÓN G24",
+     "mitad": true,
+     "text": "14 de junio de 2022"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -62,
+    72,
+    7000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Qué botella dejaría España? Te leo en comentarios.",
+     "keys": [
+      "botella",
+      "España?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ISLA DE HANS",
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     },
+     {
+      "code": "GL",
+      "flag": "gl",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -66.46,
+      "lat": 80.83,
+      "label": "ISLA DE HANS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Qué botella dejaría España?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Los dos bandos",
+     "src": "ANIMACIÓN G24",
+     "a": "militar_ca",
+     "b": "militar_dk",
+     "na": "Canadá",
+     "nb": "Dinamarca",
+     "fondo": "nieve"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🥃 Canadá y Dinamarca se pelearon casi 40 años por una piedra. A base de botellas.\n\n• La isla de Hans está entre Canadá y Groenlandia y no vive nadie\n• En 1984, los canadienses dejaron su bandera y una botella de whisky\n• Un ministro danés la cambió por la suya, con otra botella y una nota: «Bienvenidos a la isla danesa»\n• En 2022 se la repartieron: media para cada uno\n\n¿Qué botella dejaría España? 👇\n\nFuentes: National Geographic, Euronews, The Drinks Business. Animaciones: G24.\n#canada #dinamarca #groenlandia #curiosidades #g24",
+ "cover_text": [
+  "CANADÁ Y DINAMARCA",
+  "LA GUERRA",
+  "DEL WHISKY"
+ ],
+ "cover_cast": [
+  {
+   "who": "militar_ca",
+   "x": 310,
+   "gest": "brazos"
+  },
+  {
+   "who": "militar_dk",
+   "x": 770,
+   "gest": "saluda"
+  }
+ ]
+}

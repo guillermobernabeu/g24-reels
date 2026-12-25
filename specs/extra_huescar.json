@@ -165,10 +165,11 @@
    ],
    "media": [
     {
-     "scene": "barcos",
+     "scene": "velero",
      "label": "El viaje al norte",
      "src": "ANIMACIÓN G24",
-     "flag": "es"
+     "flag": "es",
+     "tierra": true
     },
     {
      "scene": "pergamino",

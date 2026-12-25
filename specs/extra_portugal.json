@@ -1,0 +1,604 @@
+{
+ "name": "extra_portugal",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -6,
+    40.5,
+    5200
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Franco tuvo un plan secreto para invadir Portugal. Y lo escondió hasta su muerte.",
+     "keys": [
+      "Franco",
+      "secreto",
+      "Portugal.",
+      "muerte."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     },
+     {
+      "lon": -9.14,
+      "lat": 38.72,
+      "label": "LISBOA",
+      "at": 0.9
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "iberia",
+     "label": "El plan de 1940",
+     "src": "ANIMACIÓN G24",
+     "flechas": true,
+     "text": "Plan de 1940"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ami",
+   "cam": [
+    -6.5,
+    39.8,
+    4800
+   ],
+   "lines": [
+    {
+     "id": "ami1",
+     "text": "Y eso que eran amigos. En mil novecientos treinta y nueve, Franco y el dictador portugués, Salazar, firmaron un pacto.",
+     "keys": [
+      "amigos.",
+      "1939,",
+      "Franco",
+      "Salazar,",
+      "pacto."
+     ],
+     "caption": "Y eso que eran amigos. En 1939, Franco y el dictador portugués, Salazar, firmaron un pacto."
+    }
+   ],
+   "elements": {
+    "pill": "LISBOA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -9.14,
+      "lat": 38.72,
+      "label": "LISBOA",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1939",
+      "headline": "Dos dictadores y un pacto",
+      "note5": "Fuente: Diário de Notícias",
+      "at": {
+       "line": "ami1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "El pacto de 1939",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_1940",
+     "b": "oliveira_salazar",
+     "na": "Franco",
+     "nb": "Salazar",
+     "fondo": "congreso"
+    }
+   ],
+   "cast": [
+    {
+     "who": "oliveira_salazar",
+     "at": {
+      "line": "ami1",
+      "off": 0.0,
+      "word": "Salazar,"
+     },
+     "side": "der",
+     "gest": "saluda",
+     "name": "António de Oliveira Salazar",
+     "role": "Dictador de Portugal"
+    }
+   ]
+  },
+  {
+   "id": "gib",
+   "cam": [
+    -6,
+    38.6,
+    5000
+   ],
+   "lines": [
+    {
+     "id": "gib1",
+     "text": "Pero en mil novecientos cuarenta, Franco pensaba entrar en la guerra y quitarles Gibraltar a los británicos.",
+     "keys": [
+      "1940,",
+      "Franco",
+      "guerra",
+      "Gibraltar"
+     ],
+     "caption": "Pero en 1940, Franco pensaba entrar en la guerra y quitarles Gibraltar a los británicos."
+    },
+    {
+     "id": "gib2",
+     "text": "Sus militares temían que respondieran desembarcando en Portugal.",
+     "keys": [
+      "militares",
+      "desembarcando",
+      "Portugal."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GIBRALTAR",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.35,
+      "lat": 36.14,
+      "label": "GIBRALTAR",
+      "at": 0.1
+     },
+     {
+      "lon": -9.14,
+      "lat": 38.72,
+      "label": "LISBOA",
+      "at": {
+       "line": "gib2",
+       "off": 0.0
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DIC 1940",
+      "headline": "Todo empezaba en Gibraltar",
+      "note5": "Fuentes: The Portugal News · Marcial Pons",
+      "at": {
+       "line": "gib1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Francisco Franco, 1940",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "fondo": "es"
+    },
+    {
+     "scene": "barcos",
+     "label": "Los británicos",
+     "src": "ANIMACIÓN G24",
+     "flag": "gb",
+     "at": {
+      "line": "gib2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "franco_1940",
+     "at": {
+      "line": "gib1",
+      "off": 0.0,
+      "word": "Franco"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Francisco Franco",
+     "role": "Dictador de España",
+     "until": {
+      "line": "gib2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "pla",
+   "cam": [
+    -7.5,
+    39.8,
+    4300
+   ],
+   "lines": [
+    {
+     "id": "pla1",
+     "text": "El plan era darle a Portugal un ultimátum imposible de cumplir.",
+     "keys": [
+      "plan",
+      "Portugal",
+      "ultimátum",
+      "imposible"
+     ]
+    },
+    {
+     "id": "pla2",
+     "text": "Y después, entrar con el ejército.",
+     "keys": [
+      "entrar",
+      "ejército."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "PORTUGAL",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": -9.14,
+      "lat": 38.72,
+      "label": "LISBOA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DIC 1940",
+      "headline": "Plan de Campaña número 1",
+      "note5": "Fuentes: e-konomista · The Portugal News",
+      "at": {
+       "line": "pla1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El ultimátum",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ULTIMÁTUM",
+     "sub": "Condiciones imposibles",
+     "flags": [
+      "es",
+      "pt"
+     ],
+     "sellos": [
+      {
+       "text": "SECRETO",
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "scene": "iberia",
+     "label": "La invasión, sobre el papel",
+     "src": "ANIMACIÓN G24",
+     "flechas": true,
+     "at": {
+      "line": "pla2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -6,
+    40.2,
+    4900
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "España no entró en la guerra, y el plan se quedó en un cajón. Lo contó un historiador en dos mil ocho.",
+     "keys": [
+      "guerra,",
+      "cajón.",
+      "historiador",
+      "2008."
+     ],
+     "caption": "España no entró en la guerra, y el plan se quedó en un cajón. Lo contó un historiador en 2008."
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2008",
+      "headline": "El secreto sale del archivo",
+      "note5": "Fuente: The Portugal News",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "El archivo",
+     "src": "ANIMACIÓN G24",
+     "who": "archivero",
+     "titulo": "ARCHIVO",
+     "filas": [
+      [
+       "Plan de Campaña n.º 1",
+       0.6
+      ],
+      [
+       "Diciembre de 1940",
+       1.4
+      ],
+      [
+       "Nunca se usó",
+       2.6
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -5.5,
+    40.5,
+    5200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Lo sabías? Te leo en comentarios.",
+     "keys": [
+      "sabías?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "PENÍNSULA IBÉRICA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Conocías este plan?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Franco y Salazar",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_1940",
+     "b": "oliveira_salazar",
+     "na": "Franco",
+     "nb": "Salazar",
+     "fondo": "congreso"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🇵🇹 Franco tuvo un plan secreto para invadir Portugal.\n\n• Había firmado un pacto de amistad con Salazar en 1939\n• En 1940 pensaba entrar en la guerra y tomar Gibraltar\n• Sus militares temían un desembarco británico en Portugal, así que planearon invadirlo antes\n• El plan nunca se usó. Lo contó el historiador Manuel Ros Agudo en 2008\n\n¿Lo sabías? 👇\n\nFuentes: The Portugal News, Diário de Notícias, Marcial Pons. Caricaturas y animaciones: G24.\n#franco #portugal #historia #segundaguerramundial #g24",
+ "cover_text": [
+  "EL PLAN SECRETO",
+  "FRANCO CONTRA",
+  "PORTUGAL"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 310,
+   "gest": "senala"
+  },
+  {
+   "who": "oliveira_salazar",
+   "x": 770,
+   "gest": "duda"
+  }
+ ]
+}

@@ -227,7 +227,7 @@
     },
     {
      "scene": "redes",
-     "label": "Los guardacostas cortan las redes",
+     "label": "Cortando las redes",
      "src": "ANIMACIÓN G24",
      "corta": 1.8,
      "text": "Aguas de Islandia",
@@ -562,5 +562,6 @@
    "x": 770,
    "gest": "duda"
   }
- ]
+ ],
+ "voz": "lucia"
 }

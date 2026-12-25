@@ -1,0 +1,491 @@
+{
+ "name": "extra_liechtenstein",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    9.2,
+    47.6,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Suiza invadió un país sin querer. Y allí nadie se enteró.",
+     "keys": [
+      "Suiza",
+      "querer.",
+      "nadie",
+      "enteró."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.5
+     },
+     {
+      "code": "LI",
+      "flag": "li",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 9.52,
+      "lat": 47.14,
+      "label": "LIECHTENSTEIN",
+      "at": 0.5
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.15
+   ],
+   "media": [
+    {
+     "scene": "noche",
+     "label": "Suiza, de noche",
+     "src": "ANIMACIÓN G24",
+     "text": "Marzo de 2007"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "inv",
+   "cam": [
+    9.4,
+    47.3,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "inv1",
+     "text": "Marzo de dos mil siete. Ciento setenta soldados suizos hacen prácticas de noche, y llueve a mares.",
+     "keys": [
+      "2007.",
+      "170",
+      "soldados",
+      "noche,"
+     ],
+     "caption": "Marzo de 2007. 170 soldados suizos hacen prácticas de noche, y llueve a mares."
+    },
+    {
+     "id": "inv2",
+     "text": "Se equivocan de camino y se meten dos kilómetros en Liechtenstein, con los fusiles y sin balas.",
+     "keys": [
+      "camino",
+      "2",
+      "Liechtenstein,",
+      "balas."
+     ],
+     "caption": "Se equivocan de camino y se meten 2 kilómetros en Liechtenstein, con los fusiles y sin balas."
+    }
+   ],
+   "elements": {
+    "pill": "LIECHTENSTEIN",
+    "countries": [
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.5
+     },
+     {
+      "code": "LI",
+      "flag": "li",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 9.52,
+      "lat": 47.14,
+      "label": "LIECHTENSTEIN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MAR 2007",
+      "headline": "170 soldados se equivocan de camino",
+      "note5": "Fuentes: ABC News · War History Online",
+      "at": {
+       "line": "inv1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "noche",
+     "label": "Una noche de lluvia",
+     "src": "ANIMACIÓN G24",
+     "text": "170 soldados"
+    },
+    {
+     "scene": "noche",
+     "label": "Dos kilómetros de más",
+     "src": "ANIMACIÓN G24",
+     "who": "soldado_suizo",
+     "text": "Al otro lado",
+     "at": {
+      "line": "inv2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "soldado_suizo",
+     "at": {
+      "line": "inv2",
+      "off": 0.0,
+      "word": "equivocan"
+     },
+     "side": "der",
+     "gest": "duda",
+     "name": "Los soldados suizos",
+     "role": "Marzo de 2007"
+    }
+   ]
+  },
+  {
+   "id": "per",
+   "cam": [
+    9.4,
+    47.3,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "per1",
+     "text": "Suiza llamó para pedir perdón. Y Liechtenstein contestó que ni se había dado cuenta.",
+     "keys": [
+      "Suiza",
+      "perdón.",
+      "Liechtenstein",
+      "cuenta."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "VADUZ",
+    "countries": [
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.5
+     },
+     {
+      "code": "LI",
+      "flag": "li",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 9.52,
+      "lat": 47.14,
+      "label": "VADUZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MAR 2007",
+      "headline": "«No nos habíamos enterado»",
+      "note5": "Fuente: ABC News",
+      "at": {
+       "line": "per1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Las disculpas",
+     "src": "ANIMACIÓN G24",
+     "a": "soldado_suizo",
+     "b": "directivo_tv",
+     "na": "Suiza",
+     "nb": "Liechtenstein",
+     "fondo": "congreso"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "eje",
+   "cam": [
+    10,
+    47,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "eje1",
+     "text": "Normal. No tiene ejército desde mil ochocientos sesenta y ocho.",
+     "keys": [
+      "ejército",
+      "1868."
+     ],
+     "caption": "Normal. No tiene ejército desde 1868."
+    },
+    {
+     "id": "eje2",
+     "text": "En su última guerra mandó a ochenta hombres. Cuenta la leyenda que volvieron ochenta y uno, porque hicieron un amigo.",
+     "keys": [
+      "80",
+      "leyenda",
+      "81,",
+      "amigo."
+     ],
+     "caption": "En su última guerra mandó a 80 hombres. Cuenta la leyenda que volvieron 81, porque hicieron un amigo."
+    }
+   ],
+   "elements": {
+    "pill": "LIECHTENSTEIN",
+    "countries": [
+     {
+      "code": "LI",
+      "flag": "li",
+      "at": 0.5
+     },
+     {
+      "code": "AT",
+      "flag": "at",
+      "at": 0.75
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 9.52,
+      "lat": 47.14,
+      "label": "LIECHTENSTEIN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1866 – 1868",
+      "headline": "Fueron 80 y volvieron 81",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "eje1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El adiós al ejército",
+     "src": "ANIMACIÓN G24",
+     "titulo": "SIN EJÉRCITO",
+     "sub": "Desde febrero de 1868",
+     "flags": [
+      "li"
+     ],
+     "sellos": [
+      {
+       "text": "SUPRIMIDO",
+       "t": 1.2
+      }
+     ]
+    },
+    {
+     "scene": "duo",
+     "label": "La última guerra",
+     "src": "ANIMACIÓN G24",
+     "a": "soldado_li",
+     "b": "granjero_it",
+     "na": "Se fueron 80",
+     "nb": "Volvieron 81",
+     "fondo": "nieve",
+     "at": {
+      "line": "eje2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "soldado_li",
+     "at": {
+      "line": "eje2",
+      "off": 0.0,
+      "word": "última"
+     },
+     "side": "der",
+     "gest": "saluda",
+     "name": "El ejército de Liechtenstein",
+     "role": "1866"
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "cam": [
+    9.4,
+    47.6,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Dónde has acabado tú por equivocarte de camino? Te leo en comentarios.",
+     "keys": [
+      "equivocarte",
+      "camino?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LIECHTENSTEIN",
+    "countries": [
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.5
+     },
+     {
+      "code": "LI",
+      "flag": "li",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 9.52,
+      "lat": 47.14,
+      "label": "LIECHTENSTEIN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Y tú, dónde has acabado?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "noche",
+     "label": "Suiza, de noche",
+     "src": "ANIMACIÓN G24",
+     "who": "soldado_suizo"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🇱🇮 Suiza invadió un país sin querer. Y allí nadie se enteró.\n\n• En marzo de 2007, unos 170 soldados suizos se perdieron de noche y con lluvia\n• Se metieron 2 km en Liechtenstein, sin munición\n• Suiza pidió perdón y Liechtenstein contestó que no se había dado cuenta\n• No tiene ejército desde 1868. En su última guerra fueron 80 y, según la leyenda, volvieron 81\n\n¿Dónde has acabado tú por equivocarte de camino? 👇\n\nFuentes: ABC News, War History Online, Wikipedia. Animaciones: G24.\n#suiza #liechtenstein #historia #curiosidades #g24",
+ "cover_text": [
+  "MARZO DE 2007",
+  "SUIZA INVADE",
+  "LIECHTENSTEIN SIN QUERER"
+ ],
+ "cover_cast": [
+  {
+   "who": "soldado_suizo",
+   "x": 310,
+   "gest": "duda"
+  },
+  {
+   "who": "soldado_li",
+   "x": 770,
+   "gest": "brazos"
+  }
+ ]
+}

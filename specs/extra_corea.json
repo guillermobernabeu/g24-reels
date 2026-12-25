@@ -1,0 +1,515 @@
+{
+ "name": "extra_corea",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    127.5,
+    38,
+    4300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Corea está partida en dos porque dos militares trazaron una raya en un mapa de revista.",
+     "keys": [
+      "Corea",
+      "2",
+      "raya",
+      "revista."
+     ],
+     "caption": "Corea está partida en 2 porque 2 militares trazaron una raya en un mapa de revista."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "KP",
+      "flag": "kp",
+      "at": 0.5
+     },
+     {
+      "code": "KR",
+      "flag": "kr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 125.75,
+      "lat": 39.03,
+      "label": "COREA DEL NORTE",
+      "at": 0.3
+     },
+     {
+      "lon": 126.98,
+      "lat": 37.57,
+      "label": "COREA DEL SUR",
+      "at": 0.8
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "corea",
+     "label": "La raya de Corea",
+     "src": "ANIMACIÓN G24",
+     "raya": 1.0
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "jap",
+   "cam": [
+    129,
+    38,
+    5200
+   ],
+   "lines": [
+    {
+     "id": "jap1",
+     "text": "Agosto de mil novecientos cuarenta y cinco. Japón, que ocupaba Corea, está a punto de rendirse.",
+     "keys": [
+      "1945.",
+      "Japón,",
+      "Corea,",
+      "rendirse."
+     ],
+     "caption": "Agosto de 1945. Japón, que ocupaba Corea, está a punto de rendirse."
+    },
+    {
+     "id": "jap2",
+     "text": "El ejército de Stalin ya entra por el norte. Estados Unidos quiere su parte.",
+     "keys": [
+      "Stalin",
+      "norte.",
+      "Estados",
+      "Unidos"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "COREA",
+    "countries": [
+     {
+      "code": "KP",
+      "flag": "kp",
+      "at": 0.5
+     },
+     {
+      "code": "KR",
+      "flag": "kr",
+      "at": 0.75
+     },
+     {
+      "code": "JP",
+      "flag": "jp",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 126.98,
+      "lat": 37.57,
+      "label": "SEÚL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AGO 1945",
+      "headline": "Los soviéticos llegan primero",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "jap1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Agosto de 1945",
+     "src": "ANIMACIÓN G24",
+     "titulo": "JAPÓN SE RINDE",
+     "sello": "1945",
+     "tachar": false,
+     "sello_t": 1.0
+    },
+    {
+     "scene": "atril",
+     "label": "Iósif Stalin",
+     "src": "ANIMACIÓN G24",
+     "who": "iosif_stalin",
+     "fondo": "su",
+     "at": {
+      "line": "jap2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "iosif_stalin",
+     "at": {
+      "line": "jap2",
+      "off": 0.0,
+      "word": "Stalin"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Iósif Stalin",
+     "role": "Líder de la Unión Soviética"
+    }
+   ]
+  },
+  {
+   "id": "map",
+   "cam": [
+    127.5,
+    38.2,
+    4000
+   ],
+   "lines": [
+    {
+     "id": "map1",
+     "text": "Esa noche, dos oficiales, Dean Rusk y Charles Bonesteel, reciben el encargo a toda prisa.",
+     "keys": [
+      "2",
+      "Rusk",
+      "Bonesteel,",
+      "prisa."
+     ],
+     "caption": "Esa noche, 2 oficiales, Dean Rusk y Charles Bonesteel, reciben el encargo a toda prisa."
+    },
+    {
+     "id": "map2",
+     "text": "No hay ningún experto en Corea. Miran un mapa del National Geographic y cortan por el paralelo treinta y ocho.",
+     "keys": [
+      "experto",
+      "Corea.",
+      "mapa",
+      "38."
+     ],
+     "caption": "No hay ningún experto en Corea. Miran un mapa del National Geographic y cortan por el paralelo 38."
+    }
+   ],
+   "elements": {
+    "pill": "WASHINGTON",
+    "countries": [
+     {
+      "code": "KP",
+      "flag": "kp",
+      "at": 0.5
+     },
+     {
+      "code": "KR",
+      "flag": "kr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 126.98,
+      "lat": 37.57,
+      "label": "SEÚL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "10 AGO 1945",
+      "headline": "Una raya sin preguntar a nadie",
+      "note5": "Fuentes: Wikipedia · Springer",
+      "at": {
+       "line": "map1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "El coronel Dean Rusk",
+     "src": "ANIMACIÓN G24",
+     "who": "dean_rusk",
+     "fondo": "us"
+    },
+    {
+     "scene": "corea",
+     "label": "El paralelo 38",
+     "src": "ANIMACIÓN G24",
+     "who": "dean_rusk",
+     "raya": 1.4,
+     "at": {
+      "line": "map2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "dean_rusk",
+     "at": {
+      "line": "map1",
+      "off": 0.0,
+      "word": "Dean"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Dean Rusk",
+     "role": "Oficial de EE. UU.",
+     "until": {
+      "line": "map2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    127.5,
+    38,
+    3800
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Iba a ser algo provisional. Cinco años después, el Norte invadió el Sur.",
+     "keys": [
+      "provisional.",
+      "5",
+      "Norte",
+      "Sur."
+     ],
+     "caption": "Iba a ser algo provisional. 5 años después, el Norte invadió el Sur."
+    },
+    {
+     "id": "hoy2",
+     "text": "Hoy la frontera sigue muy cerca de aquella raya. Y nunca firmaron la paz.",
+     "keys": [
+      "frontera",
+      "raya.",
+      "paz."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "COREA",
+    "countries": [
+     {
+      "code": "KP",
+      "flag": "kp",
+      "at": 0.5
+     },
+     {
+      "code": "KR",
+      "flag": "kr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 125.75,
+      "lat": 39.03,
+      "label": "PIONYANG",
+      "at": 0.1
+     },
+     {
+      "lon": 126.98,
+      "lat": 37.57,
+      "label": "SEÚL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1950 – HOY",
+      "headline": "La raya sigue ahí",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tanques",
+     "label": "La guerra de Corea",
+     "src": "ANIMACIÓN G24",
+     "text": "1950 – 1953"
+    },
+    {
+     "scene": "pergamino",
+     "label": "El alto el fuego",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ALTO EL FUEGO",
+     "sub": "Julio de 1953",
+     "flags": [
+      "kp",
+      "kr"
+     ],
+     "sellos": [
+      {
+       "text": "SIN PAZ",
+       "t": 1.4
+      }
+     ],
+     "at": {
+      "line": "hoy2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    127.5,
+    38,
+    4400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Se volverán a unir algún día? Te leo en comentarios.",
+     "keys": [
+      "unir",
+      "día?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "COREA",
+    "countries": [
+     {
+      "code": "KP",
+      "flag": "kp",
+      "at": 0.5
+     },
+     {
+      "code": "KR",
+      "flag": "kr",
+      "at": 0.75
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Se volverán a unir?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "corea",
+     "label": "La raya de Corea",
+     "src": "ANIMACIÓN G24",
+     "raya": 0.4
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🇰🇷🇰🇵 Corea está partida en dos porque dos militares trazaron una raya en un mapa de revista.\n\n• Agosto de 1945: Japón se rinde y los soviéticos entran por el norte\n• Dos oficiales de EE. UU. reciben el encargo a toda prisa, sin ningún experto en Corea\n• Cortan por el paralelo 38 en un mapa del National Geographic\n• Cinco años después empezó la guerra. Nunca se firmó la paz\n\n¿Se volverán a unir? 👇\n\nFuentes: Wikipedia, Springer. Caricaturas y animaciones: G24.\n#corea #historia #mapas #geopolitica #g24",
+ "cover_text": [
+  "COREA, 1945",
+  "PARTIDA EN DOS",
+  "CON UN MAPA DE REVISTA"
+ ],
+ "cover_cast": [
+  {
+   "who": "dean_rusk",
+   "x": 540,
+   "gest": "senala"
+  }
+ ]
+}

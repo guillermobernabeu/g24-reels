@@ -53,7 +53,7 @@
    "media": [
     {
      "scene": "meridiano",
-     "label": "La raya de Tordesillas (croquis)",
+     "label": "La raya (croquis)",
      "src": "ANIMACIÓN G24",
      "mueve": true
     }
@@ -253,6 +253,7 @@
      "scene": "meridiano",
      "label": "El reparto (croquis)",
      "src": "ANIMACIÓN G24",
+     "antes": true,
      "at": {
       "line": "tor2",
       "off": 0.0
@@ -411,10 +412,11 @@
    ],
    "media": [
     {
-     "scene": "barcos",
+     "scene": "velero",
      "label": "Cabral llega a Brasil",
      "src": "ANIMACIÓN G24",
-     "flag": "pt"
+     "flag": "pt",
+     "tierra": true
     }
    ],
    "cast": []
@@ -483,7 +485,7 @@
    "media": [
     {
      "scene": "meridiano",
-     "label": "La raya de Tordesillas (croquis)",
+     "label": "La raya (croquis)",
      "src": "ANIMACIÓN G24"
     }
    ],
@@ -507,5 +509,6 @@
    "x": 770,
    "gest": "duda"
   }
- ]
+ ],
+ "voz": "lucia"
 }
