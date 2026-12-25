@@ -1,0 +1,427 @@
+{
+ "name": "extra_sanmarino",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    12,
+    40.6,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Napoleón le ofreció más tierras a este país enano. Y le dijeron que no.",
+     "keys": [
+      "Napoleón",
+      "tierras",
+      "enano.",
+      "no."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "SM",
+      "flag": "sm",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.45,
+      "lat": 43.94,
+      "label": "SAN MARINO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "titano",
+     "label": "San Marino, dentro de Italia",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "nap",
+   "cam": [
+    12,
+    40.8,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "nap1",
+     "text": "Es San Marino, y está dentro de Italia. Napoleón les ofreció terreno hasta el mar.",
+     "keys": [
+      "San",
+      "Marino,",
+      "Italia.",
+      "mar."
+     ]
+    },
+    {
+     "id": "nap2",
+     "text": "Prefirieron seguir pequeños y no meterse en líos. Y cuando Napoleón cayó, ellos seguían ahí.",
+     "keys": [
+      "pequeños",
+      "líos.",
+      "Napoleón",
+      "ahí."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SAN MARINO",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "SM",
+      "flag": "sm",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.45,
+      "lat": 43.94,
+      "label": "SAN MARINO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1797",
+      "headline": "Terreno hasta el mar",
+      "note5": "Fuente: Gobierno de San Marino",
+      "at": {
+       "line": "nap1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "La oferta de 1797",
+     "src": "ANIMACIÓN G24",
+     "a": "napoleon",
+     "b": "burgues",
+     "na": "Napoleón",
+     "nb": "San Marino"
+    },
+    {
+     "scene": "titano",
+     "label": "Se quedan como están",
+     "src": "ANIMACIÓN G24",
+     "text": "Gracias, pero no",
+     "at": {
+      "line": "nap2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "gar",
+   "cam": [
+    12,
+    40.8,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "gar1",
+     "text": "Medio siglo después llegó Garibaldi, huyendo de los austriacos. Y le dieron refugio.",
+     "keys": [
+      "Garibaldi,",
+      "huyendo",
+      "austriacos.",
+      "refugio."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SAN MARINO",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "SM",
+      "flag": "sm",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.45,
+      "lat": 43.94,
+      "label": "SAN MARINO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1849",
+      "headline": "Refugio para Garibaldi",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "gar1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "titano",
+     "label": "Garibaldi pide refugio",
+     "src": "ANIMACIÓN G24",
+     "who": "garibaldi",
+     "text": "Año 1849"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "uni",
+   "cam": [
+    12,
+    40.8,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "uni1",
+     "text": "Cuando Garibaldi unió Italia, se acordó del favor. Y San Marino se quedó fuera, como quería.",
+     "keys": [
+      "Garibaldi",
+      "Italia,",
+      "favor.",
+      "fuera,"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ITALIA",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "SM",
+      "flag": "sm",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.45,
+      "lat": 43.94,
+      "label": "SAN MARINO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1862",
+      "headline": "Favor con favor se paga",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "uni1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Tratado de amistad",
+     "src": "ANIMACIÓN G24",
+     "titulo": "SAN MARINO E ITALIA",
+     "sub": "Tratado de amistad, 1862",
+     "flags": [
+      "sm",
+      "it"
+     ],
+     "sellos": [
+      {
+       "text": "AMIGOS",
+       "t": 1.8
+      }
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    12,
+    40.6,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú le habrías dicho que no a Napoleón? Te leo en comentarios.",
+     "keys": [
+      "no",
+      "Napoleón?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SAN MARINO",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "SM",
+      "flag": "sm",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.45,
+      "lat": 43.94,
+      "label": "SAN MARINO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Tú qué habrías dicho?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "titano",
+     "label": "¿Tú qué habrías dicho?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏰 Napoleón le ofreció más tierras a este país enano. Y le dijeron que no.\n\n• En 1797, Napoleón ofreció a San Marino ampliar su territorio hasta el mar, y lo rechazaron\n• En 1849 dieron refugio a Garibaldi, que huía de los austriacos\n• Cuando se unificó Italia, Garibaldi defendió que San Marino siguiera fuera, y en 1862 firmaron un tratado de amistad\n\n¿Tú le habrías dicho que no? 👇\n\nFuentes: Gobierno de San Marino, Wikipedia. Caricaturas y animaciones: G24.\n#sanmarino #napoleon #italia #historia #g24",
+ "cover_text": [
+  "SAN MARINO",
+  "LE DIJO QUE NO",
+  "A NAPOLEÓN"
+ ],
+ "cover_cast": [
+  {
+   "who": "napoleon",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

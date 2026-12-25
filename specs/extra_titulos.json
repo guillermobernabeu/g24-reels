@@ -1,0 +1,437 @@
+{
+ "name": "extra_titulos",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Había un ducado de Franco. Existió hasta hace cuatro años.",
+     "keys": [
+      "ducado",
+      "Franco.",
+      "4",
+      "años."
+     ],
+     "caption": "Había un ducado de Franco. Existió hasta hace 4 años."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "titulos",
+     "label": "33 títulos menos",
+     "src": "ANIMACIÓN G24",
+     "lista": [
+      "Ducado\nde Franco",
+      "Señorío\nde Meirás",
+      "Ducado\nde Mola"
+     ],
+     "tacha": 1.4
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "dic",
+   "cam": [
+    -3.7,
+    39.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "dic1",
+     "text": "Franco no era rey, pero repartía títulos de duque y de conde, como si lo fuera.",
+     "keys": [
+      "rey,",
+      "duque",
+      "conde,"
+     ]
+    },
+    {
+     "id": "dic2",
+     "text": "Se los daba a su gente, o a las familias de sus generales.",
+     "keys": [
+      "gente,",
+      "familias",
+      "generales."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 1948",
+      "headline": "Títulos de un dictador",
+      "note5": "Fuente: El Debate",
+      "at": {
+       "line": "dic1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Francisco Franco",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor"
+    },
+    {
+     "scene": "titulos",
+     "label": "Premios de la dictadura",
+     "src": "ANIMACIÓN G24",
+     "lista": [
+      "Ducado\nde Mola",
+      "Ducado de\nCalvo Sotelo"
+     ],
+     "at": {
+      "line": "dic2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rey",
+   "cam": [
+    -3.7,
+    39.4,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "rey1",
+     "text": "Pero el ducado de Franco no se lo puso él. Lo creó el rey Juan Carlos.",
+     "keys": [
+      "ducado",
+      "él.",
+      "rey",
+      "Carlos."
+     ]
+    },
+    {
+     "id": "rey2",
+     "text": "Fue en mil novecientos setenta y cinco, para la hija del dictador.",
+     "keys": [
+      "1975,",
+      "hija",
+      "dictador."
+     ],
+     "caption": "Fue en 1975, para la hija del dictador."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1975",
+      "headline": "Lo creó el rey",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "rey1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Noviembre de 1975",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_mayor",
+     "b": "juan_carlos",
+     "na": "Franco",
+     "nb": "Juan Carlos I"
+    },
+    {
+     "scene": "titulos",
+     "label": "Para su hija Carmen",
+     "src": "ANIMACIÓN G24",
+     "lista": [
+      "Ducado\nde Franco"
+     ],
+     "at": {
+      "line": "rey2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ley",
+   "cam": [
+    -3.7,
+    39.4,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "ley1",
+     "text": "En dos mil veintidós, la Ley de Memoria Democrática borró treinta y tres títulos de golpe.",
+     "keys": [
+      "2022,",
+      "ley",
+      "borró",
+      "33"
+     ],
+     "caption": "En 2022, la Ley de Memoria Democrática borró 33 títulos de golpe."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "OCTUBRE 2022",
+      "headline": "Treinta y tres de golpe",
+      "note5": "Fuente: Hola",
+      "at": {
+       "line": "ley1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "La ley de 2022",
+     "src": "ANIMACIÓN G24",
+     "titulo": "MEMORIA DEMOCRÁTICA",
+     "sub": "Ley 20/2022",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "33 SUPRIMIDOS",
+       "t": 2
+      }
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Hicieron bien en quitarlos? Te leo en comentarios.",
+     "keys": [
+      "bien",
+      "quitarlos?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Hicieron bien?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "titulos",
+     "label": "¿Bien o mal hecho?",
+     "src": "ANIMACIÓN G24",
+     "lista": [
+      "Ducado\nde Franco",
+      "Señorío\nde Meirás",
+      "Ducado\nde Mola"
+     ],
+     "tacha": 1.4
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "👑 Había un ducado de Franco. Existió hasta hace cuatro años.\n\n• La dictadura repartió títulos nobiliarios entre su gente y las familias de sus generales\n• El ducado de Franco lo creó el rey Juan Carlos en 1975, para Carmen Franco, la hija del dictador\n• En octubre de 2022, la Ley de Memoria Democrática suprimió 33 títulos concedidos entre 1948 y 1978\n\n¿Hicieron bien en quitarlos? 👇\n\nFuentes: Hola, El Debate, Wikipedia, Ley 20/2022. Caricaturas y animaciones: G24.\n#titulos #nobleza #franco #historia #g24",
+ "cover_text": [
+  "ESPAÑA, 2022",
+  "33 DUQUES Y CONDES",
+  "BORRADOS POR LEY"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_mayor",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

@@ -1,0 +1,444 @@
+{
+ "name": "extra_guardiamora",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -4.4,
+    38.4,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "A Franco lo escoltaban soldados marroquíes, a caballo, con capa y turbante.",
+     "keys": [
+      "Franco",
+      "marroquíes,",
+      "caballo,",
+      "turbante."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.77,
+      "lat": 40.52,
+      "label": "EL PARDO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "lanceros",
+     "label": "Palacio de El Pardo",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ori",
+   "cam": [
+    -4.8,
+    36.2,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "ori1",
+     "text": "Franco había hecho su carrera en África, y se fiaba de aquellas tropas.",
+     "keys": [
+      "carrera",
+      "África,",
+      "fiaba",
+      "tropas."
+     ]
+    },
+    {
+     "id": "ori2",
+     "text": "En plena guerra, formó con ellos su guardia personal.",
+     "keys": [
+      "guerra,",
+      "guardia",
+      "personal."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MARRUECOS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.37,
+      "lat": 35.57,
+      "label": "TETUÁN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "FEBRERO 1937",
+      "headline": "Los hombres de África",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "ori1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Francisco Franco",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940"
+    },
+    {
+     "scene": "lista",
+     "label": "Quiénes eran",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "titulo": "GUARDIA MORA",
+     "filas": [
+      [
+       "Año 1937",
+       0.3
+      ],
+      [
+       "Soldados de Tetuán",
+       1.1
+      ],
+      [
+       "Escolta de Franco",
+       2
+      ]
+     ],
+     "at": {
+      "line": "ori2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "par",
+   "cam": [
+    -4.4,
+    38.6,
+    3100
+   ],
+   "lines": [
+    {
+     "id": "par1",
+     "text": "Después de la guerra vivían en El Pardo, junto a su palacio. Y acompañaban a los embajadores por Madrid.",
+     "keys": [
+      "Pardo,",
+      "palacio.",
+      "embajadores",
+      "Madrid."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "EL PARDO",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.77,
+      "lat": 40.52,
+      "label": "EL PARDO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 1939",
+      "headline": "De El Pardo a palacio",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "par1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lanceros",
+     "label": "Con los embajadores",
+     "src": "ANIMACIÓN G24",
+     "text": "Desfiles y embajadores"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -4.8,
+    35.4,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Pero en mil novecientos cincuenta y seis, Marruecos se hizo independiente.",
+     "keys": [
+      "1956,",
+      "Marruecos",
+      "independiente."
+     ],
+     "caption": "Pero en 1956, Marruecos se hizo independiente."
+    },
+    {
+     "id": "fin2",
+     "text": "Y no tenía sentido una escolta de otro país. Los últimos se fueron en mil novecientos cincuenta y ocho.",
+     "keys": [
+      "sentido",
+      "otro",
+      "país.",
+      "1958."
+     ],
+     "caption": "Y no tenía sentido una escolta de otro país. Los últimos se fueron en 1958."
+    }
+   ],
+   "elements": {
+    "pill": "MARRUECOS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.83,
+      "lat": 34.02,
+      "label": "RABAT",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1956",
+      "headline": "Marruecos, independiente",
+      "note5": "Fuente: Ministerio de Defensa",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "7 de abril de 1956",
+     "src": "ANIMACIÓN G24",
+     "titulo": "INDEPENDENCIA",
+     "sub": "Marruecos, abril de 1956",
+     "flags": [
+      "ma",
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "FIRMADO",
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "scene": "lanceros",
+     "label": "Los últimos",
+     "src": "ANIMACIÓN G24",
+     "n": 1,
+     "text": "1958",
+     "at": {
+      "line": "fin2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -4.4,
+    38.4,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Sabías esto de Franco? Te leo en comentarios.",
+     "keys": [
+      "Sabías",
+      "Franco?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.77,
+      "lat": 40.52,
+      "label": "EL PARDO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "lanceros",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🐎 A Franco lo escoltaban soldados marroquíes, a caballo, con capa y turbante.\n\n• La Guardia Mora se formó en febrero de 1937, en plena guerra, con soldados de Tetuán\n• Después vivían en El Pardo y acompañaban a los embajadores por Madrid\n• En 1956 Marruecos se hizo independiente, y las últimas unidades desaparecieron en 1958\n\n¿Lo sabías? 👇\n\nFuentes: Ministerio de Defensa, Wikipedia, El Faro de Ceuta. Caricaturas y animaciones: G24.\n#franco #marruecos #historia #madrid #g24",
+ "cover_text": [
+  "MADRID, AÑOS 40",
+  "LA ESCOLTA DE FRANCO",
+  "ERA MARROQUÍ"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 540,
+   "gest": "saluda"
+  }
+ ]
+}
