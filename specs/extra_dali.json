@@ -1,0 +1,407 @@
+{
+ "name": "extra_dali",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Dalí pintó a la nieta de Franco montada a caballo. Y se lo llevó en persona.",
+     "keys": [
+      "Dalí",
+      "nieta",
+      "Franco",
+      "caballo."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.77,
+      "lat": 40.52,
+      "label": "EL PARDO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "lienzo",
+     "label": "Salvador Dalí",
+     "src": "ANIMACIÓN G24",
+     "who": "salvador_dali",
+     "pinta": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ami",
+   "cam": [
+    -1.5,
+    40.2,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "ami1",
+     "text": "Se conocían de antes. En mil novecientos cincuenta y seis, Franco ya lo recibió en El Pardo.",
+     "keys": [
+      "antes.",
+      "1956,",
+      "Franco",
+      "Pardo."
+     ],
+     "caption": "Se conocían de antes. En 1956, Franco ya lo recibió en El Pardo."
+    }
+   ],
+   "elements": {
+    "pill": "EL PARDO",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.77,
+      "lat": 40.52,
+      "label": "EL PARDO",
+      "at": 0.1
+     },
+     {
+      "lon": 2.96,
+      "lat": 42.27,
+      "label": "FIGUERES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUNIO 1956",
+      "headline": "Dalí, en El Pardo",
+      "note5": "Fuente: Agencia EFE",
+      "at": {
+       "line": "ami1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "El Pardo, junio de 1956",
+     "src": "ANIMACIÓN G24",
+     "a": "salvador_dali",
+     "b": "franco_mayor",
+     "na": "Dalí",
+     "nb": "Franco"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cua",
+   "cam": [
+    -2,
+    40,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "cua1",
+     "text": "En mil novecientos setenta y dos, la nieta se casó con Alfonso de Borbón, primo de Juan Carlos.",
+     "keys": [
+      "1972,",
+      "nieta",
+      "Alfonso",
+      "Borbón,"
+     ],
+     "caption": "En 1972, la nieta se casó con Alfonso de Borbón, primo de Juan Carlos."
+    },
+    {
+     "id": "cua2",
+     "text": "Y el cuadro fue el regalo del marido.",
+     "keys": [
+      "cuadro",
+      "regalo",
+      "marido."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.77,
+      "lat": 40.52,
+      "label": "EL PARDO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1972",
+      "headline": "El regalo del marido",
+      "note5": "Fuente: Fundació Gala-Dalí",
+      "at": {
+       "line": "cua1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Un encargo de boda",
+     "src": "ANIMACIÓN G24",
+     "who": "salvador_dali",
+     "fondo": "liso"
+    },
+    {
+     "scene": "lienzo",
+     "label": "El retrato",
+     "src": "ANIMACIÓN G24",
+     "text": "Óleo sobre lienzo, 1972",
+     "at": {
+      "line": "cua2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pra",
+   "cam": [
+    -3.7,
+    39.4,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "pra1",
+     "text": "Dalí lo enseñó a Franco. Pero no estaba acabado, y lo terminó en el Prado, en plena charla.",
+     "keys": [
+      "Franco.",
+      "acabado,",
+      "Prado,",
+      "charla."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.69,
+      "lat": 40.41,
+      "label": "MUSEO DEL PRADO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MAYO 1973",
+      "headline": "Terminado ante el público",
+      "note5": "Fuente: Fundació Gala-Dalí",
+      "at": {
+       "line": "pra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lienzo",
+     "label": "En el Museo del Prado",
+     "src": "ANIMACIÓN G24",
+     "who": "salvador_dali",
+     "pinta": 1,
+     "text": "Mayo de 1973"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú lo colgarías en casa? Te leo en comentarios.",
+     "keys": [
+      "colgarías",
+      "casa?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.77,
+      "lat": 40.52,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo colgarías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "lienzo",
+     "label": "¿Lo colgarías en casa?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎨 Dalí pintó a la nieta de Franco montada a caballo. Y se lo llevó en persona.\n\n• Franco ya había recibido a Dalí en El Pardo en junio de 1956\n• El retrato ecuestre de Carmen Martínez-Bordiú, de 1972, fue un regalo de su marido, Alfonso de Borbón\n• Dalí lo terminó en mayo de 1973, durante una charla en el Museo del Prado\n\n¿Lo colgarías en casa? 👇\n\nFuentes: Fundació Gala-Salvador Dalí, Agencia EFE, Museo del Prado. Caricaturas y animaciones: G24.\n#dali #franco #arte #historia #g24",
+ "cover_text": [
+  "MADRID, 1972",
+  "DALÍ PINTÓ",
+  "A LA NIETA DE FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "salvador_dali",
+   "x": 300,
+   "gest": "saluda"
+  },
+  {
+   "who": "franco_mayor",
+   "x": 780,
+   "gest": "duda"
+  }
+ ]
+}

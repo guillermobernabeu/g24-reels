@@ -1,0 +1,457 @@
+{
+ "name": "extra_baikonur",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    60,
+    48,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Rusia paga alquiler para poder ir al espacio. Y el casero es otro país.",
+     "keys": [
+      "Rusia",
+      "alquiler",
+      "espacio.",
+      "casero"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "KZ",
+      "flag": "kz",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 63.3,
+      "lat": 45.96,
+      "label": "BAIKONUR",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "cohete",
+     "label": "El cosmódromo de Baikonur",
+     "src": "ANIMACIÓN G24",
+     "sale": 1.8
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "urs",
+   "cam": [
+    60,
+    48,
+    1600
+   ],
+   "lines": [
+    {
+     "id": "urs1",
+     "text": "Desde Baikonur salió Gagarin, el primer hombre en el espacio. Era todo la Unión Soviética.",
+     "keys": [
+      "Baikonur",
+      "Gagarin,",
+      "primer",
+      "Soviética."
+     ]
+    },
+    {
+     "id": "urs2",
+     "text": "Pero la Unión Soviética se rompió, y la base se quedó en Kazajistán.",
+     "keys": [
+      "rompió,",
+      "base",
+      "Kazajistán."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BAIKONUR",
+    "countries": [
+     {
+      "code": "KZ",
+      "flag": "kz",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 63.3,
+      "lat": 45.96,
+      "label": "BAIKONUR",
+      "at": 0.1
+     },
+     {
+      "lon": 37.62,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1961",
+      "headline": "La base de Gagarin",
+      "note5": "Fuente: Space.com",
+      "at": {
+       "line": "urs1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cohete",
+     "label": "La base de Gagarin",
+     "src": "ANIMACIÓN G24",
+     "sale": null,
+     "text": "Baikonur, Unión Soviética"
+    },
+    {
+     "scene": "periodico",
+     "label": "Se rompe la URSS",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ADIÓS A LA URSS",
+     "tachar": false,
+     "sello": "1991",
+     "at": {
+      "line": "urs2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "alq",
+   "cam": [
+    62,
+    48.5,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "alq1",
+     "text": "Así que Rusia la alquila. Paga ciento quince millones de dólares al año.",
+     "keys": [
+      "alquila.",
+      "115",
+      "millones",
+      "año."
+     ],
+     "caption": "Así que Rusia la alquila. Paga 115 millones de dólares al año."
+    },
+    {
+     "id": "alq2",
+     "text": "Y no es solo la base. En el contrato entra también la ciudad entera.",
+     "keys": [
+      "base.",
+      "contrato",
+      "ciudad",
+      "entera."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "KAZAJISTÁN",
+    "countries": [
+     {
+      "code": "KZ",
+      "flag": "kz",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 63.3,
+      "lat": 45.96,
+      "label": "BAIKONUR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CONTRATO HASTA 2050",
+      "headline": "115 millones al año",
+      "note5": "Fuente: The Moscow Times",
+      "at": {
+       "line": "alq1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El contrato",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ALQUILER",
+     "sub": "115 millones de dólares al año",
+     "flags": [
+      "ru",
+      "kz"
+     ],
+     "sellos": [
+      {
+       "text": "HASTA 2050",
+       "t": 2.4
+      }
+     ]
+    },
+    {
+     "scene": "atril",
+     "label": "Rusia, de inquilina",
+     "src": "ANIMACIÓN G24",
+     "who": "vladimir_putin",
+     "fondo": "liso",
+     "at": {
+      "line": "alq2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fut",
+   "cam": [
+    60,
+    48,
+    1450
+   ],
+   "lines": [
+    {
+     "id": "fut1",
+     "text": "El contrato dura hasta dos mil cincuenta. Y en Kazajistán hay quien pide que acabe antes.",
+     "keys": [
+      "contrato",
+      "2050.",
+      "Kazajistán",
+      "antes."
+     ],
+     "caption": "El contrato dura hasta 2050. Y en Kazajistán hay quien pide que acabe antes."
+    }
+   ],
+   "elements": {
+    "pill": "KAZAJISTÁN",
+    "countries": [
+     {
+      "code": "KZ",
+      "flag": "kz",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 63.3,
+      "lat": 45.96,
+      "label": "BAIKONUR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "KAZAJISTÁN",
+      "headline": "Hasta el año 2050",
+      "note5": "Fuente: RFE/RL",
+      "at": {
+       "line": "fut1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cohete",
+     "label": "Todavía le quedan años",
+     "src": "ANIMACIÓN G24",
+     "sale": 1.4,
+     "text": "Contrato hasta 2050"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    60,
+    48,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te parece caro o barato? Te leo en comentarios.",
+     "keys": [
+      "caro",
+      "barato?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BAIKONUR",
+    "countries": [
+     {
+      "code": "KZ",
+      "flag": "kz",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 63.3,
+      "lat": 45.96,
+      "label": "BAIKONUR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Caro o barato?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cohete",
+     "label": "¿Caro o barato?",
+     "src": "ANIMACIÓN G24",
+     "sale": 1.4
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚀 Rusia paga alquiler para poder ir al espacio. Y el casero es otro país.\n\n• Desde Baikonur despegó Gagarin en 1961, cuando todo era la Unión Soviética\n• Al romperse la URSS, la base quedó en Kazajistán\n• Rusia la alquila, con la ciudad incluida, por 115 millones de dólares al año, y el contrato dura hasta 2050\n• En 2025, Kazajistán negó que se fuera a terminar antes\n\n¿Caro o barato? 👇\n\nFuentes: The Moscow Times, NBC News, Space.com, RFE/RL. Caricaturas y animaciones: G24.\n#baikonur #rusia #espacio #kazajistan #g24",
+ "cover_text": [
+  "KAZAJISTÁN",
+  "RUSIA VIVE DE ALQUILER",
+  "PARA IR AL ESPACIO"
+ ],
+ "cover_cast": [
+  {
+   "who": "vladimir_putin",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

@@ -1,0 +1,422 @@
+{
+ "name": "extra_luto",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -80,
+    28,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Cuando murió Franco, la Cuba comunista de Fidel Castro se puso tres días de luto.",
+     "keys": [
+      "Franco,",
+      "Cuba",
+      "Castro",
+      "luto."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "CU",
+      "flag": "cu",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -82.37,
+      "lat": 23.11,
+      "label": "LA HABANA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "mediasta",
+     "label": "La Habana, noviembre de 1975",
+     "src": "ANIMACIÓN G24",
+     "text": "Tres días de luto"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rar",
+   "cam": [
+    -80,
+    28,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "rar1",
+     "text": "Parece una broma. Franco odiaba a los comunistas, y Castro era uno de ellos.",
+     "keys": [
+      "broma.",
+      "Franco",
+      "comunistas,",
+      "Castro"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LA HABANA",
+    "countries": [
+     {
+      "code": "CU",
+      "flag": "cu",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -82.37,
+      "lat": 23.11,
+      "label": "LA HABANA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "NOVIEMBRE 1975",
+      "headline": "La pareja más rara",
+      "note5": "Fuente: Cubanet",
+      "at": {
+       "line": "rar1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Dos enemigos sobre el papel",
+     "src": "ANIMACIÓN G24",
+     "a": "fidel_castro",
+     "b": "franco_mayor",
+     "na": "Fidel Castro",
+     "nb": "Franco"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "com",
+   "cam": [
+    -3.7,
+    39.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "com1",
+     "text": "Pero España nunca dejó de hacer negocios con Cuba. Era su primer socio en Europa.",
+     "keys": [
+      "España",
+      "negocios",
+      "Cuba.",
+      "Europa."
+     ]
+    },
+    {
+     "id": "com2",
+     "text": "Y Castro lo recordaba. Años después dijo que Franco no se había portado mal.",
+     "keys": [
+      "Castro",
+      "Años",
+      "Franco",
+      "mal."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ESPAÑA Y CUBA",
+      "headline": "Negocios son negocios",
+      "note5": "Fuente: EFE, 1975",
+      "at": {
+       "line": "com1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Quién compraba y vendía",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "titulo": "SOCIOS DE CUBA",
+     "filas": [
+      [
+       "1. Unión Soviética",
+       0.3
+      ],
+      [
+       "2. Japón",
+       0.9
+      ],
+      [
+       "3. España",
+       1.6
+      ]
+     ]
+    },
+    {
+     "scene": "atril",
+     "label": "Lo que dijo Castro",
+     "src": "ANIMACIÓN G24",
+     "who": "fidel_castro",
+     "fondo": "liso",
+     "at": {
+      "line": "com2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pre",
+   "cam": [
+    -80,
+    28,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "pre1",
+     "text": "Porque Estados Unidos le pidió romper con Cuba, y Franco no lo hizo.",
+     "keys": [
+      "Estados",
+      "romper",
+      "Cuba,",
+      "no"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CUBA",
+    "countries": [
+     {
+      "code": "CU",
+      "flag": "cu",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -82.37,
+      "lat": 23.11,
+      "label": "LA HABANA",
+      "at": 0.1
+     },
+     {
+      "lon": -77.04,
+      "lat": 38.9,
+      "label": "WASHINGTON",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "PESE A LA PRESIÓN",
+      "headline": "No rompió con Cuba",
+      "note5": "Fuente: Cubanet",
+      "at": {
+       "line": "pre1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "mediasta",
+     "label": "Las relaciones no se rompieron",
+     "src": "ANIMACIÓN G24",
+     "who": "fidel_castro"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -80,
+    28,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te lo esperabas? Te leo en comentarios.",
+     "keys": [
+      "esperabas?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CUBA",
+    "countries": [
+     {
+      "code": "CU",
+      "flag": "cu",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -82.37,
+      "lat": 23.11,
+      "label": "LA HABANA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te lo esperabas?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "mediasta",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🇨🇺 Cuando murió Franco, la Cuba comunista de Fidel Castro se puso tres días de luto.\n\n• El Gobierno cubano decretó luto oficial pocas horas después de la noticia, según EFE\n• España era el primer socio comercial de Cuba en Europa, y el tercero del mundo\n• En 1985, Castro dijo que Franco «no se portó mal», porque no rompió relaciones pese a las presiones\n\n¿Te lo esperabas? 👇\n\nFuentes: EFE (1975), Cubanet. Caricaturas y animaciones: G24.\n#cuba #franco #fidelcastro #historia #g24",
+ "cover_text": [
+  "1975: MURIÓ FRANCO",
+  "Y LA CUBA DE CASTRO",
+  "SE PUSO DE LUTO"
+ ],
+ "cover_cast": [
+  {
+   "who": "fidel_castro",
+   "x": 300,
+   "gest": "duda"
+  },
+  {
+   "who": "franco_mayor",
+   "x": 780,
+   "gest": "saluda"
+  }
+ ]
+}
