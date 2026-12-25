@@ -1,0 +1,547 @@
+{
+ "name": "extra_birtawil",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    32,
+    24,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Hay un trozo de tierra que ningún país del mundo quiere. Y tiene una explicación.",
+     "keys": [
+      "ningún",
+      "país",
+      "explicación."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "EG",
+      "flag": "eg",
+      "at": 0.5
+     },
+     {
+      "code": "SD",
+      "flag": "sd",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 33.75,
+      "lat": 21.87,
+      "label": "BIR TAWIL",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.25
+   ],
+   "media": [
+    {
+     "scene": "lineas",
+     "label": "Bir Tawil",
+     "src": "ANIMACIÓN G24",
+     "modo": "nadie"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "don",
+   "cam": [
+    33.9,
+    22.0,
+    4200
+   ],
+   "lines": [
+    {
+     "id": "don1",
+     "text": "Se llama Bir Tawil. Está entre Egipto y Sudán, y es más grande que toda Guipúzcoa.",
+     "keys": [
+      "Bir",
+      "Tawil.",
+      "Egipto",
+      "Sudán,",
+      "Guipúzcoa."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "EGIPTO Y SUDÁN",
+    "countries": [
+     {
+      "code": "EG",
+      "flag": "eg",
+      "at": 0.5
+     },
+     {
+      "code": "SD",
+      "flag": "sd",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 33.75,
+      "lat": 21.87,
+      "label": "BIR TAWIL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "Más de 2.000 km² sin dueño",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "don1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "caravana",
+     "label": "Desierto de Nubia",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "lin",
+   "cam": [
+    34.4,
+    22.2,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "lin1",
+     "text": "Los británicos dibujaron aquí dos fronteras. La primera, en mil ochocientos noventa y nueve, era una línea recta.",
+     "keys": [
+      "británicos",
+      "2",
+      "1899,",
+      "recta."
+     ],
+     "caption": "Los británicos dibujaron aquí 2 fronteras. La primera, en 1899, era una línea recta."
+    },
+    {
+     "id": "lin2",
+     "text": "Tres años después hicieron otra con curvas. Y cambió de manos una zona llamada Halaib.",
+     "keys": [
+      "3",
+      "curvas.",
+      "Halaib."
+     ],
+     "caption": "3 años después hicieron otra con curvas. Y cambió de manos una zona llamada Halaib."
+    }
+   ],
+   "elements": {
+    "pill": "LA PRIMERA RAYA",
+    "countries": [
+     {
+      "code": "EG",
+      "flag": "eg",
+      "at": 0.5
+     },
+     {
+      "code": "SD",
+      "flag": "sd",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 33.75,
+      "lat": 21.87,
+      "label": "BIR TAWIL",
+      "at": 0.1
+     },
+     {
+      "lon": 35.9,
+      "lat": 22.6,
+      "label": "HALA'IB",
+      "at": {
+       "line": "lin2",
+       "off": 0.0,
+       "word": "Halaib"
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1899 – 1902",
+      "headline": "Dos rayas para la misma frontera",
+      "note5": "Fuentes: Wikipedia · Diario Uno",
+      "at": {
+       "line": "lin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lineas",
+     "label": "La raya de 1899",
+     "src": "ANIMACIÓN G24",
+     "modo": "eg"
+    },
+    {
+     "scene": "lineas",
+     "label": "La raya de 1902",
+     "src": "ANIMACIÓN G24",
+     "modo": "sd",
+     "at": {
+      "line": "lin2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hal",
+   "cam": [
+    35.6,
+    22.4,
+    4000
+   ],
+   "lines": [
+    {
+     "id": "hal1",
+     "text": "Halaib es diez veces mayor y tiene costa en el mar Rojo. Los dos países la quieren.",
+     "keys": [
+      "10",
+      "mar",
+      "Rojo.",
+      "quieren."
+     ],
+     "caption": "Halaib es 10 veces mayor y tiene costa en el mar Rojo. Los 2 países la quieren."
+    }
+   ],
+   "elements": {
+    "pill": "HALA'IB",
+    "countries": [
+     {
+      "code": "EG",
+      "flag": "eg",
+      "at": 0.5
+     },
+     {
+      "code": "SD",
+      "flag": "sd",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 33.75,
+      "lat": 21.87,
+      "label": "BIR TAWIL",
+      "at": 0.1
+     },
+     {
+      "lon": 35.9,
+      "lat": 22.6,
+      "label": "HALA'IB",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "Todos quieren la que tiene mar",
+      "note5": "Fuentes: Wikipedia · Billiken",
+      "at": {
+       "line": "hal1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lineas",
+     "label": "La zona que quieren los dos",
+     "src": "ANIMACIÓN G24",
+     "modo": "eg",
+     "text": "Hala'ib tiene mar"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "tra",
+   "cam": [
+    34.4,
+    22.2,
+    3800
+   ],
+   "lines": [
+    {
+     "id": "tra1",
+     "text": "Egipto defiende la línea recta. Sudán, la de las curvas. Y en las dos, quien pide Halaib renuncia a Bir Tawil.",
+     "keys": [
+      "Egipto",
+      "recta.",
+      "Sudán,",
+      "curvas.",
+      "renuncia"
+     ]
+    },
+    {
+     "id": "tra2",
+     "text": "Por eso nadie la reclama. Si lo hicieran, perderían la buena.",
+     "keys": [
+      "nadie",
+      "perderían"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LA TRAMPA",
+    "countries": [
+     {
+      "code": "EG",
+      "flag": "eg",
+      "at": 0.5
+     },
+     {
+      "code": "SD",
+      "flag": "sd",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 33.75,
+      "lat": 21.87,
+      "label": "BIR TAWIL",
+      "at": 0.1
+     },
+     {
+      "lon": 35.9,
+      "lat": 22.6,
+      "label": "HALA'IB",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "Si pides una, pierdes la otra",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "tra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lineas",
+     "label": "Lo que dice Egipto",
+     "src": "ANIMACIÓN G24",
+     "modo": "eg"
+    },
+    {
+     "scene": "lineas",
+     "label": "Lo que dice Sudán",
+     "src": "ANIMACIÓN G24",
+     "modo": "sd",
+     "at": {
+      "line": "tra1",
+      "off": 0.0,
+      "word": "Sudán"
+     }
+    },
+    {
+     "scene": "lineas",
+     "label": "Y Bir Tawil, de nadie",
+     "src": "ANIMACIÓN G24",
+     "modo": "nadie",
+     "text": "De nadie",
+     "at": {
+      "line": "tra2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    33,
+    23.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te irías a vivir a una tierra sin país? Te leo en comentarios.",
+     "keys": [
+      "tierra",
+      "país?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BIR TAWIL",
+    "countries": [
+     {
+      "code": "EG",
+      "flag": "eg",
+      "at": 0.5
+     },
+     {
+      "code": "SD",
+      "flag": "sd",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 33.75,
+      "lat": 21.87,
+      "label": "BIR TAWIL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Vivirías aquí?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "caravana",
+     "label": "Bir Tawil",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏜️ Hay un trozo de tierra que ningún país del mundo quiere: Bir Tawil, entre Egipto y Sudán.\n\n• Mide más de 2.000 km²\n• Los británicos dibujaron dos fronteras distintas, en 1899 y 1902\n• Los dos países quieren Hala'ib, que es mucho mayor y tiene mar\n• Quien reclama Hala'ib tiene que renunciar a Bir Tawil\n\n¿Vivirías allí? 👇\n\nFuentes: Wikipedia, Billiken, Diario Uno. Mapa esquemático. Caricaturas y animaciones: G24.\n#birtawil #egipto #sudan #fronteras #curiosidades #g24",
+ "cover_text": [
+  "ENTRE EGIPTO Y SUDÁN",
+  "LA TIERRA",
+  "QUE NADIE QUIERE"
+ ],
+ "cover_cast": [
+  {
+   "who": "pescador",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

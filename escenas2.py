@@ -2,7 +2,7 @@
 
 pizarra   científico y pizarra con el átomo        {"who"}
 central   central nuclear con humo de vapor        {}
-islote    Perejil con banderas                     {"fase": "marruecos|espana|vacio"}
+islote    Perejil con banderas                     {"fase": "marruecos|espana|vacio|medida"}
 duo       dos personajes con fondo                 {"a", "b", "na", "nb", "fondo": "mar|vagon|nieve|sol", "obj"?}
 atril     personaje hablando ante micrófonos       {"who", "fondo": bandera}
 istmo     la arena une la isla a tierra            {}
@@ -17,6 +17,19 @@ periodico portada con sello                        {"titulo", "sello"}
 anden     dos dirigentes ante el tren              {"a", "b"}
 lista     personaje y lista de peticiones          {"who", "titulo", "filas": [[texto, segundo]]}
 muelas    alicates y muelas                        {}
+penon     peñón con fuerte; {"noche", "galeon", "soldado", "text"}
+gomeras   el peñón no es La Gomera                 {}
+malabo    ciudad tropical con catedral              {"flag", "text"}
+estacion  tren que entra en la estación             {"nombre"}
+fortin    fuerte en el desierto                    {"flag", "who", "text"}
+urna      urna vacía y años que pasan              {"text", "anios", "nota"}
+verja     verja de Gibraltar                       {"fase": "cerrada|abierta|fuera", "a", "b", "c"}
+oro       cajas de oro y contador                  {"n", "vacio", "who", "text"}
+senal     señal de stop arrancada                  {"who"}
+enclave   trozo de país dentro de otro             {"fuera", "casa", "dentro", "via"}
+lineas    Bir Tawil y Hala'ib                      {"modo": "eg|sd|nadie", "text"}
+hemiciclo Congreso                                 {"sit", "nn"} o {"who"}
+tanques   tanques de noche                         {"text"}
 puerta    embajadores que se van                   {"who"}
 """
 import functools, math
@@ -282,8 +295,20 @@ def islote(it, t, w, h):
             x, y = (t * 60 + i * 110) % (w + 120) - 60, 70 + i * 22 + 8 * math.sin(t * 3 + i)
             v = 11 * math.sin(t * 9 + i)
             d.line([(x - 20, y - v), (x, y), (x + 20, y - v)], fill=INK, width=5, joint="curve")
-        tag(im, 430, 120, "Nadie", ease((t - .7) / .3))
+        if fase == "medida":
+            k = ease((t - 1.6) / .8)
+            tag(im, 380, 120, "Perejil", ease((t - .4) / .3))
+            tag(im, 760, 232, "Marruecos", ease((t - 2.4) / .3))
+        else:
+            k = 0
+            tag(im, 430, 120, "Nadie", ease((t - .7) / .3))
     waves(im, 412, t, (46, 138, 188, 245), 8, 1.6, 150, 1)
+    if fase == "medida" and k > 0:
+        d = ImageDraw.Draw(im)
+        d.line((676, 330, 676 + 84 * k, 330), fill=RED, width=9)
+        for x in (676, 676 + 84 * k):
+            d.line((x, 312, x, 348), fill=RED, width=9)
+        tag(im, 716, 384, "200 m", ease((t - 2.0) / .3))
     return im
 
 
@@ -704,7 +729,477 @@ def _maletin(i):
     return S(176, 290, f)
 
 
-es.SC.update({f.__name__: f for f in (pizarra, central, islote, duo, atril, istmo, regla, garita, caravana, cama, marcha, cacao, barcos, periodico, anden, lista, muelas, puerta)})
+@functools.lru_cache(None)
+def _fuerte(w, h):
+    """Roca alta con murallas y casas blancas."""
+    def f(d, s):
+        P = lambda q: [(x * s, y * s) for x, y in q]
+        d.polygon(P([(196, 430), (216, 330), (250, 270), (262, 190), (330, 150), (420, 128), (500, 158), (552, 210), (586, 300), (640, 352), (668, 430)]), fill=(150, 132, 112), outline=INK, width=8 * s)
+        for q in (((290, 300), (312, 350), (300, 410)), ((520, 280), (540, 340), (526, 404)), ((404, 300), (396, 360), (418, 410))):
+            d.line(P(q), fill=(108, 92, 76), width=6 * s, joint="curve")
+        for x, y, a, b in ((286, 226, 90, 62), (382, 206, 96, 70), (482, 236, 78, 56), (330, 288, 84, 48), (446, 300, 92, 46), (548, 330, 62, 40)):
+            d.rectangle((x * s, y * s, (x + a) * s, (y + b) * s), fill=(244, 240, 230), outline=INK, width=5 * s)
+            d.rectangle((x * s, (y - 10) * s, (x + a) * s, y * s), fill=(196, 108, 74), outline=INK, width=4 * s)
+            for i in range(int(a // 30)):
+                d.rectangle(((x + 12 + i * 28) * s, (y + 14) * s, (x + 24 + i * 28) * s, (y + 32) * s), fill=(84, 112, 140))
+        d.rectangle((392 * s, 92 * s, 448 * s, 190 * s), fill=(232, 224, 208), outline=INK, width=6 * s)
+        for i in range(3):
+            d.rectangle(((388 + i * 24) * s, 78 * s, (402 + i * 24) * s, 96 * s), fill=(232, 224, 208), outline=INK, width=4 * s)
+    return S(w, h, f)
+
+
+def _galeon(img, x, y, t, s=1.0):
+    y += 5 * math.sin(t * 2)
+    d = ImageDraw.Draw(img)
+    P = lambda q: [(x + a * s, y + b * s) for a, b in q]
+    for a in (-38, 26):
+        d.line(P([(a, 0), (a, -118)]), fill=INK, width=7)
+        for b in (-110, -62):
+            d.polygon(P([(a - 34, b), (a + 34, b), (a + 42, b + 42), (a - 26, b + 42)]), fill=(248, 240, 220), outline=INK, width=4)
+    d.line(P([(26, -96), (26, -76)]), fill=RED, width=9)
+    d.polygon(P([(-92, -26), (-70, 4), (64, 4), (96, -34), (70, 42), (-66, 42)]), fill=(128, 78, 44), outline=INK, width=6)
+
+
+def penon(it, t, w, h):
+    noche = it.get("noche")
+    if noche:
+        im = grad(w, h, (16, 22, 52), (52, 66, 110)).copy()
+        d = ImageDraw.Draw(im)
+        for i in range(40):
+            x, y = (i * 197) % w, (i * 83) % 260
+            r = 2 + (math.sin(t * 3 + i) > .4)
+            d.ellipse((x - r, y - r, x + r, y + r), fill=(240, 236, 210))
+        d.ellipse((690, 40, 760, 110), fill=(250, 240, 200))
+        a, b = (30, 62, 110, 255), (22, 48, 92, 245)
+    else:
+        im = es.bg("mar", w, h).copy()
+        a, b = (78, 160, 206, 255), (46, 138, 188, 245)
+    d = ImageDraw.Draw(im)
+    if not it.get("galeon"):
+        d.polygon([(600, 420), (680, 348), (760, 300), (w, 230), (w, 430), (600, 430)], fill=(70, 66, 76) if noche else (190, 168, 138), outline=INK, width=6)
+    waves(im, 390, t, a, 6, 1.2, 180)
+    r = _mem.setdefault("fuerte", _fuerte(w, h).resize((706, 425), Image.LANCZOS))
+    if noche:
+        r = _mem.setdefault("noche", Image.merge("RGBA", [*(c.point(lambda v, k=k: int(v * k)) for c, k in zip(r.split()[:3], (.42, .45, .62))), r.split()[3]]))
+    im.paste(r, (67, 69), r)
+    if noche:
+        d = ImageDraw.Draw(im)
+        for i, (x, y) in enumerate(((298, 240), (422, 220), (494, 250), (458, 314), (342, 302))):
+            if t > .3 + i * .25:
+                x, y = 67 + x * .84, 69 + y * .84
+                d.rectangle((x, y, x + 11, y + 16), fill=(255, 214, 96))
+    bandera(im, "es", 419, 140, 58, t, ease((t - .2) / .7))
+    if it.get("galeon"):
+        k = ease(t / 2.6)
+        _galeon(im, -80 + 230 * k, 400, t, 1.0)
+        _galeon(im, w + 80 - 170 * k, 372, t + 1, .7)
+    waves(im, 428, t, b, 8, 1.6, 150, 1)
+    if it.get("soldado"):
+        mu.draw(im, "soldado_es", 700, h + 20, 330, t, gest="saluda", seed=1)
+    tag(im, 400, h - 62, it.get("text"), ease((t - .5) / .3))
+    return im
+
+
+def gomeras(it, t, w, h):
+    """El peñón a la izquierda y la isla canaria a la derecha, con un «no es lo mismo»."""
+    im = es.bg("mar", w, h).copy()
+    waves(im, 372, t, (78, 160, 206, 255), 6, 1.2, 180)
+    r = _mem.setdefault("f2", _fuerte(w, h).resize((w // 2 + 40, h // 2 + 24), Image.LANCZOS))
+    im.paste(r, (-10, 152), r)
+    d = ImageDraw.Draw(im)
+    d.polygon([(500, 400), (540, 330), (600, 262), (650, 226), (700, 250), (760, 320), (812, 400)], fill=(86, 140, 84), outline=INK, width=7)
+    for x in (560, 610, 700, 752):
+        y = 366 - 20 * (x % 3)
+        d.line((x, y, x + 3, y - 38), fill=(120, 84, 52), width=7)
+        for a in range(5):
+            q = math.pi * (1 + a / 4)
+            d.line((x + 3, y - 38, x + 3 + 28 * math.cos(q), y - 38 + 18 * math.sin(q) + 8), fill=(36, 96, 52), width=6)
+    waves(im, 402, t, (46, 138, 188, 245), 8, 1.6, 150, 1)
+    tag(im, 206, 120, "Peñón de Vélez", ease((t - .2) / .3))
+    tag(im, 656, 180, "La Gomera", ease((t - .9) / .3))
+    k = mu.spring(t - 1.3) if t > 1.3 else 0
+    if k > 0:
+        d = ImageDraw.Draw(im)
+        q = 44 * k
+        d.ellipse((436 - q, 260 - q, 436 + q, 260 + q), fill=RED, outline=(255, 255, 255), width=6)
+        for y in (-13, 13):
+            d.line((436 - 22 * k, 260 + y * k, 436 + 22 * k, 260 + y * k), fill=(255, 255, 255), width=9)
+        d.line((436 - 16 * k, 260 + 28 * k, 436 + 16 * k, 260 - 28 * k), fill=(255, 255, 255), width=8)
+    return im
+
+
+def malabo(it, t, w, h):
+    """Ciudad tropical con catedral de dos torres y volcán."""
+    im = grad(w, h, (120, 196, 230), (236, 244, 226)).copy()
+    d = ImageDraw.Draw(im)
+    d.polygon([(0, 350), (150, 250), (330, 110), (430, 104), (600, 230), (w, 330), (w, 380), (0, 380)], fill=(92, 138, 104), outline=INK, width=6)
+    for i in range(3):                                        # nubes
+        x = (i * 330 + t * 16) % (w + 240) - 120
+        for a, b, r in ((0, 0, 34), (36, -14, 40), (78, 2, 32)):
+            d.ellipse((x + a - r, 130 + 34 * i + b - r * .6, x + a + r, 130 + 34 * i + b + r * .6), fill=(255, 255, 255))
+    d.rectangle((0, 372, w, h), fill=(186, 152, 106))
+    d.line((0, 372, w, 372), fill=INK, width=5)
+    c, o = (244, 214, 140), (196, 104, 70)
+    d.rectangle((340, 220, 500, 420), fill=c, outline=INK, width=6)
+    d.polygon([(334, 224), (420, 158), (506, 224)], fill=o, outline=INK, width=6)
+    for x in (270, 500):
+        d.rectangle((x, 170, x + 72, 420), fill=c, outline=INK, width=6)
+        d.polygon([(x - 8, 172), (x + 36, 56), (x + 80, 172)], fill=o, outline=INK, width=6)
+        d.line((x + 36, 56, x + 36, 26), fill=INK, width=6)
+        d.line((x + 24, 38, x + 48, 38), fill=INK, width=6)
+        for y in (204, 280):
+            d.rounded_rectangle((x + 20, y, x + 52, y + 50), 14, fill=(74, 98, 120), outline=INK, width=4)
+    d.ellipse((392, 240, 448, 296), fill=(110, 160, 190), outline=INK, width=5)
+    d.rounded_rectangle((384, 326, 456, 420), 30, fill=(110, 72, 48), outline=INK, width=5)
+    for x, y, k in ((110, 440, 1.25), (690, 446, 1.35), (196, 424, .8), (770, 420, .9)):
+        a = 6 * math.sin(t * 1.6 + x)
+        d.line((x, y, x + a, y - 150 * k), fill=INK, width=int(20 * k)); d.line((x, y, x + a, y - 150 * k), fill=(140, 98, 62), width=int(11 * k))
+        for j in range(7):
+            q = math.pi * (1 + j / 6)
+            p = [(x + a, y - 150 * k), (x + a + 50 * k * math.cos(q), y - 150 * k + 46 * k * math.sin(q)), (x + a * 1.6 + 88 * k * math.cos(q), y - 150 * k + 36 * k * math.sin(q) + 34 * k)]
+            d.line(p, fill=INK, width=int(17 * k), joint="curve"); d.line(p, fill=(44, 126, 70), width=int(9 * k), joint="curve")
+    bandera(im, it.get("flag", "gq"), 604, 420, 92, t, ease((t - .3) / .9))
+    tag(im, w / 2, h - 46, it.get("text", "Malabo"), ease((t - .5) / .3))
+    return im
+
+
+def estacion(it, t, w, h):
+    """Estación con un tren que entra."""
+    im = grad(w, h, (148, 176, 196), (222, 222, 210)).copy()
+    d = ImageDraw.Draw(im)
+    d.polygon([(0, 300), (180, 210), (380, 280), (620, 190), (w, 270), (w, 380), (0, 380)], fill=(120, 140, 126))
+    d.rectangle((90, 130, 750, 372), fill=(228, 208, 170), outline=INK, width=6)
+    d.polygon([(66, 136), (130, 74), (710, 74), (774, 136)], fill=(150, 72, 58), outline=INK, width=6)
+    d.rectangle((350, 60, 490, 372), fill=(238, 220, 186), outline=INK, width=6)
+    d.polygon([(340, 64), (420, 14), (500, 64)], fill=(150, 72, 58), outline=INK, width=6)
+    d.ellipse((384, 74, 456, 146), fill=(255, 255, 255), outline=INK, width=6)
+    a = t * 2.2
+    d.line((420, 110, 420 + 26 * math.sin(a), 110 - 26 * math.cos(a)), fill=INK, width=5)
+    d.line((420, 110, 420 + 17 * math.sin(a / 12 + 1.6), 110 - 17 * math.cos(a / 12 + 1.6)), fill=INK, width=7)
+    for x in (126, 206, 286, 520, 600, 680):
+        d.rounded_rectangle((x, 176, x + 46, 256), 20, fill=(84, 112, 134), outline=INK, width=5)
+        d.rectangle((x, 286, x + 46, 372), fill=(120, 84, 56), outline=INK, width=4)
+    d.rectangle((300, 170, 540, 216), fill=(28, 52, 96), outline=INK, width=5)
+    f = F(32, "Black"); s = it.get("nombre", "HENDAYE")
+    d.text((420 - tw(d, s, f) / 2, 174), s, font=f, fill=(255, 255, 255))
+    d.rectangle((0, 372, w, 400), fill=(170, 160, 148), outline=INK, width=4)
+    d.rectangle((0, 400, w, h), fill=(112, 104, 98))
+    for x in range(-20, w, 60):
+        d.rectangle((x, 470, x + 34, 484), fill=(92, 66, 48))
+    d.line((0, 468, w, 468), fill=(60, 60, 66), width=7)
+    x0 = w + 30 - (w - 190) * ease((t - .5) / 2.6)               # locomotora hacia la izquierda y vagones
+    for i in range(4):
+        q = (t * .8 + i / 4) % 1
+        r = 14 + 34 * q
+        d.ellipse((x0 + 58 + 120 * q - r, 250 - 130 * q - r, x0 + 58 + 120 * q + r, 250 - 130 * q + r), fill=(236, 236, 236))
+    for j in range(3):
+        v = x0 + 250 + j * 300
+        d.rounded_rectangle((v, 300, v + 286, 446), 12, fill=(58, 82, 74), outline=INK, width=6)
+        for z in range(4):
+            d.rectangle((v + 20 + z * 66, 324, v + 62 + z * 66, 370), fill=(250, 224, 150), outline=INK, width=4)
+        for z in (50, 236):
+            d.ellipse((v + z - 24, 424, v + z + 24, 472), fill=(50, 50, 56), outline=INK, width=6)
+    d.rounded_rectangle((x0, 320, x0 + 180, 420), 26, fill=(44, 46, 54), outline=INK, width=6)
+    d.rectangle((x0 + 150, 276, x0 + 240, 440), fill=(150, 40, 44), outline=INK, width=6)
+    d.rectangle((x0 + 168, 296, x0 + 222, 344), fill=(180, 214, 226), outline=INK, width=4)
+    d.rectangle((x0 + 40, 268, x0 + 72, 324), fill=(44, 46, 54), outline=INK, width=6)
+    d.polygon([(x0 + 10, 420), (x0 - 30, 464), (x0 + 60, 464)], fill=(150, 40, 44), outline=INK, width=5)
+    for z in (44, 110, 196):
+        d.ellipse((x0 + z - 32, 408, x0 + z + 32, 472), fill=(50, 50, 56), outline=INK, width=6)
+        q = t * 6
+        d.line((x0 + z, 440, x0 + z + 24 * math.cos(q), 440 + 24 * math.sin(q)), fill=(200, 200, 206), width=5)
+    return im
+
+
+def fortin(it, t, w, h):
+    """Fuerte blanco en el desierto con bandera y centinela."""
+    im = cache("arena", w, h).copy()
+    d = ImageDraw.Draw(im)
+    B = (246, 238, 220)
+    d.rectangle((150, 190, 690, 380), fill=B, outline=INK, width=7)
+    for x in range(156, 680, 44):
+        d.rectangle((x, 166, x + 24, 194), fill=B, outline=INK, width=5)
+    for x in (110, 620):
+        d.rectangle((x, 120, x + 110, 384), fill=(238, 226, 200), outline=INK, width=7)
+        for a in range(3):
+            d.rectangle((x + 4 + a * 40, 98, x + 26 + a * 40, 124), fill=(238, 226, 200), outline=INK, width=5)
+        d.rectangle((x + 44, 180, x + 66, 226), fill=(70, 58, 52))
+    d.pieslice((360, 230, 480, 470), 180, 360, fill=(120, 80, 50), outline=INK, width=6)
+    d.rectangle((360, 350, 480, 384), fill=(120, 80, 50))
+    d.line((420, 236, 420, 384), fill=INK, width=5)
+    d.rectangle((90, 380, 750, 392), fill=INK)
+    bandera(im, it.get("flag", "es"), 420, 190, 72, t, ease((t - .2) / .9))
+    if it.get("who", "soldado_es"):
+        mu.draw(im, it.get("who", "soldado_es"), 250, h + 10, 300, t, gest="saluda", seed=1)
+    d = ImageDraw.Draw(im)
+    for i in range(16):
+        x = (i * 71 + t * 190) % (w + 60) - 30
+        y = 420 + (i * 37) % 80
+        d.line((x, y, x + 26, y), fill=(240, 196, 128), width=4)
+    tag(im, 600, h - 40 - 20, it.get("text"), ease((t - .6) / .3))
+    return im
+
+
+def urna(it, t, w, h):
+    """Urna vacía con telaraña y los años que pasan."""
+    im = grad(w, h, (206, 186, 156), (160, 134, 104)).copy()
+    d = ImageDraw.Draw(im)
+    d.rectangle((0, 400, w, h), fill=(110, 78, 54)); d.line((0, 400, w, 400), fill=INK, width=6)
+    d.rectangle((120, 190, 420, 410), fill=(214, 234, 240), outline=INK, width=8)
+    d.rectangle((104, 160, 436, 196), fill=(240, 240, 244), outline=INK, width=7)
+    d.rectangle((210, 172, 330, 184), fill=INK)
+    f = F(34, "Black"); s = it.get("text", "REFERÉNDUM")
+    d.text((270 - tw(d, s, f) / 2, 276), s, font=f, fill=(40, 60, 90))
+    k = ease((t - .8) / 1.6)
+    for q in range(6):                                        # telaraña
+        a = q / 5 * math.pi / 2
+        d.line((420, 196, 420 - 130 * k * math.sin(a), 196 + 130 * k * math.cos(a)), fill=(120, 130, 140), width=3)
+    for r in (40, 75, 110):
+        if r < 130 * k:
+            d.line([(420 - r * math.sin(q / 5 * math.pi / 2), 196 + r * math.cos(q / 5 * math.pi / 2)) for q in range(6)], fill=(120, 130, 140), width=3)
+    a0, a1 = it.get("anios", [1991, 2026])
+    y = int(a0 + (a1 - a0) * ease((t - .6) / 3.2))
+    d.rounded_rectangle((520, 150, 760, 390), 14, fill=(252, 250, 244), outline=INK, width=7)
+    d.rounded_rectangle((520, 150, 760, 214), 14, fill=RED, outline=INK, width=7)
+    for x in (570, 710):
+        d.rectangle((x - 7, 130, x + 7, 172), fill=(90, 90, 96), outline=INK, width=3)
+    f = F(82, "Black")
+    d.text((640 - tw(d, str(y), f) / 2, 246), str(y), font=f, fill=INK)
+    tag(im, 640, 446, it.get("nota", "Sin votar"), ease((t - 3.4) / .3))
+    return im
+
+
+def _valla(d, x0, x1, y0, y1, dx=0):
+    """Reja de barrotes; dx inclina la parte de arriba."""
+    for x in range(int(x0), int(x1) + 1, 34):
+        d.line((x, y1, x + dx, y0), fill=INK, width=13); d.line((x, y1, x + dx, y0), fill=(66, 116, 84), width=6)
+    for a in (.12, .88):
+        y = y0 + (y1 - y0) * a
+        o = dx * (1 - a)
+        d.line((x0 + o, y, x1 + o, y), fill=INK, width=17); d.line((x0 + o, y, x1 + o, y), fill=(66, 116, 84), width=9)
+
+
+def verja(it, t, w, h):
+    """La verja de Gibraltar: {"fase": "cerrada|abierta|fuera"}."""
+    fase = it.get("fase", "cerrada")
+    im = grad(w, h, (128, 196, 236), (232, 240, 236)).copy()
+    d = ImageDraw.Draw(im)
+    d.polygon([(470, 330), (520, 200), (560, 96), (610, 60), (668, 110), (740, 190), (w, 260), (w, 330)], fill=(150, 156, 140), outline=INK, width=6)
+    d.polygon([(500, 330), (560, 260), (640, 240), (740, 280), (w, 300), (w, 330)], fill=(98, 142, 92))
+    d.rectangle((0, 326, w, h), fill=(178, 172, 160)); d.line((0, 326, w, 326), fill=INK, width=5)
+    L_, R_ = it.get("a", "conductora"), it.get("b", "pescador")
+    if fase == "cerrada":
+        mu.draw(im, L_, 160, h + 24, 380, t, gest="saluda", talk=t % 2.4 < 1.2, seed=1)
+        mu.draw(im, R_, 690, h + 24, 380, t + .4, gest="saluda", talk=t % 2.4 >= 1.2, seed=2)
+        d = ImageDraw.Draw(im)
+        _valla(d, 330, 372, 130, h, 0); _valla(d, 470, 512, 130, h, 0)
+        s, x = (("¡HOLA!", 290) if t % 2.4 < 1.2 else ("¡HOLA!", 560))
+        f = F(40, "Black")
+        k = min(1, (t % 1.2) / .25)
+        d.text((x - tw(d, s, f) / 2 + (30 if x < 400 else -30) * k, 70), s, font=f, fill=RED, stroke_width=6, stroke_fill=(255, 255, 255))
+        d.rectangle((394, 400, 450, 440), fill=(210, 206, 196), outline=INK, width=4)
+        tag(im, 420, 236, it.get("dist", "100 m"), ease((t - 1.0) / .3))
+    elif fase == "abierta":
+        k = ease((t - .5) / 1.2)
+        d = ImageDraw.Draw(im)
+        _valla(d, 40, 40 + 340 * (1 - .8 * k), 130, h); _valla(d, w - 40 - 340 * (1 - .8 * k), w - 40, 130, h)
+        x = 150 + (240 if it.get("c") else 400) * ease((t - 1.5) / 2.2)
+        mu.draw(im, L_, x, h + 24, 370, t, gest="saluda", seed=1)
+        if it.get("c"):
+            mu.draw(im, it["c"], 690, h + 24, 370, t + .3, gest="explica", seed=3)
+    else:
+        k = ease((t - .5) / 1.1)
+        d = ImageDraw.Draw(im)
+        if k < 1:
+            y0 = 130 + 330 * k
+            _valla(d, 120, 720, y0, h - 20, 160 * k)
+        else:
+            for i in range(9):
+                d.line((60 + i * 88, h - 26 - (i % 3) * 7, 130 + i * 88, h - 16), fill=INK, width=13); d.line((60 + i * 88, h - 26 - (i % 3) * 7, 130 + i * 88, h - 16), fill=(66, 116, 84), width=6)
+            q = ease((t - 1.6) / .8)
+            mu.draw(im, L_, 40 + 220 * q, h + 24, 370, t, gest="brazos", seed=1)
+            mu.draw(im, R_, w - 40 - 220 * q, h + 24, 370, t + .3, gest="brazos", seed=2)
+    tag(im, 120, 40, it.get("la", "La Línea"), ease((t - .3) / .3)); tag(im, w - 120, 40, it.get("lb", "Gibraltar"), ease((t - .5) / .3))
+    return im
+
+
+@functools.lru_cache(None)
+def _caja(a):
+    def f(d, s):
+        d.rectangle((6 * s, 40 * s, 134 * s, 112 * s), fill=(166, 116, 70), outline=INK, width=6 * s)
+        d.rectangle((6 * s, 62 * s, 134 * s, 74 * s), fill=(126, 84, 50))
+        if a:
+            for i in range(3):
+                d.polygon([((18 + i * 36) * s, 42 * s), ((26 + i * 36) * s, 16 * s), ((48 + i * 36) * s, 16 * s), ((56 + i * 36) * s, 42 * s)], fill=(250, 206, 70), outline=INK, width=4 * s)
+    return S(140, 118, f)
+
+
+def oro(it, t, w, h):
+    """Cajas de oro que se apilan (o se vacían) y contador de toneladas: {"n", "vacio", "who", "text"}."""
+    im = grad(w, h, (74, 82, 98), (44, 50, 62)).copy()
+    d = ImageDraw.Draw(im)
+    d.ellipse((520, 30, 800, 310), fill=(136, 144, 158), outline=INK, width=9)
+    d.ellipse((566, 76, 754, 264), fill=(108, 116, 130), outline=INK, width=6)
+    a = t * .7
+    for i in range(3):
+        q = a + i * math.pi / 3
+        d.line((660 - 70 * math.cos(q), 170 - 70 * math.sin(q), 660 + 70 * math.cos(q), 170 + 70 * math.sin(q)), fill=(210, 214, 222), width=13)
+    d.rectangle((0, 420, w, h), fill=(94, 88, 84)); d.line((0, 420, w, 420), fill=INK, width=6)
+    P = [(300, 0), (440, 0), (580, 0), (720, 0), (370, 1), (510, 1), (650, 1), (440, 2), (580, 2)]
+    for i, (x, y) in enumerate(P):
+        yy = 460 - y * 74
+        if it.get("vacio"):
+            q = ease((t - .4 - (len(P) - i) * .16) / .4)
+            if q < 1:
+                c = _caja(True); im.paste(c, (int(x - 70 + 700 * q), int(yy - 112)), c)
+        else:
+            q = min(1, max(0, (t - .15 - i * .16) / .3))
+            if q > 0:
+                c = _caja(True); im.paste(c, (int(x - 70), int(yy - 112 - 400 * (1 - q) ** 2)), c)
+    if it.get("who"):
+        mu.draw(im, it["who"], 130, h, h * .86, t, gest="senala", talk=t % 3 < 1.6, seed=1)
+    if it.get("n"):
+        k = ease((t - .4) / 1.6)
+        v = int(it["n"] * ((1 - k) if it.get("vacio") else k))
+        f = F(64, "Black"); s = f"{v} t"
+        d = ImageDraw.Draw(im)
+        d.text((300, 40), s, font=f, fill=(255, 212, 80), stroke_width=6, stroke_fill=INK)
+    tag(im, 510, 474, it.get("text"), ease((t - 1.2) / .3))
+    return im
+
+
+def senal(it, t, w, h):
+    """Carretera de montaña y una señal de stop que arrancan una y otra vez."""
+    im = grad(w, h, (140, 204, 240), (232, 244, 240)).copy()
+    d = ImageDraw.Draw(im)
+    d.polygon([(0, 300), (140, 130), (240, 210), (380, 70), (540, 230), (660, 120), (w, 280), (w, 360), (0, 360)], fill=(132, 150, 164), outline=INK, width=6)
+    for x, y in ((140, 130), (380, 70), (660, 120)):
+        d.polygon([(x - 42, y + 52), (x, y), (x + 44, y + 48), (x + 14, y + 40), (x - 8, y + 56)], fill=(255, 255, 255), outline=INK, width=4)
+    d.rectangle((0, 320, w, h), fill=(120, 170, 92)); d.line((0, 320, w, 320), fill=INK, width=5)
+    d.polygon([(300, h), (404, 320), (446, 320), (600, h)], fill=(90, 92, 98), outline=INK, width=5)
+    for i in range(4):
+        a = ((t * .7 + i / 4) % 1) ** 2
+        y = 324 + 180 * a
+        d.line((425 + 26 * a, y, 425 + 32 * a, y + 8 + 26 * a), fill=(255, 255, 255), width=int(4 + 8 * a))
+    c = t % 2.6                                               # aparece, tiembla, sale volando
+    if c < 1.9:
+        k = mu.spring(c + .02)
+        y, x, ang = 0, 660, 5 * math.sin(c * 34) if c > 1.1 else 0
+    else:
+        q = (c - 1.9) / .7
+        k, y, x, ang = 1, -520 * q, 660 + 160 * q, -160 * q
+    lay = Image.new("RGBA", (260, 420)); e = ImageDraw.Draw(lay)
+    e.rectangle((120, 170, 140, 410), fill=(176, 180, 188), outline=INK, width=5)
+    O = [(130 + 96 * math.cos(math.pi / 8 + i * math.pi / 4), 104 + 96 * math.sin(math.pi / 8 + i * math.pi / 4)) for i in range(8)]
+    e.polygon(O, fill=(206, 32, 40), outline=INK, width=7)
+    f = F(56, "Black"); e.text((130 - tw(e, "STOP", f) / 2, 70), "STOP", font=f, fill=(255, 255, 255))
+    lay = lay.rotate(ang, Image.BICUBIC, center=(130, 300))
+    im.paste(lay, (int(x - 130), int(80 + y + 300 * (1 - min(1, k)))), lay)
+    mu.draw(im, it.get("who", "pescador"), 180, h + 20, 380, t, gest="brazos" if c > 1.1 else "duda", talk=c > 1.6, seed=2)
+    return im
+
+
+def enclave(it, t, w, h):
+    """Croquis: un trozo de España dentro de Francia y la carretera que los une."""
+    im = Image.new("RGB", (w, h), (188, 206, 236)); d = ImageDraw.Draw(im)
+    d.polygon([(0, 380), (120, 350), (260, 372), (400, 340), (560, 366), (700, 338), (w, 356), (w, h), (0, h)], fill=(250, 208, 84), outline=INK, width=7)
+    k = mu.spring(t - .4) if t > .4 else 0
+    k2 = ease((t - 1.5) / .9)
+    if k2 > 0:
+        P = [(470, 356), (452, 318), (474, 280), (456, 236)]
+        n = max(2, int(1 + 3 * k2 + .5))
+        d.line(P[:n], fill=INK, width=24, joint="curve"); d.line(P[:n], fill=(255, 255, 255), width=13, joint="curve")
+    if k > 0:
+        q = [(-86, 20), (-60, -44), (4, -66), (70, -40), (92, 14), (48, 58), (-30, 62)]
+        d.polygon([(450 + a * k, 176 + b * k) for a, b in q], fill=(250, 208, 84), outline=RED, width=9)
+    tag(im, 130, 60, it.get("fuera", "Francia"), 1); tag(im, 160, 450, it.get("casa", "España"), 1)
+    tag(im, 450, 176, it.get("dentro", "Llívia"), ease((t - .8) / .3))
+    tag(im, 640, 288, it.get("via", "Carretera"), ease((t - 2.2) / .3))
+    return im
+
+
+def lineas(it, t, w, h):
+    """Bir Tawil: la línea recta de 1899 y la de 1902. {"modo": "eg|sd|nadie"}."""
+    modo = it.get("modo", "eg")
+    A, B = (236, 204, 146), (206, 158, 104)
+    im = Image.new("RGB", (w, h), A); d = ImageDraw.Draw(im)
+    d.rectangle((0, 260, w, h), fill=B)
+    mar = [(700, 0), (724, 90), (760, 170), (790, 260), (w, 330), (w, 0)]
+    hal = [(330, 260), (420, 180), (560, 150), (690, 70), (712, 50), (724, 90), (760, 170), (790, 260)]
+    bir = [(150, 260), (180, 330), (270, 336), (312, 260)]
+    C = {"eg": (A, B), "sd": (B, A), "nadie": (A, B)}[modo]
+    d.polygon(hal, fill=C[0]); d.polygon(bir, fill=C[1])
+    if modo == "nadie":
+        q = .5 + .5 * math.sin(t * 5)
+        d.polygon(bir, fill=(255, 255, 255) if q > .5 else (240, 236, 226))
+    d.polygon(mar, fill=(70, 140, 196), outline=INK, width=5)
+    k = ease((t - .3) / 1.4)
+    if modo == "eg":
+        d.line((0, 260, 790 * k, 260), fill=RED, width=11)
+    elif modo == "sd":
+        P = [(0, 260), *bir, *hal[:5]]
+        n = max(2, int(len(P) * k)); d.line(P[:n], fill=(40, 96, 190), width=11, joint="curve")
+    else:
+        d.line((0, 260, 790, 260), fill=INK, width=6); d.line([*bir, *hal[:5]], fill=INK, width=6)
+    tag(im, 110, 60, "Egipto", 1); tag(im, 110, 440, "Sudán", 1)
+    tag(im, 590, 214, "Hala'ib", ease((t - .9) / .3)); tag(im, 232, 384 if modo != "nadie" else 392, "Bir Tawil", ease((t - 1.2) / .3))
+    if it.get("text"):
+        tag(im, 500, 440, it["text"], ease((t - 1.6) / .3))
+    return im
+
+
+def hemiciclo(it, t, w, h):
+    """El Congreso el 23-F: {"sit": [personajes sentados], "who": en la tribuna}."""
+    im = es.bg("congreso", w, h).copy() if "congreso" in getattr(es, "BGS", ("congreso",)) else grad(w, h, (120, 40, 44), (80, 26, 30)).copy()
+    sit = it.get("sit")
+    if sit:
+        n = len(sit)
+        for i, p in enumerate(sit):
+            x = w * (i + .5) / n
+            mu.draw(im, p, x, h + 60, h * .92, t + i * .4, gest="quieto", seed=i)
+        d = ImageDraw.Draw(im)
+        d.rounded_rectangle((-20, h - 116, w + 20, h + 20), 20, fill=(122, 74, 42), outline=INK, width=7)
+        d.line((0, h - 92, w, h - 92), fill=(158, 104, 64), width=9)
+        for i, nm in enumerate(it.get("nn", [])):
+            tag(im, w * (i + .5) / n, h - 46, nm, ease((t - .3 - i * .35) / .3))
+    else:
+        d = ImageDraw.Draw(im)
+        mu.draw(im, it["who"], w / 2, h - 40, h * .84, t, gest="brazos", talk=t % 2.4 < 1.5, seed=1)
+        d.rectangle((210, h - 130, 630, h + 10), fill=(122, 74, 42), outline=INK, width=7)
+        d.rectangle((190, h - 146, 650, h - 116), fill=(150, 96, 56), outline=INK, width=6)
+        if it.get("text"):
+            tag(im, w / 2, h - 62, it["text"], ease((t - .4) / .3))
+    return im
+
+
+def tanques(it, t, w, h):
+    """Tanques por una avenida de noche."""
+    im = grad(w, h, (26, 32, 62), (74, 78, 116)).copy()
+    d = ImageDraw.Draw(im)
+    for i in range(9):
+        x, a = i * 98 - 10, 110 + (i * 57) % 90
+        d.rectangle((x, 350 - a - 90, x + 92, 360), fill=(46, 50, 78), outline=INK, width=4)
+        for r in range(4):
+            for c in range(3):
+                if (i + r * 2 + c) % 4 == 0:
+                    d.rectangle((x + 14 + c * 26, 276 - a + r * 36, x + 28 + c * 26, 294 - a + r * 36), fill=(250, 216, 120))
+    d.rectangle((0, 356, w, h), fill=(66, 68, 78)); d.line((0, 356, w, 356), fill=INK, width=5)
+    if "tq" not in _mem:
+        def f(d, s):
+            R = lambda a, b, c, e, r, fl: d.rounded_rectangle((a * s, b * s, c * s, e * s), r * s, fill=fl, outline=INK, width=6 * s)
+            R(230, 40, 400, 58, 6, (92, 104, 70)); R(110, 18, 250, 82, 22, (108, 122, 82)); R(20, 78, 330, 130, 14, (108, 122, 82)); R(8, 122, 342, 178, 28, (58, 60, 62))
+            for i in range(6):
+                d.ellipse(((22 + i * 52) * s, 130 * s, (62 + i * 52) * s, 170 * s), fill=(120, 124, 122), outline=INK, width=5 * s)
+        _mem["tq"] = S(410, 186, f)
+    q = _mem["tq"]
+    for i in range(3):
+        x = -430 + ((t * 120 + i * 440) % (w + 860))
+        im.paste(q, (int(x), int(286 + 3 * math.sin(t * 16 + i))), q)
+    tag(im, w / 2, h - 34 - 14, it.get("text", "Valencia"), ease((t - .4) / .3))
+    return im
+
+
+es.SC.update({f.__name__: f for f in (pizarra, central, islote, duo, atril, istmo, regla, garita, caravana, cama, marcha, cacao, barcos, periodico, anden, lista, muelas, puerta, penon, gomeras, malabo, estacion, fortin, urna, verja, oro, senal, enclave, lineas, hemiciclo, tanques)})
 
 if __name__ == "__main__":
     W_, H_ = 840, 506

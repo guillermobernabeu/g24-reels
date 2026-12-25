@@ -1,0 +1,610 @@
+{
+ "name": "extra_oro",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    16,
+    44,
+    1150
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "España mandó a Moscú quinientas diez toneladas de oro. Y nunca volvieron.",
+     "keys": [
+      "Moscú",
+      "510",
+      "nunca"
+     ],
+     "caption": "España mandó a Moscú 510 toneladas de oro. Y nunca volvieron."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.98,
+      "lat": 37.6,
+      "label": "CARTAGENA",
+      "at": 0.4
+     },
+     {
+      "lon": 37.62,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "at": 0.9
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.2
+   ],
+   "media": [
+    {
+     "scene": "oro",
+     "label": "El oro del Banco de España",
+     "src": "ANIMACIÓN G24",
+     "n": 510
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "gue",
+   "cam": [
+    -3.0,
+    39.6,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "gue1",
+     "text": "Era mil novecientos treinta y seis, en plena Guerra Civil. El ministro de Hacienda, Juan Negrín, sacó el oro de Madrid.",
+     "keys": [
+      "1936,",
+      "Negrín,",
+      "oro"
+     ],
+     "caption": "Era 1936, en plena Guerra Civil. El ministro de Hacienda, Juan Negrín, sacó el oro de Madrid."
+    },
+    {
+     "id": "gue2",
+     "text": "Era más del setenta por ciento de la reserva del Banco de España.",
+     "keys": [
+      "70",
+      "reserva"
+     ],
+     "caption": "Era más del 70 % de la reserva del Banco de España."
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": -0.98,
+      "lat": 37.6,
+      "label": "CARTAGENA",
+      "at": {
+       "line": "gue2",
+       "off": 0.0
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1936",
+      "headline": "El oro sale de Madrid",
+      "note5": "Fuentes: Fundación March · Viñas",
+      "at": {
+       "line": "gue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "oro",
+     "label": "Juan Negrín",
+     "src": "ANIMACIÓN G24",
+     "who": "juan_negrin"
+    },
+    {
+     "scene": "oro",
+     "label": "Más del 70 % de la reserva",
+     "src": "ANIMACIÓN G24",
+     "n": 510,
+     "text": "Más del 70 %",
+     "at": {
+      "line": "gue2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "juan_negrin",
+     "at": {
+      "line": "gue1",
+      "off": 0.0,
+      "word": "Juan"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Juan Negrín",
+     "role": "Ministro de Hacienda"
+    }
+   ]
+  },
+  {
+   "id": "bar",
+   "cam": [
+    15,
+    41,
+    1250
+   ],
+   "lines": [
+    {
+     "id": "bar1",
+     "text": "En octubre, cuatro barcos soviéticos lo cargaron en Cartagena y lo llevaron a Odesa. De ahí, a Moscú.",
+     "keys": [
+      "4",
+      "Cartagena",
+      "Odesa.",
+      "Moscú."
+     ],
+     "caption": "En octubre, 4 barcos soviéticos lo cargaron en Cartagena y lo llevaron a Odesa. De ahí, a Moscú."
+    }
+   ],
+   "elements": {
+    "pill": "CARTAGENA – ODESA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.98,
+      "lat": 37.6,
+      "label": "CARTAGENA",
+      "at": 0.1
+     },
+     {
+      "lon": 30.73,
+      "lat": 46.48,
+      "label": "ODESA",
+      "at": {
+       "line": "bar1",
+       "off": 0.0,
+       "word": "Odesa"
+      }
+     }
+    ],
+    "arcs": [
+     {
+      "from": [
+       -0.98,
+       37.6
+      ],
+      "to": [
+       30.73,
+       46.48
+      ],
+      "at": 1.2,
+      "dur": 2.4
+     },
+     {
+      "from": [
+       30.73,
+       46.48
+      ],
+      "to": [
+       37.62,
+       55.75
+      ],
+      "at": 4.6,
+      "dur": 1.2
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "OCT 1936",
+      "headline": "Cuatro barcos cargados de oro",
+      "note5": "Fuentes: Fundación March · El Faro de Ceuta",
+      "at": {
+       "line": "bar1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "barcos",
+     "label": "Rumbo a Odesa",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "arm",
+   "cam": [
+    34,
+    53,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "arm1",
+     "text": "A cambio, Stalin vendió a la República aviones, tanques y armas.",
+     "keys": [
+      "Stalin",
+      "aviones,",
+      "armas."
+     ]
+    },
+    {
+     "id": "arm2",
+     "text": "Y en el verano de mil novecientos treinta y ocho ya no quedaba nada.",
+     "keys": [
+      "1938",
+      "nada."
+     ],
+     "caption": "Y en el verano de 1938 ya no quedaba nada."
+    }
+   ],
+   "elements": {
+    "pill": "MOSCÚ",
+    "countries": [
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 37.62,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1936 – 1938",
+      "headline": "Oro a cambio de armas",
+      "note5": "Fuente: Á. Viñas",
+      "at": {
+       "line": "arm1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "oro",
+     "label": "El oro se acaba",
+     "src": "ANIMACIÓN G24",
+     "n": 510,
+     "vacio": true,
+     "who": "iosif_stalin"
+    }
+   ],
+   "cast": [
+    {
+     "who": "iosif_stalin",
+     "at": {
+      "line": "arm1",
+      "off": 0.0,
+      "word": "Stalin"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Iósif Stalin",
+     "role": "Líder de la Unión Soviética"
+    }
+   ]
+  },
+  {
+   "id": "pol",
+   "cam": [
+    -3.7,
+    40.0,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "pol1",
+     "text": "Franco lo usó durante décadas. Decía que era un robo.",
+     "keys": [
+      "Franco",
+      "robo."
+     ]
+    },
+    {
+     "id": "pol2",
+     "text": "Los papeles que estudió el historiador Ángel Viñas dicen otra cosa: se gastó en la guerra.",
+     "keys": [
+      "Viñas",
+      "gastó",
+      "guerra."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Robo o compra de armas?",
+      "note5": "Fuentes: Á. Viñas · Fundación March",
+      "at": {
+       "line": "pol1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Propaganda de la dictadura",
+     "src": "ANIMACIÓN G24",
+     "titulo": "EL ORO DE MOSCÚ",
+     "sello": "PROPAGANDA",
+     "tachar": false,
+     "sello_t": 1.6
+    },
+    {
+     "scene": "duo",
+     "label": "Dos versiones",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_mayor",
+     "b": "juan_negrin",
+     "na": "Robo",
+     "nb": "Compra",
+     "fondo": "congreso",
+     "at": {
+      "line": "pol2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "franco_mayor",
+     "at": {
+      "line": "pol1",
+      "off": 0.0,
+      "word": "Franco"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Francisco Franco",
+     "role": "Dictador de España",
+     "until": {
+      "line": "pol2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "cam": [
+    16,
+    44,
+    1200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Habías oído hablar del oro de Moscú? Te leo en comentarios.",
+     "keys": [
+      "oro",
+      "Moscú?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.98,
+      "lat": 37.6,
+      "label": "CARTAGENA",
+      "at": 0.1
+     },
+     {
+      "lon": 37.62,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Conocías esta historia?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.94
+   ],
+   "media": [
+    {
+     "scene": "oro",
+     "label": "El oro de Moscú",
+     "src": "ANIMACIÓN G24",
+     "n": 510
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🪙 En 1936, España mandó a Moscú 510 toneladas de oro. Y nunca volvieron.\n\n• Era más del 70 % de la reserva del Banco de España\n• Salió de Cartagena en cuatro barcos soviéticos\n• Se gastó en aviones, tanques y armas para la República\n• La dictadura lo presentó como un robo; los archivos cuentan que se gastó en la guerra\n\n¿Conocías esta historia? 👇\n\nFuentes: Ángel Viñas, Fundación Juan March, El Faro de Ceuta. Caricaturas y animaciones: G24.\n#orodemoscu #guerracivil #historia #españa #g24",
+ "cover_text": [
+  "GUERRA CIVIL, 1936",
+  "510 TONELADAS",
+  "EL ORO DE MOSCÚ"
+ ],
+ "cover_cast": [
+  {
+   "who": "juan_negrin",
+   "x": 310,
+   "gest": "explica"
+  },
+  {
+   "who": "iosif_stalin",
+   "x": 770,
+   "gest": "duda"
+  }
+ ]
+}

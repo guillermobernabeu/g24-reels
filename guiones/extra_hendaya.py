@@ -15,7 +15,7 @@ GUION = {
              "lines": [L("Este encuentro entre Franco y Hitler pudo meter a España en la Segunda Guerra Mundial.", ["Franco", "Hitler", "Guerra"])]},
     "stories": [
         story("est", "Hendaya, Francia", [-1.7, 43.4, 5200], ["es", "fr"], [pin(HEN, "HENDAYA")],
-              [im("hendaya_est.jpg", "Estación de Hendaya, hoy")],
+              [sc("estacion", "Estación de Hendaya, 1940")],
               [L("Se vieron en la estación de tren de Hendaya, al lado de Irún, en octubre de mil novecientos cuarenta.", ["tren", "Hendaya,", "1940."],
                  "Se vieron en la estación de tren de Hendaya, al lado de Irún, en octubre de 1940.", title("La cita en la estación de Hendaya", "Fuente: El Orden Mundial", "23 OCT 1940"))]),
         story("ped", "Lo que pidió Franco", [-5.0, 37.0, 2300], ["es", "ma"], [pin(GIB, "GIBRALTAR", at("ped2", "Gibraltar")), pin(MAR, "MARRUECOS", at("ped2", "Marruecos"))],

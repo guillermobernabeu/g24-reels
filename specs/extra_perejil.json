@@ -130,7 +130,14 @@
     0,
     1.08
    ],
-   "media": [],
+   "media": [
+    {
+     "scene": "islote",
+     "label": "Isla de Perejil",
+     "src": "ANIMACIÓN G24",
+     "fase": "medida"
+    }
+   ],
    "cast": []
   },
   {
@@ -634,7 +641,19 @@
     0,
     0.92
    ],
-   "media": [],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "¿Tú qué harías?",
+     "src": "ANIMACIÓN G24",
+     "a": "jose_maria_aznar",
+     "b": "gendarme_ma",
+     "na": "España",
+     "nb": "Marruecos",
+     "fondo": "mar",
+     "obj": "isla"
+    }
+   ],
    "cast": []
   }
  ],

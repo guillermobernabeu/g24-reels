@@ -11,7 +11,7 @@ GUION = {
     "cover_text": ["HASTA 1968", "EL PAÍS AFRICANO", "QUE FUE ESPAÑOL"],
     "cover_cast": [{"who": "fraga_traje", "x": 310, "gest": "explica"}, {"who": "francisco_macias", "x": 770, "gest": "duda"}],
     "hook": {"cam": [6, 10, 1300], "drift": [0, 0, 1.25], "countries": ["es", "gq"], "pins": [pin(MAL, "MALABO", 0.4)],
-             "media": [im("malabo.jpg", "Catedral de Malabo")],
+             "media": [sc("malabo", "Malabo, la capital")],
              "lines": [L("En el centro de África hay un país que habla español. Porque hace menos de sesenta años era de España.", ["África", "español.", "España."],
                          "En el centro de África hay un país que habla español. Porque hace menos de 60 años era de España.")]},
     "stories": [
@@ -38,7 +38,7 @@ GUION = {
               [L("En mil novecientos setenta y nueve, su sobrino Teodoro Obiang lo derrocó. Y sigue mandando hoy.", ["1979,", "Obiang", "hoy."], "En 1979, su sobrino Teodoro Obiang lo derrocó. Y sigue mandando hoy.", title("El presidente que más dura del mundo", "Fuentes: El Comercio · Wikipedia", "1979 – HOY"))],
               [who("teodoro_obiang", at("hoy1", "Teodoro"), "Teodoro Obiang", "Presidente desde 1979", "der", "saluda")]),
         story("q", "Guinea Ecuatorial", [6, 14, 1300], ["es", "gq"], [pin(MAL, "MALABO")],
-              [im("malabo.jpg", "Catedral de Malabo")],
+              [sc("duo", "Dos países, un idioma", a="fraga_traje", b="francisco_macias", na="España", nb="Guinea", fondo="sol")],
               [L("¿Te contaron esto en el colegio? Te leo en comentarios.", ["colegio?", "comentarios."], card=title("¿Te lo contaron en clase?", "G24"))], drift=(0, 0, .92)),
     ],
     "post": "🇬🇶🇪🇸 En el centro de África hay un país que habla español. Porque hasta 1968 era de España.\n\n• Portugal se lo cedió a España en el siglo XVIII\n• 12 de octubre de 1968: independencia\n• Macías se convirtió en dictador y huyeron casi todos los españoles\n• Franco declaró el tema secreto oficial\n• Obiang gobierna desde 1979\n\n¿Te lo contaron en el colegio? 👇\n\nFuentes: Fundación Juan March, El Debate, Tufts University, Diario de León. Caricaturas y animaciones: G24. Fotos (Wikimedia Commons): @CRED@.\n#guineaecuatorial #historia #españa #africa #franco #g24",

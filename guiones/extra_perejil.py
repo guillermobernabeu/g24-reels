@@ -15,7 +15,7 @@ GUION = {
              "lines": [L("España mandó helicópteros y soldados para recuperar una isla donde no vive nadie.", ["helicópteros", "isla", "nadie."])]},
     "stories": [
         story("isl", "Estrecho de Gibraltar", [-5.40, 35.95, 9000], ["es", "ma"], [pin(PER, "PEREJIL")],
-              [im("perejil1.jpg", "Isla de Perejil"), im("perejil2.jpg", "Isla de Perejil", t=at("isl1", "Marruecos"))],
+              [sc("islote", "Isla de Perejil", fase="medida")],
               [L("Se llama Perejil. Está a unos doscientos metros de la costa de Marruecos y muy cerca de Ceuta.", ["Perejil.", "200", "Ceuta."],
                  "Se llama Perejil. Está a unos 200 metros de la costa de Marruecos y muy cerca de Ceuta.", title("Una roca sin agua, sin casas y sin vecinos", "Fuentes: Público · El Faro de Ceuta"))]),
         story("oct", "Isla de Perejil", [-5.41, 35.93, 8000], ["es", "ma"], [pin(PER, "PEREJIL")],
@@ -40,7 +40,7 @@ GUION = {
                L("Y así sigue la isla. Sin soldados y sin banderas.", ["Sin", "soldados", "banderas."])],
               [who("colin_powell", at("pow1", "Colin"), "Colin Powell", "Secretario de Estado de EE. UU.", "der", "explica")]),
         story("q", "Isla de Perejil", [-5.4, 35.95, 6000], ["es", "ma"], [pin(PER, "PEREJIL")],
-              [im("perejil1.jpg", "Isla de Perejil")],
+              [sc("duo", "¿Tú qué harías?", a="jose_maria_aznar", b="gendarme_ma", na="España", nb="Marruecos", fondo="mar", obj="isla")],
               [L("¿Hizo bien España en mandar soldados? Te leo en comentarios.", ["España", "soldados?", "comentarios."], card=title("¿Mereció la pena?", "G24"))], drift=(0, 0, .92)),
     ],
     "post": "🏝️ En 2002, España mandó helicópteros y 28 militares para recuperar una isla donde no vive nadie.\n\n• Perejil está a unos 200 metros de Marruecos\n• Gendarmes marroquíes pusieron allí su bandera\n• España la recuperó sin disparar un tiro\n• EE. UU. medió y la isla volvió a quedar vacía\n\n¿Hizo bien España? 👇\n\nFuentes: Público, El Faro de Ceuta, El Debate. Caricaturas y animaciones: G24. Fotos (Wikimedia Commons): @CRED@.\n#perejil #marruecos #españa #ceuta #historia #g24",

@@ -1,0 +1,569 @@
+{
+ "name": "extra_llivia",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    1.5,
+    42.6,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este pueblo es de España, pero está rodeado de Francia por todas partes. Y todo por una palabra.",
+     "keys": [
+      "España,",
+      "Francia",
+      "palabra."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.98,
+      "lat": 42.465,
+      "label": "LLÍVIA",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.2
+   ],
+   "media": [
+    {
+     "scene": "enclave",
+     "label": "Llívia, en Girona",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "don",
+   "cam": [
+    1.98,
+    42.5,
+    6500
+   ],
+   "lines": [
+    {
+     "id": "don1",
+     "text": "Se llama Llívia y es de Girona. Allí viven unas mil quinientas personas.",
+     "keys": [
+      "Llívia",
+      "Girona.",
+      "1.500"
+     ],
+     "caption": "Se llama Llívia y es de Girona. Allí viven unas 1.500 personas."
+    }
+   ],
+   "elements": {
+    "pill": "LLÍVIA, GIRONA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.98,
+      "lat": 42.465,
+      "label": "LLÍVIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "Llívia, España dentro de Francia",
+      "note5": "Fuentes: Wikipedia · EcuRed",
+      "at": {
+       "line": "don1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "enclave",
+     "label": "Un trozo de España en Francia",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "tra",
+   "cam": [
+    1.5,
+    42.7,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "tra1",
+     "text": "En mil seiscientos cincuenta y nueve, Felipe Cuarto y Luis Catorce firmaron la paz.",
+     "keys": [
+      "1659,",
+      "Felipe",
+      "Luis",
+      "paz."
+     ],
+     "caption": "En 1659, Felipe IV y Luis XIV firmaron la paz."
+    },
+    {
+     "id": "tra2",
+     "text": "España tuvo que dar a Francia treinta y tres pueblos de la montaña.",
+     "keys": [
+      "Francia",
+      "33",
+      "pueblos"
+     ],
+     "caption": "España tuvo que dar a Francia 33 pueblos de la montaña."
+    }
+   ],
+   "elements": {
+    "pill": "LOS PIRINEOS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.98,
+      "lat": 42.465,
+      "label": "LLÍVIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1659",
+      "headline": "España entrega 33 pueblos",
+      "note5": "Fuentes: Vozpópuli · EcuRed",
+      "at": {
+       "line": "tra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "reyes",
+     "label": "El tratado de 1659",
+     "src": "ANIMACIÓN G24",
+     "a": "felipe_iv",
+     "b": "luis_xiv",
+     "na": "Felipe IV",
+     "nb": "Luis XIV"
+    },
+    {
+     "scene": "pergamino",
+     "label": "La letra pequeña",
+     "src": "ANIMACIÓN G24",
+     "titulo": "33 PUEBLOS",
+     "sub": "para Francia",
+     "flags": [
+      "es",
+      "fr"
+     ],
+     "sellos": [
+      {
+       "text": "LLÍVIA NO",
+       "t": 2.0
+      }
+     ],
+     "at": {
+      "line": "tra2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "felipe_iv",
+     "at": {
+      "line": "tra1",
+      "off": 0.0,
+      "word": "Felipe"
+     },
+     "side": "izq",
+     "gest": "explica",
+     "name": "Felipe IV",
+     "role": "Rey de España",
+     "until": {
+      "line": "tra2",
+      "off": 0.0
+     }
+    },
+    {
+     "who": "luis_xiv",
+     "at": {
+      "line": "tra1",
+      "off": 0.0,
+      "word": "Luis"
+     },
+     "side": "der",
+     "gest": "saluda",
+     "name": "Luis XIV",
+     "role": "Rey de Francia",
+     "until": {
+      "line": "tra2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "vil",
+   "cam": [
+    1.98,
+    42.5,
+    6500
+   ],
+   "lines": [
+    {
+     "id": "vil1",
+     "text": "Pero Llívia no era un pueblo. Tenía título de villa. Así que España se la quedó.",
+     "keys": [
+      "Llívia",
+      "pueblo.",
+      "villa.",
+      "quedó."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LLÍVIA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.98,
+      "lat": 42.465,
+      "label": "LLÍVIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1660",
+      "headline": "No era pueblo, era villa",
+      "note5": "Fuentes: Vozpópuli · Xataka",
+      "at": {
+       "line": "vil1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El título de Llívia",
+     "src": "ANIMACIÓN G24",
+     "titulo": "VILLA DE LLÍVIA",
+     "sub": "Título de Carlos V, 1528",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "NO ES PUEBLO",
+       "t": 1.8,
+       "color": "verde"
+      }
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "sto",
+   "cam": [
+    1.95,
+    42.47,
+    7500
+   ],
+   "lines": [
+    {
+     "id": "sto1",
+     "text": "Solo la une a España una carretera que cruza suelo francés.",
+     "keys": [
+      "une",
+      "carretera",
+      "francés."
+     ]
+    },
+    {
+     "id": "sto2",
+     "text": "En los años setenta, Francia puso allí señales de stop. Y los vecinos las arrancaban una y otra vez.",
+     "keys": [
+      "70,",
+      "stop.",
+      "arrancaban"
+     ],
+     "caption": "En los años 70, Francia puso allí señales de stop. Y los vecinos las arrancaban una y otra vez."
+    }
+   ],
+   "elements": {
+    "pill": "LA CARRETERA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.98,
+      "lat": 42.465,
+      "label": "LLÍVIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS 70",
+      "headline": "La guerra de los stops",
+      "note5": "Fuente: Xataka",
+      "at": {
+       "line": "sto1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "enclave",
+     "label": "La única carretera",
+     "src": "ANIMACIÓN G24"
+    },
+    {
+     "scene": "senal",
+     "label": "La guerra de los stops",
+     "src": "ANIMACIÓN G24",
+     "at": {
+      "line": "sto2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    1.7,
+    42.6,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Habías oído hablar de Llívia? Te leo en comentarios.",
+     "keys": [
+      "Llívia?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LLÍVIA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.98,
+      "lat": 42.465,
+      "label": "LLÍVIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "enclave",
+     "label": "Llívia, en Girona",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏔️ Llívia es un pueblo de Girona rodeado de Francia por todas partes. Y todo por una palabra.\n\n• 1659: España entrega a Francia 33 pueblos de los Pirineos\n• Llívia tenía título de villa, no de pueblo, y se quedó en España\n• Una carretera que cruza suelo francés la une al resto del país\n• En los 70, los vecinos arrancaban los stops que ponía Francia\n\n¿La conocías? 👇\n\nFuentes: Vozpópuli, Xataka, EcuRed. Caricaturas y animaciones: G24.\n#llivia #girona #francia #fronteras #curiosidades #g24",
+ "cover_text": [
+  "ESPAÑA EN FRANCIA",
+  "SE SALVÓ",
+  "POR UNA PALABRA"
+ ],
+ "cover_cast": [
+  {
+   "who": "felipe_iv",
+   "x": 310,
+   "gest": "explica"
+  },
+  {
+   "who": "luis_xiv",
+   "x": 770,
+   "gest": "duda"
+  }
+ ]
+}

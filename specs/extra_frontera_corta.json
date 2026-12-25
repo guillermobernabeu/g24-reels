@@ -51,7 +51,14 @@
     0,
     1.2
    ],
-   "media": [],
+   "media": [
+    {
+     "scene": "penon",
+     "label": "Peñón de Vélez de la Gomera",
+     "src": "ANIMACIÓN G24",
+     "text": "La frontera más corta"
+    }
+   ],
    "cast": []
   },
   {
@@ -130,7 +137,23 @@
     0,
     1.08
    ],
-   "media": [],
+   "media": [
+    {
+     "scene": "penon",
+     "label": "Peñón de Vélez de la Gomera",
+     "src": "ANIMACIÓN G24",
+     "soldado": true
+    },
+    {
+     "scene": "gomeras",
+     "label": "No es La Gomera",
+     "src": "ANIMACIÓN G24",
+     "at": {
+      "line": "don2",
+      "off": 0.0
+     }
+    }
+   ],
    "cast": []
   },
   {
@@ -329,7 +352,23 @@
     0,
     1.08
    ],
-   "media": [],
+   "media": [
+    {
+     "image": "media/extra/velez1.jpg",
+     "label": "El peñón en un grabado antiguo",
+     "src": "WIKIMEDIA COMMONS"
+    },
+    {
+     "scene": "penon",
+     "label": "Desde 1564",
+     "src": "ANIMACIÓN G24",
+     "galeon": true,
+     "at": {
+      "line": "his2",
+      "off": 0.0
+     }
+    }
+   ],
    "cast": [
     {
      "who": "felipe_ii",
@@ -496,11 +535,19 @@
     0,
     0.92
    ],
-   "media": [],
+   "media": [
+    {
+     "scene": "penon",
+     "label": "Una noche en el peñón",
+     "src": "ANIMACIÓN G24",
+     "noche": true,
+     "text": "¿Te quedarías un mes?"
+    }
+   ],
    "cast": []
   }
  ],
- "post": "🇪🇸🇲🇦 La frontera más corta del mundo mide unos 85 metros. Y es de España.\n\n• Está en el peñón de Vélez de la Gomera, en la costa de Marruecos\n• Era una isla hasta los años 30, cuando la arena la unió a tierra\n• Es española desde 1564\n• Allí solo hay militares\n\n¿Aguantarías un mes viviendo allí? 👇\n\nFuentes: elDiario.es, El Faro de Melilla, Dialnet. Las cifras de la frontera varían entre 80 y 85 metros. Caricaturas y animaciones: G24. Fotos (Wikimedia Commons): @CRED@.\n#frontera #marruecos #españa #curiosidades #geografia #g24",
+ "post": "🇪🇸🇲🇦 La frontera más corta del mundo mide unos 85 metros. Y es de España.\n\n• Está en el peñón de Vélez de la Gomera, en la costa de Marruecos\n• Era una isla hasta los años 30, cuando la arena la unió a tierra\n• Es española desde 1564\n• Allí solo hay militares\n\n¿Aguantarías un mes viviendo allí? 👇\n\nFuentes: elDiario.es, El Faro de Melilla, Dialnet. Las cifras de la frontera varían entre 80 y 85 metros. Caricaturas y animaciones: G24. Grabado (Wikimedia Commons): @CRED@.\n#frontera #marruecos #españa #curiosidades #geografia #g24",
  "cover_text": [
   "ESPAÑA Y MARRUECOS",
   "85 METROS",
@@ -513,5 +560,6 @@
    "gest": "brazos",
    "mouth": "o"
   }
- ]
+ ],
+ "voz": "lucia"
 }

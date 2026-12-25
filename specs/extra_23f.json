@@ -1,0 +1,564 @@
+{
+ "name": "extra_23f",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40.2,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Hubo tiros en el Congreso y todos se tiraron al suelo. Todos menos tres.",
+     "keys": [
+      "Congreso",
+      "suelo.",
+      "3."
+     ],
+     "caption": "Hubo tiros en el Congreso y todos se tiraron al suelo. Todos menos 3."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "CONGRESO",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.2
+   ],
+   "media": [
+    {
+     "scene": "hemiciclo",
+     "label": "Congreso de los Diputados",
+     "src": "ANIMACIÓN G24",
+     "sit": [
+      "adolfo_suarez",
+      "gutierrez_mellado",
+      "santiago_carrillo"
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "tej",
+   "cam": [
+    -3.7,
+    40.3,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "tej1",
+     "text": "Era el veintitrés de febrero de mil novecientos ochenta y uno. El teniente coronel Antonio Tejero entró con más de doscientos guardias civiles.",
+     "keys": [
+      "23",
+      "1981.",
+      "Tejero",
+      "200"
+     ],
+     "caption": "Era el 23 de febrero de 1981. El teniente coronel Antonio Tejero entró con más de 200 guardias civiles."
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "23 FEB 1981",
+      "headline": "Un golpe de Estado en directo",
+      "note5": "Fuentes: Ara · EFE",
+      "at": {
+       "line": "tej1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "hemiciclo",
+     "label": "18:23 horas",
+     "src": "ANIMACIÓN G24",
+     "who": "antonio_tejero",
+     "text": "18:23"
+    }
+   ],
+   "cast": [
+    {
+     "who": "antonio_tejero",
+     "at": {
+      "line": "tej1",
+      "off": 0.0,
+      "word": "Antonio"
+     },
+     "side": "der",
+     "gest": "senala",
+     "name": "Antonio Tejero",
+     "role": "Teniente coronel"
+    }
+   ]
+  },
+  {
+   "id": "tre",
+   "cam": [
+    -3.7,
+    40.2,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "tre1",
+     "text": "No se escondieron el presidente Adolfo Suárez, el general Gutiérrez Mellado y el comunista Santiago Carrillo.",
+     "keys": [
+      "Suárez,",
+      "Mellado",
+      "Carrillo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "EL CONGRESO",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "18:23",
+      "headline": "Tres hombres que no se agacharon",
+      "note5": "Fuente: Ara",
+      "at": {
+       "line": "tre1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "hemiciclo",
+     "label": "Los tres que no se agacharon",
+     "src": "ANIMACIÓN G24",
+     "sit": [
+      "adolfo_suarez",
+      "gutierrez_mellado",
+      "santiago_carrillo"
+     ],
+     "nn": [
+      "Suárez",
+      "Gutiérrez Mellado",
+      "Carrillo"
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "val",
+   "cam": [
+    -0.8,
+    39.5,
+    4200
+   ],
+   "lines": [
+    {
+     "id": "val1",
+     "text": "A la vez, en Valencia, el general Milans del Bosch sacó los tanques a la calle.",
+     "keys": [
+      "Valencia,",
+      "Milans",
+      "tanques"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "VALENCIA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.38,
+      "lat": 39.47,
+      "label": "VALENCIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "23 FEB 1981",
+      "headline": "Tanques por las calles",
+      "note5": "Fuentes: Ara · EFE",
+      "at": {
+       "line": "val1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tanques",
+     "label": "Valencia, esa noche",
+     "src": "ANIMACIÓN G24",
+     "text": "Valencia"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rey",
+   "cam": [
+    -3.7,
+    40.3,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "rey1",
+     "text": "De madrugada, el rey Juan Carlos salió en televisión y se puso del lado de la Constitución.",
+     "keys": [
+      "Juan",
+      "Carlos",
+      "Constitución."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "24 FEB 1981",
+      "headline": "El rey habla de madrugada",
+      "note5": "Fuentes: Diario de León · Ara",
+      "at": {
+       "line": "rey1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Mensaje en televisión",
+     "src": "ANIMACIÓN G24",
+     "who": "juan_carlos",
+     "fondo": "es"
+    }
+   ],
+   "cast": [
+    {
+     "who": "juan_carlos",
+     "at": {
+      "line": "rey1",
+      "off": 0.0,
+      "word": "Juan"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Juan Carlos I",
+     "role": "Rey de España"
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3.7,
+    40.2,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "El golpe fracasó. Al mediodía siguiente, los diputados salieron libres.",
+     "keys": [
+      "fracasó.",
+      "libres."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "24 FEB 1981",
+      "headline": "El golpe fracasa",
+      "note5": "Fuente: Ara",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "hemiciclo",
+     "label": "Mediodía del 24 de febrero",
+     "src": "ANIMACIÓN G24",
+     "sit": [
+      "santiago_carrillo",
+      "adolfo_suarez",
+      "gutierrez_mellado"
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40.2,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Dónde estabas tú, o tus padres, aquella noche? Te leo en comentarios.",
+     "keys": [
+      "padres,",
+      "noche?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Dónde estabas esa noche?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "tanques",
+     "label": "23 de febrero de 1981",
+     "src": "ANIMACIÓN G24",
+     "text": "23-F"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏛️ 23 de febrero de 1981: hubo tiros en el Congreso y todos se tiraron al suelo. Todos menos tres.\n\n• Adolfo Suárez, Gutiérrez Mellado y Santiago Carrillo no se agacharon\n• Los tanques salieron a la calle en Valencia\n• De madrugada, el rey habló en televisión\n• Al mediodía siguiente, los diputados salieron libres\n\n¿Dónde estabas tú, o tus padres? 👇\n\nFuentes: Ara, Agencia EFE, Diario de León. Caricaturas y animaciones: G24.\n#23f #historia #españa #transicion #suarez #g24",
+ "cover_text": [
+  "23 DE FEBRERO DE 1981",
+  "LOS 3 QUE NO",
+  "SE TIRARON AL SUELO"
+ ],
+ "cover_cast": [
+  {
+   "who": "adolfo_suarez",
+   "x": 200,
+   "gest": "quieto",
+   "h": 640
+  },
+  {
+   "who": "gutierrez_mellado",
+   "x": 540,
+   "gest": "quieto",
+   "h": 640
+  },
+  {
+   "who": "santiago_carrillo",
+   "x": 880,
+   "gest": "quieto",
+   "h": 640
+  }
+ ]
+}

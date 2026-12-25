@@ -1,0 +1,584 @@
+{
+ "name": "extra_verja",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -5.0,
+    36.6,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Franco cerró esta puerta y hubo familias que pasaron años hablándose a gritos.",
+     "keys": [
+      "Franco",
+      "familias",
+      "gritos."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.348,
+      "lat": 36.155,
+      "label": "GIBRALTAR",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.2
+   ],
+   "media": [
+    {
+     "scene": "verja",
+     "label": "La verja de Gibraltar",
+     "src": "ANIMACIÓN G24",
+     "fase": "cerrada"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cie",
+   "cam": [
+    -5.35,
+    36.3,
+    6000
+   ],
+   "lines": [
+    {
+     "id": "cie1",
+     "text": "Era la verja de Gibraltar. En junio de mil novecientos sesenta y nueve, Franco la cerró para presionar a los británicos.",
+     "keys": [
+      "verja",
+      "1969,",
+      "Franco",
+      "británicos."
+     ],
+     "caption": "Era la verja de Gibraltar. En junio de 1969, Franco la cerró para presionar a los británicos."
+    }
+   ],
+   "elements": {
+    "pill": "GIBRALTAR",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.348,
+      "lat": 36.155,
+      "label": "GIBRALTAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "8 JUN 1969",
+      "headline": "Franco cierra la verja",
+      "note5": "Fuentes: El Faro de Ceuta · EFE",
+      "at": {
+       "line": "cie1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "La orden de Franco",
+     "src": "ANIMACIÓN G24",
+     "titulo": "CIERRE DE LA VERJA",
+     "sub": "8 de junio de 1969",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "CERRADA",
+       "t": 1.6
+      }
+     ]
+    }
+   ],
+   "cast": [
+    {
+     "who": "franco_mayor",
+     "at": {
+      "line": "cie1",
+      "off": 0.0,
+      "word": "Franco"
+     },
+     "side": "der",
+     "gest": "senala",
+     "name": "Francisco Franco",
+     "role": "Dictador de España"
+    }
+   ]
+  },
+  {
+   "id": "fam",
+   "cam": [
+    -5.35,
+    36.22,
+    7500
+   ],
+   "lines": [
+    {
+     "id": "fam1",
+     "text": "Más de cinco mil españoles perdieron su trabajo.",
+     "keys": [
+      "5.000",
+      "trabajo."
+     ],
+     "caption": "Más de 5.000 españoles perdieron su trabajo."
+    },
+    {
+     "id": "fam2",
+     "text": "Y las familias se saludaban de lejos, a unos cien metros.",
+     "keys": [
+      "familias",
+      "100",
+      "metros."
+     ],
+     "caption": "Y las familias se saludaban de lejos, a unos 100 metros."
+    }
+   ],
+   "elements": {
+    "pill": "LA LÍNEA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.348,
+      "lat": 36.155,
+      "label": "GIBRALTAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1969",
+      "headline": "Familias partidas por una reja",
+      "note5": "Fuentes: EFE · El Faro de Ceuta",
+      "at": {
+       "line": "fam1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "verja",
+     "label": "Se hablaban a gritos",
+     "src": "ANIMACIÓN G24",
+     "fase": "cerrada"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mur",
+   "cam": [
+    -5.6,
+    36.6,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "mur1",
+     "text": "Franco murió en mil novecientos setenta y cinco. Pero la verja siguió cerrada siete años más.",
+     "keys": [
+      "1975.",
+      "verja",
+      "7"
+     ],
+     "caption": "Franco murió en 1975. Pero la verja siguió cerrada 7 años más."
+    }
+   ],
+   "elements": {
+    "pill": "GIBRALTAR",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.348,
+      "lat": 36.155,
+      "label": "GIBRALTAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1975 – 1982",
+      "headline": "Siete años más con la puerta cerrada",
+      "note5": "Fuente: El Debate",
+      "at": {
+       "line": "mur1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cama",
+     "label": "Noviembre de 1975",
+     "src": "ANIMACIÓN G24"
+    },
+    {
+     "scene": "verja",
+     "label": "La verja seguía cerrada",
+     "src": "ANIMACIÓN G24",
+     "fase": "cerrada",
+     "at": {
+      "line": "mur1",
+      "off": 0.0,
+      "word": "verja"
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "abr",
+   "cam": [
+    -5.35,
+    36.25,
+    6500
+   ],
+   "lines": [
+    {
+     "id": "abr1",
+     "text": "En diciembre de mil novecientos ochenta y dos, el gobierno de Felipe González la abrió para la gente a pie.",
+     "keys": [
+      "1982,",
+      "Felipe",
+      "González",
+      "pie."
+     ],
+     "caption": "En diciembre de 1982, el gobierno de Felipe González la abrió para la gente a pie."
+    },
+    {
+     "id": "abr2",
+     "text": "Los coches tuvieron que esperar a mil novecientos ochenta y cinco.",
+     "keys": [
+      "coches",
+      "1985."
+     ],
+     "caption": "Los coches tuvieron que esperar a 1985."
+    }
+   ],
+   "elements": {
+    "pill": "LA LÍNEA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.348,
+      "lat": 36.155,
+      "label": "GIBRALTAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DIC 1982",
+      "headline": "La puerta se abre por fin",
+      "note5": "Fuentes: El Debate · El Faro de Ceuta",
+      "at": {
+       "line": "abr1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "verja",
+     "label": "Diciembre de 1982",
+     "src": "ANIMACIÓN G24",
+     "fase": "abierta",
+     "c": "felipe_gonzalez"
+    }
+   ],
+   "cast": [
+    {
+     "who": "felipe_gonzalez",
+     "at": {
+      "line": "abr1",
+      "off": 0.0,
+      "word": "Felipe"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Felipe González",
+     "role": "Presidente en 1982"
+    }
+   ]
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    -5.35,
+    36.22,
+    7500
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Y en julio de dos mil veintiséis, la verja cayó. Ahora se cruza sin enseñar el pasaporte.",
+     "keys": [
+      "2026,",
+      "cayó.",
+      "sin",
+      "pasaporte."
+     ],
+     "caption": "Y en julio de 2026, la verja cayó. Ahora se cruza sin enseñar el pasaporte."
+    }
+   ],
+   "elements": {
+    "pill": "GIBRALTAR",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.348,
+      "lat": 36.155,
+      "label": "GIBRALTAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "15 JUL 2026",
+      "headline": "Adiós a la verja",
+      "note5": "Fuentes: Canal Sur · El Debate",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "verja",
+     "label": "Julio de 2026",
+     "src": "ANIMACIÓN G24",
+     "fase": "fuera"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -5.3,
+    36.6,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conoces a alguien que lo vivió? Te leo en comentarios.",
+     "keys": [
+      "alguien",
+      "vivió?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GIBRALTAR",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.348,
+      "lat": 36.155,
+      "label": "GIBRALTAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo vivió alguien de tu familia?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "verja",
+     "label": "La verja de Gibraltar",
+     "src": "ANIMACIÓN G24",
+     "fase": "fuera"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚪 Franco cerró la verja de Gibraltar en 1969 y hubo familias que pasaron años hablándose a gritos.\n\n• Más de 5.000 españoles perdieron su trabajo\n• Siguió cerrada 7 años después de la muerte de Franco\n• 1982: se abre para la gente a pie\n• 1985: se abre para los coches\n• Julio de 2026: la verja cae\n\n¿Conoces a alguien que lo vivió? 👇\n\nFuentes: El Faro de Ceuta, El Debate, EFE, Canal Sur. Caricaturas y animaciones: G24.\n#gibraltar #franco #lalinea #historia #españa #g24",
+ "cover_text": [
+  "FRANCO Y GIBRALTAR",
+  "LA PUERTA CERRADA",
+  "MÁS DE 13 AÑOS"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_mayor",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}
