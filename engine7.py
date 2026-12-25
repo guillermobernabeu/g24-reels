@@ -132,8 +132,11 @@ def velo(img, k):
 
 
 def banda(img):
-    """Oscurece el fondo tras el subtítulo, solo si es claro (banderas blancas, nieve)."""
-    lum = max(img.crop((x, 230, x + 180, 330)).convert("L").resize((1, 1), Image.BOX).getpixel((0, 0)) for x in range(90, 900, 180))
+    """Oscurece el fondo tras el subtítulo, solo si es claro o muy rojo (banderas, nieve)."""
+    lum = 0
+    for x in range(90, 900, 180):
+        r, g, b = img.crop((x, 230, x + 180, 330)).convert("RGB").resize((1, 1), Image.BOX).getpixel((0, 0))
+        lum = max(lum, .3 * r + .59 * g + .11 * b + max(0, r - max(g, b) - 50))      # una bandera roja también se come las palabras rojas
     a = int(max(0, min(1, (lum - 90) / 90)) * 150)
     if a > 4:
         img.paste((6, 10, 22), (0, 185), _banda(a // 5 * 5))
