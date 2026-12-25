@@ -1,0 +1,587 @@
+{
+ "name": "extra_estraperlo",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "La palabra estraperlo viene de una ruleta trucada que hundió a un gobierno.",
+     "keys": [
+      "estraperlo",
+      "ruleta",
+      "trucada",
+      "gobierno."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.98,
+      "lat": 43.32,
+      "label": "SAN SEBASTIÁN",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "ruleta",
+     "label": "La ruleta Straperlo",
+     "src": "ANIMACIÓN G24",
+     "truco": 2.4
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rul",
+   "cam": [
+    -3,
+    41,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "rul1",
+     "text": "En los años treinta, dos socios extranjeros quisieron meter su ruleta en los casinos de España.",
+     "keys": [
+      "30,",
+      "socios",
+      "ruleta",
+      "casinos"
+     ],
+     "caption": "En los años 30, dos socios extranjeros quisieron meter su ruleta en los casinos de España."
+    },
+    {
+     "id": "rul2",
+     "text": "Se llamaban Strauss y Perlowitz. Juntaron sus nombres y salió Straperlo.",
+     "keys": [
+      "Strauss",
+      "Perlowitz.",
+      "Straperlo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SAN SEBASTIÁN",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.98,
+      "lat": 43.32,
+      "label": "SAN SEBASTIÁN",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1934",
+      "headline": "Una ruleta con truco",
+      "note5": "Fuentes: RAE · Congreso de los Diputados",
+      "at": {
+       "line": "rul1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "ruleta",
+     "label": "Un negocio redondo",
+     "src": "ANIMACIÓN G24",
+     "who": "crupier"
+    },
+    {
+     "scene": "pergamino",
+     "label": "De dos apellidos, una palabra",
+     "src": "ANIMACIÓN G24",
+     "titulo": "STRAPERLO",
+     "sub": "Strauss + Perlowitz",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "RULETA",
+       "t": 1.8
+      }
+     ],
+     "at": {
+      "line": "rul2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "esc",
+   "cam": [
+    -3.7,
+    39.6,
+    3100
+   ],
+   "lines": [
+    {
+     "id": "esc1",
+     "text": "Estaba trucada. Y para que la dejaran funcionar, pagaron sobornos a políticos.",
+     "keys": [
+      "trucada.",
+      "sobornos",
+      "políticos."
+     ]
+    },
+    {
+     "id": "esc2",
+     "text": "Cuando se supo, el escándalo ayudó a tumbar al gobierno de Lerroux.",
+     "keys": [
+      "escándalo",
+      "tumbar",
+      "Lerroux."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1935",
+      "headline": "Sobornos para dejarla girar",
+      "note5": "Fuentes: Congreso de los Diputados · Wikipedia",
+      "at": {
+       "line": "esc1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "ruleta",
+     "label": "El truco",
+     "src": "ANIMACIÓN G24",
+     "who": "crupier",
+     "truco": 0.9
+    },
+    {
+     "scene": "periodico",
+     "label": "El escándalo",
+     "src": "ANIMACIÓN G24",
+     "titulo": "SOBORNOS EN MADRID",
+     "sello": "1935",
+     "tachar": false,
+     "at": {
+      "line": "esc2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "alejandro_lerroux",
+     "at": {
+      "line": "esc2",
+      "off": 0.0
+     },
+     "side": "der",
+     "gest": "brazos",
+     "name": "Alejandro Lerroux",
+     "role": "Presidente del Gobierno en 1935"
+    }
+   ]
+  },
+  {
+   "id": "ham",
+   "cam": [
+    -3.7,
+    39.6,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "ham1",
+     "text": "Luego vino la posguerra: hambre, y la comida, contada con una cartilla.",
+     "keys": [
+      "posguerra:",
+      "hambre,",
+      "cartilla."
+     ]
+    },
+    {
+     "id": "ham2",
+     "text": "Quien podía compraba a escondidas. El aceite costaba ocho veces más.",
+     "keys": [
+      "escondidas.",
+      "aceite",
+      "8",
+      "más."
+     ],
+     "caption": "Quien podía compraba a escondidas. El aceite costaba 8 veces más."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1939 – 1952",
+      "headline": "La comida, con cartilla",
+      "note5": "Fuente: Museo del Ferrocarril",
+      "at": {
+       "line": "ham1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "POSGUERRA",
+      "headline": "El mercado negro",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "ham2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "La cartilla",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "RACIONAMIENTO",
+     "filas": [
+      [
+       "Pan",
+       0.8
+      ],
+      [
+       "Aceite",
+       1.5
+      ],
+      [
+       "Azúcar",
+       2.2
+      ]
+     ]
+    },
+    {
+     "scene": "nomina",
+     "label": "El litro de aceite",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "ACEITE",
+     "antes": "Cartilla",
+     "de": 3.75,
+     "a": 30,
+     "dec": 2,
+     "unit": "ptas",
+     "nota": "El litro, a escondidas",
+     "bueno": false,
+     "at": {
+      "line": "ham2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3.7,
+    39.6,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "A eso la gente lo llamó estraperlo, y duró hasta mil novecientos cincuenta y dos.",
+     "keys": [
+      "estraperlo,",
+      "1952."
+     ],
+     "caption": "A eso la gente lo llamó estraperlo, y duró hasta 1952."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1952",
+      "headline": "De una ruleta al mercado negro",
+      "note5": "Fuentes: RAE · Museo del Ferrocarril",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "La palabra que se quedó",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ESTRAPERLO",
+     "sub": "Comercio ilegal",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "HASTA 1952",
+       "t": 2.6
+      }
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te contaban en casa historias del estraperlo? Te leo en comentarios.",
+     "keys": [
+      "casa",
+      "estraperlo?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te lo contaban en casa?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "ruleta",
+     "label": "Straperlo",
+     "src": "ANIMACIÓN G24",
+     "truco": 1.5
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎰 La palabra «estraperlo» viene de una ruleta trucada que hundió a un gobierno.\n\n• Strauss y Perlowitz juntaron sus apellidos: Straperlo\n• Pagaron sobornos a políticos y el escándalo de 1935 ayudó a tumbar al gobierno de Lerroux\n• En la posguerra, el aceite costaba 3,75 pesetas con cartilla y 30 a escondidas\n• A ese mercado negro la gente lo llamó estraperlo\n\n¿Te contaban historias en casa? 👇\n\nFuentes: RAE, Congreso de los Diputados, Wikipedia, Público, Museo del Ferrocarril. Caricaturas y animaciones: G24.\n#estraperlo #historiadeespaña #posguerra #curiosidades #g24",
+ "cover_text": [
+  "LA RULETA TRUCADA",
+  "ESTRAPERLO",
+  "DE DÓNDE VIENE LA PALABRA"
+ ],
+ "cover_cast": [
+  {
+   "who": "crupier",
+   "x": 300,
+   "gest": "brazos"
+  },
+  {
+   "who": "alejandro_lerroux",
+   "x": 780,
+   "gest": "explica"
+  }
+ ]
+}

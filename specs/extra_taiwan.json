@@ -1,0 +1,621 @@
+{
+ "name": "extra_taiwan",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    120.5,
+    25,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Taiwán tiene presidente, ejército y pasaporte. Pero solo la reconocen doce países.",
+     "keys": [
+      "Taiwán",
+      "presidente,",
+      "ejército",
+      "pasaporte.",
+      "12",
+      "países."
+     ],
+     "caption": "Taiwán tiene presidente, ejército y pasaporte. Pero solo la reconocen 12 países."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "TW",
+      "flag": "tw",
+      "at": 0.5
+     },
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 121.5,
+      "lat": 25.04,
+      "label": "TAIPÉI",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.1
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Taiwán",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "TAIWÁN TIENE",
+     "filas": [
+      [
+       "Presidente",
+       0.7
+      ],
+      [
+       "Ejército",
+       1.4
+      ],
+      [
+       "Pasaporte",
+       2.1
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "gue",
+   "cam": [
+    117,
+    30,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "gue1",
+     "text": "En mil novecientos cuarenta y nueve, los comunistas ganaron la guerra en China.",
+     "keys": [
+      "1949,",
+      "comunistas",
+      "ganaron",
+      "China."
+     ],
+     "caption": "En 1949, los comunistas ganaron la guerra en China."
+    },
+    {
+     "id": "gue2",
+     "text": "El bando que perdió, el de Chiang Kai-shek, se refugió en la isla de Taiwán.",
+     "keys": [
+      "perdió,",
+      "Chiang",
+      "Kai-shek,",
+      "isla",
+      "Taiwán."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CHINA, 1949",
+    "countries": [
+     {
+      "code": "TW",
+      "flag": "tw",
+      "at": 0.5
+     },
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 116.4,
+      "lat": 39.9,
+      "label": "PEKÍN",
+      "at": 0.1
+     },
+     {
+      "lon": 121.5,
+      "lat": 25.04,
+      "label": "TAIPÉI",
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1949",
+      "headline": "Los que perdieron se van a la isla",
+      "note5": "Fuentes: Wikipedia · FPRI",
+      "at": {
+       "line": "gue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "El final de la guerra",
+     "src": "ANIMACIÓN G24",
+     "titulo": "CHINA, COMUNISTA",
+     "sello": "1949",
+     "tachar": false
+    },
+    {
+     "scene": "barcos",
+     "label": "La retirada a la isla",
+     "src": "ANIMACIÓN G24",
+     "flag": "tw",
+     "at": {
+      "line": "gue2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "chiang_kai_shek",
+     "at": {
+      "line": "gue2",
+      "off": 0.0,
+      "word": "Chiang"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Chiang Kai-shek",
+     "role": "Líder nacionalista chino"
+    }
+   ]
+  },
+  {
+   "id": "onu",
+   "cam": [
+    117,
+    29,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "onu1",
+     "text": "Aun así, durante años, el asiento de China en la ONU fue suyo.",
+     "keys": [
+      "asiento",
+      "China",
+      "ONU",
+      "suyo."
+     ]
+    },
+    {
+     "id": "onu2",
+     "text": "Hasta que en mil novecientos setenta y uno, la ONU se lo dio a Pekín.",
+     "keys": [
+      "1971,",
+      "ONU",
+      "Pekín."
+     ],
+     "caption": "Hasta que en 1971, la ONU se lo dio a Pekín."
+    }
+   ],
+   "elements": {
+    "pill": "NACIONES UNIDAS",
+    "countries": [
+     {
+      "code": "TW",
+      "flag": "tw",
+      "at": 0.5
+     },
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 116.4,
+      "lat": 39.9,
+      "label": "PEKÍN",
+      "at": 0.1
+     },
+     {
+      "lon": 121.5,
+      "lat": 25.04,
+      "label": "TAIPÉI",
+      "at": 0.3
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1971",
+      "headline": "El asiento de la ONU",
+      "note5": "Fuente: Wikipedia, Resolución 2758",
+      "at": {
+       "line": "onu1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "silla",
+     "label": "El asiento de China",
+     "src": "ANIMACIÓN G24",
+     "a": "tw",
+     "b": "cn",
+     "t0": 99
+    },
+    {
+     "scene": "silla",
+     "label": "25 de octubre de 1971",
+     "src": "ANIMACIÓN G24",
+     "a": "tw",
+     "b": "cn",
+     "t0": 1.0,
+     "at": {
+      "line": "onu2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ele",
+   "cam": [
+    119,
+    27,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "ele1",
+     "text": "China dice que Taiwán es suya, y no quiere tratos con quien la reconozca.",
+     "keys": [
+      "China",
+      "suya,",
+      "tratos",
+      "reconozca."
+     ]
+    },
+    {
+     "id": "ele2",
+     "text": "Casi todos eligieron a China. Quedan doce, como Paraguay, Guatemala o el Vaticano.",
+     "keys": [
+      "China.",
+      "12,",
+      "Paraguay,",
+      "Guatemala",
+      "Vaticano."
+     ],
+     "caption": "Casi todos eligieron a China. Quedan 12, como Paraguay, Guatemala o el Vaticano."
+    }
+   ],
+   "elements": {
+    "pill": "CHINA Y TAIWÁN",
+    "countries": [
+     {
+      "code": "TW",
+      "flag": "tw",
+      "at": 0.5
+     },
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 121.5,
+      "lat": 25.04,
+      "label": "TAIPÉI",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2026",
+      "headline": "O China, o Taiwán",
+      "note5": "Fuentes: Wikipedia · CommonWealth Magazine",
+      "at": {
+       "line": "ele1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "China o Taiwán",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ELIGE A UNA",
+     "sub": "China no acepta a las dos",
+     "flags": [
+      "cn",
+      "tw"
+     ],
+     "sellos": [
+      {
+       "text": "O UNA U OTRA",
+       "t": 2.4
+      }
+     ]
+    },
+    {
+     "scene": "lista",
+     "label": "Los que quedan",
+     "src": "ANIMACIÓN G24",
+     "who": "embajador_dk",
+     "titulo": "QUEDAN 12",
+     "filas": [
+      [
+       "Paraguay",
+       0.8
+      ],
+      [
+       "Guatemala",
+       1.6
+      ],
+      [
+       "Vaticano",
+       2.4
+      ]
+     ],
+     "at": {
+      "line": "ele2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "esp",
+   "cam": [
+    120.5,
+    25,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "esp1",
+     "text": "España no está en esa lista. Y Estados Unidos, tampoco.",
+     "keys": [
+      "España",
+      "no",
+      "Estados",
+      "Unidos,",
+      "tampoco."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "TAIWÁN",
+    "countries": [
+     {
+      "code": "TW",
+      "flag": "tw",
+      "at": 0.5
+     },
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 121.5,
+      "lat": 25.04,
+      "label": "TAIPÉI",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2026",
+      "headline": "España no la reconoce",
+      "note5": "Fuente: CommonWealth Magazine",
+      "at": {
+       "line": "esp1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "garita",
+     "label": "Ni una ni otra",
+     "src": "ANIMACIÓN G24",
+     "a": "cn",
+     "b": "tw",
+     "who": "soldado_azul",
+     "who2": "soldado_azul",
+     "na": "China",
+     "nb": "Taiwán"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    120.5,
+    25,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú la reconocerías como país? Te leo en comentarios.",
+     "keys": [
+      "reconocerías",
+      "país?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "TAIWÁN",
+    "countries": [
+     {
+      "code": "TW",
+      "flag": "tw",
+      "at": 0.5
+     },
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 121.5,
+      "lat": 25.04,
+      "label": "TAIPÉI",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Tú la reconocerías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "silla",
+     "label": "¿Y tú?",
+     "src": "ANIMACIÓN G24",
+     "a": "tw",
+     "b": "cn",
+     "t0": 99,
+     "text": "¿Un país más?"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🇹🇼 Taiwán tiene presidente, ejército y pasaporte. Pero solo la reconocen 12 países.\n\n• 1949: los comunistas ganan la guerra en China y el bando de Chiang Kai-shek se refugia en la isla\n• 1971: la ONU le da el asiento de China a Pekín\n• China no quiere tratos con quien reconozca a Taiwán\n• Quedan 12, como Paraguay, Guatemala o el Vaticano. España no está\n\n¿Tú la reconocerías como país? 👇\n\nFuentes: CommonWealth Magazine, Wikipedia, FPRI. Caricaturas y animaciones: G24.\n#taiwan #china #geopolitica #historia #g24",
+ "cover_text": [
+  "TAIWÁN",
+  "EL PAÍS",
+  "QUE CASI NADIE RECONOCE"
+ ],
+ "cover_cast": [
+  {
+   "who": "chiang_kai_shek",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

@@ -1,0 +1,586 @@
+{
+ "name": "extra_dni",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El DNI número uno de España fue para Franco. Y hay un número que no quiso nadie.",
+     "keys": [
+      "DNI",
+      "1",
+      "Franco.",
+      "nadie."
+     ],
+     "caption": "El DNI número 1 de España fue para Franco. Y hay un número que no quiso nadie."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "carne",
+     "label": "El primer carné",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "num": 1,
+     "nombre": "FRANCISCO FRANCO"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pri",
+   "cam": [
+    -3.7,
+    39.4,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "pri1",
+     "text": "El carné se aprobó en mil novecientos cuarenta y cuatro, pero el primero no se hizo hasta mil novecientos cincuenta y uno.",
+     "keys": [
+      "1944,",
+      "primero",
+      "1951."
+     ],
+     "caption": "El carné se aprobó en 1944, pero el primero no se hizo hasta 1951."
+    },
+    {
+     "id": "pri2",
+     "text": "El dos fue para su mujer, Carmen Polo. Y el tres, para su hija.",
+     "keys": [
+      "2",
+      "Carmen",
+      "Polo.",
+      "3,",
+      "hija."
+     ],
+     "caption": "El 2 fue para su mujer, Carmen Polo. Y el 3, para su hija."
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1944 – 1951",
+      "headline": "El primer carné tardó siete años",
+      "note5": "Fuentes: Wikipedia · Vozpópuli",
+      "at": {
+       "line": "pri1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El decreto",
+     "src": "ANIMACIÓN G24",
+     "titulo": "CARNÉ PARA TODOS",
+     "sub": "Decreto de 1944",
+     "flags": [
+      "es",
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "1951",
+       "t": 2.6
+      }
+     ]
+    },
+    {
+     "scene": "carne",
+     "label": "El número 2",
+     "src": "ANIMACIÓN G24",
+     "who": "carmen_polo",
+     "num": 2,
+     "nombre": "CARMEN POLO",
+     "at": {
+      "line": "pri2",
+      "off": 0.0
+     }
+    },
+    {
+     "scene": "numeros",
+     "label": "Los primeros números",
+     "src": "ANIMACIÓN G24",
+     "de": {
+      "1": "FRANCO",
+      "2": "SU MUJER",
+      "3": "SU HIJA"
+     },
+     "at": {
+      "line": "pri2",
+      "off": 0.0,
+      "word": "tres"
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rey",
+   "cam": [
+    -3.7,
+    39.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "rey1",
+     "text": "Del diez al noventa y nueve se guardaron para la familia real.",
+     "keys": [
+      "10",
+      "99",
+      "familia",
+      "real."
+     ],
+     "caption": "Del 10 al 99 se guardaron para la familia real."
+    },
+    {
+     "id": "rey2",
+     "text": "Juan Carlos tiene el diez. Y Felipe Sexto, el quince.",
+     "keys": [
+      "Juan",
+      "Carlos",
+      "10.",
+      "Felipe",
+      "15."
+     ],
+     "caption": "Juan Carlos tiene el 10. Y Felipe VI, el 15."
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DEL 10 AL 99",
+      "headline": "Los números de la familia real",
+      "note5": "Fuentes: Vozpópuli · Wikipedia",
+      "at": {
+       "line": "rey1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "numeros",
+     "label": "Reservados",
+     "src": "ANIMACIÓN G24",
+     "de": {
+      "1": "FRANCO",
+      "2": "SU MUJER",
+      "3": "SU HIJA",
+      "10": "J. CARLOS",
+      "11": "SOFÍA",
+      "15": "FELIPE VI"
+     }
+    },
+    {
+     "scene": "carne",
+     "label": "El del rey",
+     "src": "ANIMACIÓN G24",
+     "who": "felipe_vi",
+     "num": 15,
+     "nombre": "FELIPE VI",
+     "at": {
+      "line": "rey2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "tre",
+   "cam": [
+    -3.7,
+    39.4,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "tre1",
+     "text": "El trece se lo saltaron, por superstición.",
+     "keys": [
+      "13",
+      "superstición."
+     ],
+     "caption": "El 13 se lo saltaron, por superstición."
+    },
+    {
+     "id": "tre2",
+     "text": "Y del cuatro al nueve siguen sin dueño.",
+     "keys": [
+      "4",
+      "9",
+      "dueño."
+     ],
+     "caption": "Y del 4 al 9 siguen sin dueño."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SUPERSTICIÓN",
+      "headline": "El 13 no lo quiso nadie",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "tre1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "numeros",
+     "label": "El que no quiso nadie",
+     "src": "ANIMACIÓN G24",
+     "de": {
+      "1": "FRANCO",
+      "2": "SU MUJER",
+      "3": "SU HIJA",
+      "10": "J. CARLOS",
+      "11": "SOFÍA",
+      "15": "FELIPE VI"
+     },
+     "tacha": {
+      "13": 0.7
+     }
+    },
+    {
+     "scene": "numeros",
+     "label": "Los que siguen libres",
+     "src": "ANIMACIÓN G24",
+     "de": {
+      "1": "FRANCO",
+      "2": "SU MUJER",
+      "3": "SU HIJA",
+      "10": "J. CARLOS",
+      "11": "SOFÍA",
+      "15": "FELIPE VI"
+     },
+     "tacha": {
+      "13": 0
+     },
+     "text": "Del 4 al 9, sin dueño",
+     "at": {
+      "line": "tre2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mit",
+   "cam": [
+    -3.7,
+    39.4,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "mit1",
+     "text": "Y una cosa más. Es mentira que te den el número de alguien que ha muerto. Cada número es para siempre.",
+     "keys": [
+      "mentira",
+      "número",
+      "muerto.",
+      "siempre."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "FALSO",
+      "headline": "Los números no se heredan",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "mit1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Un bulo muy viejo",
+     "src": "ANIMACIÓN G24",
+     "titulo": "TU DNI ERA DE UN MUERTO",
+     "sello": "FALSO",
+     "sello_t": 1.4,
+     "tachar": false
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú te quedarías con el trece? Te leo en comentarios.",
+     "keys": [
+      "13?",
+      "comentarios."
+     ],
+     "caption": "¿Tú te quedarías con el 13? Te leo en comentarios."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te quedarías con el 13?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "numeros",
+     "label": "¿Lo querrías?",
+     "src": "ANIMACIÓN G24",
+     "de": {
+      "1": "FRANCO",
+      "2": "SU MUJER",
+      "3": "SU HIJA",
+      "10": "J. CARLOS",
+      "11": "SOFÍA",
+      "15": "FELIPE VI"
+     },
+     "tacha": {
+      "13": 0.8
+     }
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🪪 El DNI número 1 de España fue para Franco. Y hay un número que no quiso nadie.\n\n• El 2 fue para su mujer, Carmen Polo, y el 3 para su hija\n• Del 10 al 99 se guardaron para la familia real: Juan Carlos tiene el 10 y Felipe VI, el 15\n• El 13 se lo saltaron por superstición\n• Es falso que te den el número de alguien que ha muerto\n\n¿Tú te quedarías con el 13? 👇\n\nFuentes: Wikipedia, Vozpópuli. Caricaturas y animaciones: G24.\n#dni #franco #curiosidades #historiadeespaña #g24",
+ "cover_text": [
+  "¿QUIÉN TIENE EL",
+  "DNI NÚMERO 1",
+  "DE ESPAÑA?"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_mayor",
+   "x": 300,
+   "gest": "explica"
+  },
+  {
+   "who": "felipe_vi",
+   "x": 780,
+   "gest": "brazos"
+  }
+ ]
+}
