@@ -1,0 +1,492 @@
+{
+ "name": "extra_gasogeno",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.4,
+    39.8,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Hubo un tiempo en que los coches en España llevaban una caldera detrás, y funcionaban con leña.",
+     "keys": [
+      "coches",
+      "España",
+      "caldera",
+      "leña."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "gasogeno",
+     "label": "Un coche con caldera",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "por",
+   "cam": [
+    -3,
+    39.8,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "por1",
+     "text": "Tras la Guerra Civil quedaban menos de la mitad de los coches.",
+     "keys": [
+      "Guerra",
+      "Civil",
+      "mitad",
+      "coches."
+     ]
+    },
+    {
+     "id": "por2",
+     "text": "Y los que quedaban no tenían casi gasolina, con España aislada.",
+     "keys": [
+      "gasolina,",
+      "aislada."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS 40",
+      "headline": "Menos de la mitad",
+      "note5": "Fuente: Motor.es",
+      "at": {
+       "line": "por1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS 40",
+      "headline": "Un país sin gasolina",
+      "note5": "Fuente: Motor.es",
+      "at": {
+       "line": "por2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "nomina",
+     "label": "Los coches que quedaban",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "COCHES EN ESPAÑA",
+     "antes": "En 1936",
+     "de": 179500,
+     "a": 78000,
+     "unit": "",
+     "nota": "Después de la guerra",
+     "bueno": false
+    },
+    {
+     "scene": "pergamino",
+     "label": "Sin gasolina",
+     "src": "ANIMACIÓN G24",
+     "titulo": "GASOLINA",
+     "sub": "Racionada",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "NO QUEDA",
+       "t": 1.4
+      }
+     ],
+     "at": {
+      "line": "por2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "com",
+   "cam": [
+    -3.7,
+    39.6,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "com1",
+     "text": "La solución se llamaba gasógeno: una caldera de leña o carbón, pegada al coche.",
+     "keys": [
+      "gasógeno:",
+      "leña",
+      "carbón,"
+     ]
+    },
+    {
+     "id": "com2",
+     "text": "Al quemarse con poco aire soltaba un gas, y ese gas movía el motor.",
+     "keys": [
+      "poco",
+      "aire",
+      "gas,",
+      "motor."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL INVENTO",
+      "headline": "Se llamaba gasógeno",
+      "note5": "Fuente: El Debate",
+      "at": {
+       "line": "com1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "gasogeno",
+     "label": "El gasógeno",
+     "src": "ANIMACIÓN G24",
+     "who": "chulapo",
+     "parado": true
+    },
+    {
+     "scene": "lista",
+     "label": "Cómo arrancarlo",
+     "src": "ANIMACIÓN G24",
+     "who": "chulapo",
+     "titulo": "PARA ARRANCAR",
+     "filas": [
+      [
+       "Meter leña",
+       0.4
+      ],
+      [
+       "Encenderla",
+       1.2
+      ],
+      [
+       "Esperar al gas",
+       2.0
+      ]
+     ],
+     "at": {
+      "line": "com2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pel",
+   "cam": [
+    -3.7,
+    39.6,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "pel1",
+     "text": "Era un apaño peligroso: ese gas era tóxico.",
+     "keys": [
+      "peligroso:",
+      "tóxico."
+     ]
+    },
+    {
+     "id": "pel2",
+     "text": "Y no fue solo aquí. Con la guerra mundial también lo usaron franceses, británicos y alemanes.",
+     "keys": [
+      "franceses,",
+      "británicos",
+      "alemanes."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MONÓXIDO DE CARBONO",
+      "headline": "Un gas muy tóxico",
+      "note5": "Fuente: Universidad de La Rioja",
+      "at": {
+       "line": "pel1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "GUERRA MUNDIAL",
+      "headline": "Media Europa iba con leña",
+      "note5": "Fuente: El Debate",
+      "at": {
+       "line": "pel2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "El peligro",
+     "src": "ANIMACIÓN G24",
+     "titulo": "CUIDADO CON EL GAS",
+     "sello": "TÓXICO",
+     "sello_t": 1.6,
+     "tachar": false
+    },
+    {
+     "scene": "gasogeno",
+     "label": "Un apaño de guerra",
+     "src": "ANIMACIÓN G24",
+     "text": "También en Francia y Alemania",
+     "at": {
+      "line": "pel2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.4,
+    39.8,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Alguien de tu familia llevó uno? Te leo en comentarios.",
+     "keys": [
+      "familia",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Alguien llevó uno?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "gasogeno",
+     "label": "El gasógeno",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🪵 Hubo un tiempo en que los coches en España llevaban una caldera detrás, y funcionaban con leña.\n\n• Tras la Guerra Civil quedaban menos de la mitad de los coches, y casi no había gasolina\n• El gasógeno quemaba leña o carbón con poco aire, y el gas movía el motor\n• Era un apaño peligroso, porque ese gas es tóxico\n• En la guerra mundial también lo usaron franceses, británicos y alemanes\n\n¿Alguien de tu familia llevó uno? 👇\n\nFuentes: Motor.es, El Debate, Universidad de La Rioja. Animaciones: G24.\n#gasogeno #coches #posguerra #historiadeespaña #g24",
+ "cover_text": [
+  "ESPAÑA, AÑOS 40",
+  "COCHES",
+  "QUE IBAN CON LEÑA"
+ ],
+ "cover_cast": [
+  {
+   "who": "chulapo",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

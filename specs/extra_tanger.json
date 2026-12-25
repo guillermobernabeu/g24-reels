@@ -1,0 +1,580 @@
+{
+ "name": "extra_tanger",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -5,
+    34.6,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En plena guerra mundial, Franco ocupó una ciudad que era de varios países a la vez.",
+     "keys": [
+      "Franco",
+      "ocupó",
+      "varios",
+      "países"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.81,
+      "lat": 35.77,
+      "label": "TÁNGER",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "tanger",
+     "label": "Tánger",
+     "src": "ANIMACIÓN G24",
+     "cambia": 1.8
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "int",
+   "cam": [
+    -5.4,
+    34.4,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "int1",
+     "text": "Tánger, en Marruecos, la gobernaban entre varios: Francia, Reino Unido, España y otros más.",
+     "keys": [
+      "Tánger,",
+      "Francia,",
+      "Reino",
+      "Unido,",
+      "España"
+     ]
+    },
+    {
+     "id": "int2",
+     "text": "En junio de mil novecientos cuarenta, los alemanes entraron en París. Franco vio su oportunidad.",
+     "keys": [
+      "1940,",
+      "París.",
+      "Franco",
+      "oportunidad."
+     ],
+     "caption": "En junio de 1940, los alemanes entraron en París. Franco vio su oportunidad."
+    }
+   ],
+   "elements": {
+    "pill": "TÁNGER",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.81,
+      "lat": 35.77,
+      "label": "TÁNGER",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ANTES DE 1940",
+      "headline": "Una ciudad de varios países",
+      "note5": "Fuente: UNED",
+      "at": {
+       "line": "int1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUN 1940",
+      "headline": "Francia cae, Franco se mueve",
+      "note5": "Fuente: UNED",
+      "at": {
+       "line": "int2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tanger",
+     "label": "La ciudad de todos",
+     "src": "ANIMACIÓN G24",
+     "text": "Ciudad internacional"
+    },
+    {
+     "scene": "periodico",
+     "label": "14 de junio de 1940",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ALEMANIA TOMA PARÍS",
+     "sello": "14 JUN 1940",
+     "sello_t": 1.8,
+     "tachar": false,
+     "at": {
+      "line": "int2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ocu",
+   "cam": [
+    -5.4,
+    34.4,
+    3500
+   ],
+   "lines": [
+    {
+     "id": "ocu1",
+     "text": "Ese mismo día, sus tropas entraron en Tánger.",
+     "keys": [
+      "mismo",
+      "tropas",
+      "Tánger."
+     ]
+    },
+    {
+     "id": "ocu2",
+     "text": "Dijo que era para proteger la ciudad, y que era provisional.",
+     "keys": [
+      "proteger",
+      "provisional."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "TÁNGER",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.81,
+      "lat": 35.77,
+      "label": "TÁNGER",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "14 JUN 1940",
+      "headline": "El mismo día que París",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "ocu1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tanger",
+     "label": "Entran las tropas",
+     "src": "ANIMACIÓN G24",
+     "cambia": 1.4,
+     "who": "franco_1940"
+    },
+    {
+     "scene": "pergamino",
+     "label": "La excusa",
+     "src": "ANIMACIÓN G24",
+     "titulo": "NOTA OFICIAL",
+     "sub": "Es para vigilar, y es provisional",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "PROVISIONAL",
+       "t": 1.6
+      }
+     ],
+     "at": {
+      "line": "ocu2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "esp",
+   "cam": [
+    -5.4,
+    34.4,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "esp1",
+     "text": "Los británicos protestaron poco, y la ciudad se llenó de espías.",
+     "keys": [
+      "británicos",
+      "espías."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "TÁNGER",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.81,
+      "lat": 35.77,
+      "label": "TÁNGER",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1940 – 1945",
+      "headline": "La ciudad de los espías",
+      "note5": "Fuente: UNED",
+      "at": {
+       "line": "esp1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Quién andaba por allí",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "CIUDAD DE ESPÍAS",
+     "filas": [
+      [
+       "Británicos",
+       0.5
+      ],
+      [
+       "Alemanes",
+       1.2
+      ],
+      [
+       "Italianos",
+       1.9
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -5.4,
+    34.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Lo provisional duró cinco años. Cuando Hitler perdió la guerra, Franco se tuvo que ir.",
+     "keys": [
+      "5",
+      "Hitler",
+      "Franco",
+      "ir."
+     ],
+     "caption": "Lo provisional duró 5 años. Cuando Hitler perdió la guerra, Franco se tuvo que ir."
+    },
+    {
+     "id": "fin2",
+     "text": "Tánger es de Marruecos desde mil novecientos cincuenta y seis.",
+     "keys": [
+      "Marruecos",
+      "1956."
+     ],
+     "caption": "Tánger es de Marruecos desde 1956."
+    }
+   ],
+   "elements": {
+    "pill": "TÁNGER",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.81,
+      "lat": 35.77,
+      "label": "TÁNGER",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1945",
+      "headline": "Se tuvo que marchar",
+      "note5": "Fuente: Biblioteca Virtual de Defensa",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tanger",
+     "label": "1945: vuelta a lo de antes",
+     "src": "ANIMACIÓN G24",
+     "text": "Se acabó"
+    },
+    {
+     "scene": "tanger",
+     "label": "Hoy, Marruecos",
+     "src": "ANIMACIÓN G24",
+     "banderas": [
+      "ma",
+      "ma",
+      "ma"
+     ],
+     "at": {
+      "line": "fin2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -5,
+    34.6,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Sabías que Franco ocupó Tánger? Te leo en comentarios.",
+     "keys": [
+      "Franco",
+      "Tánger?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "TÁNGER",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.81,
+      "lat": 35.77,
+      "label": "TÁNGER",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "tanger",
+     "label": "Tánger",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🕵️ En plena guerra mundial, Franco ocupó una ciudad que era de varios países a la vez.\n\n• Tánger la gobernaban entre Francia, Reino Unido, España y otros más\n• El 14 de junio de 1940, el día que los alemanes entraron en París, las tropas de Franco entraron en Tánger\n• Dijo que era provisional. Duró cinco años\n• En 1945 se tuvo que ir, y desde 1956 Tánger es de Marruecos\n\n¿Lo sabías? 👇\n\nFuentes: UNED, Público, Biblioteca Virtual de Defensa. Caricaturas y animaciones: G24.\n#tanger #franco #marruecos #historiadeespaña #g24",
+ "cover_text": [
+  "TÁNGER, 1940",
+  "LA CIUDAD",
+  "QUE OCUPÓ FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

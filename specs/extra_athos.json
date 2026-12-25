@@ -1,0 +1,479 @@
+{
+ "name": "extra_athos",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    23.5,
+    37.8,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Hay un sitio en la Unión Europea donde las mujeres no pueden entrar. Ninguna.",
+     "keys": [
+      "Unión",
+      "Europea",
+      "mujeres",
+      "Ninguna."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "GR",
+      "flag": "gr",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 24.33,
+      "lat": 40.16,
+      "label": "MONTE ATHOS",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "athos",
+     "label": "Monte Athos",
+     "src": "ANIMACIÓN G24",
+     "stop": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mon",
+   "cam": [
+    23.8,
+    38.4,
+    3700
+   ],
+   "lines": [
+    {
+     "id": "mon1",
+     "text": "Es el Monte Athos, en Grecia: un trozo de costa con veinte monasterios.",
+     "keys": [
+      "Monte",
+      "Athos,",
+      "Grecia:",
+      "20"
+     ],
+     "caption": "Es el Monte Athos, en Grecia: un trozo de costa con 20 monasterios."
+    },
+    {
+     "id": "mon2",
+     "text": "Es de Grecia, pero lo gobiernan los monjes, con sus propias normas.",
+     "keys": [
+      "Grecia,",
+      "monjes,",
+      "normas."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MONTE ATHOS",
+    "countries": [
+     {
+      "code": "GR",
+      "flag": "gr",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 24.33,
+      "lat": 40.16,
+      "label": "MONTE ATHOS",
+      "at": 0.1
+     },
+     {
+      "lon": 23.73,
+      "lat": 37.98,
+      "label": "ATENAS",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MONTE ATHOS",
+      "headline": "Un monte con 20 monasterios",
+      "note5": "Fuente: Atlas Obscura",
+      "at": {
+       "line": "mon1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AUTÓNOMO",
+      "headline": "Mandan los monjes",
+      "note5": "Fuente: Constitución de Grecia",
+      "at": {
+       "line": "mon2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "athos",
+     "label": "Al norte de Grecia",
+     "src": "ANIMACIÓN G24"
+    },
+    {
+     "scene": "atril",
+     "label": "Los que mandan",
+     "src": "ANIMACIÓN G24",
+     "who": "monje",
+     "fondo": "gr",
+     "at": {
+      "line": "mon2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "nor",
+   "cam": [
+    23.8,
+    38.4,
+    3500
+   ],
+   "lines": [
+    {
+     "id": "nor1",
+     "text": "Y llevan más de mil años sin dejar pasar a mujeres.",
+     "keys": [
+      "1.000",
+      "años",
+      "mujeres."
+     ],
+     "caption": "Y llevan más de 1.000 años sin dejar pasar a mujeres."
+    },
+    {
+     "id": "nor2",
+     "text": "Tampoco a los animales hembra, menos las aves.",
+     "keys": [
+      "animales",
+      "hembra,",
+      "aves."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MONTE ATHOS",
+    "countries": [
+     {
+      "code": "GR",
+      "flag": "gr",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 24.33,
+      "lat": 40.16,
+      "label": "MONTE ATHOS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA NORMA",
+      "headline": "Más de mil años así",
+      "note5": "Fuente: Universidad de Módena",
+      "at": {
+       "line": "nor1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA NORMA",
+      "headline": "Ni vacas, ni ovejas",
+      "note5": "Fuente: Universidad de Módena",
+      "at": {
+       "line": "nor2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "athos",
+     "label": "Desde el barco",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora"
+    },
+    {
+     "scene": "lista",
+     "label": "Tampoco animales",
+     "src": "ANIMACIÓN G24",
+     "who": "monje",
+     "titulo": "NO ENTRAN",
+     "filas": [
+      [
+       "Vacas",
+       0.5
+      ],
+      [
+       "Ovejas",
+       1.1
+      ],
+      [
+       "Gallinas: sí",
+       2.6
+      ]
+     ],
+     "at": {
+      "line": "nor2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "per",
+   "cam": [
+    23.8,
+    38.4,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "per1",
+     "text": "Los hombres sí pueden ir, pero con un permiso especial, firmado por los monasterios.",
+     "keys": [
+      "hombres",
+      "permiso",
+      "monasterios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MONTE ATHOS",
+    "countries": [
+     {
+      "code": "GR",
+      "flag": "gr",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 24.33,
+      "lat": 40.16,
+      "label": "MONTE ATHOS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "PERMISO",
+      "headline": "Un permiso como un visado",
+      "note5": "Fuente: Atlas Obscura",
+      "at": {
+       "line": "per1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El permiso",
+     "src": "ANIMACIÓN G24",
+     "titulo": "PERMISO DE ENTRADA",
+     "sub": "Firmado por los monjes",
+     "flags": [
+      "gr"
+     ],
+     "sellos": [
+      {
+       "text": "SOLO HOMBRES",
+       "t": 2.0
+      }
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    23.5,
+    37.8,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tradición o discriminación? Te leo en comentarios.",
+     "keys": [
+      "Tradición",
+      "discriminación?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GRECIA",
+    "countries": [
+     {
+      "code": "GR",
+      "flag": "gr",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 24.33,
+      "lat": 40.16,
+      "label": "MONTE ATHOS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Tradición o discriminación?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "athos",
+     "label": "¿Tradición o discriminación?",
+     "src": "ANIMACIÓN G24",
+     "stop": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "⛔ Hay un sitio en la Unión Europea donde las mujeres no pueden entrar. Ninguna.\n\n• Es el Monte Athos, en Grecia: 20 monasterios gobernados por monjes, con sus propias normas\n• Tampoco entran animales hembra, menos las aves\n• Los hombres necesitan un permiso firmado por los monasterios\n\n¿Tradición o discriminación? 👇\n\nFuentes: Universidad de Módena, Atlas Obscura. Caricaturas y animaciones: G24.\n#grecia #monteathos #europa #curiosidades #g24",
+ "cover_text": [
+  "MONTE ATHOS, GRECIA",
+  "PROHIBIDO",
+  "ENTRAR MUJERES"
+ ],
+ "cover_cast": [
+  {
+   "who": "monje",
+   "x": 300,
+   "gest": "explica"
+  },
+  {
+   "who": "conductora",
+   "x": 780,
+   "gest": "brazos"
+  }
+ ]
+}
