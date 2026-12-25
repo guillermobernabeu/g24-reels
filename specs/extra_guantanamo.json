@@ -1,0 +1,454 @@
+{
+ "name": "extra_guantanamo",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -80,
+    28,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Estados Unidos paga un alquiler a Cuba cada año. Y Cuba no lo cobra.",
+     "keys": [
+      "Estados",
+      "alquiler",
+      "Cuba",
+      "no"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "CU",
+      "flag": "cu",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -75.13,
+      "lat": 19.93,
+      "label": "GUANTÁNAMO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "cheques",
+     "label": "Un cajón lleno de cheques",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "bas",
+   "cam": [
+    -80,
+    28,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "bas1",
+     "text": "Es por la base de Guantánamo, que está en suelo cubano desde mil novecientos tres.",
+     "keys": [
+      "base",
+      "Guantánamo,",
+      "cubano",
+      "1903."
+     ],
+     "caption": "Es por la base de Guantánamo, que está en suelo cubano desde 1903."
+    },
+    {
+     "id": "bas2",
+     "text": "El precio son unos cuatro mil dólares al año. Menos que un piso en Madrid.",
+     "keys": [
+      "4.000",
+      "dólares",
+      "año.",
+      "piso"
+     ],
+     "caption": "El precio son unos 4.000 dólares al año. Menos que un piso en Madrid."
+    }
+   ],
+   "elements": {
+    "pill": "GUANTÁNAMO",
+    "countries": [
+     {
+      "code": "CU",
+      "flag": "cu",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -75.13,
+      "lat": 19.93,
+      "label": "GUANTÁNAMO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 1903",
+      "headline": "Una base en Cuba",
+      "note5": "Fuente: Star Tribune",
+      "at": {
+       "line": "bas1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "basegtmo",
+     "label": "La base de Guantánamo",
+     "src": "ANIMACIÓN G24",
+     "text": "Cuba | Estados Unidos"
+    },
+    {
+     "scene": "pergamino",
+     "label": "El contrato",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ALQUILER",
+     "sub": "4.085 dólares al año, 1934",
+     "flags": [
+      "cu",
+      "us"
+     ],
+     "sellos": [
+      {
+       "text": "SIN FECHA FINAL",
+       "t": 1.8
+      }
+     ],
+     "at": {
+      "line": "bas2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fid",
+   "cam": [
+    -80,
+    27.5,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "fid1",
+     "text": "Cuando Fidel Castro llegó al poder, se cobró un cheque. Según él, por error.",
+     "keys": [
+      "Fidel",
+      "Castro",
+      "cheque.",
+      "error."
+     ]
+    },
+    {
+     "id": "fid2",
+     "text": "Los demás los guardó en un cajón. No quería el dinero. Quería la base.",
+     "keys": [
+      "demás",
+      "cajón,",
+      "dinero.",
+      "base."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LA HABANA",
+    "countries": [
+     {
+      "code": "CU",
+      "flag": "cu",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -82.37,
+      "lat": 23.11,
+      "label": "LA HABANA",
+      "at": 0.1
+     },
+     {
+      "lon": -75.13,
+      "lat": 19.93,
+      "label": "GUANTÁNAMO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1959",
+      "headline": "Un cheque, por error",
+      "note5": "Fuente: NZ Herald",
+      "at": {
+       "line": "fid1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Fidel Castro",
+     "src": "ANIMACIÓN G24",
+     "who": "fidel_castro",
+     "fondo": "liso"
+    },
+    {
+     "scene": "cheques",
+     "label": "Guardados en un cajón",
+     "src": "ANIMACIÓN G24",
+     "who": "fidel_castro",
+     "text": "Sin cobrar",
+     "at": {
+      "line": "fid2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "con",
+   "cam": [
+    -80,
+    28,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "con1",
+     "text": "¿Y por qué no los echan? Porque el contrato solo termina si los dos países quieren.",
+     "keys": [
+      "echan?",
+      "contrato",
+      "dos",
+      "quieren."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GUANTÁNAMO",
+    "countries": [
+     {
+      "code": "CU",
+      "flag": "cu",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -75.13,
+      "lat": 19.93,
+      "label": "GUANTÁNAMO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "TRATADO DE 1934",
+      "headline": "Solo si quieren los dos",
+      "note5": "Fuente: Star Tribune",
+      "at": {
+       "line": "con1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "basegtmo",
+     "label": "Los dos o ninguno",
+     "src": "ANIMACIÓN G24",
+     "text": "Solo acaba si los dos quieren"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -80,
+    28,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú cobrarías el cheque? Te leo en comentarios.",
+     "keys": [
+      "cobrarías",
+      "cheque?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CUBA",
+    "countries": [
+     {
+      "code": "CU",
+      "flag": "cu",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -75.13,
+      "lat": 19.93,
+      "label": "GUANTÁNAMO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Tú lo cobrarías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cheques",
+     "label": "¿Tú lo cobrarías?",
+     "src": "ANIMACIÓN G24",
+     "text": "4.085 dólares al año"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "💵 Estados Unidos paga un alquiler a Cuba cada año. Y Cuba no lo cobra.\n\n• Es por la base de Guantánamo, en suelo cubano desde 1903\n• El precio quedó en 4.085 dólares al año en 1934\n• Tras la revolución se cobró un solo cheque, en 1959. Según Fidel Castro, por error. Los demás acabaron en un cajón\n• El contrato solo termina si los dos países están de acuerdo\n\n¿Tú lo cobrarías? 👇\n\nFuentes: Star Tribune, Fox News, NZ Herald. Caricaturas y animaciones: G24.\n#guantanamo #cuba #estadosunidos #historia #g24",
+ "cover_text": [
+  "GUANTÁNAMO",
+  "EL ALQUILER QUE CUBA",
+  "NO QUIERE COBRAR"
+ ],
+ "cover_cast": [
+  {
+   "who": "fidel_castro",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

@@ -1058,3 +1058,16 @@ CAST.update({
         delante=P("M330,440 Q334,600 450,640 Q566,600 570,440 Q548,512 496,508 Q450,496 404,508 Q352,512 330,440Z", "#a86a3c", w=7) + P("M408,536 Q450,556 492,536", None, "#5a2a26", 8),
         torso=lambda c: suit(c, "#c43a34", None, "#c43a34") + P("M352,630 Q450,730 548,630 L520,700 L450,790 L380,700Z", "#3a6a9a"), manga="#c43a34"),
 })
+
+CAST.update({
+    "winston_churchill": dict(  # Winston Churchill, 1941: cara redonda, casi calvo, papada, pajarita de lunares y traje oscuro
+        piel="#f4c4ac", cara=(136, 156, 148, 74, 596), ojos=(58, 380, 27, 15, 0.34), iris="#6a8aa4", cejas=(9, 12, "#c8b8a4"), nariz=(42, 484, 88), boca=(552, 46), colorete="#ec9a88",
+        pelo=P("M306,330 Q300,220 380,176 Q340,230 332,330Z M594,330 Q600,220 520,176 Q560,230 568,330Z", "#d8ccb8", w=7) + P("M392,196 Q450,176 512,200", None, "#c8b8a4", 7),
+        delante=P("M386,312 Q450,298 514,312", None, "#d09a84", 6),
+        torso=lambda c: suit(c, "#2c2e3a", None, "#f8f6f0") + P("M450,672 L374,636 L374,716Z M450,672 L526,636 L526,716Z", "#2a3a6a") + E(396, 668, 6, 6, "#ffffff", w=0) + E(396, 692, 6, 6, "#ffffff", w=0) + E(504, 668, 6, 6, "#ffffff", w=0) + E(504, 692, 6, 6, "#ffffff", w=0), manga="#2c2e3a"),
+    "rita_hayworth": dict(      # Rita Hayworth en 1946: melena larga ondulada pelirroja, vestido negro de cuello alto y guantes
+        piel="#f8d0b4", cara=(112, 120, 104, 46, 580), ojos=(58, 362, 32, 22, 0.24), cejas=(9, -10, "#7a3a24"), nariz=(27, 464, 82), boca=(530, 62), iris="#7a5a3a", colorete="#f4a08c", labios="#c8262e",
+        pelo_detras=P(smooth([(300, 220), (242, 340), (228, 500), (250, 640), (330, 700), (570, 700), (650, 640), (672, 500), (658, 340), (600, 220), (450, 140)]), "#a8442a", w=9),
+        pelo=hair([(322, 430), (292, 320), (306, 200), (376, 134), (470, 120), (556, 144), (606, 214), (612, 320), (580, 430), (578, 320), (540, 246), (440, 196), (372, 262), (340, 330)], "#c4583a", "M352,206 Q440,140 552,206"),
+        torso=lambda c: suit(c, "#22222e", None, "#22222e"), manga="#22222e", puno="#22222e"),
+})

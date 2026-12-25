@@ -1,0 +1,416 @@
+{
+ "name": "extra_gilda",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En Madrid tiraron tinta contra la pantalla de un cine. Por culpa de un guante.",
+     "keys": [
+      "tinta",
+      "pantalla",
+      "cine.",
+      "guante."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "gilda",
+     "label": "Madrid, diciembre de 1947",
+     "src": "ANIMACIÓN G24",
+     "tinta": 1.8
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pel",
+   "cam": [
+    -3.7,
+    39.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "pel1",
+     "text": "La película era Gilda, y la protagonista, Rita Hayworth.",
+     "keys": [
+      "película",
+      "Gilda,",
+      "Rita",
+      "Hayworth."
+     ]
+    },
+    {
+     "id": "pel2",
+     "text": "En la escena más famosa canta, baila y se quita un guante. Nada más.",
+     "keys": [
+      "famosa",
+      "canta,",
+      "guante.",
+      "Nada"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DICIEMBRE 1947",
+      "headline": "El estreno de Gilda",
+      "note5": "Fuente: eCartelera",
+      "at": {
+       "line": "pel1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "gilda",
+     "label": "Rita Hayworth es Gilda",
+     "src": "ANIMACIÓN G24",
+     "text": "Palacio de la Música"
+    },
+    {
+     "scene": "atril",
+     "label": "Rita Hayworth",
+     "src": "ANIMACIÓN G24",
+     "who": "rita_hayworth",
+     "fondo": "liso",
+     "at": {
+      "line": "pel2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "igl",
+   "cam": [
+    -3.7,
+    39.4,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "igl1",
+     "text": "Pero en la España de Franco eso era un escándalo. La Iglesia la llamó gravemente peligrosa.",
+     "keys": [
+      "Franco",
+      "escándalo.",
+      "Iglesia",
+      "peligrosa."
+     ]
+    },
+    {
+     "id": "igl2",
+     "text": "Y en el cine, un grupo lanzó tinta negra contra la pantalla.",
+     "keys": [
+      "grupo",
+      "tinta",
+      "negra",
+      "pantalla."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ESPAÑA, 1947",
+      "headline": "«Gravemente peligrosa»",
+      "note5": "Fuente: Marie Claire",
+      "at": {
+       "line": "igl1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "La nota de la Iglesia",
+     "src": "ANIMACIÓN G24",
+     "titulo": "CALIFICACIÓN MORAL",
+     "sub": "Película: Gilda",
+     "sellos": [
+      {
+       "text": "PELIGROSA",
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "scene": "gilda",
+     "label": "Tinta a la pantalla",
+     "src": "ANIMACIÓN G24",
+     "tinta": 1.2,
+     "at": {
+      "line": "igl2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3.7,
+    39.4,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "¿Y qué pasó? Que con tanto lío, todo el mundo quiso verla. Fue un éxito.",
+     "keys": [
+      "lío,",
+      "mundo",
+      "verla.",
+      "éxito."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1948",
+      "headline": "Un éxito de taquilla",
+      "note5": "Fuente: eCartelera",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "gilda",
+     "label": "Todos querían verla",
+     "src": "ANIMACIÓN G24",
+     "text": "Cines llenos"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Has visto Gilda? Te leo en comentarios.",
+     "keys": [
+      "visto",
+      "Gilda?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La has visto?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "gilda",
+     "label": "¿Y tú, la has visto?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎬 En Madrid tiraron tinta contra la pantalla de un cine. Por culpa de un guante.\n\n• Gilda, con Rita Hayworth, se estrenó en el Palacio de la Música en diciembre de 1947\n• La Iglesia la calificó de «gravemente peligrosa»\n• Un grupo lanzó tinta negra a la pantalla. Aun así, los altercados no frenaron la taquilla\n\n¿La has visto? 👇\n\nFuentes: eCartelera, Marie Claire, Universidad Complutense. Caricaturas y animaciones: G24.\n#gilda #ritahayworth #cine #franco #g24",
+ "cover_text": [
+  "MADRID, 1947",
+  "TIRARON TINTA AL CINE",
+  "POR UN GUANTE"
+ ],
+ "cover_cast": [
+  {
+   "who": "rita_hayworth",
+   "x": 540,
+   "gest": "saluda"
+  }
+ ]
+}
