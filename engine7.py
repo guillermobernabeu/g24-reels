@@ -116,6 +116,20 @@ def _banda(a):
     return m
 
 
+@functools.lru_cache(16)
+def _velo(k):
+    """Velo oscuro difuminado detrás del título de portada: se lee aunque el mapa tenga banderas blancas."""
+    col = Image.new("L", (1, 640))
+    col.putdata([int(k / 10 * 175 * min(1, y / 130, (639 - y) / 130)) for y in range(640)])
+    return col.resize((1080, 640))
+
+
+def velo(img, k):
+    k = round(k * 10)
+    if k > 0:
+        img.paste((8, 10, 20), (0, 520), _velo(k))
+
+
 def banda(img):
     """Oscurece el fondo tras el subtítulo, solo si es claro (banderas blancas, nieve)."""
     lum = max(img.crop((x, 230, x + 180, 330)).convert("L").resize((1, 1), Image.BOX).getpixel((0, 0)) for x in range(90, 900, 180))
@@ -270,6 +284,7 @@ class Video7(e5.Video5):
         self.windows(img, t, self.y_media)
         if cover_on:
             left = self.cover_until - t
+            velo(img, min(1, left / .3))
             for i, cc in enumerate(self.spec.get("cover_cast", [])):
                 h = cc.get("h", 760)
                 mu.draw(img, cc["who"], cc["x"], 1920, h, t + 0.9, out=left + 0.02, gest=cc.get("gest", "explica"), talk=cc.get("talk", False), mouth=cc.get("mouth", "s"), seed=i + 1)
