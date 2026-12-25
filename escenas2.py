@@ -32,6 +32,7 @@ hemiciclo Congreso                                 {"sit", "nn"} o {"who"}
 tanques   tanques de noche                         {"text"}
 diomedes  dos islas                                {"dist", "dias": [[a, b], [a, b]], "hielo", "who"}
 bunker    pantalla que avisa de misiles            {"n", "who", "falsa"}
+concurso  escenario de festival                    {"who", "canta", "marcador", "text"}
 puerta    embajadores que se van                   {"who"}
 """
 import functools, math
@@ -525,7 +526,10 @@ def _persona(i, fr):
 
 
 def marcha(it, t, w, h):
-    im = cache("arena", w, h).copy()
+    im = cache("arena", w, h).copy() if not it.get("puerto") else es.bg("mar", w, h).copy()
+    if it.get("puerto"):
+        waves(im, 200, t, (46, 138, 188, 245), 7, 1.2, 170)
+        ImageDraw.Draw(im).rectangle((0, 300, w, h), fill=(170, 160, 146))
     n = 0
     for fila, (y, esc, v) in enumerate(((232, .62, 26), (268, .82, 36), (318, 1.05, 48))):
         for i in range(13):
@@ -537,9 +541,9 @@ def marcha(it, t, w, h):
             p = _esc(n, int(t * 5 + i) % 2, esc)
             yy = y + 4 * math.sin(t * 9 + i * 1.7)
             if n % 4 == 0:
-                bandera(im, "ma", int(x + 66 * esc), int(yy + 90 * esc), int(54 * esc), t + i)
+                bandera(im, it.get("flag", "ma"), int(x + 66 * esc), int(yy + 90 * esc), int(54 * esc), t + i)
             im.paste(p, (int(x), int(yy)), p)
-    tag(im, w / 2, 24, "Unas 350.000 personas", ease((t - .6) / .3))
+    tag(im, w / 2, 24, it.get("text", "Unas 350.000 personas"), ease((t - .6) / .3))
     return im
 
 
@@ -580,7 +584,7 @@ def cacao(it, t, w, h):
 def barcos(it, t, w, h):
     im = es.bg("mar", w, h).copy()
     d = ImageDraw.Draw(im)
-    d.polygon([(0, 372), (0, 240), (90, 210), (190, 262), (260, 372)], fill=(66, 134, 78), outline=INK, width=6)
+    d.polygon([(0, 372), (0, 240), (90, 210), (190, 262), (260, 372)], fill=(216, 176, 112) if it.get("tierra") == "arena" else (66, 134, 78), outline=INK, width=6)
     waves(im, 350, t, (78, 160, 206, 255), 6, 1.2, 180)
     if "bar" not in _mem:
         def f(d, s):
@@ -604,7 +608,7 @@ def barcos(it, t, w, h):
         d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(120, 120, 128, int(170 * (1 - a))))
     im.paste(lay, (0, 0), lay)
     im.paste(l, (int(x), int(y)), l)
-    bandera(im, "es", int(x + 60), int(y + 152), 54, t)
+    bandera(im, it.get("flag", "es"), int(x + 60), int(y + 152), 54, t)
     waves(im, 396, t, (46, 138, 188, 245), 9, 1.6, 150, 1)
     return im
 
@@ -1293,7 +1297,44 @@ def bunker(it, t, w, h):
     return im
 
 
-es.SC.update({f.__name__: f for f in (pizarra, central, islote, duo, atril, istmo, regla, garita, caravana, cama, marcha, cacao, barcos, periodico, anden, lista, muelas, puerta, penon, gomeras, malabo, estacion, fortin, urna, verja, oro, senal, enclave, lineas, hemiciclo, tanques, diomedes, bunker)})
+def concurso(it, t, w, h):
+    """Escenario de festival: {"who", "canta": bool, "marcador": [[país, bandera, puntos], ...], "text"}."""
+    im = grad(w, h, (52, 34, 92), (22, 18, 48)).copy()
+    lay = Image.new("RGBA", (w, h)); d = ImageDraw.Draw(lay)
+    for i, c in enumerate(((255, 214, 96), (240, 110, 150), (110, 190, 250), (255, 214, 96))):
+        a = .34 * math.sin(t * 1.3 + i * 1.4)
+        x = 110 + i * 206
+        d.polygon([(x - 8, 0), (x + 8, 0), (x + 70 + 420 * a, h), (x - 70 + 420 * a, h)], fill=(*c, 62))
+    im.paste(lay, (0, 0), lay)
+    d = ImageDraw.Draw(im)
+    d.ellipse((-60, h - 96, w + 60, h + 120), fill=(108, 62, 128), outline=INK, width=6)
+    M = it.get("marcador")
+    x = 200 if M else w / 2
+    if it.get("who"):
+        mu.draw(im, it["who"], x, h + 4, h * .92, t, gest="brazos" if it.get("canta") and t % 2 < 1.1 else "saluda", talk=bool(it.get("canta")), seed=1)
+    d = ImageDraw.Draw(im)
+    if it.get("canta"):
+        for i in range(5):
+            q = (t * .45 + i / 5) % 1
+            nx, ny = x + (130 + 50 * math.sin(i * 2 + t)) * (1 if i % 2 else -1), 330 - 300 * q
+            c = [(255, 214, 96), (240, 130, 165), (130, 200, 250)][i % 3]
+            d.ellipse((nx - 15, ny - 11, nx + 11, ny + 11), fill=c, outline=INK, width=4)
+            d.line([(nx + 10, ny), (nx + 10, ny - 50), (nx + 30, ny - 40)], fill=c, width=7, joint="curve")
+    if M:
+        d.rounded_rectangle((390, 70, 812, 100 + 112 * len(M)), 16, fill=(18, 20, 34), outline=(255, 214, 96), width=6)
+        f = F(40, "Black")
+        for i, (nm, fl, pt) in enumerate(M):
+            y = 96 + i * 112
+            b = e3.flag(fl).resize((92, 62)); im.paste(b, (414, y + 8))
+            d.text((526, y + 10), nm, font=f, fill=(255, 255, 255))
+            v = str(int(pt * ease((t - .4 - i * .3) / 1.4)))
+            d.text((788 - tw(d, v, f), y + 10), v, font=f, fill=(255, 214, 96))
+    if it.get("text"):
+        tag(im, 600 if M else w / 2, h - 46, it["text"], ease((t - 1.2) / .3))
+    return im
+
+
+es.SC.update({f.__name__: f for f in (pizarra, central, islote, duo, atril, istmo, regla, garita, caravana, cama, marcha, cacao, barcos, periodico, anden, lista, muelas, puerta, penon, gomeras, malabo, estacion, fortin, urna, verja, oro, senal, enclave, lineas, hemiciclo, tanques, diomedes, bunker, concurso)})
 
 if __name__ == "__main__":
     W_, H_ = 840, 506

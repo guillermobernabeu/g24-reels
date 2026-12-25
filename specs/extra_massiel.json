@@ -1,0 +1,568 @@
+{
+ "name": "extra_massiel",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -2,
+    46,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "España ganó Eurovisión en mil novecientos sesenta y ocho. Y hay quien dice que Franco compró los votos.",
+     "keys": [
+      "Eurovisión",
+      "1968.",
+      "Franco",
+      "votos."
+     ],
+     "caption": "España ganó Eurovisión en 1968. Y hay quien dice que Franco compró los votos."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.12,
+      "lat": 51.5,
+      "label": "LONDRES",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.2
+   ],
+   "media": [
+    {
+     "scene": "concurso",
+     "label": "Eurovisión 1968",
+     "src": "ANIMACIÓN G24",
+     "who": "massiel",
+     "canta": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ser",
+   "cam": [
+    -3.5,
+    40.2,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "ser1",
+     "text": "La canción era para Joan Manuel Serrat. Pero él quería cantarla en catalán.",
+     "keys": [
+      "Serrat.",
+      "catalán."
+     ]
+    },
+    {
+     "id": "ser2",
+     "text": "El régimen dijo que no y buscó a otra cantante a toda prisa.",
+     "keys": [
+      "no",
+      "prisa."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MAR 1968",
+      "headline": "Serrat se queda fuera",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "ser1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "concurso",
+     "label": "Joan Manuel Serrat",
+     "src": "ANIMACIÓN G24",
+     "who": "joan_manuel_serrat"
+    },
+    {
+     "scene": "periodico",
+     "label": "El cambio de cantante",
+     "src": "ANIMACIÓN G24",
+     "titulo": "SERRAT NO IRÁ",
+     "sello": "FUERA",
+     "tachar": false,
+     "sello_t": 0.9,
+     "at": {
+      "line": "ser2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "joan_manuel_serrat",
+     "at": {
+      "line": "ser1",
+      "off": 0.0,
+      "word": "Joan"
+     },
+     "side": "der",
+     "gest": "saluda",
+     "name": "Joan Manuel Serrat",
+     "role": "Cantante"
+    }
+   ]
+  },
+  {
+   "id": "mas",
+   "cam": [
+    -1,
+    50,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "mas1",
+     "text": "Fue Massiel, con una semana para prepararse.",
+     "keys": [
+      "Massiel,",
+      "semana"
+     ]
+    },
+    {
+     "id": "mas2",
+     "text": "Y ganó al favorito, el inglés Cliff Richard, por un solo punto.",
+     "keys": [
+      "ganó",
+      "Cliff",
+      "Richard,",
+      "1"
+     ],
+     "caption": "Y ganó al favorito, el inglés Cliff Richard, por 1 solo punto."
+    }
+   ],
+   "elements": {
+    "pill": "LONDRES",
+    "countries": [
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.5
+     },
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.12,
+      "lat": 51.5,
+      "label": "LONDRES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ABR 1968",
+      "headline": "Massiel gana por un punto",
+      "note5": "Fuentes: Wikipedia · The Irish Times",
+      "at": {
+       "line": "mas1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "concurso",
+     "label": "Massiel, en Londres",
+     "src": "ANIMACIÓN G24",
+     "who": "massiel",
+     "canta": true
+    },
+    {
+     "scene": "concurso",
+     "label": "El marcador final",
+     "src": "ANIMACIÓN G24",
+     "who": "massiel",
+     "marcador": [
+      [
+       "España",
+       "es",
+       29
+      ],
+      [
+       "R. Unido",
+       "gb",
+       28
+      ]
+     ],
+     "text": "Por un punto",
+     "at": {
+      "line": "mas2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "massiel",
+     "at": {
+      "line": "mas1",
+      "off": 0.0,
+      "word": "Massiel"
+     },
+     "side": "der",
+     "gest": "brazos",
+     "name": "Massiel",
+     "role": "Cantante",
+     "until": {
+      "line": "mas2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "doc",
+   "cam": [
+    -3.7,
+    40.2,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "doc1",
+     "text": "Cuarenta años después, un documental contó que la tele de Franco había repartido dinero y contratos por Europa.",
+     "keys": [
+      "40",
+      "documental",
+      "Franco",
+      "dinero"
+     ],
+     "caption": "40 años después, un documental contó que la tele de Franco había repartido dinero y contratos por Europa."
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2008",
+      "headline": "La sospecha llega 40 años después",
+      "note5": "Fuentes: The Irish Times · Wikipedia",
+      "at": {
+       "line": "doc1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pase",
+     "label": "Lo que contó el documental",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_mayor",
+     "b": "embajador_duke",
+     "na": "España",
+     "nb": "Las teles",
+     "obj": "dolares",
+     "fondo": "congreso"
+    }
+   ],
+   "cast": [
+    {
+     "who": "franco_mayor",
+     "at": {
+      "line": "doc1",
+      "off": 0.0,
+      "word": "Franco"
+     },
+     "side": "der",
+     "gest": "duda",
+     "name": "Francisco Franco",
+     "role": "Dictador de España"
+    }
+   ]
+  },
+  {
+   "id": "pru",
+   "cam": [
+    -3.7,
+    40.2,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "pru1",
+     "text": "Pero nadie ha enseñado pruebas. Y Massiel siempre lo ha negado.",
+     "keys": [
+      "pruebas.",
+      "Massiel",
+      "negado."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "¿VERDAD O MITO?",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "Sospechas sí, pruebas no",
+      "note5": "Fuente: New Statesman",
+      "at": {
+       "line": "pru1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Las pruebas",
+     "src": "ANIMACIÓN G24",
+     "titulo": "PRUEBAS",
+     "sub": "de la compra de votos",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "NO HAY",
+       "t": 1.5
+      }
+     ]
+    }
+   ],
+   "cast": [
+    {
+     "who": "massiel",
+     "at": {
+      "line": "pru1",
+      "off": 0.0,
+      "word": "Massiel"
+     },
+     "side": "der",
+     "gest": "duda",
+     "name": "Massiel",
+     "role": "Ganadora de 1968"
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.0,
+    44,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú qué crees? ¿Ganó la canción o ganó Franco? Te leo en comentarios.",
+     "keys": [
+      "canción",
+      "Franco?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Ganó la canción?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "concurso",
+     "label": "Eurovisión 1968",
+     "src": "ANIMACIÓN G24",
+     "who": "massiel",
+     "canta": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎤 España ganó Eurovisión en 1968. Y hay quien dice que Franco compró los votos.\n\n• La canción era para Serrat, que quería cantarla en catalán\n• Massiel la preparó en una semana y ganó por un punto\n• En 2008, un documental habló de dinero y contratos a cambio de votos\n• Nadie ha enseñado pruebas y Massiel lo niega\n\n¿Ganó la canción o ganó Franco? 👇\n\nFuentes: The Irish Times, New Statesman, Wikipedia. Caricaturas y animaciones: G24.\n#eurovision #massiel #franco #historia #españa #g24",
+ "cover_text": [
+  "ESPAÑA, 1968",
+  "¿COMPRÓ FRANCO",
+  "EUROVISIÓN?"
+ ],
+ "cover_cast": [
+  {
+   "who": "massiel",
+   "x": 310,
+   "gest": "explica"
+  },
+  {
+   "who": "franco_mayor",
+   "x": 770,
+   "gest": "duda"
+  }
+ ]
+}

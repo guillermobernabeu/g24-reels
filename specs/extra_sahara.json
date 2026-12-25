@@ -52,7 +52,14 @@
     0,
     1.2
    ],
-   "media": [],
+   "media": [
+    {
+     "scene": "fortin",
+     "label": "Sáhara español, 1975",
+     "src": "ANIMACIÓN G24",
+     "text": "1975"
+    }
+   ],
    "cast": []
   },
   {
@@ -214,6 +221,18 @@
      "src": "ANIMACIÓN G24"
     },
     {
+     "scene": "atril",
+     "label": "Hassan II, rey de Marruecos",
+     "src": "ANIMACIÓN G24",
+     "who": "hassan_ii",
+     "fondo": "ma",
+     "at": {
+      "line": "rey1",
+      "off": 0.0,
+      "word": "rey"
+     }
+    },
+    {
      "scene": "marcha",
      "label": "La Marcha Verde",
      "src": "ANIMACIÓN G24",
@@ -224,6 +243,23 @@
     }
    ],
    "cast": [
+    {
+     "who": "franco_mayor",
+     "at": {
+      "line": "rey1",
+      "off": 0.0,
+      "word": "Franco"
+     },
+     "side": "izq",
+     "gest": "quieto",
+     "name": "Francisco Franco",
+     "role": "Dictador de España",
+     "until": {
+      "line": "rey1",
+      "off": 0.0,
+      "word": "Hassan"
+     }
+    },
     {
      "who": "hassan_ii",
      "at": {
@@ -306,7 +342,18 @@
     0,
     1.08
    ],
-   "media": [],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "La visita del príncipe",
+     "src": "ANIMACIÓN G24",
+     "a": "juan_carlos",
+     "b": "soldado_es",
+     "na": "Juan Carlos",
+     "nb": "Ejército",
+     "fondo": "sol"
+    }
+   ],
    "cast": [
     {
      "who": "juan_carlos",
@@ -429,6 +476,16 @@
        "t": 2.0
       }
      ]
+    },
+    {
+     "scene": "barcos",
+     "label": "España se va, febrero de 1976",
+     "src": "ANIMACIÓN G24",
+     "tierra": "arena",
+     "at": {
+      "line": "acu2",
+      "off": 0.0
+     }
     }
    ],
    "cast": []
@@ -496,7 +553,13 @@
     0,
     1.08
    ],
-   "media": [],
+   "media": [
+    {
+     "scene": "urna",
+     "label": "El referéndum prometido",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
    "cast": []
   },
   {
@@ -594,5 +657,6 @@
    "x": 770,
    "gest": "duda"
   }
- ]
+ ],
+ "voz": "lucia"
 }
