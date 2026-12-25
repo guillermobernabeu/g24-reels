@@ -25,7 +25,7 @@ GUION = {
                L("Un investigador calcula ochenta y seis toneladas. Parte era oro robado en países ocupados.", ["86", "toneladas.", "robado"], "Un investigador calcula 86 toneladas. Parte era oro robado en países ocupados.", card=title("Parte era oro robado", "Fuentes: CNN · La Nación", "86 TONELADAS"))]),
         story("cer", "Canfranc", [-1.5, 41, 3000], ["es", "fr"], [pin(CAN, "CANFRANC")],
               [sc("estacion", "Abandonada", vacia=True), sc("estacion", "Un hotel de lujo", at("cer2"), text="Hotel desde 2023")],
-              [L("En mil novecientos setenta, un accidente rompió un puente en Francia, y la estación se quedó vacía.", ["1970,", "puente", "Francia,", "vacía."], "En 1970, un accidente rompió un puente en Francia, y la estación se quedó vacía.", card=title("Un puente roto la cerró", "Fuente: Wikipedia", "1970")),
+              [L("En mil novecientos setenta, un accidente rompió un puente en Francia, y la estación quedó abandonada.", ["1970,", "puente", "Francia,", "abandonada."], "En 1970, un accidente rompió un puente en Francia, y la estación quedó abandonada.", card=title("Un puente roto la cerró", "Fuente: Wikipedia", "1970")),
                L("Hoy es un hotel de lujo.", ["hotel", "lujo."], card=title("Ahora es un hotel de lujo", "Fuente: elDiario.es", "2023"))]),
         story("q", "Canfranc", [-1.5, 40.6, 2600], ["es"], [pin(CAN, "CANFRANC")],
               [sc("estacion", "Canfranc")],

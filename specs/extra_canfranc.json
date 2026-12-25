@@ -313,14 +313,14 @@
    "lines": [
     {
      "id": "cer1",
-     "text": "En mil novecientos setenta, un accidente rompió un puente en Francia, y la estación se quedó vacía.",
+     "text": "En mil novecientos setenta, un accidente rompió un puente en Francia, y la estación quedó abandonada.",
      "keys": [
       "1970,",
       "puente",
       "Francia,",
-      "vacía."
+      "abandonada."
      ],
-     "caption": "En 1970, un accidente rompió un puente en Francia, y la estación se quedó vacía."
+     "caption": "En 1970, un accidente rompió un puente en Francia, y la estación quedó abandonada."
     },
     {
      "id": "cer2",
@@ -503,5 +503,6 @@
    "x": 540,
    "gest": "explica"
   }
- ]
+ ],
+ "voz": "lucia"
 }

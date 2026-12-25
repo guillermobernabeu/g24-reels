@@ -96,6 +96,9 @@ def main(path, only):
                     heard = " ".join(s.text.strip() for s in segs)
                     ok = parecido(texts[i], heard)
                     fin = parecido(limpio(texts[i]).split()[-1], (limpio(heard).split() or [""])[-1]) >= 0.75   # «1963» se compara como «…tres»
+                    quiere, oye = limpio(texts[i]).split()[-1], (limpio(heard).split() or [""])[-1]
+                    if len(oye) > 2 and quiere != oye and quiere.startswith(oye) and re.search("[aeiouáéíóú]", quiere[len(oye):]):
+                        fin = False                                                                             # «vací» por «vacía»: falta la última sílaba
                     corte = final_cortado(np.asarray(w, np.float32), sr)
                     if ok >= MINIMO and fin and not corte:
                         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", f.name, "-b:a", "192k", f"{keep}/{i}.mp3"], check=True)
