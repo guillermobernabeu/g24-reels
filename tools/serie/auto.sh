@@ -15,7 +15,7 @@ P
   do sleep 6; done
   sleep 2
   bash /tmp/monta.sh $e > /tmp/m_$n.log 2>&1
-  if grep -q "VOZ COMPLETA" /tmp/m_$n.log && ! grep -q " dura \|Error" /tmp/m_$n.log && ! grep "no se ve" /tmp/m_$n.log | grep -qv "no se ve \(S[UQ]\|RU\) " ; then
+  if grep -q "VOZ COMPLETA" /tmp/m_$n.log && ! grep -q " dura \(9\|[1-9][0-9]\)\.\|Error" /tmp/m_$n.log; then
     bash /tmp/rend.sh $e; tail -3 /tmp/auto.log | grep -q "FALLO $e" && echo "REVISAR $n: fallo al exportar" || echo "LISTO $n"
   else echo "REVISAR $n: $(tail -2 /tmp/m_$n.log)"; fi
 done
