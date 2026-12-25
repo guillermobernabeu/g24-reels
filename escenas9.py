@@ -74,7 +74,7 @@ def nomina(it, t, w, h):
     u = ease((t - it.get("t0", .8)) / 1.6); a, b = it["de"], it["a"]; dec = it.get("dec", 0)
 
     def n(v): return f"{v:,.{dec}f}".replace(",", "_").replace(".", ",").replace("_", "." if v >= 1e4 or it.get("puntos", True) else "") + " " + it.get("unit", "€")
-    d.text((x + 220, y + 134), "Antes: " + n(a), font=F(34, "Bold"), fill=(120, 114, 120), anchor="mm")
+    if a: d.text((x + 220, y + 134), "Antes: " + n(a), font=F(34, "Bold"), fill=(120, 114, 120), anchor="mm")
     col = (28, 122, 62) if it.get("bueno", True) else RED; s = 92
     while d.textlength(n(b), font=F(s, "Black")) > 390: s -= 4
     d.text((x + 220, y + 236), n(a + (b - a) * u), font=F(s, "Black"), fill=col, anchor="mm")
