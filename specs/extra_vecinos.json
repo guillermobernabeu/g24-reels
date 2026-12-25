@@ -1,0 +1,403 @@
+{
+ "name": "extra_vecinos",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En el Madrid de Franco, Perón no podía dormir por culpa de su vecina de arriba. Era Ava Gardner.",
+     "keys": [
+      "Perón",
+      "dormir",
+      "vecina",
+      "Gardner."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "balcones",
+     "label": "Calle Doctor Arce, 11",
+     "src": "ANIMACIÓN G24",
+     "arriba": "ava_gardner",
+     "abajo": "peron_paisano"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "quien",
+   "cam": [
+    -3.7,
+    39.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "quien1",
+     "text": "Ella era una de las actrices más famosas de Hollywood. Él, el expresidente de Argentina, en el exilio.",
+     "keys": [
+      "actrices",
+      "Hollywood.",
+      "expresidente",
+      "exilio."
+     ]
+    },
+    {
+     "id": "quien2",
+     "text": "Y vivían en el mismo edificio, ella justo encima.",
+     "keys": [
+      "mismo",
+      "edificio,",
+      "encima."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MADRID, AÑOS 60",
+      "headline": "Vecinos de escalera",
+      "note5": "Fuente: esMadrid",
+      "at": {
+       "line": "quien1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Dos vecinos famosos",
+     "src": "ANIMACIÓN G24",
+     "a": "ava_gardner",
+     "b": "peron_paisano",
+     "na": "Ava Gardner",
+     "nb": "Perón"
+    },
+    {
+     "scene": "balcones",
+     "label": "La misma escalera",
+     "src": "ANIMACIÓN G24",
+     "arriba": "ava_gardner",
+     "abajo": "peron_paisano",
+     "text": "Doctor Arce, 11",
+     "at": {
+      "line": "quien2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fie",
+   "cam": [
+    -3.7,
+    39.4,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "fie1",
+     "text": "Casi cada noche había fiesta, con guitarras y flamencos taconeando sobre su techo.",
+     "keys": [
+      "noche",
+      "fiesta,",
+      "flamencos",
+      "techo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EN EL PISO DE ARRIBA",
+      "headline": "Flamenco hasta el amanecer",
+      "note5": "Fuente: esMadrid",
+      "at": {
+       "line": "fie1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "balcones",
+     "label": "Otra noche de fiesta",
+     "src": "ANIMACIÓN G24",
+     "arriba": "ava_gardner",
+     "abajo": "peron_paisano",
+     "text": "Guitarras y taconeo"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pol",
+   "cam": [
+    -3.7,
+    39.4,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "pol1",
+     "text": "Perón, harto, llamó a la policía. Y se cuenta que ella le gritaba desde el balcón.",
+     "keys": [
+      "harto,",
+      "policía.",
+      "gritaba",
+      "balcón."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL VECINO DE ABAJO",
+      "headline": "Llamó a la policía",
+      "note5": "Fuente: Diario de Cuyo",
+      "at": {
+       "line": "pol1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Perón, harto",
+     "src": "ANIMACIÓN G24",
+     "who": "peron_paisano",
+     "fondo": "liso"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú de quién serías, de Ava o de Perón? Te leo en comentarios.",
+     "keys": [
+      "Ava",
+      "Perón?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿De quién serías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "balcones",
+     "label": "¿Arriba o abajo?",
+     "src": "ANIMACIÓN G24",
+     "arriba": "ava_gardner",
+     "abajo": "peron_paisano"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "💃 En el Madrid de Franco, Perón no podía dormir por culpa de su vecina de arriba. Era Ava Gardner.\n\n• Vivían en el mismo edificio, en la calle Doctor Arce, 11\n• Ella montaba fiestas con guitarras y flamencos casi cada noche\n• Perón, exiliado, acabó llamando a la policía. Se cuenta que ella le gritaba desde el balcón\n\n¿De quién serías? 👇\n\nFuentes: esMadrid, Diario de Cuyo, Última Hora. Caricaturas y animaciones: G24.\n#avagardner #peron #madrid #historia #g24",
+ "cover_text": [
+  "MADRID, AÑOS 60",
+  "PERÓN NO DORMÍA",
+  "POR AVA GARDNER"
+ ],
+ "cover_cast": [
+  {
+   "who": "ava_gardner",
+   "x": 300,
+   "gest": "saluda"
+  },
+  {
+   "who": "peron_paisano",
+   "x": 780,
+   "gest": "duda"
+  }
+ ]
+}

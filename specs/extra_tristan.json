@@ -1,0 +1,445 @@
+{
+ "name": "extra_tristan",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    0,
+    -22,
+    760
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En la isla más remota del mundo explotó un volcán. Se llevaron a todos, y casi todos quisieron volver.",
+     "keys": [
+      "remota",
+      "volcán.",
+      "todos,",
+      "volver."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ZA",
+      "flag": "za",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -12.28,
+      "lat": -37.1,
+      "label": "TRISTÁN DE ACUÑA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "tristan",
+     "label": "Tristán de Acuña",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "isl",
+   "cam": [
+    2,
+    -26,
+    900
+   ],
+   "lines": [
+    {
+     "id": "isl1",
+     "text": "Es Tristán de Acuña, una isla británica perdida en el Atlántico. Vivían doscientas sesenta y cuatro personas.",
+     "keys": [
+      "Tristán",
+      "Acuña,",
+      "Atlántico.",
+      "264"
+     ],
+     "caption": "Es Tristán de Acuña, una isla británica perdida en el Atlántico. Vivían 264 personas."
+    },
+    {
+     "id": "isl2",
+     "text": "En mil novecientos sesenta y uno, el volcán despertó junto al pueblo, y los sacaron a todos en barco.",
+     "keys": [
+      "1961,",
+      "volcán",
+      "pueblo,",
+      "barco."
+     ],
+     "caption": "En 1961, el volcán despertó junto al pueblo, y los sacaron a todos en barco."
+    }
+   ],
+   "elements": {
+    "pill": "ATLÁNTICO SUR",
+    "countries": [
+     {
+      "code": "ZA",
+      "flag": "za",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -12.28,
+      "lat": -37.1,
+      "label": "TRISTÁN",
+      "at": 0.1
+     },
+     {
+      "lon": 18.42,
+      "lat": -33.92,
+      "label": "CIUDAD DEL CABO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "TRISTÁN DE ACUÑA",
+      "headline": "Perdida en el Atlántico",
+      "note5": "Fuente: Royal Collection Trust",
+      "at": {
+       "line": "isl1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tristan",
+     "label": "En medio del océano",
+     "src": "ANIMACIÓN G24",
+     "text": "264 vecinos"
+    },
+    {
+     "scene": "tristan",
+     "label": "Octubre de 1961",
+     "src": "ANIMACIÓN G24",
+     "humo": 1,
+     "barco": "va",
+     "text": "1961",
+     "at": {
+      "line": "isl2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ing",
+   "cam": [
+    -2,
+    46,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "ing1",
+     "text": "Los llevaron a Inglaterra. Con tiendas, coches y televisión. Y no les gustó.",
+     "keys": [
+      "Inglaterra.",
+      "coches",
+      "televisión.",
+      "no"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "INGLATERRA",
+    "countries": [
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.13,
+      "lat": 51.5,
+      "label": "LONDRES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "INGLATERRA, 1962",
+      "headline": "No les gustó",
+      "note5": "Fuente: TIME",
+      "at": {
+       "line": "ing1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Su vida nueva",
+     "src": "ANIMACIÓN G24",
+     "who": "pescador",
+     "titulo": "EN INGLATERRA",
+     "filas": [
+      [
+       "Televisión",
+       0.3
+      ],
+      [
+       "Coches",
+       1.0
+      ],
+      [
+       "Mucho ruido",
+       1.8
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "vot",
+   "cam": [
+    2,
+    -24,
+    840
+   ],
+   "lines": [
+    {
+     "id": "vot1",
+     "text": "Así que votaron. Volver ganó por ciento cuarenta y ocho a cinco.",
+     "keys": [
+      "votaron.",
+      "Volver",
+      "148",
+      "5."
+     ],
+     "caption": "Así que votaron. Volver ganó por 148 a 5."
+    },
+    {
+     "id": "vot2",
+     "text": "Y en mil novecientos sesenta y tres, casi todos estaban otra vez en su isla.",
+     "keys": [
+      "1963,",
+      "casi",
+      "todos",
+      "isla."
+     ],
+     "caption": "Y en 1963, casi todos estaban otra vez en su isla."
+    }
+   ],
+   "elements": {
+    "pill": "TRISTÁN",
+    "countries": [
+     {
+      "code": "ZA",
+      "flag": "za",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -12.28,
+      "lat": -37.1,
+      "label": "TRISTÁN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "VOTACIÓN SECRETA",
+      "headline": "148 contra 5",
+      "note5": "Fuente: TIME",
+      "at": {
+       "line": "vot1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "La votación",
+     "src": "ANIMACIÓN G24",
+     "who": "pescador",
+     "titulo": "¿VOLVEMOS?",
+     "filas": [
+      [
+       "Sí: 148 votos",
+       0.5
+      ],
+      [
+       "No: 5 votos",
+       1.8
+      ]
+     ]
+    },
+    {
+     "scene": "tristan",
+     "label": "De vuelta a casa",
+     "src": "ANIMACIÓN G24",
+     "barco": "vuelve",
+     "text": "1963",
+     "at": {
+      "line": "vot2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    0,
+    -22,
+    760
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú habrías vuelto? Te leo en comentarios.",
+     "keys": [
+      "vuelto?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "TRISTÁN",
+    "countries": [
+     {
+      "code": "ZA",
+      "flag": "za",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -12.28,
+      "lat": -37.1,
+      "label": "TRISTÁN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Habrías vuelto?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "tristan",
+     "label": "¿Tú habrías vuelto?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🌋 En la isla más remota del mundo explotó un volcán. Se llevaron a todos, y casi todos quisieron volver.\n\n• Tristán de Acuña es una isla británica en medio del Atlántico Sur\n• En octubre de 1961, el volcán despertó junto al pueblo y evacuaron a sus 264 vecinos\n• En Inglaterra votaron si volver: 148 a favor y 5 en contra\n• En 1963, la mayoría estaba de vuelta\n\n¿Habrías vuelto? 👇\n\nFuentes: TIME, Oregon State University, Royal Collection Trust. Caricaturas y animaciones: G24.\n#tristandeacuna #islas #volcan #geografia #g24",
+ "cover_text": [
+  "ATLÁNTICO SUR",
+  "LA ISLA MÁS SOLA",
+  "DEL MUNDO"
+ ],
+ "cover_cast": [
+  {
+   "who": "pescador",
+   "x": 540,
+   "gest": "saluda"
+  }
+ ]
+}

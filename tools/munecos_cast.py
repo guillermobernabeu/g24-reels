@@ -1099,3 +1099,18 @@ CAST.update({
         pelo=mirror(P("M330,300 Q296,330 298,400 Q300,470 330,486 Q348,440 340,390 Q338,340 350,300Z", "#f2eee6", w=7)) + P("M328,250 Q340,130 450,126 Q560,130 572,250Z", "#2c2a34") + P("M222,196 Q262,206 318,190 Q450,250 582,190 Q638,206 678,196 Q640,300 450,304 Q260,300 222,196Z", "#38353f") + P("M226,200 Q266,214 318,198 Q450,258 582,198 Q634,214 674,200", None, "#e8c25a", 9),
         torso=lambda c: suit(c, "#5a4a36", None, "#f6f0e2") + P("M356,640 L450,830 L544,640 L580,1130 L320,1130Z", "#d8b05a") + P("M336,650 L560,1000", None, "#6aa0d0", 30), manga="#5a4a36", puno="#f6f0e2"),
 })
+
+CAST.update({
+    "ava_gardner": dict(        # Ava Gardner, 1961: melena corta oscura ondulada, ojos verdes, hoyuelo y jersey claro
+        piel="#f4c8aa", cara=(114, 122, 104, 44, 582), ojos=(58, 362, 32, 22, 0.24), cejas=(12, -10, "#2a1e1e"), nariz=(27, 464, 84), boca=(530, 60), iris="#5a9a78", colorete="#ec9c88", labios="#c42a3a",
+        pelo_detras=P(smooth([(300, 230), (258, 330), (264, 450), (300, 520), (600, 520), (636, 450), (642, 330), (600, 230), (450, 150)]), "#2c2022", w=9),
+        pelo=hair([(322, 420), (296, 330), (304, 214), (372, 140), (466, 122), (556, 142), (606, 212), (610, 330), (580, 420), (578, 320), (536, 240), (430, 206), (366, 262), (338, 330)], "#3e2c2c", "M356,206 Q450,140 552,210"),
+        delante=P("M446,566 Q450,574 454,566", None, "#b8806a", 6),
+        torso=lambda c: suit(c, "#f0e4d0", None, "#f0e4d0"), manga="#f0e4d0"),
+    "peron_paisano": dict(CAST["juan_peron"], arrugas=lines(92, 456, 546) + lines(62, 286, 306),   # 1961, en Madrid: de paisano
+        torso=lambda c: suit(c, "#4a5266", "#7a2f36", "#f8f6f0"), manga="#4a5266"),
+    "fabiola": dict(            # Fabiola de Mora y Aragon, 1960: peinado alto y abombado castano, vestido azul claro
+        piel="#f6d0b6", cara=(110, 116, 98, 42, 592), ojos=(56, 366, 29, 20, 0.26), cejas=(10, -4, "#4a342a"), nariz=(34, 478, 104), boca=(540, 58), iris="#5a4636", colorete="#f0a898", labios="#d0484e",
+        pelo=hair([(326, 440), (284, 380), (282, 270), (320, 168), (400, 110), (500, 110), (580, 168), (618, 270), (616, 380), (574, 440), (572, 340), (538, 262), (450, 232), (362, 262), (328, 340)], "#5e4234", "M346,190 Q450,120 554,190"),
+        torso=lambda c: suit(c, "#a8c4de", None, "#f8f6f0"), manga="#a8c4de"),
+})

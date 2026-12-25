@@ -1,0 +1,425 @@
+{
+ "name": "extra_corona",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    1,
+    45.4,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "España le regaló una corona a la reina de los belgas. Y dicen que las piedras eran falsas.",
+     "keys": [
+      "corona",
+      "reina",
+      "piedras",
+      "falsas."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 4.35,
+      "lat": 50.85,
+      "label": "BRUSELAS",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "tiara",
+     "label": "El regalo de boda",
+     "src": "ANIMACIÓN G24",
+     "duda": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "bod",
+   "cam": [
+    1,
+    45.4,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "bod1",
+     "text": "Fabiola era madrileña, y en mil novecientos sesenta se casó con el rey Balduino de Bélgica.",
+     "keys": [
+      "Fabiola",
+      "1960",
+      "Balduino",
+      "Bélgica."
+     ],
+     "caption": "Fabiola era madrileña, y en 1960 se casó con el rey Balduino de Bélgica."
+    },
+    {
+     "id": "bod2",
+     "text": "Antes de irse, la mujer de Franco le llevó a casa una corona de diamantes.",
+     "keys": [
+      "mujer",
+      "Franco",
+      "corona",
+      "diamantes."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": 4.35,
+      "lat": 50.85,
+      "label": "BRUSELAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DICIEMBRE 1960",
+      "headline": "Una reina madrileña",
+      "note5": "Fuente: The Court Jeweller",
+      "at": {
+       "line": "bod1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Fabiola de Mora y Aragón",
+     "src": "ANIMACIÓN G24",
+     "who": "fabiola",
+     "fondo": "liso"
+    },
+    {
+     "scene": "duo",
+     "label": "Diciembre de 1960",
+     "src": "ANIMACIÓN G24",
+     "a": "carmen_polo",
+     "b": "fabiola",
+     "na": "Carmen Polo",
+     "nb": "Fabiola",
+     "at": {
+      "line": "bod2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rum",
+   "cam": [
+    -3.7,
+    39.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "rum1",
+     "text": "El rumor dice que el joyero no se fiaba de cobrar. Y que puso piedras de imitación.",
+     "keys": [
+      "rumor",
+      "joyero",
+      "cobrar.",
+      "imitación."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SIN CONFIRMAR",
+      "headline": "Solo es un rumor",
+      "note5": "Fuente: History of Royal Women",
+      "at": {
+       "line": "rum1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tiara",
+     "label": "El rumor",
+     "src": "ANIMACIÓN G24",
+     "duda": 1,
+     "text": "¿Buenas o falsas?"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rei",
+   "cam": [
+    2,
+    47,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "rei1",
+     "text": "Nadie lo ha confirmado. Pero ella la llevó muchas veces siendo reina.",
+     "keys": [
+      "Nadie",
+      "confirmado.",
+      "muchas",
+      "reina."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BÉLGICA",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 4.35,
+      "lat": 50.85,
+      "label": "BRUSELAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "REINA DE LOS BELGAS",
+      "headline": "La llevó muchas veces",
+      "note5": "Fuente: The Royal Watcher",
+      "at": {
+       "line": "rei1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tiara",
+     "label": "La llevó muchas veces",
+     "src": "ANIMACIÓN G24",
+     "text": "En Bruselas"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    1,
+    45.4,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú te lo crees? Te leo en comentarios.",
+     "keys": [
+      "crees?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Tú te lo crees?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "tiara",
+     "label": "¿Tú qué crees?",
+     "src": "ANIMACIÓN G24",
+     "duda": 1
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "👑 España le regaló una corona a la reina de los belgas. Y dicen que las piedras eran falsas.\n\n• Fabiola, madrileña, se casó con el rey Balduino el 15 de diciembre de 1960\n• Días antes, Carmen Polo, la mujer de Franco, le entregó una corona de diamantes con piedras de colores\n• Corre el rumor de que el joyero temía no cobrar y puso imitaciones. No está confirmado\n• Ella la llevó muchas veces\n\n¿Tú te lo crees? 👇\n\nFuentes: The Court Jeweller, The Royal Watcher, History of Royal Women. Caricaturas y animaciones: G24.\n#fabiola #belgica #franco #corona #g24",
+ "cover_text": [
+  "ESPAÑA, 1960",
+  "LA CORONA PARA UNA REINA",
+  "¿ERA DE PEGA?"
+ ],
+ "cover_cast": [
+  {
+   "who": "fabiola",
+   "x": 300,
+   "gest": "duda"
+  },
+  {
+   "who": "carmen_polo",
+   "x": 780,
+   "gest": "saluda"
+  }
+ ]
+}
