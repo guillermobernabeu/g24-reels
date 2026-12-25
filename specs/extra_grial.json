@@ -1,0 +1,460 @@
+{
+ "name": "extra_grial",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -1,
+    40,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Un jefe nazi vino a España y preguntó por el Santo Grial. No es una película.",
+     "keys": [
+      "nazi",
+      "España",
+      "Grial.",
+      "película."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.84,
+      "lat": 41.59,
+      "label": "MONTSERRAT",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "montserrat",
+     "label": "Montserrat, Barcelona",
+     "src": "ANIMACIÓN G24",
+     "who": "heinrich_himmler",
+     "copa": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "qui",
+   "cam": [
+    -1.6,
+    40,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "qui1",
+     "text": "Era Heinrich Himmler, el jefe de las SS y uno de los grandes responsables del Holocausto.",
+     "keys": [
+      "Himmler,",
+      "SS",
+      "responsables",
+      "Holocausto."
+     ]
+    },
+    {
+     "id": "qui2",
+     "text": "Vino a preparar la cita de Franco con Hitler.",
+     "keys": [
+      "cita",
+      "Franco",
+      "Hitler."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "OCTUBRE 1940",
+      "headline": "Himmler, en España",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "qui1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Octubre de 1940",
+     "src": "ANIMACIÓN G24",
+     "a": "heinrich_himmler",
+     "b": "franco_1940",
+     "na": "Himmler",
+     "nb": "Franco"
+    },
+    {
+     "scene": "lista",
+     "label": "A qué vino",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "titulo": "EL VIAJE",
+     "filas": [
+      [
+       "Hablar de policía",
+       0.4
+      ],
+      [
+       "Preparar la cita",
+       1.4
+      ],
+      [
+       "Franco y Hitler",
+       2
+      ]
+     ],
+     "at": {
+      "line": "qui2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mon",
+   "cam": [
+    -0.6,
+    39.9,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "mon1",
+     "text": "Y un día subió al monasterio de Montserrat. El abad no quiso ni hacerse la foto con él.",
+     "keys": [
+      "subió",
+      "Montserrat.",
+      "abad",
+      "foto"
+     ]
+    },
+    {
+     "id": "mon2",
+     "text": "Le atendió un monje joven, el único que hablaba alemán.",
+     "keys": [
+      "monje",
+      "único",
+      "alemán."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MONTSERRAT",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.84,
+      "lat": 41.59,
+      "label": "MONTSERRAT",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "23 OCT 1940",
+      "headline": "El abad no quiso foto",
+      "note5": "Fuente: Psicología y Mente",
+      "at": {
+       "line": "mon1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "montserrat",
+     "label": "23 de octubre de 1940",
+     "src": "ANIMACIÓN G24",
+     "text": "23 de octubre de 1940"
+    },
+    {
+     "scene": "duo",
+     "label": "El único que hablaba alemán",
+     "src": "ANIMACIÓN G24",
+     "a": "heinrich_himmler",
+     "b": "monje_montserrat",
+     "na": "Himmler",
+     "nb": "Andreu Ripol",
+     "at": {
+      "line": "mon2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "gri",
+   "cam": [
+    -0.6,
+    39.9,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "gri1",
+     "text": "Según contó aquel monje, Himmler pidió los papeles sobre el Santo Grial.",
+     "keys": [
+      "monje,",
+      "papeles",
+      "Grial."
+     ]
+    },
+    {
+     "id": "gri2",
+     "text": "Le dijeron que allí no estaba. Y se fue con las manos vacías.",
+     "keys": [
+      "no",
+      "estaba.",
+      "vacías."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MONTSERRAT",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.84,
+      "lat": 41.59,
+      "label": "MONTSERRAT",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL TESTIMONIO",
+      "headline": "Lo contó el propio monje",
+      "note5": "Fuente: NZ Herald",
+      "at": {
+       "line": "gri1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "montserrat",
+     "label": "Lo que contó el monje",
+     "src": "ANIMACIÓN G24",
+     "who": "monje_montserrat",
+     "copa": true
+    },
+    {
+     "scene": "pergamino",
+     "label": "La respuesta",
+     "src": "ANIMACIÓN G24",
+     "titulo": "SANTO GRIAL",
+     "sub": "Archivo de Montserrat",
+     "flags": [],
+     "sellos": [
+      {
+       "text": "AQUÍ NO ESTÁ",
+       "t": 1.2
+      }
+     ],
+     "at": {
+      "line": "gri2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -1,
+    40,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías esta historia? Te leo en comentarios.",
+     "keys": [
+      "Conocías",
+      "historia?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MONTSERRAT",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.84,
+      "lat": 41.59,
+      "label": "MONTSERRAT",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "montserrat",
+     "label": "¿Conocías la historia?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏔️ Un jefe nazi vino a España y preguntó por el Santo Grial. No es una película.\n\n• Heinrich Himmler, jefe de las SS y uno de los grandes responsables del Holocausto, visitó España en octubre de 1940\n• Vino a hablar de policía y a preparar la cita entre Franco y Hitler\n• El 23 de octubre subió a Montserrat. Le atendió Andreu Ripol, el único monje que hablaba alemán\n• Según contó Ripol, pidió los papeles sobre el Grial, y le dijeron que allí no estaba\n\n¿Conocías esta historia? 👇\n\nFuentes: Wikipedia, NZ Herald, Psicología y Mente, Barcelona Secreta. Caricaturas y animaciones: G24.\n#montserrat #historia #segundaguerramundial #españa #g24",
+ "cover_text": [
+  "MONTSERRAT, 1940",
+  "EL NAZI QUE VINO",
+  "A POR EL SANTO GRIAL"
+ ],
+ "cover_cast": [
+  {
+   "who": "heinrich_himmler",
+   "x": 310,
+   "gest": "explica"
+  },
+  {
+   "who": "monje_montserrat",
+   "x": 770,
+   "gest": "duda"
+  }
+ ]
+}

@@ -1030,3 +1030,15 @@ CAST.update({
         torso=lambda c: suit(dict(c), "#3ec0c8", None, "#3ec0c8") + P("M330,650 Q450,860 570,650", stroke="#f4f2ec", w=16) + P("M350,650 Q450,780 550,650", stroke="#f4f2ec", w=12) + "".join(P(f"M{x},{y} L{x},{y + 58}", stroke="#d8f6f6", w=8) for y in (800, 890, 980, 1060) for x in range(290, 630, 30)),
         manga="#3ec0c8", puno="#d8f6f6"),
 })
+
+CAST.update({
+    "heinrich_himmler": dict(   # solo contexto historico: uniforme gris liso, SIN simbolos; gafas redondas y bigote corto
+        piel="#eec6ac", cara=(130, 134, 112, 44, 580), ojos=(58, 360, 24, 15, 0.3), cejas=(11, 0, "#4a3a32"), nariz=(34, 468, 92), boca=(536, 40), iris="#7a8a96", arrugas=lines(84, 458, 544),
+        pelo=hair([(318, 352), (308, 280), (326, 200), (392, 150), (490, 146), (566, 186), (592, 270), (584, 352), (574, 286), (550, 236), (470, 216), (380, 236), (340, 286)], "#3a2e2a", "M370,196 Q450,160 540,190"),
+        gafas=glasses(58, 360, 38, 36, "#3a3a40"), delante=P("M410,494 Q450,476 490,494 L484,512 L416,512Z", "#3a2e2a", w=5),
+        torso=lambda c: tunica(c, "#80847e", "#26262c", "#ece8dc"), manga="#80847e", puno="#666a64"),
+    "monje_montserrat": dict(   # monje benedictino joven, 1940: habito negro, tonsura
+        piel="#efc6a4", cara=(118, 126, 112, 50, 588), ojos=(58, 364, 29, 20, 0.16), cejas=(12, 0, "#4a3426"), nariz=(34, 470, 96), boca=(536, 52), iris="#5a4632",
+        pelo=mirror(hair([(318, 400), (300, 330), (308, 262), (346, 232), (356, 262), (336, 310), (334, 390)], "#4a3426")),
+        torso=lambda c: suit(c, "#24222a", None, "#24222a") + P("M330,640 Q450,760 570,640 L600,700 Q450,850 300,700Z", "#2e2c36") + P("M450,820 L450,1130", stroke="#38363f", w=60), manga="#24222a", puno="#24222a"),
+})

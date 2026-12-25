@@ -1,0 +1,426 @@
+{
+ "name": "extra_congos",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    17,
+    -7,
+    1400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Estas dos capitales se ven desde la ventana. Y no hay ni un puente entre ellas.",
+     "keys": [
+      "2",
+      "capitales",
+      "ventana.",
+      "puente"
+     ],
+     "caption": "Estas 2 capitales se ven desde la ventana. Y no hay ni un puente entre ellas."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "CG",
+      "flag": "cg",
+      "at": 0.5
+     },
+     {
+      "code": "CD",
+      "flag": "cd",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 15.31,
+      "lat": -4.33,
+      "label": "KINSASA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "congo",
+     "label": "Dos países, un río",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "don",
+   "cam": [
+    17,
+    -7,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "don1",
+     "text": "Son Brazzaville y Kinsasa, en África. Las separa un río, y pertenecen a dos países distintos.",
+     "keys": [
+      "Brazzaville",
+      "Kinsasa,",
+      "río,",
+      "2"
+     ],
+     "caption": "Son Brazzaville y Kinsasa, en África. Las separa un río, y pertenecen a 2 países distintos."
+    }
+   ],
+   "elements": {
+    "pill": "RÍO CONGO",
+    "countries": [
+     {
+      "code": "CG",
+      "flag": "cg",
+      "at": 0.5
+     },
+     {
+      "code": "CD",
+      "flag": "cd",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 15.31,
+      "lat": -4.33,
+      "label": "KINSASA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "RÍO CONGO",
+      "headline": "Un río en medio",
+      "note5": "Fuente: Xataka",
+      "at": {
+       "line": "don1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "congo",
+     "label": "Una a cada lado",
+     "src": "ANIMACIÓN G24",
+     "text": "Entre 1 y 3 kilómetros"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "nom",
+   "cam": [
+    17,
+    -7,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "nom1",
+     "text": "Lo mejor es que los dos países se llaman Congo. Uno era colonia de Francia, y el otro, de Bélgica.",
+     "keys": [
+      "Congo.",
+      "colonia",
+      "Francia,",
+      "Bélgica."
+     ],
+     "caption": "Lo mejor es que los 2 países se llaman Congo. Uno era colonia de Francia, y el otro, de Bélgica."
+    }
+   ],
+   "elements": {
+    "pill": "LOS DOS CONGOS",
+    "countries": [
+     {
+      "code": "CG",
+      "flag": "cg",
+      "at": 0.5
+     },
+     {
+      "code": "CD",
+      "flag": "cd",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 15.27,
+      "lat": -4.26,
+      "label": "BRAZZAVILLE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LOS DOS CONGOS",
+      "headline": "Dos países, un nombre",
+      "note5": "Fuente: Billiken",
+      "at": {
+       "line": "nom1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Los dos se llaman Congo",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "DOS CONGOS",
+     "filas": [
+      [
+       "Uno fue de Francia",
+       1.8
+      ],
+      [
+       "El otro, de Bélgica",
+       3.2
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pue",
+   "cam": [
+    17,
+    -7,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "pue1",
+     "text": "Para ir de una a otra tienes que coger un barco, o un avión.",
+     "keys": [
+      "barco,",
+      "avión."
+     ]
+    },
+    {
+     "id": "pue2",
+     "text": "Llevan décadas hablando de un puente. En dos mil dieciocho hasta firmaron un acuerdo, y ha ido con retraso.",
+     "keys": [
+      "puente.",
+      "2018",
+      "acuerdo,",
+      "retraso."
+     ],
+     "caption": "Llevan décadas hablando de un puente. En 2018 hasta firmaron un acuerdo, y ha ido con retraso."
+    }
+   ],
+   "elements": {
+    "pill": "RÍO CONGO",
+    "countries": [
+     {
+      "code": "CG",
+      "flag": "cg",
+      "at": 0.5
+     },
+     {
+      "code": "CD",
+      "flag": "cd",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 15.31,
+      "lat": -4.33,
+      "label": "KINSASA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "En barco o en avión",
+      "note5": "Fuente: Xataka",
+      "at": {
+       "line": "pue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "congo",
+     "label": "Hoy se cruza en barco",
+     "src": "ANIMACIÓN G24"
+    },
+    {
+     "scene": "congo",
+     "label": "El puente prometido",
+     "src": "ANIMACIÓN G24",
+     "puente": true,
+     "text": "Acuerdo de 2018",
+     "at": {
+      "line": "pue2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    17,
+    -7,
+    1400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Sabías que hay dos Congos? Te leo en comentarios.",
+     "keys": [
+      "2",
+      "Congos?",
+      "comentarios."
+     ],
+     "caption": "¿Sabías que hay 2 Congos? Te leo en comentarios."
+    }
+   ],
+   "elements": {
+    "pill": "RÍO CONGO",
+    "countries": [
+     {
+      "code": "CG",
+      "flag": "cg",
+      "at": 0.5
+     },
+     {
+      "code": "CD",
+      "flag": "cd",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 15.31,
+      "lat": -4.33,
+      "label": "KINSASA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.95
+   ],
+   "media": [
+    {
+     "scene": "congo",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🌍 Estas dos capitales se ven desde la ventana. Y no hay ni un puente entre ellas.\n\n• Brazzaville y Kinsasa están una frente a otra, con el río Congo en medio\n• Son capitales de dos países que se llaman Congo: uno fue colonia de Francia y el otro, de Bélgica\n• Se cruza en barco o en avión\n• En 2018 se firmó un acuerdo para construir un puente, que ha ido con retraso\n\n¿Sabías que hay dos Congos? 👇\n\nFuentes: Xataka, Billiken, AP, Wikipedia. Animaciones: G24.\n#congo #africa #capitales #geografia #g24",
+ "cover_text": [
+  "RÍO CONGO",
+  "DOS CAPITALES",
+  "FRENTE A FRENTE"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

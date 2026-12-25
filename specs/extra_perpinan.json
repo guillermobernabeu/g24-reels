@@ -1,0 +1,442 @@
+{
+ "name": "extra_perpinan",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    1,
+    41.2,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Hubo un tiempo en que los españoles cruzaban la frontera solo para ir al cine.",
+     "keys": [
+      "españoles",
+      "cruzaban",
+      "frontera",
+      "cine."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.9,
+      "lat": 42.7,
+      "label": "PERPIÑÁN",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "colacine",
+     "label": "Perpiñán, Francia",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cen",
+   "cam": [
+    -2.6,
+    39.8,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "cen1",
+     "text": "Con Franco, muchas películas no se podían ver en España.",
+     "keys": [
+      "Franco,",
+      "películas",
+      "España."
+     ]
+    },
+    {
+     "id": "cen2",
+     "text": "Un censor las cortaba, les cambiaba el diálogo, o las prohibía enteras.",
+     "keys": [
+      "censor",
+      "cortaba,",
+      "diálogo,",
+      "prohibía"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA CENSURA",
+      "headline": "Películas prohibidas",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "cen1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "La España de Franco",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor"
+    },
+    {
+     "scene": "lista",
+     "label": "El trabajo del censor",
+     "src": "ANIMACIÓN G24",
+     "who": "censor",
+     "titulo": "CENSURA",
+     "filas": [
+      [
+       "Cortar escenas",
+       0.4
+      ],
+      [
+       "Cambiar diálogos",
+       1.1
+      ],
+      [
+       "Prohibir películas",
+       1.9
+      ]
+     ],
+     "at": {
+      "line": "cen2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "via",
+   "cam": [
+    1,
+    41.2,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "via1",
+     "text": "Así que la gente cogía el coche y se iba a Perpiñán, en Francia, justo al otro lado.",
+     "keys": [
+      "coche",
+      "Perpiñán,",
+      "Francia,"
+     ]
+    },
+    {
+     "id": "via2",
+     "text": "Eran tantos, que los franceses les ponían los subtítulos en español.",
+     "keys": [
+      "tantos,",
+      "franceses",
+      "subtítulos",
+      "español."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "PERPIÑÁN",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.9,
+      "lat": 42.7,
+      "label": "PERPIÑÁN",
+      "at": 0.1
+     },
+     {
+      "lon": 2.17,
+      "lat": 41.39,
+      "label": "BARCELONA",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS SETENTA",
+      "headline": "Fin de semana en Perpiñán",
+      "note5": "Fuente: Filmoteca de Catalunya",
+      "at": {
+       "line": "via1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "seiscientos",
+     "label": "Camino de Francia",
+     "src": "ANIMACIÓN G24"
+    },
+    {
+     "scene": "colacine",
+     "label": "Todo el cine, español",
+     "src": "ANIMACIÓN G24",
+     "sub": "Con subtítulos en español",
+     "at": {
+      "line": "via2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -2.6,
+    39.8,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "La más famosa fue El último tango en París. Aquí no se estrenó hasta mil novecientos setenta y ocho.",
+     "keys": [
+      "famosa",
+      "tango",
+      "París.",
+      "1978."
+     ],
+     "caption": "La más famosa fue El último tango en París. Aquí no se estrenó hasta 1978."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1978",
+      "headline": "Seis años tarde",
+      "note5": "Fuente: El Independiente",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "España, 1978",
+     "src": "ANIMACIÓN G24",
+     "titulo": "YA SE PUEDE",
+     "sub": "Estreno: 1978"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    1,
+    41.2,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Alguien de tu familia hizo ese viaje? Te leo en comentarios.",
+     "keys": [
+      "familia",
+      "viaje?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "PERPIÑÁN",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.9,
+      "lat": 42.7,
+      "label": "PERPIÑÁN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Quién fue?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "colacine",
+     "label": "¿Alguien de tu familia fue?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎬 Hubo un tiempo en que los españoles cruzaban la frontera solo para ir al cine.\n\n• Con Franco, la censura cortaba escenas, cambiaba diálogos o prohibía películas enteras\n• A comienzos de los 70, mucha gente iba a Perpiñán a verlas\n• Allí llegaron a proyectarlas con subtítulos en español\n• «El último tango en París», de 1972, no se estrenó en España hasta 1978\n\n¿Alguien de tu familia hizo ese viaje? 👇\n\nFuentes: Público, Espinof, El Independiente, Filmoteca de Catalunya. Caricaturas y animaciones: G24.\n#cine #censura #franco #perpiñan #g24",
+ "cover_text": [
+  "AÑOS SETENTA",
+  "AL CINE, A FRANCIA",
+  "PORQUE AQUÍ ESTABA PROHIBIDO"
+ ],
+ "cover_cast": [
+  {
+   "who": "censor",
+   "x": 540,
+   "gest": "senala"
+  }
+ ]
+}
