@@ -150,6 +150,19 @@
      "sin_arboles": true,
      "cambia": 2.2,
      "text": "1973"
+    },
+    {
+     "scene": "periodico",
+     "label": "El referéndum de 1972",
+     "src": "ANIMACIÓN G24",
+     "titulo": "GROENLANDIA VOTA NO",
+     "sello": "7 DE CADA 10",
+     "sello_t": 0.8,
+     "tachar": false,
+     "at": {
+      "line": "ent2",
+      "off": 0.0
+     }
     }
    ],
    "cast": []

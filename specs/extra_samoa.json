@@ -7,9 +7,9 @@
   {
    "id": "intro",
    "cam": [
-    -178,
-    -20,
-    1300
+    163,
+    -28,
+    1000
    ],
    "lines": [
     {
@@ -71,9 +71,9 @@
   {
    "id": "pro",
    "cam": [
-    178,
-    -24,
-    1500
+    165,
+    -29,
+    1020
    ],
    "lines": [
     {
@@ -167,6 +167,13 @@
    ],
    "media": [
     {
+     "scene": "atril",
+     "label": "El primer ministro de Samoa",
+     "src": "ANIMACIÓN G24",
+     "who": "tuilaepa",
+     "fondo": "ws"
+    },
+    {
      "scene": "lista",
      "label": "El problema",
      "src": "ANIMACIÓN G24",
@@ -175,44 +182,52 @@
      "filas": [
       [
        "Viernes en Samoa",
-       1.6
+       0.5
       ],
       [
        "Sábado en Australia",
-       3.0
+       1.7
       ],
       [
        "Lunes en Australia",
-       5.0
+       3.0
       ],
       [
        "Domingo en Samoa",
-       6.2
+       3.8
       ]
-     ]
+     ],
+     "at": {
+      "line": "pro2",
+      "off": 0.0
+     }
     }
    ],
    "cast": [
     {
      "who": "tuilaepa",
      "at": {
-      "line": "pro2",
+      "line": "pro1",
       "off": 0.0,
-      "word": "Cuando"
+      "word": "Samoa"
      },
      "side": "der",
      "gest": "explica",
      "name": "Tuilaepa Sailele",
-     "role": "Primer ministro de Samoa"
+     "role": "Primer ministro de Samoa",
+     "until": {
+      "line": "pro2",
+      "off": 0.0
+     }
     }
    ]
   },
   {
    "id": "sal",
    "cam": [
-    -175,
-    -16,
-    1900
+    168,
+    -25,
+    1180
    ],
    "lines": [
     {
@@ -241,6 +256,16 @@
       "code": "WS",
       "flag": "ws",
       "at": 0.5
+     },
+     {
+      "code": "NZ",
+      "flag": "nz",
+      "at": 0.75
+     },
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 1.0
      }
     ],
     "pins": [
@@ -292,9 +317,9 @@
   {
    "id": "ano",
    "cam": [
-    -176,
-    -18,
-    1500
+    166,
+    -26,
+    1120
    ],
    "lines": [
     {
@@ -320,6 +345,11 @@
       "code": "NZ",
       "flag": "nz",
       "at": 0.75
+     },
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 1.0
      }
     ],
     "pins": [
@@ -375,9 +405,9 @@
   {
    "id": "q",
    "cam": [
-    -178,
-    -20,
-    1300
+    163,
+    -28,
+    1000
    ],
    "lines": [
     {
@@ -397,6 +427,16 @@
       "code": "WS",
       "flag": "ws",
       "at": 0.5
+     },
+     {
+      "code": "NZ",
+      "flag": "nz",
+      "at": 0.75
+     },
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 1.0
      }
     ],
     "pins": [
@@ -457,5 +497,6 @@
    "x": 540,
    "gest": "explica"
   }
- ]
+ ],
+ "voz": "lucia"
 }

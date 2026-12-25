@@ -328,10 +328,25 @@
    ],
    "media": [
     {
+     "scene": "pergamino",
+     "label": "Una bandera soviética",
+     "src": "ANIMACIÓN G24",
+     "titulo": "SU BANDERA",
+     "sub": "Con la hoz y el martillo",
+     "flags": [
+      "pmr"
+     ]
+    },
+    {
      "scene": "fichas",
      "label": "Rublos de plástico",
      "src": "ANIMACIÓN G24",
-     "text": "Desde 2014"
+     "text": "Desde 2014",
+     "at": {
+      "line": "raro1",
+      "off": 0.0,
+      "word": "Y"
+     }
     }
    ],
    "cast": []

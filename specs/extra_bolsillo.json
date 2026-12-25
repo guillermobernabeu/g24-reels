@@ -162,6 +162,23 @@
      "a": 1286,
      "who": "camarera",
      "nota": "Al mes, en 14 pagas"
+    },
+    {
+     "scene": "nomina",
+     "label": "La subida",
+     "src": "ANIMACIÓN G24",
+     "titulo": "LA SUBIDA",
+     "de": 0,
+     "a": 65,
+     "unit": "€ más",
+     "who": "camarera",
+     "gest": "brazos",
+     "nota": "Cada mes, en 14 pagas",
+     "t0": 0.3,
+     "at": {
+      "line": "smi2",
+      "off": 0.0
+     }
     }
    ],
    "cast": []
@@ -315,6 +332,15 @@
    ],
    "media": [
     {
+     "scene": "duo",
+     "label": "Unos trabajan, otros cobran",
+     "src": "ANIMACIÓN G24",
+     "a": "camarera",
+     "b": "pensionista",
+     "na": "Trabaja",
+     "nb": "Cobra la pensión"
+    },
+    {
      "scene": "nomina",
      "label": "Lo que te quitan",
      "src": "ANIMACIÓN G24",
@@ -326,7 +352,12 @@
      "gest": "duda",
      "bueno": false,
      "nota": "Al mes, con un sueldo de 1.500 €",
-     "t0": 3.2
+     "t0": 1.4,
+     "at": {
+      "line": "nom1",
+      "off": 0.0,
+      "word": "Con"
+     }
     }
    ],
    "cast": []
@@ -408,6 +439,13 @@
    ],
    "media": [
     {
+     "scene": "surtidor",
+     "label": "En la gasolinera",
+     "src": "ANIMACIÓN G24",
+     "to": 50,
+     "unit": "LITROS"
+    },
+    {
      "scene": "nomina",
      "label": "La ayuda a la gasolina",
      "src": "ANIMACIÓN G24",
@@ -418,7 +456,12 @@
      "bueno": false,
      "who": "conductora",
      "gest": "brazos",
-     "nota": "Por litro, hasta el 31 de enero"
+     "nota": "Por litro, hasta el 31 de enero",
+     "at": {
+      "line": "gas1",
+      "off": 0.0,
+      "word": "baja"
+     }
     }
    ],
    "cast": []

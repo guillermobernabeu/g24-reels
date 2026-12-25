@@ -20,7 +20,7 @@ GUION = {
               [L("Son tres islas muy pequeñas, en la punta sur de América.", ["pequeñas,", "sur", "América."], card=title("Tres islas en el fin del mundo", "Fuentes: Wikipedia · La Nación", "1977")),
                L("En mil novecientos setenta y siete, un tribunal dijo que eran de Chile.", ["1977,", "tribunal", "Chile."], "En 1977, un tribunal dijo que eran de Chile.")]),
         story("gue", "Tierra del Fuego", [-67, -48, 1900], ["cl", "ar"], [pin(BUE, "BUENOS AIRES"), pin(ISL, "LAS TRES ISLAS", 0.5)],
-              [sc("atril", "Jorge Videla, 1978", who=VID, fondo="ar"), sc("canal", "La flota argentina", at("gue2"), ar=True, cl=True, text="22 de diciembre de 1978")],
+              [sc("atril", "Jorge Videla, 1978", who=VID, fondo="ar"), sc("canal", "La flota argentina", at("gue2"), ar=True, cl=True, text="22 de diciembre de 1978"), sc("atril", "Augusto Pinochet, 1978", at("gue2", "Enfrente"), who=PIN, fondo="cl")],
               [L("El dictador argentino, Videla, no lo aceptó.", ["Videla,", "no", "aceptó."], card=title("La orden de invadir", "Fuentes: Wikipedia · La Nación", "DIC 1978")),
                L("En diciembre de mil novecientos setenta y ocho mandó sus barcos. Enfrente esperaban los de Pinochet, el dictador de Chile.", ["1978", "barcos.", "Pinochet,", "Chile."], "En diciembre de 1978 mandó sus barcos. Enfrente esperaban los de Pinochet, el dictador de Chile.")],
               [who(VID, at("gue1", "Videla"), "Jorge Videla", "Dictador de Argentina", "der", "senala", until=at("gue2")), who(PIN, at("gue2", "Pinochet"), "Augusto Pinochet", "Dictador de Chile", "der", "brazos")]),

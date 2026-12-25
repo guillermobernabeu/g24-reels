@@ -250,6 +250,27 @@
      "src": "ANIMACIÓN G24",
      "dos": true,
      "text": "Oferta de 1956"
+    },
+    {
+     "scene": "pergamino",
+     "label": "La paz pendiente",
+     "src": "ANIMACIÓN G24",
+     "titulo": "TRATADO DE PAZ",
+     "sub": "Rusia y Japón",
+     "flags": [
+      "ru",
+      "jp"
+     ],
+     "sellos": [
+      {
+       "text": "SIN FIRMAR",
+       "t": 1.6
+      }
+     ],
+     "at": {
+      "line": "ofe2",
+      "off": 0.0
+     }
     }
    ],
    "cast": []

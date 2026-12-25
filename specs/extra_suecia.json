@@ -232,6 +232,12 @@
    ],
    "media": [
     {
+     "scene": "trafico",
+     "label": "Todavía por la izquierda",
+     "src": "ANIMACIÓN G24",
+     "cambia": 99
+    },
+    {
      "scene": "lista",
      "label": "La noche del cambio",
      "src": "ANIMACIÓN G24",
@@ -250,7 +256,12 @@
        "5:00: por la derecha",
        5.4
       ]
-     ]
+     ],
+     "at": {
+      "line": "dia1",
+      "off": 0.0,
+      "word": "La"
+     }
     },
     {
      "scene": "trafico",

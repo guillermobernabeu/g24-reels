@@ -15,7 +15,7 @@ GUION = {
              "lines": [L("El primero en irse de la Unión Europea no fue Reino Unido. Fue Groenlandia. Y por el pescado.", ["Unión", "Europea", "Reino", "Groenlandia.", "pescado."])]},
     "stories": [
         story("ent", "Groenlandia", [-32, 60, 1300], ["gl", "dk"], [pin(NUU, "NUUK")],
-              [sc("cabana", "Entran sin querer", flag="gl", flag2="eu", sin_arboles=True, cambia=2.2, text="1973")],
+              [sc("cabana", "Entran sin querer", flag="gl", flag2="eu", sin_arboles=True, cambia=2.2, text="1973"), sc("periodico", "El referéndum de 1972", at("ent2"), titulo="GROENLANDIA VOTA NO", sello="7 DE CADA 10", sello_t=.8, tachar=False)],
               [L("En mil novecientos setenta y tres, Dinamarca entró en la Comunidad Europea. Y Groenlandia, que era suya, entró detrás.", ["1973,", "Dinamarca", "Groenlandia,"], "En 1973, Dinamarca entró en la Comunidad Europea. Y Groenlandia, que era suya, entró detrás.", title("Entra sin quererlo", "Fuente: Wikipedia", "1973")),
                L("Siete de cada diez groenlandeses habían votado que no.", ["7", "10", "no."], "7 de cada 10 groenlandeses habían votado que no.")]),
         story("pes", "Groenlandia", [-44, 66, 1900], ["gl"], [pin(NUU, "NUUK")],

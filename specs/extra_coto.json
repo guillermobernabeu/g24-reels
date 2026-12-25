@@ -401,6 +401,16 @@
        "t": 2.2
       }
      ]
+    },
+    {
+     "scene": "tabaco",
+     "label": "Hoy, en Ourense",
+     "src": "ANIMACIÓN G24",
+     "text": "Hoy es España",
+     "at": {
+      "line": "fin2",
+      "off": 0.0
+     }
     }
    ],
    "cast": []

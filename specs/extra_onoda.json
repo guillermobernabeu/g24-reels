@@ -264,12 +264,38 @@
    ],
    "media": [
     {
+     "scene": "lista",
+     "label": "El plan de Suzuki",
+     "src": "ANIMACIÓN G24",
+     "who": "norio_suzuki",
+     "titulo": "BUSCO A…",
+     "filas": [
+      [
+       "Un soldado: Onoda",
+       1.0
+      ],
+      [
+       "Un panda",
+       2.2
+      ],
+      [
+       "El yeti",
+       3.2
+      ]
+     ]
+    },
+    {
      "scene": "selva",
      "label": "El encuentro",
      "src": "ANIMACIÓN G24",
      "who": "hiroo_onoda",
      "b": "norio_suzuki",
-     "text": "Febrero de 1974"
+     "text": "Febrero de 1974",
+     "at": {
+      "line": "suz1",
+      "off": 0.0,
+      "word": "Y"
+     }
     }
    ],
    "cast": [

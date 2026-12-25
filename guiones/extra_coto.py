@@ -25,7 +25,7 @@ GUION = {
               [L("Cada vecino elegía si era español, portugués o ninguna de las dos cosas.", ["elegía", "español,", "portugués", "ninguna"], card=title("La nacionalidad, a elegir", "Fuentes: Executive Digest · Wikipedia", "COTO MIXTO")),
                L("Sus papeles los guardaban en un arca con tres llaves, una por pueblo.", ["arca", "3", "llaves,"], "Sus papeles los guardaban en un arca con 3 llaves, una por pueblo.")]),
         story("fin", "Coto Mixto", [-6.5, 40.6, 2800], ["es", "pt"], [pin(COT, "COTO MIXTO"), pin(MAD, "MADRID", 0.5), pin(LIS, "LISBOA", 0.7)],
-              [sc("pergamino", "El reparto", titulo="TRATADO DE LISBOA", sub="29 de septiembre de 1864", flags=["es", "pt"], sellos=[{"text": "SE ACABÓ", "t": 2.2}])],
+              [sc("pergamino", "El reparto", titulo="TRATADO DE LISBOA", sub="29 de septiembre de 1864", flags=["es", "pt"], sellos=[{"text": "SE ACABÓ", "t": 2.2}]), sc("tabaco", "Hoy, en Ourense", at("fin2"), text="Hoy es España")],
               [L("Duró siglos. Pero en mil ochocientos sesenta y cuatro, los dos países se lo repartieron.", ["siglos.", "1864,", "repartieron."], "Duró siglos. Pero en 1864, los dos países se lo repartieron.", card=title("El fin de un país diminuto", "Fuentes: Universidad de Vigo · Wikipedia", "1864")),
                L("Los tres pueblos se quedaron en España.", ["3", "España."], "Los 3 pueblos se quedaron en España.")]),
         story("q", "Coto Mixto", [-6, 40.4, 2100], ["es", "pt"], [pin(COT, "COTO MIXTO")],

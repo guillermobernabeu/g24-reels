@@ -16,11 +16,11 @@ GUION = {
              "lines": [L("En este hotel duermes con la cabeza en Suiza y los pies en Francia.", ["hotel", "cabeza", "Suiza", "pies", "Francia."])]},
     "stories": [
         story("raz", "La Cure", [6, 46.6, 4700], ["fr", "ch"], [pin(CUR, "LA CURE")],
-              [sc("pergamino", "El tratado de 1862", titulo="NUEVA FRONTERA", sub="Francia y Suiza, 1862", flags=["fr", "ch"], sellos=[{"text": "ACORDADO", "t": 1.4}]), sc("hotel", "La casa de Ponthus", at("raz2"), text="Construida a toda prisa")],
+              [sc("garita", "Francia y Suiza", a="fr", b="ch", who="marino_fr", who2="soldado_suizo", na="Francia", nb="Suiza"), sc("pergamino", "El tratado de 1862", at("raz1", "Y"), titulo="NUEVA FRONTERA", sub="Francia y Suiza, 1862", flags=["fr", "ch"], sellos=[{"text": "ACORDADO", "t": 1.4}]), sc("hotel", "La casa de Ponthus", at("raz2"), text="Construida a toda prisa")],
               [L("En mil ochocientos sesenta y dos, los dos países movieron la frontera. Y pactaron respetar los edificios que ya existían.", ["1862,", "frontera.", "edificios"], "En 1862, los dos países movieron la frontera. Y pactaron respetar los edificios que ya existían.", title("La frontera se mueve", "Fuentes: Wikipedia · Amusing Planet", "DIC 1862")),
                L("Un vecino muy listo construyó una casa a toda prisa, justo encima de la raya.", ["listo", "casa", "prisa,", "raya."])]),
         story("gue", "La Cure", [6.1, 46.4, 5200], ["fr", "ch"], [pin(CUR, "LA CURE")],
-              [sc("hotel", "La escalera del hotel", foco="escalera", text="Séptimo escalón: Suiza"), sc("hotel", "Refugio en el piso de arriba", at("gue2"), who=ARB)],
+              [sc("hotel", "Planta baja: Francia", text="Hasta aquí llegaron"), sc("hotel", "La escalera del hotel", at("gue1", "Pero"), foco="escalera", text="Séptimo escalón: Suiza"), sc("hotel", "Refugio en el piso de arriba", at("gue2"), who=ARB)],
               [L("En la Segunda Guerra Mundial, los soldados alemanes ocuparon la parte francesa. Pero no podían subir la escalera, porque a la mitad ya era Suiza.", ["alemanes", "francesa.", "escalera,", "Suiza."], card=title("La escalera que no podían subir", "Fuentes: Wikipedia · Atlas Obscura", "1940-1944")),
                L("Arriba, el dueño, Max Arbez, escondió a gente que huía de los nazis.", ["Max", "Arbez,", "escondió", "nazis."])],
               [who(ARB, at("gue2", "Arbez,"), "Max Arbez", "Dueño del hotel", "der", "explica")]),

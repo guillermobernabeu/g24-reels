@@ -22,7 +22,7 @@ GUION = {
               [L("Cuando la Unión Soviética se rompía, se separó de Moldavia. En mil novecientos noventa y dos hubo una guerra corta.", ["Soviética", "separó", "Moldavia.", "1992", "guerra"], "Cuando la Unión Soviética se rompía, se separó de Moldavia. En 1992 hubo una guerra corta.", title("Se separa de Moldavia", "Fuentes: El Orden Mundial · Wikipedia", "1990-1992")),
                L("Desde entonces hay unos mil quinientos soldados rusos allí.", ["1.500", "rusos"], "Desde entonces hay unos 1.500 soldados rusos allí.")]),
         story("raro", "Tiráspol", [29.2, 47, 5000], ["md"], [pin(TIR, "TIRÁSPOL")],
-              [sc("fichas", "Rublos de plástico", text="Desde 2014")],
+              [sc("pergamino", "Una bandera soviética", titulo="SU BANDERA", sub="Con la hoz y el martillo", flags=["pmr"]), sc("fichas", "Rublos de plástico", at("raro1", "Y"), text="Desde 2014")],
               [L("Su bandera aún lleva la hoz y el martillo. Y sus monedas parecen fichas de un juego de mesa.", ["bandera", "hoz", "martillo.", "fichas"], card=title("Como fichas de un juego", "Fuentes: Coin World · Wikipedia", "TIRÁSPOL")),
                L("Pero ningún país de la ONU la reconoce.", ["ningún", "ONU", "reconoce."])]),
         story("q", "Transnistria", [28, 47.5, 3200], ["md"], [pin(TIR, "TRANSNISTRIA")],

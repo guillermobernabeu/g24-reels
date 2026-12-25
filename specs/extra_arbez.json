@@ -144,6 +144,17 @@
    ],
    "media": [
     {
+     "scene": "garita",
+     "label": "Francia y Suiza",
+     "src": "ANIMACIÓN G24",
+     "a": "fr",
+     "b": "ch",
+     "who": "marino_fr",
+     "who2": "soldado_suizo",
+     "na": "Francia",
+     "nb": "Suiza"
+    },
+    {
      "scene": "pergamino",
      "label": "El tratado de 1862",
      "src": "ANIMACIÓN G24",
@@ -158,7 +169,12 @@
        "text": "ACORDADO",
        "t": 1.4
       }
-     ]
+     ],
+     "at": {
+      "line": "raz1",
+      "off": 0.0,
+      "word": "Y"
+     }
     },
     {
      "scene": "hotel",
@@ -255,10 +271,21 @@
    "media": [
     {
      "scene": "hotel",
+     "label": "Planta baja: Francia",
+     "src": "ANIMACIÓN G24",
+     "text": "Hasta aquí llegaron"
+    },
+    {
+     "scene": "hotel",
      "label": "La escalera del hotel",
      "src": "ANIMACIÓN G24",
      "foco": "escalera",
-     "text": "Séptimo escalón: Suiza"
+     "text": "Séptimo escalón: Suiza",
+     "at": {
+      "line": "gue1",
+      "off": 0.0,
+      "word": "Pero"
+     }
     },
     {
      "scene": "hotel",

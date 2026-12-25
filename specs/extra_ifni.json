@@ -157,6 +157,21 @@
      "src": "ANIMACIÓN G24"
     },
     {
+     "scene": "garita",
+     "label": "El ataque",
+     "src": "ANIMACIÓN G24",
+     "a": "es",
+     "b": "ma",
+     "who": "soldado_es",
+     "who2": "gendarme_ma",
+     "na": "España",
+     "nb": "Marruecos",
+     "at": {
+      "line": "ata2",
+      "off": 0.0
+     }
+    },
+    {
      "scene": "cerco",
      "label": "Solo queda la capital",
      "src": "ANIMACIÓN G24",
@@ -164,7 +179,8 @@
      "text": "Noviembre de 1957",
      "at": {
       "line": "ata2",
-      "off": 0.0
+      "off": 0.0,
+      "word": "España"
      }
     }
    ],
@@ -407,6 +423,18 @@
        "t": 1.8
       }
      ]
+    },
+    {
+     "scene": "periodico",
+     "label": "La guerra olvidada",
+     "src": "ANIMACIÓN G24",
+     "titulo": "IFNI",
+     "sello": "OLVIDADA",
+     "sello_t": 0.8,
+     "at": {
+      "line": "fin2",
+      "off": 0.0
+     }
     }
    ],
    "cast": []

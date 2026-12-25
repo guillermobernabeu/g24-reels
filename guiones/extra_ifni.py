@@ -16,7 +16,7 @@ GUION = {
              "lines": [L("Franco tuvo una guerra en África. Y en España se contó muy poco de lo que pasaba.", ["Franco", "guerra", "África.", "poco"])]},
     "stories": [
         story("ata", "Ifni", [-8, 31, 2600], ["es", "ma"], [pin(IFN, "IFNI"), pin(RAB, "RABAT", 0.5)],
-              [sc("cerco", "Ifni, colonia española"), sc("cerco", "Solo queda la capital", at("ata2"), encoge=.4, text="Noviembre de 1957")],
+              [sc("cerco", "Ifni, colonia española"), sc("garita", "El ataque", at("ata2"), a="es", b="ma", who=SO, who2="gendarme_ma", na="España", nb="Marruecos"), sc("cerco", "Solo queda la capital", at("ata2", "España"), encoge=.4, text="Noviembre de 1957")],
               [L("Ifni era una colonia española, en la costa de Marruecos.", ["Ifni", "española,", "Marruecos."], card=title("Un ataque en noviembre de 1957", "Fuente: Wikipedia, guerra de Ifni", "NOV 1957")),
                L("En mil novecientos cincuenta y siete la atacaron combatientes marroquíes. España perdió casi todo y se encerró en la capital.", ["1957", "marroquíes.", "casi", "todo", "capital."], "En 1957 la atacaron combatientes marroquíes. España perdió casi todo y se encerró en la capital.")]),
         story("cal", "Madrid", [-6, 34, 1800], ["es", "ma"], [pin(MAD, "MADRID"), pin(IFN, "SIDI IFNI", 0.5)],
@@ -25,7 +25,7 @@ GUION = {
                L("Y hasta allí volaron el humorista Gila y la actriz Carmen Sevilla, para animar a los soldados.", ["Gila", "Carmen", "Sevilla,", "soldados."])],
               [who(FR, at("cal1", "Franco"), "Francisco Franco", "Dictador de España", "der", "senala", until=at("cal2")), who(GI, at("cal2", "Gila"), "Miguel Gila", "Humorista", "der", "brazos")]),
         story("fin", "Sidi Ifni", [-8, 31, 2300], ["es", "ma"], [pin(IFN, "SIDI IFNI"), pin(RAB, "RABAT", 0.5)],
-              [sc("pergamino", "El final", titulo="IFNI, PARA MARRUECOS", sub="1969", flags=["es", "ma"], sellos=[{"text": "ENTREGADA", "t": 1.8}])],
+              [sc("pergamino", "El final", titulo="IFNI, PARA MARRUECOS", sub="1969", flags=["es", "ma"], sellos=[{"text": "ENTREGADA", "t": 1.8}]), sc("periodico", "La guerra olvidada", at("fin2"), titulo="IFNI", sello="OLVIDADA", sello_t=.8)],
               [L("La capital aguantó. Pero en mil novecientos sesenta y nueve, España se la entregó a Marruecos.", ["aguantó.", "1969,", "Marruecos."], "La capital aguantó. Pero en 1969, España se la entregó a Marruecos.", card=title("La guerra olvidada", "Fuente: Wikipedia, guerra de Ifni", "1969")),
                L("Hoy la llaman la guerra olvidada.", ["guerra", "olvidada."])]),
         story("q", "Ifni", [-6, 33, 1700], ["es", "ma"], [pin(IFN, "IFNI")],

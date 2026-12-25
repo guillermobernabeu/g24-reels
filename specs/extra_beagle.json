@@ -277,6 +277,18 @@
       "line": "gue2",
       "off": 0.0
      }
+    },
+    {
+     "scene": "atril",
+     "label": "Augusto Pinochet, 1978",
+     "src": "ANIMACIÓN G24",
+     "who": "augusto_pinochet",
+     "fondo": "cl",
+     "at": {
+      "line": "gue2",
+      "off": 0.0,
+      "word": "Enfrente"
+     }
     }
    ],
    "cast": [

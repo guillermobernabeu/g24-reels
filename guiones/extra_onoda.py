@@ -21,7 +21,7 @@ GUION = {
                L("Le tiraron papeles desde el aire diciendo que la guerra había acabado. Pensó que era una trampa.", ["papeles", "acabado.", "trampa."])],
               [who(ONO, at("sel1", "Onoda"), "Hiroo Onoda", "Teniente japonés", "der", "explica", at("sel2"))]),
         story("suz", "Lubang", [128, 23, 1900], ["ph", "jp"], [pin(LUB, "LUBANG"), pin(TOK, "TOKIO", 0.5)],
-              [sc("selva", "El encuentro", who=ONO, b=SUZ, text="Febrero de 1974")],
+              [sc("lista", "El plan de Suzuki", who=SUZ, titulo="BUSCO A…", filas=[["Un soldado: Onoda", 1.0], ["Un panda", 2.2], ["El yeti", 3.2]]), sc("selva", "El encuentro", at("suz1", "Y"), who=ONO, b=SUZ, text="Febrero de 1974")],
               [L("En mil novecientos setenta y cuatro, un joven japonés, Norio Suzuki, se fue a buscarlo. Y lo encontró.", ["1974,", "Suzuki,", "encontró."], "En 1974, un joven japonés, Norio Suzuki, se fue a buscarlo. Y lo encontró.", title("Un aventurero lo encuentra", "Fuente: Wikipedia", "20 FEB 1974")),
                L("Pero Onoda dijo que solo se rendía si se lo ordenaba su jefe.", ["Onoda", "rendía", "jefe."])],
               [who(SUZ, at("suz1", "Suzuki,"), "Norio Suzuki", "Explorador japonés", "der", "saluda", at("suz2"))]),

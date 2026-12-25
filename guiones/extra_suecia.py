@@ -18,7 +18,7 @@ GUION = {
               [sc("trafico", "Por la izquierda", text="Suecia, antes de 1967")],
               [L("En Suecia se conducía por la izquierda. Pero sus vecinos iban por la derecha, y en la frontera era un lío.", ["Suecia", "izquierda.", "vecinos", "derecha,", "lío."], card=title("Al revés que sus vecinos", "Fuentes: Billiken · El Orden Mundial", "ANTES DE 1967"))]),
         story("dia", "Estocolmo", [16, 60.5, 2900], ["se"], [pin(STO, "ESTOCOLMO")],
-              [sc("lista", "La noche del cambio", who="directivo_tv", titulo="3 SEP 1967", filas=[["De 1 a 5: las señales", 0.6], ["4:50: todos quietos", 3.2], ["5:00: por la derecha", 5.4]]), sc("trafico", "Todos a la vez", at("dia2"), cambia=1.6, text="5:00 de la mañana")],
+              [sc("trafico", "Todavía por la izquierda", cambia=99), sc("lista", "La noche del cambio", at("dia1", "La"), who="directivo_tv", titulo="3 SEP 1967", filas=[["De 1 a 5: las señales", 0.6], ["4:50: todos quietos", 3.2], ["5:00: por la derecha", 5.4]]), sc("trafico", "Todos a la vez", at("dia2"), cambia=1.6, text="5:00 de la mañana")],
               [L("Lo prepararon durante años. La noche del tres de septiembre de mil novecientos sesenta y siete cambiaron todas las señales.", ["años.", "3", "1967", "señales."], "Lo prepararon durante años. La noche del 3 de septiembre de 1967 cambiaron todas las señales.", title("El día H", "Fuentes: Xataka · Motorpasión", "3 SEP 1967")),
                L("A las cinco menos diez, todos quietos. Se pasaron al otro lado, y a las cinco, a circular.", ["quietos.", "otro", "lado,", "5,"], "A las 5 menos 10, todos quietos. Se pasaron al otro lado, y a las 5, a circular.")]),
         story("hoy", "Europa", [5, 55, 1700], ["se", "gb", "ie"], [pin(STO, "ESTOCOLMO")],

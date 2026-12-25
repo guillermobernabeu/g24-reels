@@ -128,6 +128,20 @@
      "label": "Sale del mar",
      "src": "ANIMACIÓN G24",
      "text": "Julio de 1831"
+    },
+    {
+     "scene": "periodico",
+     "label": "La noticia",
+     "src": "ANIMACIÓN G24",
+     "titulo": "UNA ISLA NUEVA",
+     "sello": "1831",
+     "sello_t": 1.0,
+     "tachar": false,
+     "at": {
+      "line": "sal1",
+      "off": 0.0,
+      "word": "De"
+     }
     }
    ],
    "cast": []
@@ -229,6 +243,16 @@
      "flag": "gb"
     },
     {
+     "scene": "velero",
+     "label": "Llegan más barcos",
+     "src": "ANIMACIÓN G24",
+     "flag": "fr",
+     "at": {
+      "line": "pel2",
+      "off": 0.0
+     }
+    },
+    {
      "scene": "volcan",
      "label": "Cada uno, su bandera",
      "src": "ANIMACIÓN G24",
@@ -241,7 +265,8 @@
      ],
      "at": {
       "line": "pel2",
-      "off": 0.0
+      "off": 0.0,
+      "word": "Cada"
      }
     }
    ],
@@ -327,6 +352,23 @@
      "src": "ANIMACIÓN G24",
      "fase": "hunde",
      "text": "Duró unos 5 meses"
+    },
+    {
+     "scene": "pergamino",
+     "label": "Bajo el agua",
+     "src": "ANIMACIÓN G24",
+     "titulo": "SE BUSCA ISLA",
+     "sub": "A pocos metros de la superficie",
+     "sellos": [
+      {
+       "text": "HUNDIDA",
+       "t": 1.2
+      }
+     ],
+     "at": {
+      "line": "hun2",
+      "off": 0.0
+     }
     }
    ],
    "cast": []

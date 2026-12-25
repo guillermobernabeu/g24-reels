@@ -277,9 +277,22 @@
      "scene": "coplas",
      "label": "Las coplas vuelven a la calle",
      "src": "ANIMACIÓN G24",
-     "text": "Fiestas Típicas Gaditanas",
+     "text": "1948",
      "at": {
       "line": "cad2",
+      "off": 0.0
+     }
+    },
+    {
+     "scene": "periodico",
+     "label": "El nombre permitido",
+     "src": "ANIMACIÓN G24",
+     "titulo": "FIESTAS TÍPICAS",
+     "sello": "GADITANAS",
+     "sello_t": 1.2,
+     "tachar": false,
+     "at": {
+      "line": "cad3",
       "off": 0.0
      }
     }

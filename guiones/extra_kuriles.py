@@ -20,7 +20,7 @@ GUION = {
               [L("En mil novecientos cuarenta y cinco, con Japón ya derrotado, la Unión Soviética ocupó estas islas.", ["1945,", "Japón", "Soviética", "islas."], "En 1945, con Japón ya derrotado, la Unión Soviética ocupó estas islas.", title("La Unión Soviética toma las islas", "Fuentes: nippon.com · Wikipedia", "1945")),
                L("Japón dice que son suyas. Rusia, que las ganó en la guerra.", ["Japón", "suyas.", "Rusia,", "ganó"])]),
         story("ofe", "Islas Kuriles", [146, 44, 4700], ["jp", "ru"], [pin(KUR, "ISLAS KURILES")],
-              [sc("kuriles", "La oferta", dos=True, text="Oferta de 1956")],
+              [sc("kuriles", "La oferta", dos=True, text="Oferta de 1956"), sc("pergamino", "La paz pendiente", at("ofe2"), titulo="TRATADO DE PAZ", sub="Rusia y Japón", flags=["ru", "jp"], sellos=[{"text": "SIN FIRMAR", "t": 1.6}])],
               [L("En mil novecientos cincuenta y seis, Moscú ofreció devolver las dos más pequeñas. Japón quería las cuatro.", ["1956,", "2", "pequeñas.", "Japón", "4."], "En 1956, Moscú ofreció devolver las 2 más pequeñas. Japón quería las 4.", title("Dos islas o cuatro", "Fuentes: Wikipedia · Fundación Sasakawa", "1956")),
                L("Dejaron de estar en guerra, pero el tratado de paz se quedó sin firmar.", ["guerra,", "tratado", "firmar."])]),
         story("hoy", "Rusia y Japón", [120, 50, 1500], ["jp", "ru"], [pin(TOK, "TOKIO"), pin(KUR, "ISLAS KURILES", 0.5)],

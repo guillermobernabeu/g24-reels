@@ -21,7 +21,7 @@ GUION = {
                L("Máscaras, coplas y burlas al que manda no le hacían ninguna gracia.", ["Máscaras,", "burlas", "gracia."])],
               [who(FRA, at("pro1", "Franco"), "Francisco Franco", "Dictador de España", "der", "explica", at("pro2"))]),
         story("cad", "Cádiz", [-5.8, 37.8, 4300], ["es"], [pin(CAD, "CÁDIZ")],
-              [sc("coplas", "A escondidas", solo=True, text="A puerta cerrada"), sc("coplas", "Las coplas vuelven a la calle", at("cad2"), text="Fiestas Típicas Gaditanas")],
+              [sc("coplas", "A escondidas", solo=True, text="A puerta cerrada"), sc("coplas", "Las coplas vuelven a la calle", at("cad2"), text="1948"), sc("periodico", "El nombre permitido", at("cad3"), titulo="FIESTAS TÍPICAS", sello="GADITANAS", sello_t=1.2, tachar=False)],
               [L("En Cádiz siguieron cantando a puerta cerrada.", ["Cádiz", "cantando", "cerrada."], card=title("Todo menos llamarlo carnaval", "Fuente: andalucia.com", "CÁDIZ")),
                L("En mil novecientos cuarenta y ocho les dejaron salir a la calle, con una condición. No podían decir la palabra carnaval.", ["1948", "calle,", "condición.", "carnaval."], "En 1948 les dejaron salir a la calle, con una condición. No podían decir la palabra carnaval."),
                L("Así que lo llamaron Fiestas Típicas Gaditanas. Y colaban las burlas entre líneas.", ["Fiestas", "Típicas", "burlas"])],
