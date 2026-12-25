@@ -372,7 +372,7 @@
      "label": "Lo que contó el documental",
      "src": "ANIMACIÓN G24",
      "a": "franco_mayor",
-     "b": "embajador_duke",
+     "b": "directivo_tv",
      "na": "España",
      "nb": "Las teles",
      "obj": "dolares",
@@ -578,5 +578,6 @@
    "x": 770,
    "gest": "duda"
   }
- ]
+ ],
+ "voz": "lucia"
 }

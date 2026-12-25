@@ -25,7 +25,7 @@ GUION = {
                L("Y ganó al favorito, el inglés Cliff Richard, por un solo punto.", ["ganó", "Cliff", "Richard,", "1"], "Y ganó al favorito, el inglés Cliff Richard, por 1 solo punto.")],
               [who("massiel", at("mas1", "Massiel"), "Massiel", "Cantante", "der", "brazos", at("mas2"))]),
         story("doc", "Madrid", [-3.7, 40.2, 2800], ["es"], [pin(MAD, "MADRID")],
-              [sc("periodico", "El documental de 2008", titulo="¿VOTOS COMPRADOS?", sello="SOSPECHA", tachar=False, sello_t=1.0), sc("pase", "Lo que contó el documental", at("doc1", "Franco"), a="franco_mayor", b="embajador_duke", na="España", nb="Las teles", obj="dolares", fondo="congreso")],
+              [sc("periodico", "El documental de 2008", titulo="¿VOTOS COMPRADOS?", sello="SOSPECHA", tachar=False, sello_t=1.0), sc("pase", "Lo que contó el documental", at("doc1", "Franco"), a="franco_mayor", b="directivo_tv", na="España", nb="Las teles", obj="dolares", fondo="congreso")],
               [L("Cuarenta años después, un documental contó que la tele de Franco había repartido dinero y contratos por Europa.", ["40", "documental", "Franco", "dinero"],
                  "40 años después, un documental contó que la tele de Franco había repartido dinero y contratos por Europa.", title("La sospecha llega 40 años después", "Fuentes: The Irish Times · Wikipedia", "2008"))],
               [who("franco_mayor", at("doc1", "Franco"), "Francisco Franco", "Dictador de España", "der", "duda")]),
