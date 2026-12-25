@@ -999,3 +999,12 @@ CAST.update({
         gafas=glasses(58, 368, 45, 38, "#3a3236"),
         torso=lambda c: suit(c, "#3a3e4a", "#6a3a78", "#f4f2ec"), manga="#3a3e4a"),
 })
+
+CAST.update({
+    "ingeniero_es": dict(       # tecnico de la estacion de Fresnedillas, 1969: camisa blanca, corbata fina, auriculares
+        piel="#ecc09c", cara=(122, 130, 114, 56, 590), ojos=(58, 368, 29, 20, 0.16), cejas=(16, 0, "#2c2220"), nariz=(40, 476, 98), boca=(546, 62),
+        pelo=hair([(312, 414), (298, 318), (308, 226), (366, 164), (450, 146), (536, 164), (594, 226), (604, 318), (590, 414), (576, 316), (552, 262), (470, 232), (400, 246), (342, 268), (326, 318)], "#2c2220", "M368,198 Q450,162 536,200"),
+        gafas=glasses(58, 368, 44, 36, "#2a2830"),
+        delante=mirror(E(304, 384, 28, 44, "#3a3e4a", w=8)) + P("M300,344 Q300,132 450,128 Q600,132 600,344", None, "#3a3e4a", 16) + P("M306,424 Q320,540 398,556", None, "#3a3e4a", 9),
+        torso=lambda c: suit(c, "#f4f2ec", "#22242c", "#f4f2ec"), manga="#f4f2ec"),
+})

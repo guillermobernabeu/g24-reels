@@ -1,0 +1,463 @@
+{
+ "name": "extra_vennbahn",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    7.6,
+    48.8,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Esta vía de tren es de Bélgica, aunque pase por medio de Alemania.",
+     "keys": [
+      "vía",
+      "Bélgica,",
+      "Alemania."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.24,
+      "lat": 50.55,
+      "label": "LA VÍA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "trenraya",
+     "label": "La línea Vennbahn",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "gue",
+   "cam": [
+    7.6,
+    48.8,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "gue1",
+     "text": "Alemania perdió la Primera Guerra Mundial, y Bélgica pidió esta línea de tren.",
+     "keys": [
+      "Alemania",
+      "perdió",
+      "Bélgica",
+      "tren."
+     ]
+    },
+    {
+     "id": "gue2",
+     "text": "Le dieron la vía y las estaciones. Pero las casas de alrededor siguieron siendo alemanas.",
+     "keys": [
+      "vía",
+      "estaciones.",
+      "casas",
+      "alemanas."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BÉLGICA",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.24,
+      "lat": 50.55,
+      "label": "LA VÍA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1919",
+      "headline": "Una vía como premio",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "gue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El tratado de Versalles",
+     "src": "ANIMACIÓN G24",
+     "titulo": "VERSALLES",
+     "sub": "La vía, para Bélgica",
+     "flags": [
+      "be",
+      "de"
+     ],
+     "sellos": [
+      {
+       "text": "FIRMADO",
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "scene": "trenraya",
+     "label": "Solo la vía",
+     "src": "ANIMACIÓN G24",
+     "at": {
+      "line": "gue2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "tro",
+   "cam": [
+    7.6,
+    48.8,
+    3700
+   ],
+   "lines": [
+    {
+     "id": "tro1",
+     "text": "¿Qué pasó? Que varios trozos de Alemania se quedaron al otro lado, sueltos. Todavía quedan cinco.",
+     "keys": [
+      "trozos",
+      "Alemania",
+      "sueltos.",
+      "5."
+     ],
+     "caption": "¿Qué pasó? Que varios trozos de Alemania se quedaron al otro lado, sueltos. Todavía quedan 5."
+    }
+   ],
+   "elements": {
+    "pill": "ALEMANIA",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.24,
+      "lat": 50.55,
+      "label": "LA VÍA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "QUEDAN 5",
+      "headline": "Cinco trozos sueltos",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "tro1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "trenraya",
+     "label": "Trozos sueltos",
+     "src": "ANIMACIÓN G24",
+     "trozos": true,
+     "text": "Alemania, rodeada de Bélgica"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "bic",
+   "cam": [
+    7.6,
+    48.8,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "bic1",
+     "text": "Ya no pasan trenes. Es un carril bici, y el asfalto sigue siendo belga.",
+     "keys": [
+      "trenes.",
+      "bici,",
+      "asfalto",
+      "belga."
+     ]
+    },
+    {
+     "id": "bic2",
+     "text": "Puedes pedalear ciento veinticinco kilómetros, y cruzar tres países.",
+     "keys": [
+      "125",
+      "kilómetros,",
+      "3",
+      "países."
+     ],
+     "caption": "Puedes pedalear 125 kilómetros, y cruzar 3 países."
+    }
+   ],
+   "elements": {
+    "pill": "BÉLGICA",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.24,
+      "lat": 50.55,
+      "label": "LA VÍA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Un carril bici belga",
+      "note5": "Fuente: Atlas Obscura",
+      "at": {
+       "line": "bic1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "trenraya",
+     "label": "Hoy, un carril bici",
+     "src": "ANIMACIÓN G24",
+     "bici": true
+    },
+    {
+     "scene": "lista",
+     "label": "Una ruta, tres países",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "LA RUTA",
+     "filas": [
+      [
+       "Alemania",
+       0.3
+      ],
+      [
+       "Bélgica",
+       0.9
+      ],
+      [
+       "Luxemburgo",
+       1.5
+      ],
+      [
+       "125 kilómetros",
+       2.1
+      ]
+     ],
+     "at": {
+      "line": "bic2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    7.6,
+    48.8,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Harías esta ruta? Te leo en comentarios.",
+     "keys": [
+      "ruta?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BÉLGICA",
+    "countries": [
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.24,
+      "lat": 50.55,
+      "label": "LA VÍA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La harías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "trenraya",
+     "label": "¿Te animas?",
+     "src": "ANIMACIÓN G24",
+     "bici": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚂 Esta vía de tren es de Bélgica, aunque pase por medio de Alemania.\n\n• Tras la Primera Guerra Mundial, el tratado de Versalles le dio a Bélgica la línea Vennbahn: la vía y las estaciones\n• Varios trozos de Alemania quedaron sueltos al otro lado. Hoy quedan cinco\n• Ya no hay trenes: es un carril bici de unos 125 km que cruza Alemania, Bélgica y Luxemburgo\n\n¿Harías esta ruta? 👇\n\nFuentes: Wikipedia, Atlas Obscura. Caricaturas y animaciones: G24.\n#belgica #alemania #fronteras #bici #g24",
+ "cover_text": [
+  "BÉLGICA Y ALEMANIA",
+  "UNA VÍA DE TREN",
+  "PARTE UN PAÍS"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

@@ -402,6 +402,31 @@
      "sello": "1923",
      "sello_t": 1.8,
      "tachar": false
+    },
+    {
+     "scene": "lista",
+     "label": "Hoy",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "PARA TURISTAS",
+     "filas": [
+      [
+       "Pasaporte",
+       0.3
+      ],
+      [
+       "Vino",
+       0.9
+      ],
+      [
+       "Y la historia",
+       1.5
+      ]
+     ],
+     "at": {
+      "line": "fin2",
+      "off": 0.0
+     }
     }
    ],
    "cast": []
@@ -491,5 +516,6 @@
    "x": 540,
    "gest": "brazos"
   }
- ]
+ ],
+ "voz": "lucia"
 }

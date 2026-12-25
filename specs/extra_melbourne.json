@@ -1,0 +1,505 @@
+{
+ "name": "extra_melbourne",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    134,
+    -28,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En estos Juegos Olímpicos faltaba España. Franco no quiso ir.",
+     "keys": [
+      "Juegos",
+      "faltaba",
+      "España.",
+      "Franco"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 144.96,
+      "lat": -37.81,
+      "label": "MELBOURNE",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "desfile",
+     "label": "Melbourne, 1956",
+     "src": "ANIMACIÓN G24",
+     "falta": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hun",
+   "cam": [
+    14,
+    45.6,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "hun1",
+     "text": "Unas semanas antes, la Unión Soviética había metido los tanques en Hungría.",
+     "keys": [
+      "Soviética",
+      "tanques",
+      "Hungría."
+     ]
+    },
+    {
+     "id": "hun2",
+     "text": "Y Franco dijo que con los soviéticos no competía.",
+     "keys": [
+      "Franco",
+      "soviéticos",
+      "no"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "HUNGRÍA",
+    "countries": [
+     {
+      "code": "HU",
+      "flag": "hu",
+      "at": 0.5
+     },
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 19.04,
+      "lat": 47.5,
+      "label": "BUDAPEST",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "NOVIEMBRE 1956",
+      "headline": "Tanques en Budapest",
+      "note5": "Fuente: Claro Sports",
+      "at": {
+       "line": "hun1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Noviembre de 1956",
+     "src": "ANIMACIÓN G24",
+     "titulo": "TANQUES EN HUNGRÍA",
+     "sello": "URSS",
+     "sello_t": 1.6,
+     "tachar": false
+    },
+    {
+     "scene": "atril",
+     "label": "Francisco Franco",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "at": {
+      "line": "hun2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "otr",
+   "cam": [
+    4,
+    44,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "otr1",
+     "text": "No fue el único. Países Bajos y Suiza tampoco fueron, por lo mismo.",
+     "keys": [
+      "único.",
+      "Países",
+      "Bajos",
+      "Suiza"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "EUROPA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "NL",
+      "flag": "nl",
+      "at": 0.75
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL BOICOT",
+      "headline": "No fueron los únicos",
+      "note5": "Fuentes: Wikipedia · Diario Libre",
+      "at": {
+       "line": "otr1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Los que no fueron",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "TAMPOCO FUERON",
+     "filas": [
+      [
+       "Países Bajos",
+       0.4
+      ],
+      [
+       "Suiza",
+       1.2
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "dud",
+   "cam": [
+    -3.7,
+    39.4,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "dud1",
+     "text": "Pero hay quien lo discute. Un año antes, el régimen ya decía que Australia quedaba muy lejos.",
+     "keys": [
+      "discute.",
+      "año",
+      "antes,",
+      "lejos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1955",
+      "headline": "¿O era la distancia?",
+      "note5": "Fuente: Nació Digital",
+      "at": {
+       "line": "dud1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Un año antes",
+     "src": "ANIMACIÓN G24",
+     "titulo": "¿IR A AUSTRALIA?",
+     "sub": "Lejos y en malas fechas",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "1955",
+       "t": 1.4
+      }
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cab",
+   "cam": [
+    12,
+    54,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "cab1",
+     "text": "Y un detalle: España sí compitió, a caballo. Esas pruebas se hicieron en Suecia, por la cuarentena de los animales.",
+     "keys": [
+      "sí",
+      "caballo.",
+      "Suecia,",
+      "cuarentena"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SUECIA",
+    "countries": [
+     {
+      "code": "SE",
+      "flag": "se",
+      "at": 0.5
+     },
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 18.07,
+      "lat": 59.33,
+      "label": "ESTOCOLMO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ESTOCOLMO",
+      "headline": "Seis jinetes, en Suecia",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "cab1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "desfile",
+     "label": "Estocolmo, junio de 1956",
+     "src": "ANIMACIÓN G24",
+     "text": "Seis jinetes españoles"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    134,
+    -28,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Hay que mezclar deporte y política? Te leo en comentarios.",
+     "keys": [
+      "deporte",
+      "política?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "AUSTRALIA",
+    "countries": [
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 144.96,
+      "lat": -37.81,
+      "label": "MELBOURNE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Deporte y política?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.95
+   ],
+   "media": [
+    {
+     "scene": "desfile",
+     "label": "¿Deporte y política?",
+     "src": "ANIMACIÓN G24",
+     "falta": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏅 En estos Juegos Olímpicos faltaba España. Franco no quiso ir.\n\n• Melbourne, 1956: España renunció tras la invasión soviética de Hungría, como Países Bajos y Suiza\n• Hay quien lo discute: en 1955 el régimen ya hablaba de la distancia y las fechas\n• Y sí hubo españoles: seis jinetes compitieron en Estocolmo, donde se hizo la hípica por la cuarentena de los caballos\n\n¿Hay que mezclar deporte y política? 👇\n\nFuentes: Wikipedia, Nació Digital, Claro Sports. Caricaturas y animaciones: G24.\n#juegosolimpicos #melbourne1956 #franco #historia #g24",
+ "cover_text": [
+  "1956: LOS JUEGOS",
+  "ESPAÑA NO FUE",
+  "POR LA URSS"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_mayor",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

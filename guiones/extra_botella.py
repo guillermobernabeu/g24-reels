@@ -24,7 +24,7 @@ GUION = {
               [L("Los pueblos del hueco se quedaron aislados. Así que se declararon Estado libre del Cuello de Botella.", ["aislados.", "Estado", "libre", "Cuello", "Botella."], card=title("El Cuello de Botella", "Fuente: Sonntagsblatt", "ENERO 1919")),
                L("Tenían capital y billetes propios. Y vivían, en buena parte, del contrabando de vino.", ["capital", "billetes", "contrabando", "vino."], card=title("Billetes y contrabando", "Fuentes: Wikipedia · Sonntagsblatt", "LORCH"))]),
         story("fin", "Lorch", [8.8, 49, 3400], ["de"], [pin(LOR, "LORCH")],
-              [sc("periodico", "Febrero de 1923", titulo="SE ACABÓ EL PAÍS", sello="1923", sello_t=1.8, tachar=False)],
+              [sc("periodico", "Febrero de 1923", titulo="SE ACABÓ EL PAÍS", sello="1923", sello_t=1.8, tachar=False), sc("lista", "Hoy", at("fin2"), who="conductora", titulo="PARA TURISTAS", filas=[["Pasaporte", .3], ["Vino", .9], ["Y la historia", 1.5]])],
               [L("Duró cuatro años, hasta que entraron los franceses en mil novecientos veintitrés.", ["4", "años,", "franceses", "1923."], "Duró 4 años, hasta que entraron los franceses en 1923.", card=title("Duró cuatro años", "Fuente: Wikipedia", "1919 – 1923")),
                L("Hoy la zona lo usa para atraer turistas, con pasaporte y todo.", ["turistas,", "pasaporte"], card=title("Hoy es un reclamo turístico", "Fuente: Sonntagsblatt", "HOY"))]),
         story("q", "Lorch", [9.5, 49, 2700], ["de"], [pin(LOR, "LORCH")],

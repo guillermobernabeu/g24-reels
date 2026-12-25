@@ -1,0 +1,511 @@
+{
+ "name": "extra_luna",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    39.6,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Cuando el hombre llegó a la Luna, un pueblo de Madrid se enteró antes que Houston.",
+     "keys": [
+      "Luna,",
+      "pueblo",
+      "Madrid",
+      "Houston."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.17,
+      "lat": 40.49,
+      "label": "FRESNEDILLAS",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "antena",
+     "label": "Fresnedillas, 1969",
+     "src": "ANIMACIÓN G24",
+     "who": "ingeniero_es"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ant",
+   "cam": [
+    -3.8,
+    39.4,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "ant1",
+     "text": "Se llama Fresnedillas de la Oliva. Allí la NASA puso una antena gigante, en plena dictadura.",
+     "keys": [
+      "Fresnedillas",
+      "NASA",
+      "antena",
+      "dictadura."
+     ]
+    },
+    {
+     "id": "ant2",
+     "text": "Había tres en el mundo: California, Australia y Madrid. Así, siempre había una mirando a la Luna.",
+     "keys": [
+      "3",
+      "California,",
+      "Australia",
+      "Madrid."
+     ],
+     "caption": "Había 3 en el mundo: California, Australia y Madrid. Así, siempre había una mirando a la Luna."
+    }
+   ],
+   "elements": {
+    "pill": "FRESNEDILLAS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.17,
+      "lat": 40.49,
+      "label": "FRESNEDILLAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 1967",
+      "headline": "Una antena en la sierra",
+      "note5": "Fuentes: SINC · El Independiente",
+      "at": {
+       "line": "ant1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "antena",
+     "label": "La estación del Apolo",
+     "src": "ANIMACIÓN G24",
+     "text": "26 metros de antena"
+    },
+    {
+     "scene": "lista",
+     "label": "Las tres antenas",
+     "src": "ANIMACIÓN G24",
+     "who": "ingeniero_es",
+     "titulo": "EL APOLO",
+     "filas": [
+      [
+       "California",
+       0.4
+      ],
+      [
+       "Australia",
+       1.1
+      ],
+      [
+       "Madrid",
+       1.8
+      ]
+     ],
+     "at": {
+      "line": "ant2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ate",
+   "cam": [
+    -3.8,
+    39.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "ate1",
+     "text": "El veinte de julio de mil novecientos sesenta y nueve, Armstrong dijo: el águila ha aterrizado.",
+     "keys": [
+      "20",
+      "1969,",
+      "Armstrong",
+      "águila"
+     ],
+     "caption": "El 20 de julio de 1969, Armstrong dijo: el águila ha aterrizado."
+    },
+    {
+     "id": "ate2",
+     "text": "La voz entró por Madrid, y de ahí siguió hasta Houston.",
+     "keys": [
+      "voz",
+      "Madrid,",
+      "Houston."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LA LUNA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.17,
+      "lat": 40.49,
+      "label": "FRESNEDILLAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "20 JUL 1969",
+      "headline": "«El águila ha aterrizado»",
+      "note5": "Fuente: BBC Mundo",
+      "at": {
+       "line": "ate1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "luna",
+     "label": "20 de julio de 1969",
+     "src": "ANIMACIÓN G24",
+     "frase": "El águila ha\naterrizado"
+    },
+    {
+     "scene": "antena",
+     "label": "La señal llega a Madrid",
+     "src": "ANIMACIÓN G24",
+     "who": "ingeniero_es",
+     "at": {
+      "line": "ate2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "med",
+   "cam": [
+    -20,
+    41,
+    1100
+   ],
+   "lines": [
+    {
+     "id": "med1",
+     "text": "Un ingeniero que estaba allí cuenta que lo oyó medio segundo antes que ellos.",
+     "keys": [
+      "ingeniero",
+      "medio",
+      "segundo",
+      "antes"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.17,
+      "lat": 40.49,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": -95.37,
+      "lat": 29.76,
+      "label": "HOUSTON",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CARLOS GONZÁLEZ",
+      "headline": "Medio segundo de ventaja",
+      "note5": "Fuente: BBC Mundo",
+      "at": {
+       "line": "med1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Medio segundo",
+     "src": "ANIMACIÓN G24",
+     "a": "ingeniero_es",
+     "b": "chulapo",
+     "na": "El ingeniero",
+     "nb": "El vecino"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    -3.8,
+    39.4,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Hoy el pueblo tiene un museo de la Luna.",
+     "keys": [
+      "pueblo",
+      "museo",
+      "Luna."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "FRESNEDILLAS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.17,
+      "lat": 40.49,
+      "label": "FRESNEDILLAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Un museo de la Luna",
+      "note5": "Fuente: Atlas Obscura",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "antena",
+     "label": "Hoy hay un museo",
+     "src": "ANIMACIÓN G24",
+     "text": "Hoy hay un museo lunar"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    39.6,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Alguien de tu familia lo vio en directo? Te leo en comentarios.",
+     "keys": [
+      "familia",
+      "directo?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.17,
+      "lat": 40.49,
+      "label": "FRESNEDILLAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Quién lo vio en tu casa?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "luna",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🌕 Cuando el hombre llegó a la Luna, un pueblo de Madrid se enteró antes que Houston.\n\n• Fresnedillas de la Oliva tenía una de las tres grandes antenas del programa Apolo, junto con California y Australia\n• El 20 de julio de 1969, la voz de Armstrong llegó por allí camino de Houston\n• El ingeniero Carlos González cuenta que la oyó medio segundo antes\n• Hoy el pueblo tiene un museo lunar\n\n¿Alguien de tu familia lo vio en directo? 👇\n\nFuentes: BBC Mundo, El Independiente, Agencia SINC, Atlas Obscura. Caricaturas y animaciones: G24.\n#apolo11 #luna #madrid #nasa #g24",
+ "cover_text": [
+  "MADRID, 1969",
+  "OYERON LA LUNA",
+  "ANTES QUE HOUSTON"
+ ],
+ "cover_cast": [
+  {
+   "who": "ingeniero_es",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}
