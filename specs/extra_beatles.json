@@ -1,0 +1,550 @@
+{
+ "name": "extra_beatles",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3,
+    43,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "La dictadura de Franco no quería que los Beatles tocaran en España.",
+     "keys": [
+      "dictadura",
+      "Franco",
+      "Beatles",
+      "España."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "concierto",
+     "label": "Madrid, 2 de julio de 1965",
+     "src": "ANIMACIÓN G24",
+     "cast": [
+      "john_lennon",
+      "paul_mccartney",
+      "george_harrison",
+      "ringo_starr"
+     ],
+     "lleno": 0.5
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "per",
+   "cam": [
+    -3,
+    45,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "per1",
+     "text": "El Ministerio de la Gobernación se negó a dar el permiso.",
+     "keys": [
+      "Ministerio",
+      "negó",
+      "permiso."
+     ]
+    },
+    {
+     "id": "per2",
+     "text": "Hasta que se supo que la reina de Inglaterra los iba a condecorar. Y entonces, cedió.",
+     "keys": [
+      "reina",
+      "Inglaterra",
+      "condecorar.",
+      "cedió."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LONDRES",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.13,
+      "lat": 51.5,
+      "label": "LONDRES",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1965",
+      "headline": "El concierto que no querían",
+      "note5": "Fuente: Wikipedia, gira europea de 1965",
+      "at": {
+       "line": "per1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El permiso",
+     "src": "ANIMACIÓN G24",
+     "titulo": "CONCIERTO",
+     "sub": "Madrid, julio de 1965",
+     "flags": [
+      "es",
+      "gb"
+     ],
+     "sellos": [
+      {
+       "text": "DENEGADO",
+       "t": 1.6
+      }
+     ]
+    },
+    {
+     "scene": "atril",
+     "label": "La medalla",
+     "src": "ANIMACIÓN G24",
+     "who": "paul_mccartney",
+     "fondo": "gb",
+     "at": {
+      "line": "per2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "franco_mayor",
+     "at": {
+      "line": "per1",
+      "off": 0.0
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Francisco Franco",
+     "role": "Dictador de España"
+    }
+   ]
+  },
+  {
+   "id": "con",
+   "cam": [
+    -3.5,
+    39.6,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "con1",
+     "text": "El dos de julio de mil novecientos sesenta y cinco tocaron en la plaza de toros de Las Ventas, en Madrid.",
+     "keys": [
+      "2",
+      "julio",
+      "1965",
+      "toros",
+      "Ventas,",
+      "Madrid."
+     ],
+     "caption": "El 2 de julio de 1965 tocaron en la plaza de toros de Las Ventas, en Madrid."
+    },
+    {
+     "id": "con2",
+     "text": "Había policía por todas partes y la plaza se quedó a medias.",
+     "keys": [
+      "policía",
+      "medias."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "LAS VENTAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2 JUL 1965",
+      "headline": "Los Beatles, en una plaza de toros",
+      "note5": "Fuentes: The Beatles Bible · ¡Hola!",
+      "at": {
+       "line": "con1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "concierto",
+     "label": "Plaza de Las Ventas",
+     "src": "ANIMACIÓN G24",
+     "cast": [
+      "john_lennon",
+      "paul_mccartney",
+      "george_harrison",
+      "ringo_starr"
+     ],
+     "lleno": 0.5,
+     "text": "Media plaza vacía"
+    },
+    {
+     "scene": "lista",
+     "label": "Aquella noche",
+     "src": "ANIMACIÓN G24",
+     "who": "guardia_civil",
+     "titulo": "LAS VENTAS",
+     "filas": [
+      [
+       "Mucha policía",
+       0.4
+      ],
+      [
+       "Media entrada",
+       1.7
+      ]
+     ],
+     "at": {
+      "line": "con2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "nod",
+   "cam": [
+    -2,
+    39.8,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "nod1",
+     "text": "El noticiario del régimen dijo que pasaron sin demasiada pena ni demasiada gloria.",
+     "keys": [
+      "noticiario",
+      "régimen",
+      "pena",
+      "gloria."
+     ]
+    },
+    {
+     "id": "nod2",
+     "text": "Al día siguiente tocaron en Barcelona, y allí hubo mucho más público.",
+     "keys": [
+      "Barcelona,",
+      "más",
+      "público."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUL 1965",
+      "headline": "Así lo contó el NO-DO",
+      "note5": "Fuentes: El Café de la Historia · ¡Hola!",
+      "at": {
+       "line": "nod1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "El noticiario del régimen",
+     "src": "ANIMACIÓN G24",
+     "titulo": "NO-DO",
+     "sub": "1965"
+    },
+    {
+     "scene": "cine",
+     "label": "Lo que se vio en el cine",
+     "src": "ANIMACIÓN G24",
+     "peli": {
+      "scene": "concierto",
+      "cast": [
+       "john_lennon",
+       "paul_mccartney",
+       "george_harrison",
+       "ringo_starr"
+      ],
+      "lleno": 0.25
+     },
+     "text": "Sin pena ni gloria",
+     "at": {
+      "line": "nod1",
+      "off": 0.0,
+      "word": "sin"
+     }
+    },
+    {
+     "scene": "concierto",
+     "label": "Barcelona, 3 de julio",
+     "src": "ANIMACIÓN G24",
+     "cast": [
+      "john_lennon",
+      "paul_mccartney",
+      "george_harrison",
+      "ringo_starr"
+     ],
+     "lleno": 1,
+     "text": "La Monumental",
+     "at": {
+      "line": "nod2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3,
+    42,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "Nunca más volvieron a tocar juntos en España. ¿Conoces a alguien que estuvo allí? Te leo en comentarios.",
+     "keys": [
+      "Nunca",
+      "juntos",
+      "España.",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.3
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Conoces a alguien que estuvo?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.95
+   ],
+   "media": [
+    {
+     "scene": "concierto",
+     "label": "España, 1965",
+     "src": "ANIMACIÓN G24",
+     "cast": [
+      "john_lennon",
+      "paul_mccartney",
+      "george_harrison",
+      "ringo_starr"
+     ],
+     "lleno": 1
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎸 La dictadura de Franco no quería que los Beatles tocaran en España.\n\n• El Ministerio de la Gobernación les negó el permiso y cedió al saberse que la reina de Inglaterra los iba a condecorar\n• 2 de julio de 1965: Las Ventas, con mucha policía y media entrada\n• 3 de julio: Barcelona, con mucho más público\n• Según el NO-DO, pasaron «sin demasiada pena ni demasiada gloria»\n\n¿Conoces a alguien que estuvo allí? 👇\n\nFuentes: Wikipedia, The Beatles Bible, ¡Hola!, El Café de la Historia. Caricaturas y animaciones: G24.\n#beatles #franco #historia #musica #g24",
+ "cover_text": [
+  "ESPAÑA, 1965",
+  "LOS BEATLES",
+  "CONTRA FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_mayor",
+   "x": 300,
+   "gest": "explica"
+  },
+  {
+   "who": "paul_mccartney",
+   "x": 780,
+   "gest": "brazos"
+  }
+ ]
+}

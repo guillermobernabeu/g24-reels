@@ -1,0 +1,452 @@
+{
+ "name": "extra_nodo",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Durante más de treinta años, ir al cine en España era ver a Franco antes de la película.",
+     "keys": [
+      "30",
+      "años,",
+      "cine",
+      "España",
+      "Franco",
+      "película."
+     ],
+     "caption": "Durante más de 30 años, ir al cine en España era ver a Franco antes de la película."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "Un cine en España",
+     "src": "ANIMACIÓN G24",
+     "titulo": "NO-DO",
+     "sub": "Noticiario"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "obl",
+   "cam": [
+    -3.7,
+    39.4,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "obl1",
+     "text": "Se llamaba NODO, empezó en mil novecientos cuarenta y tres y era obligatorio en todos los cines.",
+     "keys": [
+      "NO-DO,",
+      "1943",
+      "obligatorio",
+      "cines."
+     ],
+     "caption": "Se llamaba NO-DO, empezó en 1943 y era obligatorio en todos los cines."
+    },
+    {
+     "id": "obl2",
+     "text": "No se podía proyectar ningún otro noticiario.",
+     "keys": [
+      "ningún",
+      "otro",
+      "noticiario."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1943",
+      "headline": "Obligatorio en todos los cines",
+      "note5": "Fuentes: Filmhistoria · Univ. Complutense",
+      "at": {
+       "line": "obl1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "4 de enero de 1943",
+     "src": "ANIMACIÓN G24",
+     "titulo": "NO-DO",
+     "sub": "Primera proyección"
+    },
+    {
+     "scene": "pergamino",
+     "label": "Los demás, prohibidos",
+     "src": "ANIMACIÓN G24",
+     "titulo": "OTROS NOTICIARIOS",
+     "sub": "Cines de España",
+     "flags": [
+      "es",
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "PROHIBIDO",
+       "t": 1.4
+      }
+     ],
+     "at": {
+      "line": "obl2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fra",
+   "cam": [
+    -3.7,
+    39.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "fra1",
+     "text": "Franco salía, de media, en veintisiete noticias al año.",
+     "keys": [
+      "Franco",
+      "27",
+      "noticias",
+      "año."
+     ],
+     "caption": "Franco salía, de media, en 27 noticias al año."
+    },
+    {
+     "id": "fra2",
+     "text": "Sobre todo inaugurando obras. Por eso lo recordamos con tantos pantanos.",
+     "keys": [
+      "inaugurando",
+      "obras.",
+      "pantanos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1943 – 1975",
+      "headline": "Franco, el protagonista",
+      "note5": "Fuente: Wikipedia, NO-DO",
+      "at": {
+       "line": "fra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "El protagonista",
+     "src": "ANIMACIÓN G24",
+     "peli": {
+      "scene": "atril",
+      "who": "franco_mayor",
+      "fondo": "es"
+     },
+     "text": "Unas 27 noticias al año"
+    },
+    {
+     "scene": "presa",
+     "label": "Pantanos y más pantanos",
+     "src": "ANIMACIÓN G24",
+     "at": {
+      "line": "fra2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3.7,
+    39.4,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Dejó de ser obligatorio en los años setenta, y en mil novecientos ochenta y uno se acabó.",
+     "keys": [
+      "obligatorio",
+      "70,",
+      "1981",
+      "acabó."
+     ],
+     "caption": "Dejó de ser obligatorio en los años 70, y en 1981 se acabó."
+    },
+    {
+     "id": "fin2",
+     "text": "Hoy puedes verlo entero en la web de Televisión Española.",
+     "keys": [
+      "entero",
+      "web",
+      "Televisión"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1981",
+      "headline": "El fin del NO-DO",
+      "note5": "Fuentes: Filmhistoria · RTVE",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "Las últimas noticias",
+     "src": "ANIMACIÓN G24",
+     "titulo": "FIN",
+     "sub": "1981"
+    },
+    {
+     "scene": "cine",
+     "label": "Hoy, en internet",
+     "src": "ANIMACIÓN G24",
+     "titulo": "RTVE.ES",
+     "sub": "Todo el archivo",
+     "at": {
+      "line": "fin2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    39.6,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Alguien de tu familia lo recuerda? Te leo en comentarios.",
+     "keys": [
+      "familia",
+      "recuerda?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Quién lo recuerda en tu casa?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "¿Quién lo vio?",
+     "src": "ANIMACIÓN G24",
+     "titulo": "NO-DO",
+     "sub": "Noticiario"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎬 Durante más de 30 años, ir al cine en España era ver a Franco antes de la película.\n\n• El NO-DO empezó en 1943 y era obligatorio en todos los cines\n• No se podía proyectar ningún otro noticiario\n• Franco salía de media en 27 noticias al año, sobre todo inaugurando obras\n• Se acabó en 1981, y hoy está entero en la web de RTVE\n\n¿Alguien de tu familia lo recuerda? 👇\n\nFuentes: Filmhistoria (Universidad de Barcelona), Universidad Complutense, Wikipedia, RTVE. Caricaturas y animaciones: G24.\n#nodo #franco #historiadeespaña #cine #g24",
+ "cover_text": [
+  "ESPAÑA, 1943",
+  "NOTICIAS",
+  "OBLIGATORIAS EN EL CINE"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_mayor",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

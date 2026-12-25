@@ -1,0 +1,430 @@
+{
+ "name": "extra_metro",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    39.6,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El metro de Madrid circula al revés que los coches: por la izquierda.",
+     "keys": [
+      "metro",
+      "Madrid",
+      "revés",
+      "izquierda."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "metro",
+     "label": "Metro de Madrid",
+     "src": "ANIMACIÓN G24",
+     "lado": "izq"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ori",
+   "cam": [
+    -3.7,
+    39.4,
+    3300
+   ],
+   "lines": [
+    {
+     "id": "ori1",
+     "text": "Cuando se inauguró, en mil novecientos diecinueve, aquello era lo normal.",
+     "keys": [
+      "inauguró,",
+      "1919,",
+      "normal."
+     ],
+     "caption": "Cuando se inauguró, en 1919, aquello era lo normal."
+    },
+    {
+     "id": "ori2",
+     "text": "En Madrid, los coches y los carros también iban por la izquierda.",
+     "keys": [
+      "coches",
+      "carros",
+      "izquierda."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1919",
+      "headline": "El metro nació así",
+      "note5": "Fuentes: The Objective · Vozpópuli",
+      "at": {
+       "line": "ori1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "metro",
+     "label": "17 de octubre de 1919",
+     "src": "ANIMACIÓN G24",
+     "lado": "izq",
+     "text": "Se inaugura el metro"
+    },
+    {
+     "scene": "calle20",
+     "label": "Madrid, 1919",
+     "src": "ANIMACIÓN G24",
+     "text": "Todos por la izquierda",
+     "at": {
+      "line": "ori2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "chulapo",
+     "at": {
+      "line": "ori2",
+      "off": 0.0
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Un madrileño",
+     "role": "Año 1919"
+    }
+   ]
+  },
+  {
+   "id": "cam",
+   "cam": [
+    -3.7,
+    39.4,
+    3500
+   ],
+   "lines": [
+    {
+     "id": "cam1",
+     "text": "En mil novecientos veinticuatro, la ciudad mandó a todos los vehículos a la derecha.",
+     "keys": [
+      "1924,",
+      "vehículos",
+      "derecha."
+     ],
+     "caption": "En 1924, la ciudad mandó a todos los vehículos a la derecha."
+    },
+    {
+     "id": "cam2",
+     "text": "Pero el metro ya estaba construido, y cambiar las vías y las señales era muy caro. Así que se quedó como estaba.",
+     "keys": [
+      "metro",
+      "vías",
+      "señales",
+      "caro.",
+      "quedó"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1924",
+      "headline": "La ciudad cambia de lado",
+      "note5": "Fuentes: Autofácil · The Objective",
+      "at": {
+       "line": "cam1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "calle20",
+     "label": "Madrid, 1924",
+     "src": "ANIMACIÓN G24",
+     "cambia": 2.6
+    },
+    {
+     "scene": "metro",
+     "label": "Bajo tierra, igual",
+     "src": "ANIMACIÓN G24",
+     "lado": "izq",
+     "text": "El metro no cambia",
+     "at": {
+      "line": "cam2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    -3.2,
+    39.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Más de cien años después, los trenes siguen por la izquierda, y arriba los coches van por la derecha.",
+     "keys": [
+      "100",
+      "años",
+      "izquierda,",
+      "derecha."
+     ],
+     "caption": "Más de 100 años después, los trenes siguen por la izquierda, y arriba los coches van por la derecha."
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Un siglo por la izquierda",
+      "note5": "Fuente: Wikipedia, Metro de Madrid",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "metro",
+     "label": "Hoy",
+     "src": "ANIMACIÓN G24",
+     "lado": "izq",
+     "text": "Más de 100 años después"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    39.6,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te habías dado cuenta? Te leo en comentarios.",
+     "keys": [
+      "cuenta?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te habías dado cuenta?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "metro",
+     "label": "¿Te habías fijado?",
+     "src": "ANIMACIÓN G24",
+     "lado": "izq"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚇 El metro de Madrid circula por la izquierda, al revés que los coches. ¿Por qué?\n\n• Se inauguró en 1919, cuando en Madrid todos iban por la izquierda\n• En 1924 los vehículos pasaron a la derecha\n• Cambiar las vías y las señales del metro era muy caro, así que se quedó como estaba\n\n¿Te habías dado cuenta? 👇\n\nFuentes: The Objective, Vozpópuli, Autofácil, Wikipedia. Caricaturas y animaciones: G24.\n#metromadrid #madrid #curiosidades #historia #g24",
+ "cover_text": [
+  "METRO DE MADRID",
+  "AL REVÉS",
+  "POR QUÉ VA POR LA IZQUIERDA"
+ ],
+ "cover_cast": [
+  {
+   "who": "chulapo",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}
