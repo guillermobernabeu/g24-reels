@@ -1,0 +1,473 @@
+{
+ "name": "extra_pueblos",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -4.5,
+    38.6,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Hay trescientos pueblos en España que no existían antes de Franco. Los construyó desde cero.",
+     "keys": [
+      "300",
+      "pueblos",
+      "Franco.",
+      "cero."
+     ],
+     "caption": "Hay 300 pueblos en España que no existían antes de Franco. Los construyó desde cero."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "pueblo",
+     "label": "Un pueblo nuevo",
+     "src": "ANIMACIÓN G24",
+     "text": "Unos 300 pueblos"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "don",
+   "cam": [
+    -5,
+    37.8,
+    3100
+   ],
+   "lines": [
+    {
+     "id": "don1",
+     "text": "La mitad están en Andalucía y Extremadura. Casas blancas, plaza e iglesia.",
+     "keys": [
+      "Andalucía",
+      "Extremadura.",
+      "iglesia."
+     ]
+    },
+    {
+     "id": "don2",
+     "text": "Algunos vecinos venían de pueblos que habían quedado debajo de un pantano.",
+     "keys": [
+      "vecinos",
+      "debajo",
+      "pantano."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ANDALUCÍA Y EXTREMADURA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.98,
+      "lat": 37.39,
+      "label": "ANDALUCÍA",
+      "at": 0.1
+     },
+     {
+      "lon": -6.35,
+      "lat": 39.0,
+      "label": "EXTREMADURA",
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1940 – 1970",
+      "headline": "La mitad, en el sur",
+      "note5": "Fuentes: Xataka · Wikipedia",
+      "at": {
+       "line": "don1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pueblo",
+     "label": "Todos parecidos",
+     "src": "ANIMACIÓN G24",
+     "cartel": "PUEBLO NUEVO"
+    },
+    {
+     "scene": "presa",
+     "label": "Bajo el agua",
+     "src": "ANIMACIÓN G24",
+     "at": {
+      "line": "don2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "franco_mayor",
+     "at": {
+      "line": "don1",
+      "off": 0.0,
+      "word": "Casas"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Francisco Franco",
+     "role": "Dictador de España",
+     "until": {
+      "line": "don2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "tra",
+   "cam": [
+    -4.5,
+    38.4,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "tra1",
+     "text": "A cada familia le daban casa y tierras, pero tenía que pagarlas durante años.",
+     "keys": [
+      "casa",
+      "tierras,",
+      "pagarlas",
+      "años."
+     ]
+    },
+    {
+     "id": "tra2",
+     "text": "Al principio le decían qué plantar y se quedaban con parte de la cosecha.",
+     "keys": [
+      "plantar",
+      "parte",
+      "cosecha."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LOS COLONOS",
+      "headline": "Casa y tierras, a plazos",
+      "note5": "Fuentes: Xataka · Wikipedia",
+      "at": {
+       "line": "tra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "El trato",
+     "src": "ANIMACIÓN G24",
+     "who": "pescador",
+     "titulo": "LE DABAN",
+     "filas": [
+      [
+       "Una casa",
+       0.5
+      ],
+      [
+       "Tierras",
+       1.2
+      ],
+      [
+       "Y una deuda",
+       2.4
+      ]
+     ]
+    },
+    {
+     "scene": "pueblo",
+     "label": "Cinco años de prueba",
+     "src": "ANIMACIÓN G24",
+     "who": "pescador",
+     "cartel": "BAJO TUTELA",
+     "at": {
+      "line": "tra2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "nom",
+   "cam": [
+    -3.5,
+    38.8,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "nom1",
+     "text": "Varios llevaban su nombre, como Llanos del Caudillo.",
+     "keys": [
+      "nombre,",
+      "Llanos",
+      "Caudillo."
+     ]
+    },
+    {
+     "id": "nom2",
+     "text": "En dos mil cuatro, los vecinos votaron si quitárselo. Siete de cada diez dijeron que no.",
+     "keys": [
+      "2004,",
+      "votaron",
+      "7",
+      "10",
+      "no."
+     ],
+     "caption": "En 2004, los vecinos votaron si quitárselo. 7 de cada 10 dijeron que no."
+    }
+   ],
+   "elements": {
+    "pill": "CIUDAD REAL",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.32,
+      "lat": 39.12,
+      "label": "LLANOS DEL CAUDILLO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2004",
+      "headline": "Con el nombre del dictador",
+      "note5": "Fuente: Xataka",
+      "at": {
+       "line": "nom1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pueblo",
+     "label": "Ciudad Real",
+     "src": "ANIMACIÓN G24",
+     "cartel": "LLANOS DEL CAUDILLO"
+    },
+    {
+     "scene": "periodico",
+     "label": "El referéndum",
+     "src": "ANIMACIÓN G24",
+     "titulo": "EL PUEBLO VOTA",
+     "sello": "70 % NO",
+     "sello_t": 2.2,
+     "tachar": false,
+     "at": {
+      "line": "nom2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -4.5,
+    38.6,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tu pueblo es uno de ellos? Te leo en comentarios.",
+     "keys": [
+      "pueblo",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Tu pueblo es uno de ellos?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "pueblo",
+     "label": "Un pueblo nuevo",
+     "src": "ANIMACIÓN G24",
+     "cartel": "¿EL TUYO?"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏘️ Hay unos 300 pueblos en España que no existían antes de Franco. Los construyó desde cero.\n\n• La mitad están en Andalucía y Extremadura\n• A cada familia le daban casa y tierras, pero tenía que pagarlas durante años\n• Algunos vecinos venían de pueblos que quedaron debajo de un pantano\n• En Llanos del Caudillo votaron en 2004 si cambiar el nombre: el 70 % dijo que no\n\n¿Tu pueblo es uno de ellos? 👇\n\nFuentes: Xataka, Wikipedia. Caricaturas y animaciones: G24.\n#pueblosdecolonizacion #franco #historiadeespaña #pueblos #g24",
+ "cover_text": [
+  "ESPAÑA, AÑOS 50",
+  "300 PUEBLOS",
+  "CONSTRUIDOS POR FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_mayor",
+   "x": 300,
+   "gest": "explica"
+  },
+  {
+   "who": "pescador",
+   "x": 780,
+   "gest": "brazos"
+  }
+ ]
+}

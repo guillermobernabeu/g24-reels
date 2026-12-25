@@ -24,7 +24,7 @@ GUION = {
               [L("Pero todo era mentira. Los espías británicos se inventaron a ese oficial, y dejaron el cuerpo allí a propósito.", ["mentira.", "espías", "inventaron", "propósito."], card=title("Todo era un montaje británico", "Fuentes: BBC · Wikipedia", "LONDRES"))],
               [who("marino_uk", at("men1", "británicos"), "La inteligencia británica", "Operación Mincemeat", "der", "explica")]),
         story("pic", "Mediterráneo", [12, 41, 2100], ["it", "gr", "es"], [pin(GRE, "GRECIA"), pin(SIC, "SICILIA", at("pic2"))],
-              [sc("atril", "Adolf Hitler", who=HIT, fondo="de"), sc("barcos", "El desembarco", at("pic2"), flag="gb", tierra="arena")],
+              [sc("atril", "Adolf Hitler", who=HIT, fondo="liso"), sc("barcos", "El desembarco", at("pic2"), flag="gb", tierra="arena")],
               [L("Las cartas llegaron a los alemanes, y Hitler mandó tropas a Grecia.", ["alemanes,", "Hitler", "Grecia."], card=title("Hitler mira al sitio equivocado", "Fuentes: Mental Floss · BBC", "1943")),
                L("Los aliados desembarcaron en Sicilia.", ["aliados", "Sicilia."])],
               [who(HIT, at("pic1", "Hitler"), "Adolf Hitler", "Dictador de Alemania", "der", "duda", at("pic2"))]),

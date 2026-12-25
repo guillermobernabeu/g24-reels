@@ -350,7 +350,11 @@ def duo(it, t, w, h):
 
 def atril(it, t, w, h):
     im = grad(w, h, (52, 70, 112), (24, 32, 58)).copy()
-    for x in (90, w - 250):
+    if it.get("fondo") == "liso":                             # sin banderas: cortina
+        e = ImageDraw.Draw(im)
+        for i in range(12): e.rectangle((i * 72, -5, i * 72 + 72, h + 5), fill=((74, 78, 92), (62, 66, 80))[i % 2], outline=(46, 48, 60), width=3)
+    else:
+      for x in (90, w - 250):
         bandera(im, it.get("fondo", "es"), x, h + 20, 170, t * .5)
     d = ImageDraw.Draw(im)
     mu.draw(im, it["who"], w / 2, h, h * .96, t + .35, gest="explica", talk=t > .4, seed=1)

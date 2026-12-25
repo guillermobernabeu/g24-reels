@@ -355,7 +355,7 @@
      "label": "Adolf Hitler",
      "src": "ANIMACIÓN G24",
      "who": "adolf_hitler",
-     "fondo": "de"
+     "fondo": "liso"
     },
     {
      "scene": "barcos",
@@ -557,5 +557,6 @@
    "x": 770,
    "gest": "duda"
   }
- ]
+ ],
+ "voz": "lucia"
 }

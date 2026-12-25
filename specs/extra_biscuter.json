@@ -1,0 +1,469 @@
+{
+ "name": "extra_biscuter",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -2,
+    39.8,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En España se vendió un coche sin puertas y sin marcha atrás. Y lo compraron miles de personas.",
+     "keys": [
+      "España",
+      "sin",
+      "puertas",
+      "marcha",
+      "miles"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "biscuter",
+     "label": "El Biscúter",
+     "src": "ANIMACIÓN G24",
+     "empuja": true,
+     "text": "Sin marcha atrás"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ori",
+   "cam": [
+    1.5,
+    43,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "ori1",
+     "text": "Lo diseñó un francés, Gabriel Voisin, pero en su país no lo quiso nadie.",
+     "keys": [
+      "francés,",
+      "Voisin,",
+      "nadie."
+     ]
+    },
+    {
+     "id": "ori2",
+     "text": "Una empresa de Barcelona se quedó con la idea y empezó a fabricarlo en mil novecientos cincuenta y tres.",
+     "keys": [
+      "Barcelona",
+      "fabricarlo",
+      "1953."
+     ],
+     "caption": "Una empresa de Barcelona se quedó con la idea y empezó a fabricarlo en 1953."
+    }
+   ],
+   "elements": {
+    "pill": "BARCELONA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.35,
+      "lat": 48.86,
+      "label": "PARÍS",
+      "at": 0.1
+     },
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1953",
+      "headline": "De Francia a Barcelona",
+      "note5": "Fuentes: Wikipedia · Diariomotor",
+      "at": {
+       "line": "ori1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El diseño",
+     "src": "ANIMACIÓN G24",
+     "titulo": "COCHE MINÚSCULO",
+     "sub": "Gabriel Voisin, Francia",
+     "flags": [
+      "fr"
+     ],
+     "sellos": [
+      {
+       "text": "NO INTERESA",
+       "t": 2.0
+      }
+     ]
+    },
+    {
+     "scene": "biscuter",
+     "label": "Barcelona, 1953",
+     "src": "ANIMACIÓN G24",
+     "text": "Fabricado en Barcelona",
+     "at": {
+      "line": "ori2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "zap",
+   "cam": [
+    -3.2,
+    39.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "zap1",
+     "text": "Se llamaba Biscúter, pero todos le decían la Zapatilla.",
+     "keys": [
+      "Biscúter,",
+      "Zapatilla."
+     ]
+    },
+    {
+     "id": "zap2",
+     "text": "Si te quedabas encajado delante de una pared, tocaba bajarse y empujar.",
+     "keys": [
+      "encajado",
+      "pared,",
+      "empujar."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS 50",
+      "headline": "Le llamaban la Zapatilla",
+      "note5": "Fuentes: El Debate · RM Sotheby's",
+      "at": {
+       "line": "zap1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "La Zapatilla",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "IBA SIN…",
+     "filas": [
+      [
+       "Puertas",
+       1.6
+      ],
+      [
+       "Ventanillas",
+       2.3
+      ],
+      [
+       "Marcha atrás",
+       3.0
+      ]
+     ]
+    },
+    {
+     "scene": "biscuter",
+     "label": "Cómo salir de un aprieto",
+     "src": "ANIMACIÓN G24",
+     "empuja": true,
+     "text": "¡A empujar!",
+     "at": {
+      "line": "zap2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pre",
+   "cam": [
+    -3.2,
+    39.4,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "pre1",
+     "text": "Costaba unas veinticinco mil pesetas y se hicieron unos diez mil.",
+     "keys": [
+      "25.000",
+      "pesetas",
+      "10.000."
+     ],
+     "caption": "Costaba unas 25.000 pesetas y se hicieron unos 10.000."
+    },
+    {
+     "id": "pre2",
+     "text": "Hasta que en mil novecientos cincuenta y siete llegó el Seiscientos, con puertas y con marcha atrás.",
+     "keys": [
+      "1957",
+      "600,",
+      "puertas",
+      "atrás."
+     ],
+     "caption": "Hasta que en 1957 llegó el 600, con puertas y con marcha atrás."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1953 – 1960",
+      "headline": "El coche de los que no tenían coche",
+      "note5": "Fuentes: El Debate · Wikipedia",
+      "at": {
+       "line": "pre1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "nomina",
+     "label": "El precio",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "BISCÚTER",
+     "de": 0,
+     "a": 25000,
+     "unit": "ptas",
+     "nota": "Unos 10.000 fabricados",
+     "bueno": false
+    },
+    {
+     "scene": "seiscientos",
+     "label": "Llega el 600",
+     "src": "ANIMACIÓN G24",
+     "at": {
+      "line": "pre2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -2,
+    39.8,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te habrías subido? Te leo en comentarios.",
+     "keys": [
+      "subido?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te habrías subido?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "biscuter",
+     "label": "El Biscúter",
+     "src": "ANIMACIÓN G24",
+     "text": "La Zapatilla"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚗 En España se vendió un coche sin puertas y sin marcha atrás. Y lo compraron miles de personas.\n\n• Lo diseñó el francés Gabriel Voisin y lo fabricó una empresa de Barcelona desde 1953\n• Se llamaba Biscúter, pero todos le decían la Zapatilla\n• Costaba unas 25.000 pesetas y se hicieron unos 10.000\n• En 1957 llegó el Seat 600 y se acabó la magia\n\n¿Te habrías subido? 👇\n\nFuentes: Wikipedia, El Debate, Diariomotor, RM Sotheby's. Caricaturas y animaciones: G24.\n#biscuter #cochesclasicos #historiadeespaña #curiosidades #g24",
+ "cover_text": [
+  "ESPAÑA, 1953",
+  "EL COCHE SIN",
+  "MARCHA ATRÁS NI PUERTAS"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}
