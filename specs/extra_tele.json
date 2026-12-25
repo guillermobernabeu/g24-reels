@@ -1,0 +1,477 @@
+{
+ "name": "extra_tele",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.4,
+    39.8,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El primer día que hubo tele en España, solo la pudieron ver seiscientos televisores.",
+     "keys": [
+      "tele",
+      "España,",
+      "600"
+     ],
+     "caption": "El primer día que hubo tele en España, solo la pudieron ver 600 televisores."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "tele",
+     "label": "La primera emisión",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "dia",
+   "cam": [
+    -3.4,
+    39.6,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "dia1",
+     "text": "Fue el veintiocho de octubre de mil novecientos cincuenta y seis, desde un chalé de Madrid.",
+     "keys": [
+      "28",
+      "octubre",
+      "1956,",
+      "chalé"
+     ],
+     "caption": "Fue el 28 de octubre de 1956, desde un chalé de Madrid."
+    },
+    {
+     "id": "dia2",
+     "text": "La señal no salía de la ciudad. El resto de España, ni se enteró.",
+     "keys": [
+      "señal",
+      "ciudad.",
+      "España,"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "28 OCT 1956",
+      "headline": "La tele, desde un chalé",
+      "note5": "Fuente: FormulaTV",
+      "at": {
+       "line": "dia1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1956",
+      "headline": "Solo se veía en Madrid",
+      "note5": "Fuente: Onda Vasca",
+      "at": {
+       "line": "dia2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tele",
+     "label": "28 de octubre de 1956",
+     "src": "ANIMACIÓN G24",
+     "text": "Empieza TVE"
+    },
+    {
+     "scene": "lista",
+     "label": "Quién la veía",
+     "src": "ANIMACIÓN G24",
+     "who": "chulapo",
+     "titulo": "PRIMER DÍA",
+     "filas": [
+      [
+       "600 televisores",
+       0.5
+      ],
+      [
+       "Todos en Madrid",
+       1.5
+      ]
+     ],
+     "at": {
+      "line": "dia2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pro",
+   "cam": [
+    -3.4,
+    39.6,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "pro1",
+     "text": "¿Y qué echaron? El discurso de un ministro, noticias del régimen y bailes regionales.",
+     "keys": [
+      "discurso",
+      "ministro,",
+      "régimen",
+      "bailes"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA PARRILLA",
+      "headline": "Discurso, NO-DO y bailes",
+      "note5": "Fuente: Universidad Carlos III",
+      "at": {
+       "line": "pro1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "La programación",
+     "src": "ANIMACIÓN G24",
+     "who": "directivo_tv",
+     "titulo": "HOY EN LA TELE",
+     "filas": [
+      [
+       "Discurso",
+       0.6
+      ],
+      [
+       "NO-DO",
+       1.4
+      ],
+      [
+       "Bailes regionales",
+       2.2
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pre",
+   "cam": [
+    -3,
+    39.8,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "pre1",
+     "text": "Un televisor costaba hasta treinta y dos mil pesetas. Pagaba hasta impuesto de lujo.",
+     "keys": [
+      "32.000",
+      "pesetas.",
+      "lujo."
+     ],
+     "caption": "Un televisor costaba hasta 32.000 pesetas. Pagaba hasta impuesto de lujo."
+    },
+    {
+     "id": "pre2",
+     "text": "Más que un coche Biscúter, que costaba unas veinticinco mil.",
+     "keys": [
+      "Biscúter,",
+      "25.000."
+     ],
+     "caption": "Más que un coche Biscúter, que costaba unas 25.000."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1956",
+      "headline": "La tele era un lujo",
+      "note5": "Fuente: Universidad Carlos III",
+      "at": {
+       "line": "pre1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "32.000 PTAS",
+      "headline": "Más cara que un coche",
+      "note5": "Fuentes: UC3M · El Debate",
+      "at": {
+       "line": "pre2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "nomina",
+     "label": "El precio",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "TELEVISOR",
+     "antes": "Desde",
+     "de": 24000,
+     "a": 32000,
+     "unit": "ptas",
+     "nota": "Impuesto de lujo incluido",
+     "bueno": false
+    },
+    {
+     "scene": "tele",
+     "label": "En casa del vecino",
+     "src": "ANIMACIÓN G24",
+     "who": "chulapo",
+     "text": "Todos a verla",
+     "at": {
+      "line": "pre2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.4,
+    39.8,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Cuándo llegó la primera tele a tu casa? Te leo en comentarios.",
+     "keys": [
+      "primera",
+      "tele",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Cuándo llegó a tu casa?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "tele",
+     "label": "¿Y en tu casa?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "📺 El primer día que hubo tele en España, solo la pudieron ver unos 600 televisores.\n\n• Fue el 28 de octubre de 1956, desde un chalé de Madrid, y la señal no salía de la ciudad\n• Echaron el discurso de un ministro, el NO-DO y bailes regionales\n• Un televisor costaba hasta 32.000 pesetas, impuesto de lujo incluido\n\n¿Cuándo llegó la primera tele a tu casa? 👇\n\nFuentes: FormulaTV, Onda Vasca, Universidad Carlos III. Animaciones: G24.\n#television #tve #historiadeespaña #años50 #g24",
+ "cover_text": [
+  "ESPAÑA, 1956",
+  "EL PRIMER DÍA",
+  "DE LA TELE"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

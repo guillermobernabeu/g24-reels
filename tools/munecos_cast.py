@@ -835,3 +835,10 @@ CAST.update({
         delante=mirror('<circle cx="508" cy="368" r="46" fill="none" stroke="#3a3030" stroke-width="9"/>') + '<path d="M462,366 Q450,356 438,366" fill="none" stroke="#3a3030" stroke-width="9"/>' + P("M398,514 Q450,494 502,514 Q450,522 398,514Z", "#4a3a30", w=4),
         torso=lambda c: suit(c, "#6a5a48", "#3c4a6a"), manga="#6a5a48"),
 })
+
+CAST.update({
+    "jugador_es": dict(CAST["jugador_sv"], piel="#e4b48c", torso=lambda c: jersey(c, "#c8262e", "#f2c230"), manga="#c8262e", puno="#f2c230"),
+    "jugador_su": dict(CAST["jugador_hn"], piel="#f4cba8", cejas=(15, 1, "#a8783e"),
+        pelo=hair([(308, 340), (296, 246), (316, 172), (390, 124), (510, 122), (584, 170), (606, 246), (594, 340), (576, 270), (536, 226), (450, 214), (364, 226), (326, 270)], "#c89a52"),
+        torso=lambda c: jersey(c, "#e8e8ea", "#c8262e"), manga="#e8e8ea", puno="#c8262e"),
+})

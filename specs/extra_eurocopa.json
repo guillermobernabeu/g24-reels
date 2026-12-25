@@ -1,0 +1,528 @@
+{
+ "name": "extra_eurocopa",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.4,
+    39.8,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "España se quedó fuera de la primera Eurocopa porque Franco no la dejó jugar.",
+     "keys": [
+      "fuera",
+      "Eurocopa",
+      "Franco",
+      "jugar."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "futbol",
+     "label": "España contra la URSS",
+     "src": "ANIMACIÓN G24",
+     "a": "jugador_es",
+     "b": "jugador_su",
+     "fa": "es",
+     "fb": "su",
+     "na": "España",
+     "nb": "URSS"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ses",
+   "cam": [
+    14,
+    45,
+    1150
+   ],
+   "lines": [
+    {
+     "id": "ses1",
+     "text": "Era mil novecientos sesenta. Tocaba ir a Moscú, a jugar contra la Unión Soviética.",
+     "keys": [
+      "1960.",
+      "Moscú,",
+      "Unión",
+      "Soviética."
+     ],
+     "caption": "Era 1960. Tocaba ir a Moscú, a jugar contra la Unión Soviética."
+    },
+    {
+     "id": "ses2",
+     "text": "Pero Franco odiaba a los comunistas. Y no dejó viajar al equipo.",
+     "keys": [
+      "Franco",
+      "comunistas.",
+      "no",
+      "viajar"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "EUROPA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": 37.62,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1960",
+      "headline": "Tocaba ir a Moscú",
+      "note5": "Fuente: The Irish Times",
+      "at": {
+       "line": "ses1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1960",
+      "headline": "Franco dice que no",
+      "note5": "Fuente: The Irish Times",
+      "at": {
+       "line": "ses2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "futbol",
+     "label": "Cuartos de final",
+     "src": "ANIMACIÓN G24",
+     "text": "Eurocopa de 1960",
+     "a": "jugador_es",
+     "b": "jugador_su",
+     "fa": "es",
+     "fb": "su",
+     "na": "España",
+     "nb": "URSS"
+    },
+    {
+     "scene": "atril",
+     "label": "La orden",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "fondo": "es",
+     "at": {
+      "line": "ses2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "eli",
+   "cam": [
+    -3,
+    39.8,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "eli1",
+     "text": "Resultado: España, eliminada sin tocar el balón.",
+     "keys": [
+      "eliminada",
+      "balón."
+     ]
+    },
+    {
+     "id": "eli2",
+     "text": "Y aquella Eurocopa la ganaron... los soviéticos.",
+     "keys": [
+      "Eurocopa",
+      "soviéticos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1960",
+      "headline": "Eliminada sin jugar",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "eli1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Eliminados",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ESPAÑA, FUERA",
+     "sello": "SIN JUGAR",
+     "sello_t": 1.6,
+     "tachar": false
+    },
+    {
+     "scene": "futbol",
+     "label": "Los campeones",
+     "src": "ANIMACIÓN G24",
+     "a": "jugador_es",
+     "b": "jugador_su",
+     "fa": "es",
+     "fb": "su",
+     "na": "España",
+     "nb": "URSS",
+     "at": {
+      "line": "eli2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3.4,
+    39.6,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Cuatro años después, final en Madrid. Otra vez contra ellos, y con Franco en el estadio.",
+     "keys": [
+      "4",
+      "final",
+      "Madrid.",
+      "Franco"
+     ],
+     "caption": "4 años después, final en Madrid. Otra vez contra ellos, y con Franco en el estadio."
+    },
+    {
+     "id": "fin2",
+     "text": "Esta vez sí se jugó. Y España ganó dos a uno, con un gol de Marcelino.",
+     "keys": [
+      "España",
+      "2",
+      "1,",
+      "Marcelino."
+     ],
+     "caption": "Esta vez sí se jugó. Y España ganó 2 a 1, con un gol de Marcelino."
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "21 JUN 1964",
+      "headline": "La revancha, en casa",
+      "note5": "Fuente: UEFA",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2 - 1",
+      "headline": "España, campeona de Europa",
+      "note5": "Fuente: UEFA",
+      "at": {
+       "line": "fin2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "futbol",
+     "label": "Santiago Bernabéu, 1964",
+     "src": "ANIMACIÓN G24",
+     "text": "Final de la Eurocopa",
+     "a": "jugador_es",
+     "b": "jugador_su",
+     "fa": "es",
+     "fb": "su",
+     "na": "España",
+     "nb": "URSS"
+    },
+    {
+     "scene": "futbol",
+     "label": "Gol de Marcelino",
+     "src": "ANIMACIÓN G24",
+     "marcador": [
+      [
+       0.0,
+       1,
+       1
+      ],
+      [
+       1.6,
+       2,
+       1
+      ]
+     ],
+     "a": "jugador_es",
+     "b": "jugador_su",
+     "fa": "es",
+     "fb": "su",
+     "na": "España",
+     "nb": "URSS",
+     "at": {
+      "line": "fin2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.4,
+    39.8,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿La política debería meterse en el fútbol? Te leo en comentarios.",
+     "keys": [
+      "política",
+      "fútbol?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Política en el fútbol?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "futbol",
+     "label": "¿Política o fútbol?",
+     "src": "ANIMACIÓN G24",
+     "a": "jugador_es",
+     "b": "jugador_su",
+     "fa": "es",
+     "fb": "su",
+     "na": "España",
+     "nb": "URSS"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "⚽ España se quedó fuera de la primera Eurocopa porque Franco no la dejó jugar.\n\n• En 1960 tocaba ir a Moscú, contra la Unión Soviética, y Franco no dejó viajar al equipo\n• España quedó eliminada y la Eurocopa la ganaron los soviéticos\n• En 1964, final en Madrid contra ellos, con Franco en el estadio: 2-1, gol de Marcelino\n\n¿La política debería meterse en el fútbol? 👇\n\nFuentes: The Irish Times, UEFA, Wikipedia. Caricaturas y animaciones: G24.\n#eurocopa #franco #futbol #historiadeespaña #g24",
+ "cover_text": [
+  "ESPAÑA - UNIÓN SOVIÉTICA",
+  "EL PARTIDO",
+  "QUE FRANCO PROHIBIÓ"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_mayor",
+   "x": 300,
+   "gest": "explica"
+  },
+  {
+   "who": "jugador_es",
+   "x": 780,
+   "gest": "brazos"
+  }
+ ]
+}

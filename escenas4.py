@@ -176,7 +176,7 @@ def futbol(it, t, w, h):
             if t >= s0:
                 A, B = a, b
         d.rounded_rectangle((w / 2 - 210, 16, w / 2 + 210, 104), 14, fill=(22, 26, 38), outline=INK, width=6)
-        for fl, bx in (("hn", w / 2 - 190), ("sv", w / 2 + 110)):
+        for fl, bx in ((it.get("fa", "hn"), w / 2 - 190), (it.get("fb", "sv"), w / 2 + 110)):
             b = e3.flag(fl).resize((80, 52)).convert("RGB"); im.paste(b, (int(bx), 34))
         d.text((w / 2, 60), f"{A} - {B}", font=F(56), fill=(250, 206, 90), anchor="mm")
     tag(im, 150, h - 52, it.get("na"), ease((t - .4) / .3)); tag(im, w - 150, h - 52, it.get("nb"), ease((t - .6) / .3))
