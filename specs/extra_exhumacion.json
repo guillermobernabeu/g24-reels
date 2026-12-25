@@ -275,7 +275,7 @@
      "side": "der",
      "gest": "explica",
      "name": "Pedro Sánchez",
-     "role": "Presidente del Gobierno",
+     "role": "Presidente en 2018",
      "until": {
       "line": "pol2",
       "off": 0.0
@@ -477,5 +477,6 @@
    "x": 770,
    "gest": "explica"
   }
- ]
+ ],
+ "voz": "lucia"
 }

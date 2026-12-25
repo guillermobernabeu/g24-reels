@@ -25,7 +25,7 @@ GUION = {
               [L("En dos mil dieciocho, Pedro Sánchez decidió sacarlo. Decía que un dictador no podía tener un monumento.", ["2018,", "Sánchez", "dictador", "monumento."], "En 2018, Pedro Sánchez decidió sacarlo. Decía que un dictador no podía tener un monumento.",
                  title("El Gobierno quiere sacarlo de allí", "Fuentes: BBC Mundo · El Independiente", "2018 – 2019")),
                L("Los nietos fueron a los tribunales, y perdieron.", ["nietos", "tribunales,", "perdieron."])],
-              [who("pedro_sanchez", at("pol1", "Pedro"), "Pedro Sánchez", "Presidente del Gobierno", "der", "explica", at("pol2"))]),
+              [who("pedro_sanchez", at("pol1", "Pedro"), "Pedro Sánchez", "Presidente en 2018", "der", "explica", at("pol2"))]),
         story("dia", "El Pardo, Madrid", [-3.95, 40.58, 5200], ["es"], [pin(VAL, "EL VALLE"), pin(PAR, "EL PARDO", 1.2)],
               [sc("valle", "El traslado", text="24 de octubre de 2019", heli=True), sc("periodico", "La factura", at("dia2"), titulo="63.000 EUROS", sello="FACTURA", tachar=False, sello_t=1.0)],
               [L("La losa pesaba tonelada y media. La familia sacó la caja a hombros y un helicóptero la llevó a El Pardo.", ["losa", "tonelada", "familia", "Pardo."], card=title("Del Valle a El Pardo en helicóptero", "Fuentes: AP · The Objective", "24 OCT 2019")),
