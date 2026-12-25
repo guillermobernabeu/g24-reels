@@ -1,0 +1,469 @@
+{
+ "name": "extra_permiso",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.4,
+    39.8,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Hasta mil novecientos setenta y cinco, una mujer casada no podía abrir una cuenta sin permiso de su marido.",
+     "keys": [
+      "1975,",
+      "mujer",
+      "cuenta",
+      "marido."
+     ],
+     "caption": "Hasta 1975, una mujer casada no podía abrir una cuenta sin permiso de su marido."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "ventanilla",
+     "label": "En el banco",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "lic",
+   "cam": [
+    -3,
+    39.8,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "lic1",
+     "text": "Se llamaba licencia marital. Hacía falta para trabajar, para tener una cuenta o para comprar algo suyo.",
+     "keys": [
+      "licencia",
+      "marital.",
+      "trabajar,",
+      "cuenta",
+      "comprar"
+     ]
+    },
+    {
+     "id": "lic2",
+     "text": "Y el marido hasta podía cobrar el sueldo de ella.",
+     "keys": [
+      "marido",
+      "cobrar",
+      "sueldo"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HASTA 1975",
+      "headline": "La licencia marital",
+      "note5": "Fuente: Orain (EITB)",
+      "at": {
+       "line": "lic1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HASTA 1975",
+      "headline": "Hasta el sueldo de ella",
+      "note5": "Fuente: Orain (EITB)",
+      "at": {
+       "line": "lic2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Con permiso",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "PEDIR PERMISO",
+     "filas": [
+      [
+       "Trabajar",
+       0.6
+      ],
+      [
+       "Tener cuenta",
+       1.4
+      ],
+      [
+       "Comprar un piso",
+       2.2
+      ]
+     ]
+    },
+    {
+     "scene": "ventanilla",
+     "label": "El día de cobro",
+     "src": "ANIMACIÓN G24",
+     "cartel": "PAGOS",
+     "at": {
+      "line": "lic2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ori",
+   "cam": [
+    -3.7,
+    39.6,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "ori1",
+     "text": "La norma venía de lejos, de mil ochocientos ochenta y nueve.",
+     "keys": [
+      "norma",
+      "1889."
+     ],
+     "caption": "La norma venía de lejos, de 1889."
+    },
+    {
+     "id": "ori2",
+     "text": "Pero Franco la mantuvo casi hasta el final.",
+     "keys": [
+      "Franco",
+      "final."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1889",
+      "headline": "Una norma del siglo XIX",
+      "note5": "Fuente: Orain (EITB)",
+      "at": {
+       "line": "ori1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "De dónde venía",
+     "src": "ANIMACIÓN G24",
+     "titulo": "CÓDIGO CIVIL",
+     "sub": "Año 1889",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "MANDA ÉL",
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "scene": "atril",
+     "label": "Franco",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "fondo": "es",
+     "at": {
+      "line": "ori2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3.7,
+    39.6,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Se quitó en mayo de mil novecientos setenta y cinco, seis meses antes de morir él.",
+     "keys": [
+      "mayo",
+      "1975,",
+      "6"
+     ],
+     "caption": "Se quitó en mayo de 1975, 6 meses antes de morir él."
+    },
+    {
+     "id": "fin2",
+     "text": "O sea, que muchas de nuestras abuelas lo vivieron.",
+     "keys": [
+      "abuelas"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2 MAY 1975",
+      "headline": "Adiós al permiso",
+      "note5": "Fuente: BOE, Ley 14/1975",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "ventanilla",
+     "label": "Mayo de 1975",
+     "src": "ANIMACIÓN G24",
+     "ok": true,
+     "text": "1975"
+    },
+    {
+     "scene": "periodico",
+     "label": "En el BOE",
+     "src": "ANIMACIÓN G24",
+     "titulo": "YA NO HACE FALTA",
+     "sello": "2 MAYO 1975",
+     "sello_t": 1.4,
+     "tachar": false,
+     "at": {
+      "line": "fin2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.4,
+    39.8,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te lo han contado en casa? Te leo en comentarios.",
+     "keys": [
+      "casa?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te lo han contado?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "ventanilla",
+     "label": "¿Te lo contaron en casa?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "✍️ Hasta 1975, una mujer casada no podía abrir una cuenta sin permiso de su marido.\n\n• Se llamaba licencia marital: hacía falta para trabajar, tener una cuenta o comprar algo suyo\n• El marido hasta podía cobrar el sueldo de ella\n• La norma venía de 1889, y el régimen la mantuvo casi hasta el final\n• Se quitó el 2 de mayo de 1975\n\n¿Te lo han contado en casa? 👇\n\nFuentes: BOE (Ley 14/1975), Orain (EITB). Caricaturas y animaciones: G24.\n#mujeres #franquismo #historiadeespaña #derechos #g24",
+ "cover_text": [
+  "ESPAÑA, HASTA 1975",
+  "SIN LA FIRMA",
+  "DE TU MARIDO, NO"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

@@ -1,0 +1,531 @@
+{
+ "name": "extra_valle",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.6,
+    39.8,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "La cruz más alta del mundo está en España. Y la levantaron, en parte, presos de la guerra.",
+     "keys": [
+      "cruz",
+      "España.",
+      "presos",
+      "guerra."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.16,
+      "lat": 40.64,
+      "label": "CUELGAMUROS",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "cruz",
+     "label": "Valle de Cuelgamuros",
+     "src": "ANIMACIÓN G24",
+     "text": "150 metros"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "obr",
+   "cam": [
+    -3.8,
+    39.8,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "obr1",
+     "text": "Franco lo mandó construir en mil novecientos cuarenta, para recordar su victoria.",
+     "keys": [
+      "Franco",
+      "1940,",
+      "victoria."
+     ],
+     "caption": "Franco lo mandó construir en 1940, para recordar su victoria."
+    },
+    {
+     "id": "obr2",
+     "text": "Tardó casi veinte años. Trabajaron obreros contratados, y también presos políticos.",
+     "keys": [
+      "20",
+      "obreros",
+      "presos",
+      "políticos."
+     ],
+     "caption": "Tardó casi 20 años. Trabajaron obreros contratados, y también presos políticos."
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.16,
+      "lat": 40.64,
+      "label": "CUELGAMUROS",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1940",
+      "headline": "El monumento de Franco",
+      "note5": "Fuente: Muy Interesante",
+      "at": {
+       "line": "obr1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1940 – 1958",
+      "headline": "Obreros y presos políticos",
+      "note5": "Fuente: Universidad Complutense",
+      "at": {
+       "line": "obr2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "La orden",
+     "src": "ANIMACIÓN G24",
+     "titulo": "VALLE DE LOS CAÍDOS",
+     "sub": "Obras desde 1940",
+     "flags": [
+      "es"
+     ],
+     "sellos": [
+      {
+       "text": "1940",
+       "t": 1.8
+      }
+     ]
+    },
+    {
+     "scene": "cruz",
+     "label": "Casi veinte años de obras",
+     "src": "ANIMACIÓN G24",
+     "at": {
+      "line": "obr2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "den",
+   "cam": [
+    -3.8,
+    39.8,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "den1",
+     "text": "Dentro hay enterradas más de treinta y tres mil personas, de los dos bandos.",
+     "keys": [
+      "33.000",
+      "personas,",
+      "2",
+      "bandos."
+     ],
+     "caption": "Dentro hay enterradas más de 33.000 personas, de los 2 bandos."
+    }
+   ],
+   "elements": {
+    "pill": "CUELGAMUROS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.16,
+      "lat": 40.64,
+      "label": "CUELGAMUROS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CUELGAMUROS",
+      "headline": "Más de 33.000 personas",
+      "note5": "Fuente: elDiario.es",
+      "at": {
+       "line": "den1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cruz",
+     "label": "Lo que hay debajo",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "sin",
+   "cam": [
+    -3.8,
+    39.8,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "sin1",
+     "text": "A muchos republicanos los llevaron allí sin decírselo a sus familias.",
+     "keys": [
+      "republicanos",
+      "sin",
+      "familias."
+     ]
+    },
+    {
+     "id": "sin2",
+     "text": "Y todavía hoy, hay nietos buscando a sus abuelos.",
+     "keys": [
+      "nietos",
+      "abuelos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CUELGAMUROS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.16,
+      "lat": 40.64,
+      "label": "CUELGAMUROS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1959",
+      "headline": "Trasladados sin avisar",
+      "note5": "Fuentes: elDiario.es · Público",
+      "at": {
+       "line": "sin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Nietos que siguen buscando",
+      "note5": "Fuente: Ara",
+      "at": {
+       "line": "sin2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Sin avisar",
+     "src": "ANIMACIÓN G24",
+     "titulo": "NADIE LES AVISÓ",
+     "sello": "SIN PERMISO",
+     "sello_t": 2.4,
+     "tachar": false
+    },
+    {
+     "scene": "cruz",
+     "label": "Buscar a un familiar",
+     "src": "ANIMACIÓN G24",
+     "at": {
+      "line": "sin2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    -3.8,
+    39.8,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Franco estuvo enterrado allí hasta dos mil diecinueve. Hoy se llama Valle de Cuelgamuros.",
+     "keys": [
+      "Franco",
+      "2019.",
+      "Cuelgamuros."
+     ],
+     "caption": "Franco estuvo enterrado allí hasta 2019. Hoy se llama Valle de Cuelgamuros."
+    }
+   ],
+   "elements": {
+    "pill": "CUELGAMUROS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.16,
+      "lat": 40.64,
+      "label": "CUELGAMUROS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Ya no se llama así",
+      "note5": "Fuente: Ley de Memoria Democrática",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cruz",
+     "label": "Valle de Cuelgamuros",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.6,
+    39.8,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Qué harías tú con este lugar? Te leo en comentarios.",
+     "keys": [
+      "lugar?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.16,
+      "lat": 40.64,
+      "label": "CUELGAMUROS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Qué harías con él?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cruz",
+     "label": "¿Qué harías con él?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "La cruz más alta del mundo está en España. Y la levantaron, en parte, presos de la guerra.\n\n• Franco mandó construir el Valle de los Caídos en 1940. Trabajaron obreros contratados y presos políticos\n• Dentro hay más de 33.000 personas enterradas, de los dos bandos\n• A muchos republicanos los llevaron allí sin avisar a sus familias, que aún los buscan\n• Franco estuvo allí hasta 2019. Hoy se llama Valle de Cuelgamuros\n\n¿Qué harías tú con este lugar? 👇\n\nFuentes: Universidad Complutense, elDiario.es, Muy Interesante, Ara. Animaciones: G24.\n#cuelgamuros #valledeloscaidos #historiadeespaña #memoria #g24",
+ "cover_text": [
+  "VALLE DE LOS CAÍDOS",
+  "QUIÉN LO HIZO",
+  "Y QUIÉN ESTÁ DENTRO"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

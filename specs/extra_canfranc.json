@@ -1,0 +1,507 @@
+{
+ "name": "extra_canfranc",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -1.5,
+    40.6,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Por esta estación de tren española pasaron toneladas de oro nazi.",
+     "keys": [
+      "estación",
+      "española",
+      "oro",
+      "nazi."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.51,
+      "lat": 42.75,
+      "label": "CANFRANC",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "estacion",
+     "label": "La estación de Canfranc",
+     "src": "ANIMACIÓN G24",
+     "oro": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "can",
+   "cam": [
+    -1.5,
+    41,
+    3500
+   ],
+   "lines": [
+    {
+     "id": "can1",
+     "text": "Es Canfranc, en Huesca, en plena frontera con Francia. Un edificio enorme en mitad del Pirineo.",
+     "keys": [
+      "Canfranc,",
+      "Huesca,",
+      "Francia.",
+      "Pirineo."
+     ]
+    },
+    {
+     "id": "can2",
+     "text": "En la guerra mundial, Hitler necesitaba una cosa que había en España: wolframio.",
+     "keys": [
+      "Hitler",
+      "España:",
+      "wolframio."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CANFRANC",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.51,
+      "lat": 42.75,
+      "label": "CANFRANC",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1928",
+      "headline": "Un gigante en el Pirineo",
+      "note5": "Fuente: CNN",
+      "at": {
+       "line": "can1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1942 – 1944",
+      "headline": "Hitler quería wolframio",
+      "note5": "Fuente: La Nación",
+      "at": {
+       "line": "can2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "estacion",
+     "label": "Inaugurada en 1928",
+     "src": "ANIMACIÓN G24",
+     "text": "241 metros de largo"
+    },
+    {
+     "scene": "atril",
+     "label": "Adolf Hitler",
+     "src": "ANIMACIÓN G24",
+     "who": "adolf_hitler",
+     "fondo": "liso",
+     "at": {
+      "line": "can2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "oro",
+   "cam": [
+    -1.5,
+    41,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "oro1",
+     "text": "Es un metal que hace más duras las balas y los cañones. Y Alemania lo pagaba con oro.",
+     "keys": [
+      "metal",
+      "balas",
+      "Alemania",
+      "oro."
+     ]
+    },
+    {
+     "id": "oro2",
+     "text": "Un investigador calcula ochenta y seis toneladas. Parte era oro robado en países ocupados.",
+     "keys": [
+      "86",
+      "toneladas.",
+      "robado"
+     ],
+     "caption": "Un investigador calcula 86 toneladas. Parte era oro robado en países ocupados."
+    }
+   ],
+   "elements": {
+    "pill": "CANFRANC",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.51,
+      "lat": 42.75,
+      "label": "CANFRANC",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL TRATO",
+      "headline": "Metal a cambio de oro",
+      "note5": "Fuente: La Nación",
+      "at": {
+       "line": "oro1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "86 TONELADAS",
+      "headline": "Parte era oro robado",
+      "note5": "Fuentes: CNN · La Nación",
+      "at": {
+       "line": "oro2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "El cambio",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "titulo": "EL TRATO",
+     "filas": [
+      [
+       "Sale wolframio",
+       0.5
+      ],
+      [
+       "Entra oro",
+       1.8
+      ]
+     ]
+    },
+    {
+     "scene": "estacion",
+     "label": "De noche y sin ruido",
+     "src": "ANIMACIÓN G24",
+     "oro": true,
+     "text": "Unas 86 toneladas",
+     "at": {
+      "line": "oro2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cer",
+   "cam": [
+    -1.5,
+    41,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "cer1",
+     "text": "En mil novecientos setenta, un accidente rompió un puente en Francia, y la estación se quedó vacía.",
+     "keys": [
+      "1970,",
+      "puente",
+      "Francia,",
+      "vacía."
+     ],
+     "caption": "En 1970, un accidente rompió un puente en Francia, y la estación se quedó vacía."
+    },
+    {
+     "id": "cer2",
+     "text": "Hoy es un hotel de lujo.",
+     "keys": [
+      "hotel",
+      "lujo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CANFRANC",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.51,
+      "lat": 42.75,
+      "label": "CANFRANC",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1970",
+      "headline": "Un puente roto la cerró",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "cer1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2023",
+      "headline": "Ahora es un hotel de lujo",
+      "note5": "Fuente: elDiario.es",
+      "at": {
+       "line": "cer2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "estacion",
+     "label": "Abandonada",
+     "src": "ANIMACIÓN G24",
+     "vacia": true
+    },
+    {
+     "scene": "estacion",
+     "label": "Un hotel de lujo",
+     "src": "ANIMACIÓN G24",
+     "text": "Hotel desde 2023",
+     "at": {
+      "line": "cer2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -1.5,
+    40.6,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Has estado en Canfranc? Te leo en comentarios.",
+     "keys": [
+      "Canfranc?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CANFRANC",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.51,
+      "lat": 42.75,
+      "label": "CANFRANC",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Has estado?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "estacion",
+     "label": "Canfranc",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚂 Por esta estación de tren española pasaron toneladas de oro nazi.\n\n• Canfranc, en Huesca, está en plena frontera con Francia\n• Hitler necesitaba wolframio español para sus balas y cañones, y lo pagaba con oro\n• Un investigador calcula 86 toneladas entre 1942 y 1943. La cifra exacta se discute\n• En 1970 un accidente rompió un puente en Francia y se quedó vacía. Desde 2023 es un hotel de lujo\n\n¿Has estado? 👇\n\nFuentes: CNN, La Nación, elDiario.es, Wikipedia. Caricaturas y animaciones: G24.\n#canfranc #huesca #segundaguerramundial #historiadeespaña #g24",
+ "cover_text": [
+  "CANFRANC, HUESCA",
+  "LA ESTACIÓN",
+  "DEL ORO NAZI"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}
