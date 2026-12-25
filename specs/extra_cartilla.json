@@ -1,0 +1,473 @@
+{
+ "name": "extra_cartilla",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.5,
+    39.8,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Durante trece años, en España hacía falta un cupón para comprar pan.",
+     "keys": [
+      "13",
+      "España",
+      "cupón",
+      "pan."
+     ],
+     "caption": "Durante 13 años, en España hacía falta un cupón para comprar pan."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "cartilla",
+     "label": "La cartilla",
+     "src": "ANIMACIÓN G24",
+     "quita": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "car",
+   "cam": [
+    -3.2,
+    39.8,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "car1",
+     "text": "Franco puso la cartilla de racionamiento en mayo de mil novecientos treinta y nueve, nada más acabar la guerra.",
+     "keys": [
+      "Franco",
+      "cartilla",
+      "1939,",
+      "guerra."
+     ],
+     "caption": "Franco puso la cartilla de racionamiento en mayo de 1939, nada más acabar la guerra."
+    },
+    {
+     "id": "car2",
+     "text": "La ración cambiaba según quién eras. A una mujer le tocaba menos que a un hombre.",
+     "keys": [
+      "ración",
+      "mujer",
+      "menos",
+      "hombre."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MAYO 1939",
+      "headline": "Llega la cartilla",
+      "note5": "Fuente: Dialnet",
+      "at": {
+       "line": "car1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA RACIÓN",
+      "headline": "No tocaba lo mismo a todos",
+      "note5": "Fuente: Dialnet",
+      "at": {
+       "line": "car2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Franco, 1939",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "fondo": "es"
+    },
+    {
+     "scene": "lista",
+     "label": "Cuánto pan al día",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "PAN AL DÍA",
+     "filas": [
+      [
+       "Hombre: 400 g",
+       0.6
+      ],
+      [
+       "Mujer: 320 g",
+       1.6
+      ],
+      [
+       "Niño: la mitad",
+       2.6
+      ]
+     ],
+     "at": {
+      "line": "car2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "neg",
+   "cam": [
+    -3.7,
+    39.6,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "neg1",
+     "text": "Pero con los cupones no llegaba. Así que mucha gente compraba a escondidas, de estraperlo.",
+     "keys": [
+      "cupones",
+      "escondidas,",
+      "estraperlo."
+     ]
+    },
+    {
+     "id": "neg2",
+     "text": "Un kilo de azúcar costaba dos pesetas en la tienda, y veinte en el mercado negro.",
+     "keys": [
+      "azúcar",
+      "2",
+      "20",
+      "negro."
+     ],
+     "caption": "Un kilo de azúcar costaba 2 pesetas en la tienda, y 20 en el mercado negro."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS 40",
+      "headline": "Con los cupones no llegaba",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "neg1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1,90 → 20 PTS",
+      "headline": "Diez veces más caro",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "neg2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cartilla",
+     "label": "Los cupones no llegaban",
+     "src": "ANIMACIÓN G24"
+    },
+    {
+     "scene": "azucar",
+     "label": "El mercado negro",
+     "src": "ANIMACIÓN G24",
+     "text": "El mismo kilo",
+     "at": {
+      "line": "neg2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3.7,
+    39.6,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "La cartilla de comida se acabó en abril de mil novecientos cincuenta y dos.",
+     "keys": [
+      "cartilla",
+      "abril",
+      "1952."
+     ],
+     "caption": "La cartilla de comida se acabó en abril de 1952."
+    },
+    {
+     "id": "fin2",
+     "text": "Si tus abuelos no tiran nunca el pan, ya sabes por qué.",
+     "keys": [
+      "abuelos",
+      "pan,"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ABRIL 1952",
+      "headline": "Se acaban los cupones",
+      "note5": "Fuente: Prensa Histórica",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Primavera de 1952",
+     "src": "ANIMACIÓN G24",
+     "titulo": "PAN SIN CUPÓN",
+     "sello": "ABRIL 1952",
+     "sello_t": 1.4,
+     "tachar": false
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.4,
+    39.8,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Queda alguna cartilla en tu casa? Te leo en comentarios.",
+     "keys": [
+      "cartilla",
+      "casa?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Queda alguna en casa?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cartilla",
+     "label": "¿Queda alguna en casa?",
+     "src": "ANIMACIÓN G24",
+     "quita": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🍞 Durante 13 años, en España hacía falta un cupón para comprar pan.\n\n• Franco puso la cartilla de racionamiento en mayo de 1939, nada más acabar la guerra\n• La ración tipo de un hombre era de 400 g de pan al día. Para una mujer, el 80 %\n• Un kilo de azúcar costaba 1,90 pesetas con cartilla y unas 20 de estraperlo\n• La de comida se acabó en abril de 1952\n\n¿Queda alguna en tu casa? 👇\n\nFuentes: Público, Dialnet, Prensa Histórica. Caricaturas y animaciones: G24.\n#posguerra #racionamiento #historiadeespaña #abuelos #g24",
+ "cover_text": [
+  "ESPAÑA, 1939 – 1952",
+  "13 AÑOS",
+  "COMIENDO CON CUPONES"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

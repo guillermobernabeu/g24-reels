@@ -1,0 +1,417 @@
+{
+ "name": "extra_erwin",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    11,
+    50.6,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este niño iba al colegio escoltado por un blindado británico. Y todo empezó con una mentira.",
+     "keys": [
+      "niño",
+      "colegio",
+      "blindado",
+      "mentira."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 13.13,
+      "lat": 52.58,
+      "label": "BERLÍN",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "escolta",
+     "label": "Camino del cole, 1961",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pas",
+   "cam": [
+    11.5,
+    50.8,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "pas1",
+     "text": "Erwin tenía doce años, y vivía en un trocito de Berlín Oeste rodeado por la Alemania comunista.",
+     "keys": [
+      "12",
+      "Berlín",
+      "Oeste",
+      "comunista."
+     ],
+     "caption": "Erwin tenía 12 años, y vivía en un trocito de Berlín Oeste rodeado por la Alemania comunista."
+    },
+    {
+     "id": "pas2",
+     "text": "Acababan de levantar el Muro. Y un día dijo que los guardias no le dejaban pasar.",
+     "keys": [
+      "Muro.",
+      "guardias",
+      "pasar."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BERLÍN",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 13.13,
+      "lat": 52.58,
+      "label": "EISKELLER",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1961",
+      "headline": "Un trozo suelto de Berlín",
+      "note5": "Fuente: tip Berlin",
+      "at": {
+       "line": "pas1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AGOSTO 1961",
+      "headline": "«No me dejan pasar»",
+      "note5": "Fuente: realtime1960s",
+      "at": {
+       "line": "pas2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "escolta",
+     "label": "Eiskeller",
+     "src": "ANIMACIÓN G24",
+     "solo": true,
+     "text": "Un pasillo de 4 metros"
+    },
+    {
+     "scene": "escolta",
+     "label": "«¡Atrás!»",
+     "src": "ANIMACIÓN G24",
+     "para": true,
+     "at": {
+      "line": "pas2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "esc",
+   "cam": [
+    11.5,
+    50.8,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "esc1",
+     "text": "Los soldados británicos se lo tomaron muy en serio. Durante varios días, él iba en bici y ellos detrás.",
+     "keys": [
+      "británicos",
+      "serio.",
+      "bici",
+      "detrás."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BERLÍN",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 13.13,
+      "lat": 52.58,
+      "label": "EISKELLER",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AGOSTO 1961",
+      "headline": "La bici y el blindado",
+      "note5": "Fuente: realtime1960s",
+      "at": {
+       "line": "esc1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "escolta",
+     "label": "Con escolta militar",
+     "src": "ANIMACIÓN G24",
+     "text": "Varios días así"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ver",
+   "cam": [
+    11.5,
+    50.8,
+    3200
+   ],
+   "lines": [
+    {
+     "id": "ver1",
+     "text": "Treinta años después, según una revista de Berlín, confesó la verdad.",
+     "keys": [
+      "30",
+      "revista",
+      "verdad."
+     ],
+     "caption": "30 años después, según una revista de Berlín, confesó la verdad."
+    },
+    {
+     "id": "ver2",
+     "text": "Se lo había inventado. Solo quería saltarse las clases.",
+     "keys": [
+      "inventado.",
+      "clases."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BERLÍN",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 13.13,
+      "lat": 52.58,
+      "label": "EISKELLER",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "30 AÑOS DESPUÉS",
+      "headline": "La confesión de Erwin",
+      "note5": "Fuente: tip Berlin",
+      "at": {
+       "line": "ver1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Treinta años después",
+     "src": "ANIMACIÓN G24",
+     "titulo": "NO QUERÍA CLASE",
+     "sello": "INVENTADO",
+     "sello_t": 3.2,
+     "tachar": false
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    11,
+    50.6,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Cuál fue tu mejor excusa para no ir a clase? Te leo en comentarios.",
+     "keys": [
+      "excusa",
+      "clase?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BERLÍN",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 13.13,
+      "lat": 52.58,
+      "label": "BERLÍN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Tu mejor excusa?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "escolta",
+     "label": "¿Y tu mejor excusa?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚲 Este niño iba al colegio escoltado por un blindado británico. Y todo empezó con una mentira.\n\n• Erwin tenía 12 años y vivía en Eiskeller, un trocito de Berlín Oeste rodeado por la Alemania comunista\n• En agosto de 1961, recién levantado el Muro, dijo que los guardias no le dejaban pasar\n• Los soldados británicos lo escoltaron varios días\n• Según la revista tip Berlin, 30 años después confesó que se lo inventó para no ir a clase\n\n¿Cuál fue tu mejor excusa? 👇\n\nFuentes: tip Berlin, realtime1960s, berlin.de. Caricaturas y animaciones: G24.\n#berlin #murodeberlin #guerrafria #curiosidades #g24",
+ "cover_text": [
+  "BERLÍN, 1961",
+  "AL COLE",
+  "CON UN BLINDADO"
+ ],
+ "cover_cast": [
+  {
+   "who": "erwin",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

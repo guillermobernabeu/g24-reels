@@ -1,0 +1,501 @@
+{
+ "name": "extra_hutt",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    126,
+    -27,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Un granjero se enfadó por el trigo, y convirtió su granja en un país.",
+     "keys": [
+      "granjero",
+      "trigo,",
+      "granja",
+      "país."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 114.47,
+      "lat": -28.09,
+      "label": "HUTT RIVER",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "trigal",
+     "label": "Hutt River",
+     "src": "ANIMACIÓN G24",
+     "who": "casley_rey",
+     "flag": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cuo",
+   "cam": [
+    121,
+    -28,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "cuo1",
+     "text": "Fue en Australia, en mil novecientos setenta. El granjero se llamaba Leonard Casley y tenía la cosecha lista.",
+     "keys": [
+      "Australia,",
+      "1970.",
+      "cosecha"
+     ],
+     "caption": "Fue en Australia, en 1970. El granjero se llamaba Leonard Casley y tenía la cosecha lista."
+    },
+    {
+     "id": "cuo2",
+     "text": "Pero el gobierno le puso un límite: solo podía vender una parte muy pequeña.",
+     "keys": [
+      "gobierno",
+      "límite:",
+      "pequeña."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "AUSTRALIA",
+    "countries": [
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 114.47,
+      "lat": -28.09,
+      "label": "HUTT RIVER",
+      "at": 0.1
+     },
+     {
+      "lon": 115.86,
+      "lat": -31.95,
+      "label": "PERTH",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1970",
+      "headline": "Una granja enorme",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "cuo1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA CUOTA",
+      "headline": "Solo una parte del trigo",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "cuo2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "trigal",
+     "label": "La granja de Casley",
+     "src": "ANIMACIÓN G24",
+     "who": "casley"
+    },
+    {
+     "scene": "trigal",
+     "label": "El límite",
+     "src": "ANIMACIÓN G24",
+     "who": "casley",
+     "tope": true,
+     "gest": "duda",
+     "at": {
+      "line": "cuo2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pai",
+   "cam": [
+    119,
+    -28,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "pai1",
+     "text": "Así que se declaró independiente, y se nombró a sí mismo príncipe.",
+     "keys": [
+      "independiente,",
+      "príncipe."
+     ]
+    },
+    {
+     "id": "pai2",
+     "text": "Cuando le reclamaron impuestos, le declaró la guerra a Australia. Duró unos días.",
+     "keys": [
+      "impuestos,",
+      "guerra",
+      "días,"
+     ],
+     "caption": "Cuando le reclamaron impuestos, le declaró la guerra a Australia. Duró unos días."
+    }
+   ],
+   "elements": {
+    "pill": "HUTT RIVER",
+    "countries": [
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 114.47,
+      "lat": -28.09,
+      "label": "HUTT RIVER",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ABRIL 1970",
+      "headline": "Príncipe de su granja",
+      "note5": "Fuente: CNN",
+      "at": {
+       "line": "pai1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1977",
+      "headline": "Una guerra por los impuestos",
+      "note5": "Fuente: Atlas Obscura",
+      "at": {
+       "line": "pai2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "trigal",
+     "label": "El príncipe Leonard",
+     "src": "ANIMACIÓN G24",
+     "who": "casley_rey",
+     "flag": true,
+     "text": "Independencia"
+    },
+    {
+     "scene": "pergamino",
+     "label": "Declaración de guerra",
+     "src": "ANIMACIÓN G24",
+     "titulo": "GUERRA",
+     "sub": "A Australia, 1977",
+     "flags": [
+      "au"
+     ],
+     "sellos": [
+      {
+       "text": "UNOS DÍAS",
+       "t": 2
+      }
+     ],
+     "at": {
+      "line": "pai2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    121,
+    -28,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Ningún país lo reconoció. Pero aguantó cincuenta años, y hasta tuvo turistas.",
+     "keys": [
+      "país",
+      "50",
+      "turistas."
+     ],
+     "caption": "Ningún país lo reconoció. Pero aguantó 50 años, y hasta tuvo turistas."
+    },
+    {
+     "id": "fin2",
+     "text": "Lo cerraron en dos mil veinte, por la pandemia y por una deuda enorme con Hacienda.",
+     "keys": [
+      "2020,",
+      "pandemia",
+      "deuda",
+      "Hacienda."
+     ],
+     "caption": "Lo cerraron en 2020, por la pandemia y por una deuda enorme con Hacienda."
+    }
+   ],
+   "elements": {
+    "pill": "HUTT RIVER",
+    "countries": [
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 114.47,
+      "lat": -28.09,
+      "label": "HUTT RIVER",
+      "at": 0.1
+     },
+     {
+      "lon": 149.13,
+      "lat": -35.28,
+      "label": "CANBERRA",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1970 – 2020",
+      "headline": "50 años de principado",
+      "note5": "Fuente: CNN",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AGOSTO 2020",
+      "headline": "Ganó Hacienda",
+      "note5": "Fuente: CNN",
+      "at": {
+       "line": "fin2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Agosto de 2020",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ADIÓS AL PAÍS",
+     "sello": "AGOSTO 2020",
+     "sello_t": 2.2,
+     "tachar": false
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    126,
+    -27,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Cómo llamarías a tu país? Te leo en comentarios.",
+     "keys": [
+      "país?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "HUTT RIVER",
+    "countries": [
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 114.47,
+      "lat": -28.09,
+      "label": "HUTT RIVER",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Cómo llamarías a tu país?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "trigal",
+     "label": "Hutt River",
+     "src": "ANIMACIÓN G24",
+     "who": "casley_rey",
+     "flag": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "👑 Un granjero se enfadó por el trigo, y convirtió su granja en un país.\n\n• Fue en Australia, en 1970: a Leonard Casley solo le dejaban vender una parte pequeña de su cosecha\n• Se declaró independiente y se nombró príncipe de Hutt River\n• En 1977 le declaró la guerra a Australia por los impuestos. Duró unos días\n• Ningún país lo reconoció. Cerró en agosto de 2020, por la pandemia y una deuda con Hacienda\n\n¿Cómo llamarías a tu país? 👇\n\nFuentes: CNN, Atlas Obscura, Wikipedia. Caricaturas y animaciones: G24.\n#australia #huttriver #micronaciones #curiosidades #g24",
+ "cover_text": [
+  "AUSTRALIA, 1970",
+  "SE HIZO PRÍNCIPE",
+  "POR UNA COSECHA DE TRIGO"
+ ],
+ "cover_cast": [
+  {
+   "who": "casley_rey",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}
