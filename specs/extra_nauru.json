@@ -1,0 +1,431 @@
+{
+ "name": "extra_nauru",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    160,
+    -11,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este país se hizo riquísimo vendiendo el suelo que pisaba. Literalmente.",
+     "keys": [
+      "país",
+      "riquísimo",
+      "suelo",
+      "Literalmente."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 0.5
+     },
+     {
+      "code": "PG",
+      "flag": "pg",
+      "at": 0.75
+     },
+     {
+      "code": "NR",
+      "flag": "nr",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 166.93,
+      "lat": -0.53,
+      "label": "NAURU",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "nauru",
+     "label": "Nauru",
+     "src": "ANIMACIÓN G24",
+     "rica": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "min",
+   "cam": [
+    163,
+    -8,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "min1",
+     "text": "Es Nauru, una isla diminuta del Pacífico. Su suelo estaba lleno de fosfato, que sirve para hacer abono.",
+     "keys": [
+      "Nauru,",
+      "Pacífico.",
+      "fosfato,",
+      "abono."
+     ]
+    },
+    {
+     "id": "min2",
+     "text": "En los años setenta eran de los más ricos del mundo. Compraron hasta una aerolínea.",
+     "keys": [
+      "70",
+      "ricos",
+      "mundo.",
+      "aerolínea."
+     ],
+     "caption": "En los años 70 eran de los más ricos del mundo. Compraron hasta una aerolínea."
+    }
+   ],
+   "elements": {
+    "pill": "NAURU",
+    "countries": [
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 0.5
+     },
+     {
+      "code": "PG",
+      "flag": "pg",
+      "at": 0.75
+     },
+     {
+      "code": "NR",
+      "flag": "nr",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 166.93,
+      "lat": -0.53,
+      "label": "NAURU",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "NAURU",
+      "headline": "Una isla de abono",
+      "note5": "Fuente: Te Ara",
+      "at": {
+       "line": "min1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS 70",
+      "headline": "De los más ricos del mundo",
+      "note5": "Fuente: CIA World Factbook",
+      "at": {
+       "line": "min2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "nauru",
+     "label": "La mina",
+     "src": "ANIMACIÓN G24",
+     "rica": true,
+     "text": "21 km²"
+    },
+    {
+     "scene": "lista",
+     "label": "Lo que compraron",
+     "src": "ANIMACIÓN G24",
+     "who": "nauruano",
+     "titulo": "EN QUÉ GASTAR",
+     "filas": [
+      [
+       "Una aerolínea",
+       0.5
+      ],
+      [
+       "Edificios",
+       1.3
+      ],
+      [
+       "Un musical",
+       2.1
+      ]
+     ],
+     "at": {
+      "line": "min2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rui",
+   "cam": [
+    163,
+    -8,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "rui1",
+     "text": "Pero excavaron tanto, que ocho de cada diez partes de la isla son hoy un desierto de piedras.",
+     "keys": [
+      "8",
+      "10",
+      "desierto",
+      "piedras."
+     ],
+     "caption": "Pero excavaron tanto, que 8 de cada 10 partes de la isla son hoy un desierto de piedras."
+    },
+    {
+     "id": "rui2",
+     "text": "El fosfato se fue acabando. Y en el año dos mil, el país estaba casi en la ruina.",
+     "keys": [
+      "fosfato",
+      "2000,",
+      "ruina."
+     ],
+     "caption": "El fosfato se fue acabando. Y en el año 2000, el país estaba casi en la ruina."
+    }
+   ],
+   "elements": {
+    "pill": "NAURU",
+    "countries": [
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 0.5
+     },
+     {
+      "code": "PG",
+      "flag": "pg",
+      "at": 0.75
+     },
+     {
+      "code": "NR",
+      "flag": "nr",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 166.93,
+      "lat": -0.53,
+      "label": "NAURU",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL 80 %",
+      "headline": "Una isla vaciada",
+      "note5": "Fuente: Te Ara",
+      "at": {
+       "line": "rui1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑO 2000",
+      "headline": "Del lujo a la ruina",
+      "note5": "Fuente: CIA World Factbook",
+      "at": {
+       "line": "rui2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "nauru",
+     "label": "Lo que quedó",
+     "src": "ANIMACIÓN G24",
+     "text": "El 80 % de la isla"
+    },
+    {
+     "scene": "periodico",
+     "label": "Año 2000",
+     "src": "ANIMACIÓN G24",
+     "titulo": "SE ACABÓ EL DINERO",
+     "sello": "CASI EN QUIEBRA",
+     "sello_t": 3,
+     "tachar": false,
+     "at": {
+      "line": "rui2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    160,
+    -11,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú habrías parado a tiempo? Te leo en comentarios.",
+     "keys": [
+      "parado",
+      "tiempo?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "NAURU",
+    "countries": [
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 0.5
+     },
+     {
+      "code": "PG",
+      "flag": "pg",
+      "at": 0.75
+     },
+     {
+      "code": "NR",
+      "flag": "nr",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 166.93,
+      "lat": -0.53,
+      "label": "NAURU",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Habrías parado a tiempo?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "nauru",
+     "label": "Nauru hoy",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏝️ Este país se hizo riquísimo vendiendo el suelo que pisaba. Literalmente.\n\n• Nauru es una isla diminuta del Pacífico, y su suelo estaba lleno de fosfato, que sirve para hacer abono\n• En los años 70 sus vecinos eran de los más ricos del mundo, y el país compró hasta una aerolínea\n• Excavaron tanto que el 80 % de la isla es hoy un desierto de piedras\n• En el año 2000 estaba casi en la ruina\n\n¿Habrías parado a tiempo? 👇\n\nFuentes: CIA World Factbook, Te Ara, El Orden Mundial. Caricaturas y animaciones: G24.\n#nauru #pacifico #geografia #curiosidades #g24",
+ "cover_text": [
+  "NAURU, PACÍFICO",
+  "SE HICIERON RICOS",
+  "VENDIENDO SU ISLA"
+ ],
+ "cover_cast": [
+  {
+   "who": "nauruano",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

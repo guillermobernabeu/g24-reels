@@ -1,0 +1,458 @@
+{
+ "name": "extra_quiniela",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.5,
+    39.8,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "A Franco le tocó la quiniela. Lo que casi nadie cuenta bien es cuánto ganó.",
+     "keys": [
+      "Franco",
+      "quiniela.",
+      "cuánto",
+      "ganó."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "quiniela",
+     "label": "La quiniela de Franco",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "jug",
+   "cam": [
+    -3.2,
+    39.8,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "jug1",
+     "text": "Le gustaba mucho el fútbol, y rellenaba quinielas con su médico.",
+     "keys": [
+      "fútbol,",
+      "quinielas",
+      "médico."
+     ]
+    },
+    {
+     "id": "jug2",
+     "text": "Y en mayo de mil novecientos sesenta y siete, acertó doce resultados.",
+     "keys": [
+      "mayo",
+      "1967,",
+      "12",
+      "resultados."
+     ],
+     "caption": "Y en mayo de 1967, acertó 12 resultados."
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS 60",
+      "headline": "Franco jugaba a la quiniela",
+      "note5": "Fuente: El Debate",
+      "at": {
+       "line": "jug1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MAYO 1967",
+      "headline": "Doce aciertos",
+      "note5": "Fuente: El Español",
+      "at": {
+       "line": "jug2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Cada semana",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_mayor",
+     "b": "medico_es",
+     "na": "FRANCO",
+     "nb": "SU MÉDICO"
+    },
+    {
+     "scene": "quiniela",
+     "label": "Mayo de 1967",
+     "src": "ANIMACIÓN G24",
+     "sello": "12 ACIERTOS",
+     "at": {
+      "line": "jug2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mit",
+   "cam": [
+    -3.7,
+    39.6,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "mit1",
+     "text": "Desde entonces se cuenta que ganó casi un millón de pesetas..",
+     "keys": [
+      "millón",
+      "pesetas."
+     ],
+     "caption": "Desde entonces se cuenta que ganó casi un millón de pesetas.."
+    },
+    {
+     "id": "mit2",
+     "text": "Pero Loterías lo miró en sus papeles. Cobró dos mil ochocientas cuarenta y ocho pesetas.",
+     "keys": [
+      "Loterías",
+      "papeles.",
+      "2.848",
+      "pesetas."
+     ],
+     "caption": "Pero Loterías lo miró en sus papeles. Cobró 2.848 pesetas."
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "900.333 PTAS",
+      "headline": "El premio que se cuenta",
+      "note5": "Fuente: El Español",
+      "at": {
+       "line": "mit1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2.848 PTAS",
+      "headline": "El premio de verdad",
+      "note5": "Fuentes: Loterías · El Español",
+      "at": {
+       "line": "mit2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Lo que se cuenta",
+     "src": "ANIMACIÓN G24",
+     "titulo": "CASI UN MILLÓN",
+     "sello": "¿SEGURO?",
+     "sello_t": 3.4,
+     "tachar": false
+    },
+    {
+     "scene": "premio",
+     "label": "Lo que cobró",
+     "src": "ANIMACIÓN G24",
+     "at": {
+      "line": "mit2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3.7,
+    39.6,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Es que esa semana, más de tres mil personas acertaron lo mismo que él.",
+     "keys": [
+      "3.000",
+      "personas",
+      "él."
+     ],
+     "caption": "Es que esa semana, más de 3.000 personas acertaron lo mismo que él."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "3.161 GANADORES",
+      "headline": "No fue el único",
+      "note5": "Fuente: El Español",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Muchos a la vez",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "titulo": "ESA SEMANA",
+     "filas": [
+      [
+       "12 aciertos",
+       0.6
+      ],
+      [
+       "3.161 ganadores",
+       2
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.4,
+    39.8,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te ha tocado alguna vez la quiniela? Te leo en comentarios.",
+     "keys": [
+      "quiniela?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te ha tocado alguna vez?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "quiniela",
+     "label": "¿Y a ti?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "⚽ A Franco le tocó la quiniela. Lo que casi nadie cuenta bien es cuánto ganó.\n\n• Rellenaba quinielas con su médico, y en mayo de 1967 acertó 12 resultados\n• Se cuenta que cobró 900.333 pesetas, casi un millón\n• Según Loterías, su premio fue de 2.848 pesetas: esa semana hubo 3.161 acertantes como él\n\n¿Te ha tocado alguna vez? 👇\n\nFuentes: El Español, El Debate, Infoplay. Caricaturas y animaciones: G24.\n#quiniela #franco #futbol #historiadeespaña #g24",
+ "cover_text": [
+  "ESPAÑA, 1967",
+  "A FRANCO LE TOCÓ",
+  "LA QUINIELA"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_mayor",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

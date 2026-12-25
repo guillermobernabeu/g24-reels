@@ -1,0 +1,463 @@
+{
+ "name": "extra_bermeja",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -93,
+    20.5,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Esta isla salía en los mapas de México. Hasta que fueron a buscarla, y no estaba.",
+     "keys": [
+      "isla",
+      "mapas",
+      "México.",
+      "estaba."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "MX",
+      "flag": "mx",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -91.37,
+      "lat": 22.55,
+      "label": "BERMEJA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "fantasma",
+     "label": "Isla Bermeja",
+     "src": "ANIMACIÓN G24",
+     "borra": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "map",
+   "cam": [
+    -92.5,
+    21,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "map1",
+     "text": "Se llamaba Bermeja. Estaba dibujada desde mil quinientos treinta y nueve, cerca de Yucatán.",
+     "keys": [
+      "Bermeja.",
+      "1539,",
+      "Yucatán."
+     ],
+     "caption": "Se llamaba Bermeja. Estaba dibujada desde 1539, cerca de Yucatán."
+    }
+   ],
+   "elements": {
+    "pill": "GOLFO DE MÉXICO",
+    "countries": [
+     {
+      "code": "MX",
+      "flag": "mx",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -91.37,
+      "lat": 22.55,
+      "label": "BERMEJA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1539",
+      "headline": "En los mapas desde 1539",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "map1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "mapa_viejo",
+     "label": "Un mapa de hace 500 años",
+     "src": "ANIMACIÓN G24",
+     "sub": "Año 1539"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pet",
+   "cam": [
+    -93,
+    23.5,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "pet1",
+     "text": "Nadie se preocupó por ella, hasta que México y Estados Unidos se repartieron el petróleo de esa zona.",
+     "keys": [
+      "México",
+      "Estados",
+      "Unidos",
+      "petróleo"
+     ]
+    },
+    {
+     "id": "pet2",
+     "text": "Con una isla allí, a México le tocaba más mar. Así que en dos mil nueve mandaron un barco.",
+     "keys": [
+      "isla",
+      "más",
+      "mar.",
+      "2009",
+      "barco."
+     ],
+     "caption": "Con una isla allí, a México le tocaba más mar. Así que en 2009 mandaron un barco."
+    }
+   ],
+   "elements": {
+    "pill": "GOLFO DE MÉXICO",
+    "countries": [
+     {
+      "code": "MX",
+      "flag": "mx",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -91.37,
+      "lat": 22.55,
+      "label": "BERMEJA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL PETRÓLEO",
+      "headline": "De repente, importaba",
+      "note5": "Fuente: Banderas News",
+      "at": {
+       "line": "pet1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MARZO 2009",
+      "headline": "Un barco para encontrarla",
+      "note5": "Fuente: UNAM",
+      "at": {
+       "line": "pet2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El reparto del mar",
+     "src": "ANIMACIÓN G24",
+     "titulo": "REPARTO DEL MAR",
+     "sub": "Y de su petróleo",
+     "flags": [
+      "mx",
+      "us"
+     ],
+     "sellos": [
+      {
+       "text": "¿DE QUIÉN?",
+       "t": 2.4
+      }
+     ]
+    },
+    {
+     "scene": "fantasma",
+     "label": "La búsqueda, 2009",
+     "src": "ANIMACIÓN G24",
+     "barco": true,
+     "at": {
+      "line": "pet2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "nad",
+   "cam": [
+    -92.5,
+    21.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "nad1",
+     "text": "Y allí solo había agua. Ni isla, ni restos de una isla.",
+     "keys": [
+      "agua.",
+      "isla."
+     ]
+    },
+    {
+     "id": "nad2",
+     "text": "Hay quien dice que la hicieron desaparecer. Pero no hay pruebas. Lo más probable es un error muy antiguo.",
+     "keys": [
+      "desaparecer.",
+      "pruebas.",
+      "error",
+      "antiguo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GOLFO DE MÉXICO",
+    "countries": [
+     {
+      "code": "MX",
+      "flag": "mx",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -91.37,
+      "lat": 22.55,
+      "label": "BERMEJA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2009",
+      "headline": "Ni rastro de la isla",
+      "note5": "Fuente: UNAM",
+      "at": {
+       "line": "nad1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     },
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SIN PRUEBAS",
+      "headline": "Lo más probable: un error",
+      "note5": "Fuente: INEGI, vía El Cronista",
+      "at": {
+       "line": "nad2",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "fantasma",
+     "label": "Agua y nada más",
+     "src": "ANIMACIÓN G24",
+     "who": "oceanografo_mx",
+     "borra": true,
+     "gest": "duda"
+    },
+    {
+     "scene": "mapa_viejo",
+     "label": "¿Un error del mapa?",
+     "src": "ANIMACIÓN G24",
+     "quita": true,
+     "at": {
+      "line": "nad2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -93,
+    20.5,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú qué crees, se hundió o nunca existió? Te leo en comentarios.",
+     "keys": [
+      "hundió",
+      "existió?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GOLFO DE MÉXICO",
+    "countries": [
+     {
+      "code": "MX",
+      "flag": "mx",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -91.37,
+      "lat": 22.55,
+      "label": "BERMEJA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Se hundió o nunca existió?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "fantasma",
+     "label": "Isla Bermeja",
+     "src": "ANIMACIÓN G24",
+     "borra": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏝️ Esta isla salía en los mapas de México. Hasta que fueron a buscarla, y no estaba.\n\n• Bermeja aparece en mapas desde 1539, cerca de Yucatán\n• Empezó a importar cuando México y Estados Unidos se repartieron el petróleo de la zona\n• En 2009 la UNAM mandó un barco: allí solo había agua\n• No hay pruebas de que nadie la hiciera desaparecer. Lo más probable es un error de los mapas, aunque algún experto cree que estuvo en otro sitio\n\n¿Se hundió o nunca existió? 👇\n\nFuentes: UNAM, INEGI (vía El Cronista), Banderas News, Wikipedia. Caricaturas y animaciones: G24.\n#mexico #islabermeja #mapas #misterio #g24",
+ "cover_text": [
+  "GOLFO DE MÉXICO",
+  "LA ISLA",
+  "QUE DESAPARECIÓ"
+ ],
+ "cover_cast": [
+  {
+   "who": "oceanografo_mx",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}
