@@ -15,7 +15,7 @@ GUION = {
              "media": [sc("refresco", "La fábrica", text="Alemania, 1940")],
              "lines": [L("La Fanta nació en la Alemania nazi. Y no llevaba naranja, llevaba sobras.", ["Fanta", "Alemania", "nazi.", "naranja,", "sobras."])]},
     "stories": [
-        story("gue", "Essen", [-35, 46, 1250], ["de", "us"], [pin(ESS, "ESSEN"), pin(ATL, "ATLANTA", 0.4)],
+        story("gue", "Essen", [-22, 45, 1100], ["de", "us"], [pin(ESS, "ESSEN"), pin(ATL, "ATLANTA", 0.4)],
               [sc("barcos", "El bloqueo", flag="us"), sc("refresco", "La fábrica alemana", at("gue2"), who=KEI, vacia=True, sello="SIN JARABE")],
               [L("En la Segunda Guerra Mundial, a Alemania dejó de llegarle el jarabe de la Coca-Cola.", ["Guerra", "Alemania", "jarabe", "Coca-Cola."], card=title("Alemania se queda sin jarabe", "Fuentes: The Local · Wikipedia", "1940")),
                L("El jefe de la fábrica, Max Keith, tenía las botellas y las máquinas, pero nada que meter dentro.", ["Max", "Keith,", "botellas", "nada"])],
