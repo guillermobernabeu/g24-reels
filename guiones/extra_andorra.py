@@ -18,7 +18,7 @@ GUION = {
               [sc("pergamino", "El pacto de 1278", titulo="PACTO DE 1278", sub="Andorra se comparte", flags=["ad"], sellos=[{"text": "DOS JEFES", "t": 2.2}]), sc("atril", "El obispo de Urgell", at("pri2"), who="obispo_urgell", fondo="ad")],
               [L("Andorra no tiene rey. Tiene dos príncipes, y ninguno es andorrano.", ["rey.", "2", "príncipes,", "andorrano."], "Andorra no tiene rey. Tiene 2 príncipes, y ninguno es andorrano.",
                  title("Un país con dos príncipes", "Fuente: enciclopedia.cat", "DESDE 1278")),
-               L("Son el obispo de Urgell, en Lleida, y el presidente de Francia.", ["obispo", "Urgell,", "presidente", "Francia."])],
+               L("Son el obispo de Urgell y el presidente de Francia.", ["obispo", "Urgell", "presidente", "Francia."])],
               [who("obispo_urgell", at("pri2", "obispo"), "El obispo de Urgell", "Copríncipe de Andorra", "der", "saluda")]),
         story("bor", "Andorra", [1.55, 42.45, 5000], ["ad", "es", "fr"], [pin(AND, "ANDORRA")],
               [sc("atril", "Boris Skossyreff", who="boris_skossyreff", fondo="ad"), sc("periodico", "La noticia", at("bor2"), titulo="ANDORRA TIENE REY", sello="BORIS I", tachar=False, sello_t=1.2)],

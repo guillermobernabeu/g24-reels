@@ -1,0 +1,549 @@
+{
+ "name": "extra_rapide",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -7,
+    40,
+    8500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "La Guerra Civil empezó con un avión lleno de falsos turistas ingleses.",
+     "keys": [
+      "Guerra",
+      "Civil",
+      "falsos",
+      "turistas"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.12,
+      "lat": 51.37,
+      "label": "LONDRES",
+      "at": 0.3
+     },
+     {
+      "lon": -15.42,
+      "lat": 28.1,
+      "label": "CANARIAS",
+      "at": 1.2
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "avion",
+     "label": "El Dragon Rapide",
+     "src": "ANIMACIÓN G24",
+     "text": "Julio de 1936"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pla",
+   "cam": [
+    -5,
+    44,
+    8000
+   ],
+   "lines": [
+    {
+     "id": "pla1",
+     "text": "Julio de mil novecientos treinta y seis. Franco está en Canarias, y los golpistas lo quieren en Marruecos.",
+     "keys": [
+      "1936.",
+      "Franco",
+      "Canarias,",
+      "Marruecos."
+     ],
+     "caption": "Julio de 1936. Franco está en Canarias, y los golpistas lo quieren en Marruecos."
+    },
+    {
+     "id": "pla2",
+     "text": "El periodista Luis Bolín alquila un avión en Londres. Lo paga el banquero Juan March.",
+     "keys": [
+      "Bolín",
+      "avión",
+      "Londres.",
+      "March."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LONDRES",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.12,
+      "lat": 51.37,
+      "label": "LONDRES",
+      "at": 0.1
+     },
+     {
+      "lon": -15.42,
+      "lat": 28.1,
+      "label": "CANARIAS",
+      "at": {
+       "line": "pla1",
+       "off": 0.0,
+       "word": "Canarias"
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUL 1936",
+      "headline": "Hacía falta un avión discreto",
+      "note5": "Fuentes: Wikipedia · VSCW",
+      "at": {
+       "line": "pla1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Francisco Franco, 1936",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "fondo": "es"
+    },
+    {
+     "scene": "duo",
+     "label": "El encargo",
+     "src": "ANIMACIÓN G24",
+     "a": "luis_bolin",
+     "b": "cecil_bebb",
+     "na": "Bolín",
+     "nb": "Bebb",
+     "fondo": "vagon",
+     "at": {
+      "line": "pla2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "franco_1940",
+     "at": {
+      "line": "pla1",
+      "off": 0.0,
+      "word": "Franco"
+     },
+     "side": "der",
+     "gest": "duda",
+     "name": "Francisco Franco",
+     "role": "General, en Canarias",
+     "until": {
+      "line": "pla2",
+      "off": 0.0
+     }
+    },
+    {
+     "who": "luis_bolin",
+     "at": {
+      "line": "pla2",
+      "off": 0.0,
+      "word": "Luis"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Luis Bolín",
+     "role": "Periodista"
+    }
+   ]
+  },
+  {
+   "id": "vue",
+   "cam": [
+    -8,
+    39,
+    8000
+   ],
+   "lines": [
+    {
+     "id": "vue1",
+     "text": "Para no levantar sospechas, el piloto lleva a dos chicas y a un señor, como si fueran de vacaciones.",
+     "keys": [
+      "sospechas,",
+      "2",
+      "vacaciones."
+     ],
+     "caption": "Para no levantar sospechas, el piloto lleva a 2 chicas y a un señor, como si fueran de vacaciones."
+    },
+    {
+     "id": "vue2",
+     "text": "Y funciona. El avión llega a Canarias sin que nadie pregunte mucho.",
+     "keys": [
+      "funciona.",
+      "Canarias"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "OCÉANO ATLÁNTICO",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.12,
+      "lat": 51.37,
+      "label": "LONDRES",
+      "at": 0.1
+     },
+     {
+      "lon": -15.42,
+      "lat": 28.1,
+      "label": "CANARIAS",
+      "at": {
+       "line": "vue2",
+       "off": 0.0
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "11 JUL 1936",
+      "headline": "Dos chicas de vacaciones",
+      "note5": "Fuentes: The Vintage News · Wikipedia",
+      "at": {
+       "line": "vue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "avion",
+     "label": "De Londres a Canarias",
+     "src": "ANIMACIÓN G24",
+     "who": "cecil_bebb",
+     "text": "De vacaciones"
+    },
+    {
+     "scene": "avion",
+     "label": "Vuelo a Canarias",
+     "src": "ANIMACIÓN G24",
+     "text": "Nadie sospecha",
+     "at": {
+      "line": "vue2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "cecil_bebb",
+     "at": {
+      "line": "vue1",
+      "off": 0.0,
+      "word": "piloto"
+     },
+     "side": "der",
+     "gest": "saluda",
+     "name": "Cecil Bebb",
+     "role": "Piloto británico",
+     "until": {
+      "line": "vue2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "tet",
+   "cam": [
+    -9,
+    33.5,
+    6500
+   ],
+   "lines": [
+    {
+     "id": "tet1",
+     "text": "Franco sube, y el diecinueve de julio aterriza en Tetuán para ponerse al frente del ejército de África.",
+     "keys": [
+      "Franco",
+      "19",
+      "Tetuán",
+      "África."
+     ],
+     "caption": "Franco sube, y el 19 de julio aterriza en Tetuán para ponerse al frente del ejército de África."
+    },
+    {
+     "id": "tet2",
+     "text": "Años después le regalaron el avión. Hoy está en un museo de Madrid.",
+     "keys": [
+      "regalaron",
+      "avión.",
+      "museo",
+      "Madrid."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "TETUÁN",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -15.42,
+      "lat": 28.1,
+      "label": "CANARIAS",
+      "at": 0.1
+     },
+     {
+      "lon": -5.37,
+      "lat": 35.57,
+      "label": "TETUÁN",
+      "at": {
+       "line": "tet1",
+       "off": 0.0,
+       "word": "Tetuán"
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "19 JUL 1936",
+      "headline": "Franco llega a Tetuán",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "tet1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "avion",
+     "label": "De Canarias a Tetuán",
+     "src": "ANIMACIÓN G24",
+     "fondo": "noche"
+    },
+    {
+     "scene": "avion",
+     "label": "Llegada a Tetuán",
+     "src": "ANIMACIÓN G24",
+     "fondo": "arena",
+     "who": "franco_1940",
+     "text": "19 de julio de 1936",
+     "at": {
+      "line": "tet1",
+      "off": 0.0,
+      "word": "Tetuán"
+     }
+    },
+    {
+     "scene": "avion",
+     "label": "El avión, hoy",
+     "src": "ANIMACIÓN G24",
+     "fondo": "arena",
+     "text": "Museo del Aire, Madrid",
+     "at": {
+      "line": "tet2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -5,
+    39.5,
+    6200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Lo has visto en el museo? Te leo en comentarios.",
+     "keys": [
+      "museo?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.8,
+      "lat": 40.37,
+      "label": "MUSEO DEL AIRE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Has visto este avión?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "avion",
+     "label": "El Dragon Rapide",
+     "src": "ANIMACIÓN G24",
+     "text": "Dragon Rapide"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "✈️ La Guerra Civil empezó con un avión lleno de falsos turistas ingleses.\n\n• En julio de 1936 Franco estaba en Canarias y los golpistas lo querían en Marruecos\n• El periodista Luis Bolín alquiló un avión en Londres, pagado por el banquero Juan March\n• A bordo iban dos chicas y un señor, como si fueran de vacaciones\n• Franco llegó a Tetuán el 19 de julio. El avión está hoy en un museo de Madrid\n\n¿Lo has visto? 👇\n\nFuentes: Wikipedia, The Vintage News, VSCW. Caricaturas y animaciones: G24.\n#historia #guerracivil #franco #curiosidades #g24",
+ "cover_text": [
+  "JULIO DE 1936",
+  "LOS FALSOS TURISTAS",
+  "QUE RECOGIERON A FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "cecil_bebb",
+   "x": 310,
+   "gest": "saluda"
+  },
+  {
+   "who": "franco_1940",
+   "x": 770,
+   "gest": "duda"
+  }
+ ]
+}

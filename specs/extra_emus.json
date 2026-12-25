@@ -1,0 +1,490 @@
+{
+ "name": "extra_emus",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    130,
+    -27,
+    9500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Australia le declaró la guerra a unos pájaros. Con ametralladoras. Y ganaron los pájaros.",
+     "keys": [
+      "Australia",
+      "pájaros.",
+      "ametralladoras."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 118.6,
+      "lat": -31.1,
+      "label": "CAMPION",
+      "at": 0.4
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.15
+   ],
+   "media": [
+    {
+     "scene": "emus",
+     "label": "Los emús",
+     "src": "ANIMACIÓN G24",
+     "text": "Australia, 1932"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pro",
+   "cam": [
+    120,
+    -29,
+    7000
+   ],
+   "lines": [
+    {
+     "id": "pro1",
+     "text": "En mil novecientos treinta y dos, unos veinte mil emús invadieron los campos de trigo.",
+     "keys": [
+      "1932,",
+      "20.000",
+      "emús",
+      "trigo."
+     ],
+     "caption": "En 1932, unos 20.000 emús invadieron los campos de trigo."
+    },
+    {
+     "id": "pro2",
+     "text": "Son como avestruces. Los granjeros estaban arruinados y pidieron ayuda al ejército.",
+     "keys": [
+      "avestruces.",
+      "granjeros",
+      "ejército."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CAMPION",
+    "countries": [
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 118.6,
+      "lat": -31.1,
+      "label": "CAMPION",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1932",
+      "headline": "20.000 emús contra el trigo",
+      "note5": "Fuentes: Wikipedia · Australian Geographic",
+      "at": {
+       "line": "pro1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "emus",
+     "label": "Los campos de trigo",
+     "src": "ANIMACIÓN G24",
+     "n": 12,
+     "text": "Unos 20.000 emús"
+    },
+    {
+     "scene": "emus",
+     "label": "Los granjeros",
+     "src": "ANIMACIÓN G24",
+     "who": "granjero_au",
+     "text": "Piden ayuda",
+     "at": {
+      "line": "pro2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "granjero_au",
+     "at": {
+      "line": "pro2",
+      "off": 0.0,
+      "word": "granjeros"
+     },
+     "side": "der",
+     "gest": "brazos",
+     "name": "Los granjeros",
+     "role": "Australia Occidental"
+    }
+   ]
+  },
+  {
+   "id": "gue",
+   "cam": [
+    119,
+    -31,
+    5200
+   ],
+   "lines": [
+    {
+     "id": "gue1",
+     "text": "El mayor Meredith llegó con soldados, dos ametralladoras y diez mil balas.",
+     "keys": [
+      "Meredith",
+      "2",
+      "ametralladoras",
+      "10.000"
+     ],
+     "caption": "El mayor Meredith llegó con soldados, 2 ametralladoras y 10.000 balas."
+    },
+    {
+     "id": "gue2",
+     "text": "Pero los emús corrían en todas direcciones, y casi no acertaban. A los pocos días se retiraron.",
+     "keys": [
+      "emús",
+      "acertaban.",
+      "retiraron."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CAMPION",
+    "countries": [
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 118.6,
+      "lat": -31.1,
+      "label": "CAMPION",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "NOV 1932",
+      "headline": "El ejército contra los emús",
+      "note5": "Fuentes: Wikipedia · Australian Geographic",
+      "at": {
+       "line": "gue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "El mayor Meredith",
+     "src": "ANIMACIÓN G24",
+     "who": "mayor_meredith",
+     "fondo": "au"
+    },
+    {
+     "scene": "emus",
+     "label": "La batalla",
+     "src": "ANIMACIÓN G24",
+     "n": 14,
+     "text": "Los emús se dispersan",
+     "at": {
+      "line": "gue2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "mayor_meredith",
+     "at": {
+      "line": "gue1",
+      "off": 0.0,
+      "word": "Meredith"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Mayor Meredith",
+     "role": "Ejército de Australia",
+     "until": {
+      "line": "gue2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "fin",
+   "cam": [
+    121,
+    -29,
+    6200
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Lo intentaron otra vez. Según el propio Meredith, gastaban diez balas por cada emú.",
+     "keys": [
+      "Meredith,",
+      "10",
+      "balas",
+      "emú."
+     ],
+     "caption": "Lo intentaron otra vez. Según el propio Meredith, gastaban 10 balas por cada emú."
+    },
+    {
+     "id": "fin2",
+     "text": "Al final el ejército se fue, y los emús se quedaron.",
+     "keys": [
+      "ejército",
+      "emús",
+      "quedaron."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CAMPION",
+    "countries": [
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 118.6,
+      "lat": -31.1,
+      "label": "CAMPION",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DIC 1932",
+      "headline": "Diez balas por cada emú",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "emus",
+     "label": "El informe final",
+     "src": "ANIMACIÓN G24",
+     "who": "mayor_meredith",
+     "contador": [
+      "10 balas",
+      "por cada emú"
+     ],
+     "text": "Según Meredith"
+    },
+    {
+     "scene": "emus",
+     "label": "Los ganadores",
+     "src": "ANIMACIÓN G24",
+     "n": 14,
+     "text": "Siguen allí",
+     "at": {
+      "line": "fin2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "mayor_meredith",
+     "at": {
+      "line": "fin1",
+      "off": 0.0,
+      "word": "Meredith,"
+     },
+     "side": "der",
+     "gest": "duda",
+     "name": "Mayor Meredith",
+     "role": "Ejército de Australia",
+     "until": {
+      "line": "fin2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "cam": [
+    132,
+    -26,
+    10500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Qué animal ganaría una guerra en tu pueblo? Te leo en comentarios.",
+     "keys": [
+      "animal",
+      "guerra",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "AUSTRALIA",
+    "countries": [
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 118.6,
+      "lat": -31.1,
+      "label": "CAMPION",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Qué animal ganaría en tu pueblo?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "emus",
+     "label": "Los emús",
+     "src": "ANIMACIÓN G24",
+     "n": 12
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🐦 Australia le declaró la guerra a unos pájaros. Y ganaron los pájaros.\n\n• En 1932, unos 20.000 emús arrasaron los campos de trigo\n• El ejército fue con 2 ametralladoras y 10.000 balas\n• Los emús se dispersaban y casi no acertaban\n• Según el informe del mayor Meredith: 10 balas por cada emú\n\n¿Qué animal ganaría una guerra en tu pueblo? 👇\n\nFuentes: Wikipedia, Australian Geographic. Animaciones: G24.\n#australia #emu #historia #curiosidades #g24",
+ "cover_text": [
+  "AUSTRALIA, 1932",
+  "LA GUERRA",
+  "CONTRA LOS PÁJAROS"
+ ],
+ "cover_cast": [
+  {
+   "who": "mayor_meredith",
+   "x": 310,
+   "gest": "duda"
+  },
+  {
+   "who": "granjero_au",
+   "x": 770,
+   "gest": "brazos"
+  }
+ ]
+}

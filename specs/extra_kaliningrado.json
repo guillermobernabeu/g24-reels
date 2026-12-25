@@ -1,0 +1,582 @@
+{
+ "name": "extra_kaliningrado",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    24,
+    54.5,
+    4600
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este trozo de Rusia no toca Rusia. Está metido entre Polonia y Lituania.",
+     "keys": [
+      "Rusia",
+      "Rusia.",
+      "Polonia",
+      "Lituania."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.5
+     },
+     {
+      "code": "PL",
+      "flag": "pl",
+      "at": 0.75
+     },
+     {
+      "code": "LT",
+      "flag": "lt",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 20.5,
+      "lat": 54.71,
+      "label": "KALININGRADO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "baltico",
+     "label": "Kaliningrado",
+     "src": "ANIMACIÓN G24",
+     "text": "Mar Báltico"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ale",
+   "cam": [
+    18,
+    53.5,
+    5000
+   ],
+   "lines": [
+    {
+     "id": "ale1",
+     "text": "Durante siglos fue una ciudad alemana. Se llamaba Königsberg.",
+     "keys": [
+      "alemana.",
+      "Königsberg."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "KÖNIGSBERG",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     },
+     {
+      "code": "PL",
+      "flag": "pl",
+      "at": 0.75
+     },
+     {
+      "code": "LT",
+      "flag": "lt",
+      "at": 1.0
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 1.25
+     }
+    ],
+    "pins": [
+     {
+      "lon": 20.5,
+      "lat": 54.71,
+      "label": "KÖNIGSBERG",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HASTA 1945",
+      "headline": "Antes era Königsberg",
+      "note5": "Fuentes: Wikipedia · Encyclopedia.com",
+      "at": {
+       "line": "ale1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El nombre antiguo",
+     "src": "ANIMACIÓN G24",
+     "titulo": "KÖNIGSBERG",
+     "sub": "Fundada en 1255",
+     "flags": [
+      "de"
+     ],
+     "sellos": [
+      {
+       "text": "ALEMANA",
+       "t": 1.2
+      }
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "sta",
+   "cam": [
+    26,
+    54.5,
+    6000
+   ],
+   "lines": [
+    {
+     "id": "sta1",
+     "text": "En mil novecientos cuarenta y cinco, al final de la guerra, la tomó el ejército soviético.",
+     "keys": [
+      "1945,",
+      "guerra,",
+      "soviético."
+     ],
+     "caption": "En 1945, al final de la guerra, la tomó el ejército soviético."
+    },
+    {
+     "id": "sta2",
+     "text": "Stalin la quiso para él. Buscaba un puerto que no se congelara en invierno.",
+     "keys": [
+      "Stalin",
+      "puerto",
+      "congelara",
+      "invierno."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "KALININGRADO",
+    "countries": [
+     {
+      "code": "SU",
+      "flag": "su",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 20.5,
+      "lat": 54.71,
+      "label": "KÖNIGSBERG",
+      "at": 0.1
+     },
+     {
+      "lon": 37.62,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "at": {
+       "line": "sta2",
+       "off": 0.0
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1945",
+      "headline": "Stalin se la queda",
+      "note5": "Fuentes: Wikipedia · Encyclopedia.com",
+      "at": {
+       "line": "sta1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tanques",
+     "label": "Abril de 1945",
+     "src": "ANIMACIÓN G24",
+     "text": "Abril de 1945"
+    },
+    {
+     "scene": "atril",
+     "label": "Iósif Stalin",
+     "src": "ANIMACIÓN G24",
+     "who": "iosif_stalin",
+     "fondo": "su",
+     "at": {
+      "line": "sta2",
+      "off": 0.0
+     }
+    },
+    {
+     "scene": "barcos",
+     "label": "Un puerto sin hielo",
+     "src": "ANIMACIÓN G24",
+     "flag": "su",
+     "at": {
+      "line": "sta2",
+      "off": 0.0,
+      "word": "puerto"
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "iosif_stalin",
+     "at": {
+      "line": "sta2",
+      "off": 0.0,
+      "word": "Stalin"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "Iósif Stalin",
+     "role": "Líder de la Unión Soviética"
+    }
+   ]
+  },
+  {
+   "id": "nom",
+   "cam": [
+    22,
+    54.6,
+    4200
+   ],
+   "lines": [
+    {
+     "id": "nom1",
+     "text": "Echó a los alemanes, llevó a rusos, y le cambió el nombre. Kaliningrado.",
+     "keys": [
+      "alemanes,",
+      "rusos,",
+      "Kaliningrado."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "KALININGRADO",
+    "countries": [
+     {
+      "code": "SU",
+      "flag": "su",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 20.5,
+      "lat": 54.71,
+      "label": "KALININGRADO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1946",
+      "headline": "Otra gente y otro nombre",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "nom1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "estacion",
+     "label": "La estación",
+     "src": "ANIMACIÓN G24",
+     "nombre": "Kaliningrado"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    23,
+    54.8,
+    4400
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "En mil novecientos noventa y uno la Unión Soviética se rompió, y Kaliningrado se quedó sola.",
+     "keys": [
+      "1991",
+      "Soviética",
+      "Kaliningrado",
+      "sola."
+     ],
+     "caption": "En 1991 la Unión Soviética se rompió, y Kaliningrado se quedó sola."
+    },
+    {
+     "id": "hoy2",
+     "text": "Hoy vive allí un millón de personas, rodeadas de países de la OTAN.",
+     "keys": [
+      "1",
+      "millón",
+      "OTAN."
+     ],
+     "caption": "Hoy vive allí 1 millón de personas, rodeadas de países de la OTAN."
+    }
+   ],
+   "elements": {
+    "pill": "KALININGRADO",
+    "countries": [
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.5
+     },
+     {
+      "code": "PL",
+      "flag": "pl",
+      "at": 0.75
+     },
+     {
+      "code": "LT",
+      "flag": "lt",
+      "at": 1.0
+     },
+     {
+      "code": "LV",
+      "flag": "lv",
+      "at": 1.25
+     },
+     {
+      "code": "EE",
+      "flag": "ee",
+      "at": 1.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 20.5,
+      "lat": 54.71,
+      "label": "KALININGRADO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Una isla rusa en tierra",
+      "note5": "Fuentes: Wikipedia · lex.dk",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Se rompe la Unión Soviética",
+     "src": "ANIMACIÓN G24",
+     "titulo": "SE ACABÓ LA URSS",
+     "sello": "1991",
+     "tachar": false,
+     "sello_t": 1.0
+    },
+    {
+     "scene": "baltico",
+     "label": "Rodeada de la OTAN",
+     "src": "ANIMACIÓN G24",
+     "otan": true,
+     "at": {
+      "line": "hoy2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    24,
+    54,
+    5600
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Sabías que existía? Te leo en comentarios.",
+     "keys": [
+      "existía?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "KALININGRADO",
+    "countries": [
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.5
+     },
+     {
+      "code": "PL",
+      "flag": "pl",
+      "at": 0.75
+     },
+     {
+      "code": "LT",
+      "flag": "lt",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 20.5,
+      "lat": 54.71,
+      "label": "KALININGRADO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Sabías que existía?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "baltico",
+     "label": "Kaliningrado",
+     "src": "ANIMACIÓN G24",
+     "text": "Mar Báltico"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🗺️ Este trozo de Rusia no toca Rusia.\n\n• Kaliningrado está entre Polonia y Lituania\n• Fue una ciudad alemana durante siglos: Königsberg\n• Stalin se la quedó en 1945 porque quería un puerto sin hielo\n• Al romperse la Unión Soviética en 1991, se quedó separada del resto\n\n¿Sabías que existía? 👇\n\nFuentes: Wikipedia, Encyclopedia.com, lex.dk. Caricaturas y animaciones: G24.\n#kaliningrado #rusia #geografia #mapas #g24",
+ "cover_text": [
+  "KALININGRADO",
+  "LA RUSIA",
+  "QUE NO TOCA RUSIA"
+ ],
+ "cover_cast": [
+  {
+   "who": "iosif_stalin",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

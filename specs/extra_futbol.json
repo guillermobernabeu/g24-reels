@@ -1,0 +1,494 @@
+{
+ "name": "extra_futbol",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -91,
+    16,
+    7000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Dos países jugaron un partido de fútbol. Y dieciocho días después estaban en guerra.",
+     "keys": [
+      "fútbol.",
+      "18",
+      "guerra."
+     ],
+     "caption": "2 países jugaron un partido de fútbol. Y 18 días después estaban en guerra."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "SV",
+      "flag": "sv",
+      "at": 0.5
+     },
+     {
+      "code": "HN",
+      "flag": "hn",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -89.2,
+      "lat": 13.7,
+      "label": "EL SALVADOR",
+      "at": 0.3
+     },
+     {
+      "lon": -87.2,
+      "lat": 14.1,
+      "label": "HONDURAS",
+      "at": 0.8
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "futbol",
+     "label": "Honduras contra El Salvador",
+     "src": "ANIMACIÓN G24",
+     "na": "Honduras",
+     "nb": "El Salvador"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "par",
+   "cam": [
+    -94,
+    17,
+    7000
+   ],
+   "lines": [
+    {
+     "id": "par1",
+     "text": "Junio de mil novecientos sesenta y nueve. El Salvador y Honduras se juegan ir al Mundial.",
+     "keys": [
+      "1969.",
+      "Salvador",
+      "Honduras",
+      "Mundial."
+     ],
+     "caption": "Junio de 1969. El Salvador y Honduras se juegan ir al Mundial."
+    },
+    {
+     "id": "par2",
+     "text": "Hubo peleas entre aficionados, y el desempate lo ganó El Salvador, tres a dos.",
+     "keys": [
+      "peleas",
+      "desempate",
+      "3",
+      "2."
+     ],
+     "caption": "Hubo peleas entre aficionados, y el desempate lo ganó El Salvador, 3 a 2."
+    }
+   ],
+   "elements": {
+    "pill": "CIUDAD DE MÉXICO",
+    "countries": [
+     {
+      "code": "SV",
+      "flag": "sv",
+      "at": 0.5
+     },
+     {
+      "code": "HN",
+      "flag": "hn",
+      "at": 0.75
+     },
+     {
+      "code": "MX",
+      "flag": "mx",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": -99.13,
+      "lat": 19.43,
+      "label": "CIUDAD DE MÉXICO",
+      "at": {
+       "line": "par2",
+       "off": 0.0
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "26 JUN 1969",
+      "headline": "Un partido con demasiada tensión",
+      "note5": "Fuentes: BBC Mundo · National Archives",
+      "at": {
+       "line": "par1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "futbol",
+     "label": "La eliminatoria",
+     "src": "ANIMACIÓN G24",
+     "na": "Honduras",
+     "nb": "El Salvador",
+     "text": "Rumbo al Mundial de 1970"
+    },
+    {
+     "scene": "futbol",
+     "label": "El desempate",
+     "src": "ANIMACIÓN G24",
+     "na": "Honduras",
+     "nb": "El Salvador",
+     "marcador": [
+      [
+       0.3,
+       2,
+       2
+      ],
+      [
+       2.4,
+       2,
+       3
+      ]
+     ],
+     "at": {
+      "line": "par2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cau",
+   "cam": [
+    -88,
+    14.6,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "cau1",
+     "text": "Pero la causa no era el fútbol. Era la tierra.",
+     "keys": [
+      "causa",
+      "fútbol.",
+      "tierra."
+     ]
+    },
+    {
+     "id": "cau2",
+     "text": "Miles de campesinos salvadoreños vivían en Honduras, y Honduras los estaba echando.",
+     "keys": [
+      "campesinos",
+      "Honduras,",
+      "echando."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "HONDURAS",
+    "countries": [
+     {
+      "code": "SV",
+      "flag": "sv",
+      "at": 0.5
+     },
+     {
+      "code": "HN",
+      "flag": "hn",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -89.2,
+      "lat": 13.7,
+      "label": "EL SALVADOR",
+      "at": 0.1
+     },
+     {
+      "lon": -87.2,
+      "lat": 14.1,
+      "label": "HONDURAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1969",
+      "headline": "El problema era la tierra",
+      "note5": "Fuentes: BBC Mundo · Wikipedia",
+      "at": {
+       "line": "cau1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "La causa de verdad",
+     "src": "ANIMACIÓN G24",
+     "titulo": "LA TIERRA",
+     "sello": "NO EL FÚTBOL",
+     "tachar": false,
+     "sello_t": 1.6
+    },
+    {
+     "scene": "marcha",
+     "label": "Los que cruzaron",
+     "src": "ANIMACIÓN G24",
+     "flag": "sv",
+     "text": "Miles de campesinos",
+     "at": {
+      "line": "cau2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "gue",
+   "cam": [
+    -88,
+    14.6,
+    4200
+   ],
+   "lines": [
+    {
+     "id": "gue1",
+     "text": "El catorce de julio, El Salvador atacó. Fueron unas cien horas, y murieron miles de personas.",
+     "keys": [
+      "14",
+      "atacó.",
+      "100",
+      "murieron"
+     ],
+     "caption": "El 14 de julio, El Salvador atacó. Fueron unas 100 horas, y murieron miles de personas."
+    }
+   ],
+   "elements": {
+    "pill": "CENTROAMÉRICA",
+    "countries": [
+     {
+      "code": "SV",
+      "flag": "sv",
+      "at": 0.5
+     },
+     {
+      "code": "HN",
+      "flag": "hn",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -89.2,
+      "lat": 13.7,
+      "label": "EL SALVADOR",
+      "at": 0.1
+     },
+     {
+      "lon": -87.2,
+      "lat": 14.1,
+      "label": "HONDURAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "14 – 18 JUL 1969",
+      "headline": "La guerra de las cien horas",
+      "note5": "Fuentes: BBC Mundo · National Archives",
+      "at": {
+       "line": "gue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tanques",
+     "label": "14 de julio de 1969",
+     "src": "ANIMACIÓN G24",
+     "text": "Cien horas de guerra"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -90,
+    15.5,
+    5600
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "El partido fue la chispa, no el motivo. ¿Conocías esta guerra? Te leo en comentarios.",
+     "keys": [
+      "chispa,",
+      "motivo.",
+      "guerra?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CENTROAMÉRICA",
+    "countries": [
+     {
+      "code": "SV",
+      "flag": "sv",
+      "at": 0.5
+     },
+     {
+      "code": "HN",
+      "flag": "hn",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -89.2,
+      "lat": 13.7,
+      "label": "EL SALVADOR",
+      "at": 0.1
+     },
+     {
+      "lon": -87.2,
+      "lat": 14.1,
+      "label": "HONDURAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "La chispa, no el motivo",
+      "note5": "G24",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "futbol",
+     "label": "Honduras contra El Salvador",
+     "src": "ANIMACIÓN G24",
+     "na": "Honduras",
+     "nb": "El Salvador"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "⚽ Dos países jugaron un partido de fútbol. 18 días después estaban en guerra.\n\n• El Salvador ganó 3-2 a Honduras el desempate para el Mundial de 1970\n• El problema de fondo era la tierra: Honduras estaba echando a miles de campesinos salvadoreños\n• La guerra duró unas 100 horas y murieron miles de personas\n\n¿Conocías esta historia? 👇\n\nFuentes: BBC Mundo, The National Archives, Wikipedia. Animaciones: G24.\n#futbol #historia #elsalvador #honduras #g24",
+ "cover_text": [
+  "CENTROAMÉRICA, 1969",
+  "LA GUERRA",
+  "DEL FÚTBOL"
+ ],
+ "cover_cast": [
+  {
+   "who": "jugador_hn",
+   "x": 310,
+   "gest": "duda"
+  },
+  {
+   "who": "jugador_sv",
+   "x": 770,
+   "gest": "brazos"
+  }
+ ]
+}

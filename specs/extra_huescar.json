@@ -1,0 +1,569 @@
+{
+ "name": "extra_huescar",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    4.5,
+    46.5,
+    9000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Un pueblo de Granada estuvo ciento setenta y dos años en guerra con Dinamarca. Y se les había olvidado.",
+     "keys": [
+      "Granada",
+      "172",
+      "Dinamarca.",
+      "olvidado."
+     ],
+     "caption": "Un pueblo de Granada estuvo 172 años en guerra con Dinamarca. Y se les había olvidado."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "DK",
+      "flag": "dk",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.54,
+      "lat": 37.81,
+      "label": "HUÉSCAR",
+      "at": 0.3
+     },
+     {
+      "lon": 12.57,
+      "lat": 55.68,
+      "label": "DINAMARCA",
+      "at": 1.0
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "pleno",
+     "label": "Huéscar, Granada",
+     "src": "ANIMACIÓN G24",
+     "who": "corregidor",
+     "text": "Huéscar, 1809"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "nap",
+   "cam": [
+    8,
+    49,
+    8000
+   ],
+   "lines": [
+    {
+     "id": "nap1",
+     "text": "En mil ochocientos ocho, miles de soldados españoles estaban destinados en Dinamarca.",
+     "keys": [
+      "1808,",
+      "soldados",
+      "Dinamarca."
+     ],
+     "caption": "En 1808, miles de soldados españoles estaban destinados en Dinamarca."
+    },
+    {
+     "id": "nap2",
+     "text": "Cuando Napoleón invadió España, los daneses, que eran sus aliados, retuvieron a una parte.",
+     "keys": [
+      "Napoleón",
+      "España,",
+      "aliados,",
+      "retuvieron"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "DINAMARCA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "DK",
+      "flag": "dk",
+      "at": 0.75
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.57,
+      "lat": 55.68,
+      "label": "DINAMARCA",
+      "at": 0.1
+     },
+     {
+      "lon": -2.54,
+      "lat": 37.81,
+      "label": "HUÉSCAR",
+      "at": {
+       "line": "nap2",
+       "off": 0.0
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1808",
+      "headline": "Miles de soldados, atrapados",
+      "note5": "Fuentes: El Debate · Muy Interesante",
+      "at": {
+       "line": "nap1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "barcos",
+     "label": "El viaje al norte",
+     "src": "ANIMACIÓN G24",
+     "flag": "es"
+    },
+    {
+     "scene": "pergamino",
+     "label": "Napoleón y sus aliados",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ALIANZA",
+     "sub": "Francia y Dinamarca",
+     "flags": [
+      "fr",
+      "dk"
+     ],
+     "sellos": [
+      {
+       "text": "CONTRA ESPAÑA",
+       "t": 1.0
+      }
+     ],
+     "at": {
+      "line": "nap2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "dec",
+   "cam": [
+    -2.5,
+    38.6,
+    5200
+   ],
+   "lines": [
+    {
+     "id": "dec1",
+     "text": "Huéscar se enfadó. El ayuntamiento se reunió y le declaró la guerra a Dinamarca.",
+     "keys": [
+      "Huéscar",
+      "guerra",
+      "Dinamarca."
+     ]
+    },
+    {
+     "id": "dec2",
+     "text": "No hubo ni un tiro. Pasaron los años, y el papel se quedó en un cajón.",
+     "keys": [
+      "tiro.",
+      "papel",
+      "cajón."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "HUÉSCAR",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.54,
+      "lat": 37.81,
+      "label": "HUÉSCAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "11 NOV 1809",
+      "headline": "El pleno que declaró una guerra",
+      "note5": "Fuentes: Muy Interesante · El Debate",
+      "at": {
+       "line": "dec1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pleno",
+     "label": "El ayuntamiento",
+     "src": "ANIMACIÓN G24",
+     "who": "corregidor",
+     "titulo": "GUERRA A DINAMARCA",
+     "sub": "11 de noviembre de 1809",
+     "sello": "APROBADO",
+     "sello_t": 1.6
+    },
+    {
+     "scene": "duo",
+     "label": "Una guerra muy tranquila",
+     "src": "ANIMACIÓN G24",
+     "a": "corregidor",
+     "b": "embajador_dk",
+     "na": "Huéscar",
+     "nb": "Dinamarca",
+     "fondo": "sol",
+     "at": {
+      "line": "dec2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "corregidor",
+     "at": {
+      "line": "dec1",
+      "off": 0.0,
+      "word": "ayuntamiento"
+     },
+     "side": "der",
+     "gest": "explica",
+     "name": "El corregidor",
+     "role": "Huéscar, 1809",
+     "until": {
+      "line": "dec2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "paz",
+   "cam": [
+    2,
+    45,
+    8200
+   ],
+   "lines": [
+    {
+     "id": "paz1",
+     "text": "Hasta que un archivero lo encontró. ¡Seguían en guerra!",
+     "keys": [
+      "archivero",
+      "guerra!"
+     ]
+    },
+    {
+     "id": "paz2",
+     "text": "Y el once de noviembre de mil novecientos ochenta y uno firmaron la paz, con daneses y todo.",
+     "keys": [
+      "11",
+      "1981",
+      "paz,",
+      "daneses"
+     ],
+     "caption": "Y el 11 de noviembre de 1981 firmaron la paz, con daneses y todo."
+    }
+   ],
+   "elements": {
+    "pill": "HUÉSCAR",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "DK",
+      "flag": "dk",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.54,
+      "lat": 37.81,
+      "label": "HUÉSCAR",
+      "at": 0.1
+     },
+     {
+      "lon": 12.57,
+      "lat": 55.68,
+      "label": "DINAMARCA",
+      "at": {
+       "line": "paz2",
+       "off": 0.0
+      }
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1981",
+      "headline": "Un papel olvidado en el archivo",
+      "note5": "Fuentes: El Debate · Muy Interesante",
+      "at": {
+       "line": "paz1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "El archivo municipal",
+     "src": "ANIMACIÓN G24",
+     "who": "archivero",
+     "titulo": "ARCHIVO",
+     "filas": [
+      [
+       "Actas de 1809",
+       0.8
+      ],
+      [
+       "Guerra a Dinamarca",
+       1.8
+      ],
+      [
+       "Paz: no aparece",
+       2.8
+      ]
+     ]
+    },
+    {
+     "scene": "pleno",
+     "label": "El día de la paz",
+     "src": "ANIMACIÓN G24",
+     "titulo": "PAZ CON DINAMARCA",
+     "sub": "11 de noviembre de 1981",
+     "sello": "FIRMADO",
+     "sello_t": 1.4,
+     "color": [
+      30,
+      130,
+      70
+     ],
+     "at": {
+      "line": "paz2",
+      "off": 0.0
+     }
+    },
+    {
+     "scene": "duo",
+     "label": "La paz",
+     "src": "ANIMACIÓN G24",
+     "a": "archivero",
+     "b": "embajador_dk",
+     "na": "Huéscar",
+     "nb": "Dinamarca",
+     "fondo": "sol",
+     "at": {
+      "line": "paz2",
+      "off": 0.0,
+      "word": "paz"
+     }
+    }
+   ],
+   "cast": [
+    {
+     "who": "archivero",
+     "at": {
+      "line": "paz1",
+      "off": 0.0,
+      "word": "archivero"
+     },
+     "side": "der",
+     "gest": "brazos",
+     "name": "El archivero",
+     "role": "Huéscar, 1981",
+     "until": {
+      "line": "paz2",
+      "off": 0.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "cam": [
+    -2.5,
+    40,
+    6500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿A qué país le declararía la guerra tu pueblo? Te leo en comentarios.",
+     "keys": [
+      "guerra",
+      "pueblo?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "HUÉSCAR",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.54,
+      "lat": 37.81,
+      "label": "HUÉSCAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Y tu pueblo, contra quién?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "pleno",
+     "label": "Huéscar, Granada",
+     "src": "ANIMACIÓN G24",
+     "who": "archivero",
+     "text": "En paz desde 1981"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "⚔️ Un pueblo de Granada estuvo 172 años en guerra con Dinamarca. Y se les había olvidado.\n\n• Dinamarca, aliada de Napoleón, retuvo a soldados españoles\n• En 1809, el ayuntamiento de Huéscar le declaró la guerra\n• No hubo ni un tiro y el papel acabó en un cajón\n• La paz se firmó el 11 de noviembre de 1981\n\n¿A qué país le declararía la guerra tu pueblo? 👇\n\nFuentes: El Debate, Muy Interesante, Escapada Rural. Animaciones: G24.\n#huescar #granada #historia #curiosidades #g24",
+ "cover_text": [
+  "UN PUEBLO DE GRANADA",
+  "172 AÑOS EN GUERRA",
+  "CON DINAMARCA"
+ ],
+ "cover_cast": [
+  {
+   "who": "corregidor",
+   "x": 310,
+   "gest": "brazos"
+  },
+  {
+   "who": "embajador_dk",
+   "x": 770,
+   "gest": "duda"
+  }
+ ]
+}

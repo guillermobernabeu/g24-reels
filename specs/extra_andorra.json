@@ -90,10 +90,10 @@
     },
     {
      "id": "pri2",
-     "text": "Son el obispo de Urgell, en Lleida, y el presidente de Francia.",
+     "text": "Son el obispo de Urgell y el presidente de Francia.",
      "keys": [
       "obispo",
-      "Urgell,",
+      "Urgell",
       "presidente",
       "Francia."
      ]
@@ -553,5 +553,6 @@
    "x": 770,
    "gest": "duda"
   }
- ]
+ ],
+ "voz": "lucia"
 }

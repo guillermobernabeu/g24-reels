@@ -7,6 +7,7 @@ Qué cambia sobre engine5 (que no se toca: lo usa la diaria):
   - portada con muñecos grandes; efectos de sonido suaves (entrada de muñeco, cortinilla)
 Spec: lo genera g24v7.py. Uso: igual que engine5 (check, audio, sheet, still, part, final, post).
 """
+import functools
 import json, math, os, subprocess, sys
 import numpy as np
 from PIL import Image, ImageDraw
@@ -17,6 +18,7 @@ import engine5 as e5
 import escenas
 import escenas2  # noqa: F401  (registra más escenas)
 import escenas3  # noqa: F401
+import escenas4  # noqa: F401
 import munecos as mu
 import voz_corte
 from engine3 import W, H, FPS, F, RED, tw, ease, wrap
@@ -97,6 +99,23 @@ def bubble(img, text, x, y, side, k):
         img.paste(b, (int(x0 - 60 + (box.width - b.width) * (1 if side != "izq" else 0)), int(y0 - 10 + (box.height - b.height))), b)
     else:
         img.paste(lay, (0, 0), lay)
+
+
+@functools.lru_cache(None)
+def _banda(a):
+    m = Image.new("L", (e3.W, 190), 0)
+    for y in range(190):
+        k = math.sin(math.pi * y / 189) ** .7
+        m.paste(int(a * k), (0, y, e3.W, y + 1))
+    return m
+
+
+def banda(img):
+    """Oscurece el fondo tras el subtítulo, solo si es claro (banderas blancas, nieve)."""
+    lum = max(img.crop((x, 230, x + 180, 330)).convert("L").resize((1, 1), Image.BOX).getpixel((0, 0)) for x in range(90, 900, 180))
+    a = int(max(0, min(1, (lum - 90) / 90)) * 150)
+    if a > 4:
+        img.paste((6, 10, 22), (0, 185), _banda(a // 5 * 5))
 
 
 class Video7(e5.Video5):
@@ -252,6 +271,7 @@ class Video7(e5.Video5):
         for lid, ts, du in s["timed"]:
             l = self.lines[lid]
             if 0 <= t - ts <= du + e3.GAP and not l.get("nocap") and not cover_on:
+                banda(img)
                 e5.caption5(img, l.get("caption", l["text"]), set(l.get("keys", [])), t - ts, du)
         e3.brand(img, "")
         ImageDraw.Draw(img).text((54, 162), e5.HANDLE, font=F(32, "Bold"), fill=(240, 240, 240), stroke_width=2, stroke_fill=(0, 0, 0))
