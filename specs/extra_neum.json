@@ -1,0 +1,433 @@
+{
+ "name": "extra_neum",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    17,
+    43.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Croacia está partida en dos. Por nueve kilómetros de playa que son de Bosnia.",
+     "keys": [
+      "Croacia",
+      "dos.",
+      "nueve",
+      "playa",
+      "Bosnia."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "HR",
+      "flag": "hr",
+      "at": 0.5
+     },
+     {
+      "code": "BA",
+      "flag": "ba",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 17.61,
+      "lat": 42.92,
+      "label": "NEUM",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "neum85",
+     "label": "Nueve kilómetros",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    17,
+    43.5,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es Neum, la única salida al mar de Bosnia. Para ir a Dubrovnik por la costa había que cruzar dos fronteras.",
+     "keys": [
+      "Neum,",
+      "única",
+      "mar",
+      "Bosnia.",
+      "Dubrovnik",
+      "dos",
+      "fronteras."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CROACIA",
+    "countries": [
+     {
+      "code": "HR",
+      "flag": "hr",
+      "at": 0.5
+     },
+     {
+      "code": "BA",
+      "flag": "ba",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 17.61,
+      "lat": 42.92,
+      "label": "NEUM",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "NEUM",
+      "headline": "La única salida al mar",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "neum85",
+     "label": "La única playa de Bosnia",
+     "src": "ANIMACIÓN G24",
+     "text": "Dos fronteras para ir a Dubrovnik"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "por",
+   "cam": [
+    17,
+    43.5,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "por1",
+     "text": "La culpa es del miedo. Dubrovnik era una república, y su gran enemiga era Venecia.",
+     "keys": [
+      "miedo.",
+      "Dubrovnik",
+      "república,",
+      "Venecia."
+     ]
+    },
+    {
+     "id": "por2",
+     "text": "Así que en mil seiscientos noventa y nueve regaló una franja a los turcos, para tenerlos en medio.",
+     "keys": [
+      "1699",
+      "regaló",
+      "franja",
+      "turcos,",
+      "medio."
+     ],
+     "caption": "Así que en 1699 regaló una franja a los turcos, para tenerlos en medio."
+    }
+   ],
+   "elements": {
+    "pill": "CROACIA",
+    "countries": [
+     {
+      "code": "HR",
+      "flag": "hr",
+      "at": 0.5
+     },
+     {
+      "code": "BA",
+      "flag": "ba",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 18.09,
+      "lat": 42.65,
+      "label": "DUBROVNIK",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑO 1699",
+      "headline": "Un muro de turcos",
+      "note5": "Fuente: Brilliant Maps",
+      "at": {
+       "line": "por1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Paz de Karlowitz",
+     "src": "ANIMACIÓN G24",
+     "titulo": "AÑO 1699",
+     "sub": "Una franja para los turcos",
+     "sello": "CEDIDA",
+     "sello_t": 1.8
+    },
+    {
+     "scene": "lista",
+     "label": "El plan de Dubrovnik",
+     "src": "ANIMACIÓN G24",
+     "who": "burgues",
+     "titulo": "LOS VECINOS",
+     "filas": [
+      [
+       "Venecia: lejos",
+       0.3
+      ],
+      [
+       "Turcos: en medio",
+       1.0
+      ]
+     ],
+     "at": {
+      "line": "por2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    17,
+    43.5,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Croacia lo arregló en dos mil veintidós. Hizo un puente de más de dos kilómetros para saltarse a su vecino.",
+     "keys": [
+      "Croacia",
+      "2022.",
+      "puente",
+      "vecino."
+     ],
+     "caption": "Croacia lo arregló en 2022. Hizo un puente de más de dos kilómetros para saltarse a su vecino."
+    }
+   ],
+   "elements": {
+    "pill": "CROACIA",
+    "countries": [
+     {
+      "code": "HR",
+      "flag": "hr",
+      "at": 0.5
+     },
+     {
+      "code": "BA",
+      "flag": "ba",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 17.61,
+      "lat": 42.92,
+      "label": "NEUM",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "PUENTE DE PELJESAC",
+      "headline": "Un puente para esquivarla",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "neum85",
+     "label": "Julio de 2022",
+     "src": "ANIMACIÓN G24",
+     "puente": 0.8,
+     "text": "Más de dos kilómetros"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    17,
+    43.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Has estado en Dubrovnik? Te leo en comentarios.",
+     "keys": [
+      "Dubrovnik?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CROACIA",
+    "countries": [
+     {
+      "code": "HR",
+      "flag": "hr",
+      "at": 0.5
+     },
+     {
+      "code": "BA",
+      "flag": "ba",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 17.61,
+      "lat": 42.92,
+      "label": "NEUM",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Has estado allí?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "neum85",
+     "label": "¿Has pasado por ahí?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏖️ Croacia está partida en dos. Por nueve kilómetros de playa que son de Bosnia.\n\n• Es Neum, la única salida al mar de Bosnia y Herzegovina\n• En 1699 la república de Ragusa, hoy Dubrovnik, cedió esa franja al Imperio otomano para no tener a Venecia de vecina por tierra\n• Tres siglos después, ir por la costa a Dubrovnik obligaba a pasar dos controles\n• El puente de Pelješac, de 2.404 metros, la esquiva desde julio de 2022\n\n¿Has estado en Dubrovnik? 👇\n\nFuentes: Wikipedia, Brilliant Maps. Caricaturas y animaciones: G24.\n#croacia #bosnia #dubrovnik #fronteras #g24",
+ "cover_text": [
+  "CROACIA Y BOSNIA",
+  "UN PAÍS PARTIDO",
+  "POR 9 KM DE PLAYA"
+ ],
+ "cover_cast": [
+  {
+   "who": "chofer",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

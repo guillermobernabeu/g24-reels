@@ -1,0 +1,407 @@
+{
+ "name": "extra_mitad",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -73,
+    1,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Todos se hacen esta foto, con un pie en cada mitad del mundo. Pero la raya está mal puesta.",
+     "keys": [
+      "foto,",
+      "mitad",
+      "mundo.",
+      "raya",
+      "mal"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "EC",
+      "flag": "ec",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -78.456,
+      "lat": -0.002,
+      "label": "MITAD DEL MUNDO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "ecu85",
+     "label": "Un pie en cada mitad",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -73,
+    1,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es el monumento más famoso de Ecuador. Marca la línea que divide el planeta en norte y sur.",
+     "keys": [
+      "monumento",
+      "Ecuador.",
+      "norte",
+      "sur."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ECUADOR",
+    "countries": [
+     {
+      "code": "EC",
+      "flag": "ec",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -78.456,
+      "lat": -0.002,
+      "label": "MITAD DEL MUNDO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CIUDAD MITAD DEL MUNDO",
+      "headline": "Norte y sur",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "ecu85",
+     "label": "Treinta metros de alto",
+     "src": "ANIMACIÓN G24",
+     "text": "Mitad del Mundo"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "gps",
+   "cam": [
+    -73,
+    1,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "gps1",
+     "text": "Luego llegó el GPS. Y la línea de verdad pasa a doscientos cuarenta metros de ahí.",
+     "keys": [
+      "GPS.",
+      "verdad",
+      "240",
+      "metros"
+     ],
+     "caption": "Luego llegó el GPS. Y la línea de verdad pasa a 240 metros de ahí."
+    }
+   ],
+   "elements": {
+    "pill": "ECUADOR",
+    "countries": [
+     {
+      "code": "EC",
+      "flag": "ec",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -78.456,
+      "lat": -0.002,
+      "label": "MITAD DEL MUNDO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SEGÚN EL GPS",
+      "headline": "240 metros de error",
+      "note5": "Fuente: Amusing Planet",
+      "at": {
+       "line": "gps1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "ecu85",
+     "label": "Lo que dice el GPS",
+     "src": "ANIMACIÓN G24",
+     "real": 0.8
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "por",
+   "cam": [
+    -73,
+    1,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "por1",
+     "text": "Recuerda a unos científicos franceses que fueron a medir la Tierra en mil setecientos treinta y seis.",
+     "keys": [
+      "científicos",
+      "franceses",
+      "medir",
+      "Tierra",
+      "1736."
+     ],
+     "caption": "Recuerda a unos científicos franceses que fueron a medir la Tierra en 1736."
+    },
+    {
+     "id": "por2",
+     "text": "El parque dice que en el sitio bueno había un barranco.",
+     "keys": [
+      "parque",
+      "barranco."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ECUADOR",
+    "countries": [
+     {
+      "code": "EC",
+      "flag": "ec",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -78.456,
+      "lat": -0.002,
+      "label": "MITAD DEL MUNDO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 1736",
+      "headline": "Fueron a medir la Tierra",
+      "note5": "Fuentes: UNC · Wikipedia",
+      "at": {
+       "line": "por1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "linea78",
+     "label": "Dos siglos y medio",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       1736,
+       "Expedición|francesa",
+       0.3
+      ],
+      [
+       1936,
+       "Primer|monumento",
+       1.4
+      ],
+      [
+       1982,
+       "El de|ahora",
+       2.6
+      ]
+     ],
+     "marca": 2
+    },
+    {
+     "scene": "ecu85",
+     "label": "El barranco",
+     "src": "ANIMACIÓN G24",
+     "real": 0.3,
+     "at": {
+      "line": "por2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -73,
+    1,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te harías la foto igual? Te leo en comentarios.",
+     "keys": [
+      "foto",
+      "igual?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ECUADOR",
+    "countries": [
+     {
+      "code": "EC",
+      "flag": "ec",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -78.456,
+      "lat": -0.002,
+      "label": "MITAD DEL MUNDO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Foto o no?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "ecu85",
+     "label": "¿Te la harías igual?",
+     "src": "ANIMACIÓN G24",
+     "real": 0.4
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🌎 Todos se hacen esta foto, con un pie en cada mitad del mundo. Pero la raya está mal puesta.\n\n• Es la Ciudad Mitad del Mundo, cerca de Quito, en Ecuador\n• Según el GPS, el ecuador pasa a unos 240 metros del monumento\n• Recuerda a la misión geodésica francesa de 1736, que fue a medir la forma de la Tierra\n• Los responsables explican que por la línea real pasa una barranca, y allí no se podía construir\n\n¿Te harías la foto igual? 👇\n\nFuentes: Wikipedia, Amusing Planet, UNC Libraries. Caricaturas y animaciones: G24.\n#ecuador #mitaddelmundo #curiosidades #geografia #g24",
+ "cover_text": [
+  "MITAD DEL MUNDO, ECUADOR",
+  "LA FOTO",
+  "EN EL SITIO EQUIVOCADO"
+ ],
+ "cover_cast": [
+  {
+   "who": "joven_50",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

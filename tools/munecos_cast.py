@@ -1354,3 +1354,11 @@ CAST.update(isleno_tr=dict(CAST["giron_velasco"], piel="#dca47c", manga="#34384a
 
 # Pescador del golfo de Bengala
 CAST.update(pescador_bd=dict(CAST["pescador"], piel="#a8714a"))
+
+CAST.update({
+    "luis_bunuel": dict(        # Luis Bunuel, 1961: calvo con pelo corto gris a los lados, ojos saltones, nariz ancha, chaqueta y camisa abierta
+        piel="#e2ae86", cara=(126, 138, 130, 64, 588), ojos=(60, 372, 34, 25, 0.24), iris="#4a5a3c", cejas=(15, 3, "#3a3436"), nariz=(42, 482, 98), boca=(550, 58),
+        pelo=hair([(316, 430), (292, 372), (296, 306), (322, 286), (338, 330), (334, 410)], "#77727a") + hair([(584, 430), (608, 372), (604, 306), (578, 286), (562, 330), (566, 410)], "#77727a"),
+        delante=P("M392,290 Q450,278 508,290", None, "#c48c66", 6) + P("M402,264 Q450,254 498,264", None, "#c48c66", 5),
+        torso=lambda c: suit(c, "#5a5048", None, "#eef0f2"), manga="#5a5048"),
+})

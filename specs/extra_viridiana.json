@@ -1,0 +1,489 @@
+{
+ "name": "extra_viridiana",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    1,
+    43,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Una película española ganó Cannes. Y Franco la prohibió.",
+     "keys": [
+      "española",
+      "Cannes.",
+      "Franco",
+      "prohibió."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.02,
+      "lat": 43.55,
+      "label": "CANNES",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "Cannes, 1961",
+     "src": "ANIMACIÓN G24",
+     "titulo": "VIRIDIANA",
+     "sub": "Palma de Oro"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    1,
+    43,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Era Viridiana, de Luis Buñuel. En mil novecientos sesenta y uno se llevó la Palma de Oro.",
+     "keys": [
+      "Viridiana,",
+      "Buñuel.",
+      "1961",
+      "Palma",
+      "Oro."
+     ],
+     "caption": "Era Viridiana, de Luis Buñuel. En 1961 se llevó la Palma de Oro."
+    }
+   ],
+   "elements": {
+    "pill": "FRANCIA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.02,
+      "lat": 43.55,
+      "label": "CANNES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CANNES, 1961",
+      "headline": "La Palma de Oro",
+      "note5": "Fuente: Diário de Notícias",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Luis Buñuel",
+     "src": "ANIMACIÓN G24",
+     "who": "luis_bunuel",
+     "fondo": "liso"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pro",
+   "cam": [
+    -1,
+    41,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "pro1",
+     "text": "Pero el periódico del Vaticano dijo que era una blasfemia.",
+     "keys": [
+      "Vaticano",
+      "blasfemia."
+     ]
+    },
+    {
+     "id": "pro2",
+     "text": "La prohibieron. Y Franco intentó destruir todas las copias.",
+     "keys": [
+      "prohibieron.",
+      "Franco",
+      "destruir",
+      "copias."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA PROHIBICIÓN",
+      "headline": "De premio a pecado",
+      "note5": "Fuentes: DN · Wexner Center",
+      "at": {
+       "line": "pro1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Condenada",
+     "src": "ANIMACIÓN G24",
+     "titulo": "«ES UNA BLASFEMIA»",
+     "sello": "CONDENADA",
+     "tachar": 0
+    },
+    {
+     "scene": "lista",
+     "label": "La orden",
+     "src": "ANIMACIÓN G24",
+     "who": "censor",
+     "titulo": "VIRIDIANA",
+     "filas": [
+      [
+       "Prohibida",
+       0.2
+      ],
+      [
+       "Destruir copias",
+       0.9
+      ]
+     ],
+     "at": {
+      "line": "pro2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mex",
+   "cam": [
+    -1,
+    41,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "mex1",
+     "text": "Durante años la hicieron pasar por mexicana. Como si España no tuviera nada que ver.",
+     "keys": [
+      "mexicana.",
+      "España"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DURANTE AÑOS",
+      "headline": "Ya no era española",
+      "note5": "Fuente: FilmAffinity",
+      "at": {
+       "line": "mex1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lata85",
+     "label": "Cambio de país",
+     "src": "ANIMACIÓN G24",
+     "cambia": 1.6,
+     "text": "De España a México"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -1,
+    41,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Aquí no se estrenó hasta mil novecientos setenta y siete. Franco ya había muerto.",
+     "keys": [
+      "1977.",
+      "Franco",
+      "muerto."
+     ],
+     "caption": "Aquí no se estrenó hasta 1977. Franco ya había muerto."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1977",
+      "headline": "Dieciséis años tarde",
+      "note5": "Fuente: MoMA",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "Por fin",
+     "src": "ANIMACIÓN G24",
+     "titulo": "VIRIDIANA",
+     "sub": "Estreno: 1977",
+     "text": "16 años después"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -1,
+    41,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿La has visto? Te leo en comentarios.",
+     "keys": [
+      "visto?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La has visto?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "¿La has visto?",
+     "src": "ANIMACIÓN G24",
+     "titulo": "¿LA HAS VISTO?",
+     "sub": "Viridiana, 1961"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎬 Una película española ganó Cannes. Y Franco la prohibió.\n\n• «Viridiana», de Luis Buñuel, compartió la Palma de Oro de 1961\n• L'Osservatore Romano, el periódico del Vaticano, la condenó por blasfema\n• El régimen la prohibió y quiso destruir las copias\n• Durante años se hizo pasar por mexicana (era una coproducción)\n• En España no se estrenó hasta 1977\n\n¿La has visto? 👇\n\nFuentes: MoMA, Wexner Center, Diário de Notícias, FilmAffinity. Caricaturas y animaciones: G24.\n#buñuel #viridiana #cineespañol #censura #g24",
+ "cover_text": [
+  "BUÑUEL Y FRANCO, 1961",
+  "GANÓ EN CANNES",
+  "Y ESPAÑA LA PROHIBIÓ"
+ ],
+ "cover_cast": [
+  {
+   "who": "luis_bunuel",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}
