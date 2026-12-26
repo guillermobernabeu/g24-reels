@@ -1,0 +1,436 @@
+{
+ "name": "extra_costarica",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -84,
+    16,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este país se quedó sin ejército a propósito. Su presidente cogió un mazo.",
+     "keys": [
+      "sin",
+      "ejército",
+      "propósito.",
+      "presidente",
+      "mazo."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "CR",
+      "flag": "cr",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -84.07,
+      "lat": 9.93,
+      "label": "COSTA RICA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.15
+   ],
+   "media": [
+    {
+     "scene": "cuartel",
+     "label": "San José, 1948",
+     "src": "ANIMACIÓN G24",
+     "who": "jose_figueres",
+     "mazo": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "maz",
+   "cam": [
+    -84,
+    16,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "maz1",
+     "text": "Era Costa Rica, en mil novecientos cuarenta y ocho. Acababa de salir de una guerra civil.",
+     "keys": [
+      "Costa",
+      "Rica,",
+      "1948.",
+      "guerra",
+      "civil."
+     ],
+     "caption": "Era Costa Rica, en 1948. Acababa de salir de una guerra civil."
+    },
+    {
+     "id": "maz2",
+     "text": "José Figueres fue al cuartel más importante, y le pegó un mazazo al muro.",
+     "keys": [
+      "Figueres",
+      "cuartel",
+      "mazazo",
+      "muro."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "COSTA RICA",
+    "countries": [
+     {
+      "code": "CR",
+      "flag": "cr",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -84.07,
+      "lat": 9.93,
+      "label": "SAN JOSÉ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "TRAS LA GUERRA",
+      "headline": "Costa Rica, 1948",
+      "note5": "Fuente: The Tico Times",
+      "at": {
+       "line": "maz1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "José Figueres",
+     "src": "ANIMACIÓN G24",
+     "who": "jose_figueres",
+     "fondo": "liso"
+    },
+    {
+     "scene": "cuartel",
+     "label": "Cuartel Bellavista",
+     "src": "ANIMACIÓN G24",
+     "who": "jose_figueres",
+     "mazo": true,
+     "text": "1 de diciembre de 1948",
+     "at": {
+      "line": "maz2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mus",
+   "cam": [
+    -84,
+    16,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "mus1",
+     "text": "El cuartel hoy es un museo.",
+     "keys": [
+      "cuartel",
+      "museo."
+     ]
+    },
+    {
+     "id": "mus2",
+     "text": "Y el dinero de los soldados se fue a escuelas y a hospitales.",
+     "keys": [
+      "dinero",
+      "soldados",
+      "escuelas",
+      "hospitales."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "COSTA RICA",
+    "countries": [
+     {
+      "code": "CR",
+      "flag": "cr",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -84.07,
+      "lat": 9.93,
+      "label": "SAN JOSÉ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "El cuartel, un museo",
+      "note5": "Fuente: La Nación",
+      "at": {
+       "line": "mus1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cuartel",
+     "label": "De cuartel a museo",
+     "src": "ANIMACIÓN G24",
+     "museo": true,
+     "text": "Museo Nacional"
+    },
+    {
+     "scene": "lista",
+     "label": "El dinero, a otra cosa",
+     "src": "ANIMACIÓN G24",
+     "who": "jose_figueres",
+     "titulo": "EL DINERO, A",
+     "filas": [
+      [
+       "Escuelas",
+       0.4
+      ],
+      [
+       "Hospitales",
+       1.1
+      ],
+      [
+       "Cultura",
+       1.8
+      ]
+     ],
+     "at": {
+      "line": "mus2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ley",
+   "cam": [
+    -84,
+    16,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "ley1",
+     "text": "Lo pusieron en la Constitución. Tienen policía, pero ejército no.",
+     "keys": [
+      "Constitución.",
+      "policía,",
+      "ejército",
+      "no."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "COSTA RICA",
+    "countries": [
+     {
+      "code": "CR",
+      "flag": "cr",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -84.07,
+      "lat": 9.93,
+      "label": "SAN JOSÉ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 1949",
+      "headline": "Está en la Constitución",
+      "note5": "Fuente: CNN en Español",
+      "at": {
+       "line": "ley1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "La Constitución",
+     "src": "ANIMACIÓN G24",
+     "titulo": "CONSTITUCIÓN",
+     "sub": "Artículo 12, 1949",
+     "flags": [
+      "cr"
+     ],
+     "sello": "SIN EJÉRCITO",
+     "sello_t": 1.6
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -84,
+    16,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Podría España hacer lo mismo? Te leo en comentarios.",
+     "keys": [
+      "España",
+      "mismo?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "COSTA RICA",
+    "countries": [
+     {
+      "code": "CR",
+      "flag": "cr",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -84.07,
+      "lat": 9.93,
+      "label": "COSTA RICA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo haría España?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cuartel",
+     "label": "¿Tú lo harías?",
+     "src": "ANIMACIÓN G24",
+     "museo": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🔨 Este país se quedó sin ejército a propósito. Su presidente cogió un mazo.\n\n• El 1 de diciembre de 1948, José Figueres rompió un muro del Cuartel Bellavista, en San José, para anunciar el fin del ejército de Costa Rica\n• El cuartel es hoy el Museo Nacional\n• La Constitución de 1949 lo prohíbe como institución permanente. Sí hay policía\n• El dinero se orientó a educación, salud y cultura\n\n¿Podría España hacer lo mismo? 👇\n\nFuentes: The Tico Times, La Nación (Costa Rica), CNN en Español. Caricaturas y animaciones: G24.\n#costarica #ejercito #historia #curiosidades #g24",
+ "cover_text": [
+  "COSTA RICA, 1948",
+  "ADIÓS AL EJÉRCITO",
+  "A GOLPE DE MAZO"
+ ],
+ "cover_cast": [
+  {
+   "who": "jose_figueres",
+   "x": 540,
+   "gest": "saluda"
+  }
+ ]
+}

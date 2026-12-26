@@ -1,0 +1,433 @@
+{
+ "name": "extra_oyapoque",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -55,
+    -2,
+    700
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "La frontera más larga de Francia no es con España. Es con Brasil.",
+     "keys": [
+      "frontera",
+      "Francia",
+      "España.",
+      "Brasil."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "BR",
+      "flag": "br",
+      "at": 0.5
+     },
+     {
+      "code": "GF",
+      "flag": "gf",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -52.8,
+      "lat": 4.4,
+      "label": "GUAYANA FRANCESA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.15
+   ],
+   "media": [
+    {
+     "scene": "oyapoque",
+     "label": "Francia y Brasil",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "guy",
+   "cam": [
+    -56,
+    -2,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "guy1",
+     "text": "Francia tiene un trozo en Sudamérica: la Guayana Francesa. Setecientos treinta kilómetros de frontera.",
+     "keys": [
+      "Sudamérica:",
+      "Guayana",
+      "730",
+      "kilómetros"
+     ],
+     "caption": "Francia tiene un trozo en Sudamérica: la Guayana Francesa. 730 kilómetros de frontera."
+    },
+    {
+     "id": "guy2",
+     "text": "Allí pagan en euros. Es Unión Europea, en plena selva.",
+     "keys": [
+      "euros.",
+      "Unión",
+      "Europea,",
+      "selva."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GUAYANA FRANCESA",
+    "countries": [
+     {
+      "code": "BR",
+      "flag": "br",
+      "at": 0.5
+     },
+     {
+      "code": "GF",
+      "flag": "gf",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -52.8,
+      "lat": 4.4,
+      "label": "GUAYANA FRANCESA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SUDAMÉRICA",
+      "headline": "Francia, en la selva",
+      "note5": "Fuente: Billiken",
+      "at": {
+       "line": "guy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "oyapoque",
+     "label": "El río Oyapoque",
+     "src": "ANIMACIÓN G24",
+     "text": "730 km de frontera"
+    },
+    {
+     "scene": "lista",
+     "label": "Francia, en Sudamérica",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "ES FRANCIA",
+     "filas": [
+      [
+       "Pagan en euros",
+       0.3
+      ],
+      [
+       "Votan en Francia",
+       1.1
+      ],
+      [
+       "Son de la UE",
+       1.9
+      ]
+     ],
+     "at": {
+      "line": "guy2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pte",
+   "cam": [
+    -56,
+    -2,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "pte1",
+     "text": "Para unirlos hicieron un puente. Lo acabaron en dos mil once, y no lo abrieron hasta dos mil diecisiete.",
+     "keys": [
+      "puente.",
+      "2011,",
+      "abrieron",
+      "2017."
+     ],
+     "caption": "Para unirlos hicieron un puente. Lo acabaron en 2011, y no lo abrieron hasta 2017."
+    }
+   ],
+   "elements": {
+    "pill": "BRASIL",
+    "countries": [
+     {
+      "code": "BR",
+      "flag": "br",
+      "at": 0.5
+     },
+     {
+      "code": "GF",
+      "flag": "gf",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -51.8,
+      "lat": 3.86,
+      "label": "EL PUENTE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2011 – 2017",
+      "headline": "Seis años cerrado",
+      "note5": "Fuente: Senado francés",
+      "at": {
+       "line": "pte1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "oyapoque",
+     "label": "El puente, 2011",
+     "src": "ANIMACIÓN G24",
+     "cerrado": true,
+     "text": "Cerrado de 2011 a 2017"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "adu",
+   "cam": [
+    -56,
+    -2,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "adu1",
+     "text": "Faltaba el puesto de control del lado de Brasil. Seis años con un puente que nadie podía cruzar.",
+     "keys": [
+      "control",
+      "Brasil.",
+      "Seis",
+      "años",
+      "nadie",
+      "cruzar."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BRASIL",
+    "countries": [
+     {
+      "code": "BR",
+      "flag": "br",
+      "at": 0.5
+     },
+     {
+      "code": "GF",
+      "flag": "gf",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -51.8,
+      "lat": 3.86,
+      "label": "EL PUENTE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "18 MARZO 2017",
+      "headline": "Faltaba la aduana",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "adu1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "oyapoque",
+     "label": "Marzo de 2017",
+     "src": "ANIMACIÓN G24",
+     "coche": true,
+     "text": "Abierto, por fin"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -55,
+    -2,
+    800
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Sabías que Francia limita con Brasil? Te leo en comentarios.",
+     "keys": [
+      "Francia",
+      "Brasil?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GUAYANA FRANCESA",
+    "countries": [
+     {
+      "code": "BR",
+      "flag": "br",
+      "at": 0.5
+     },
+     {
+      "code": "GF",
+      "flag": "gf",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -52.8,
+      "lat": 4.4,
+      "label": "GUAYANA FRANCESA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "oyapoque",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🌴 La frontera más larga de Francia no es con España. Es con Brasil.\n\n• La Guayana Francesa es territorio francés en Sudamérica, usa el euro y forma parte de la Unión Europea\n• Comparte unos 730 kilómetros de frontera con Brasil\n• El puente sobre el río Oyapoque se terminó en 2011, pero no se abrió hasta marzo de 2017 porque faltaban las instalaciones de control del lado brasileño\n\n¿Lo sabías? 👇\n\nFuentes: Billiken, Senado de Francia, Wikipedia. Animaciones: G24.\n#francia #brasil #guayanafrancesa #geografia #g24",
+ "cover_text": [
+  "GUAYANA FRANCESA",
+  "FRANCIA LIMITA",
+  "CON BRASIL"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "ambas"
+  }
+ ]
+}

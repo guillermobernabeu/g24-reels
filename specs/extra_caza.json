@@ -1,0 +1,435 @@
+{
+ "name": "extra_caza",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    39.4,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Cuentan que un ministro de Franco le pegó un tiro a su hija. En el culo.",
+     "keys": [
+      "ministro",
+      "Franco",
+      "tiro",
+      "hija.",
+      "culo."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.4,
+      "lat": 38.6,
+      "label": "CIUDAD REAL",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "caza",
+     "label": "Ciudad Real, 1964",
+     "src": "ANIMACIÓN G24",
+     "who": [
+      "fraga_traje"
+     ],
+     "pum": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fra",
+   "cam": [
+    -3.7,
+    39,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "fra1",
+     "text": "El ministro era Manuel Fraga. Estaban cazando perdices, y se le fue el disparo.",
+     "keys": [
+      "Manuel",
+      "Fraga.",
+      "perdices,",
+      "disparo."
+     ]
+    },
+    {
+     "id": "fra2",
+     "text": "Eran perdigones pequeños, y la cosa quedó en un susto.",
+     "keys": [
+      "perdigones",
+      "pequeños,",
+      "susto."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.4,
+      "lat": 38.6,
+      "label": "CIUDAD REAL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "FEBRERO DE 1964",
+      "headline": "Fraga, de caza",
+      "note5": "Fuente: Curistoria",
+      "at": {
+       "line": "fra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Manuel Fraga",
+     "src": "ANIMACIÓN G24",
+     "who": "fraga_traje",
+     "fondo": "liso"
+    },
+    {
+     "scene": "caza",
+     "label": "Perdigones, no balas",
+     "src": "ANIMACIÓN G24",
+     "who": [
+      "carmen_franco"
+     ],
+     "arma": false,
+     "text": "No fue grave",
+     "at": {
+      "line": "fra2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "man",
+   "cam": [
+    -3.7,
+    39.6,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "man1",
+     "text": "Franco tuvo menos suerte. Tres años antes, le reventó la escopeta en la mano.",
+     "keys": [
+      "Franco",
+      "suerte.",
+      "reventó",
+      "escopeta",
+      "mano."
+     ]
+    },
+    {
+     "id": "man2",
+     "text": "Pasó por el hospital, y estuvo un mes con la mano escayolada.",
+     "keys": [
+      "hospital,",
+      "mes",
+      "mano",
+      "escayolada."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.77,
+      "lat": 40.52,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DICIEMBRE DE 1961",
+      "headline": "Le explotó la escopeta",
+      "note5": "Fuente: Reuters",
+      "at": {
+       "line": "man1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "caza",
+     "label": "Diciembre de 1961",
+     "src": "ANIMACIÓN G24",
+     "who": [
+      "franco_mayor"
+     ],
+     "pum": true
+    },
+    {
+     "scene": "caza",
+     "label": "La mano izquierda",
+     "src": "ANIMACIÓN G24",
+     "who": [
+      "franco_mayor"
+     ],
+     "venda": true,
+     "text": "Un mes de escayola",
+     "at": {
+      "line": "man2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "vic",
+   "cam": [
+    -3.7,
+    39.6,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "vic1",
+     "text": "Y unos meses después, por primera vez, nombró un vicepresidente. Por si acaso.",
+     "keys": [
+      "primera",
+      "vicepresidente.",
+      "acaso."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.77,
+      "lat": 40.52,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JULIO DE 1962",
+      "headline": "Un número dos",
+      "note5": "Fuente: The Spectator",
+      "at": {
+       "line": "vic1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Julio de 1962",
+     "src": "ANIMACIÓN G24",
+     "titulo": "YA HAY VICEPRESIDENTE",
+     "sello": "1962",
+     "sello_t": 1.6,
+     "tachar": false
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    39.4,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías esta historia? Te leo en comentarios.",
+     "keys": [
+      "historia?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.77,
+      "lat": 40.52,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "caza",
+     "label": "¿Conocías la historia?",
+     "src": "ANIMACIÓN G24",
+     "who": [
+      "fraga_traje",
+      "carmen_franco"
+     ],
+     "arma": false
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🔫 Cuentan que un ministro de Franco le pegó un tiro a su hija. En el culo.\n\n• Se cuenta que fue el 1 de febrero de 1964, en una cacería de perdices en Mudela (Ciudad Real): a Manuel Fraga se le fue el disparo y los perdigones alcanzaron a Carmen Franco. No fue grave\n• En diciembre de 1961, a Franco le había reventado la escopeta mientras tiraba a una paloma. Se hirió la mano izquierda y llevó escayola un mes\n• En julio de 1962 nombró por primera vez un vicepresidente, Agustín Muñoz Grandes\n\n¿La conocías? 👇\n\nFuentes: Reuters (1961), The Spectator (1962), Curistoria. Caricaturas y animaciones: G24.\n#franco #fraga #historiadeespaña #curiosidades #g24",
+ "cover_text": [
+  "MUDELA, 1964",
+  "SE LE FUE EL TIRO",
+  "A LA HIJA DE FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "fraga_traje",
+   "x": 300,
+   "gest": "duda"
+  },
+  {
+   "who": "carmen_franco",
+   "x": 780,
+   "gest": "ambas"
+  }
+ ]
+}

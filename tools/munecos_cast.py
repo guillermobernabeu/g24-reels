@@ -1134,3 +1134,15 @@ CAST.update({
         pelo=P(smooth([(318, 440), (296, 390), (300, 310), (330, 290), (342, 350), (338, 430)]), "#ece8e2") + P(smooth([(582, 440), (604, 390), (600, 310), (570, 290), (558, 350), (562, 430)]), "#ece8e2"),
         torso=lambda c: suit(c, "#f4f2ec", None, "#f4f2ec") + "".join(P(f"M{300 - i * 7},{742 + i * 46} L{600 + i * 7},{742 + i * 46}", None, "#2c4a86", 17) for i in range(5)), manga="#f4f2ec", puno="#2c4a86"),
 })
+
+CAST.update({
+    "jose_figueres": dict(      # Jose Figueres, 1948: bajito, nariz grande, pelo oscuro hacia atras, traje claro
+        piel="#dca67c", cara=(118, 126, 114, 52, 582), ojos=(56, 372, 27, 19, 0.3), iris="#3a2a20", cejas=(16, 3, "#241c1a"), nariz=(46, 486, 114), boca=(552, 60), arrugas=lines(80, 472, 558),
+        pelo=hair([(322, 420), (304, 350), (304, 270), (340, 200), (410, 164), (500, 164), (566, 202), (598, 272), (598, 350), (578, 420), (570, 330), (552, 262), (480, 226), (416, 226), (350, 262), (332, 330)], "#241c1a"),
+        torso=lambda c: suit(c, "#c8b48c", "#7a2c34", "#fbf8f0"), manga="#c8b48c", puno="#fbf8f0"),
+    "carmen_franco": dict(      # Carmen Franco Polo, 1964: melena corta castaña y cardada, collar y chaqueton verde de caza
+        piel="#f0c4a0", cara=(108, 110, 94, 42, 590), ojos=(54, 372, 30, 22, 0.2), iris="#5a4636", cejas=(11, 2, "#3a2a22"), nariz=(34, 480, 102), boca=(548, 58), colorete="#ec9f8e",
+        pelo_detras=P(smooth([(300, 230), (262, 340), (272, 470), (330, 548), (450, 560), (570, 548), (628, 470), (638, 340), (600, 230), (450, 130)]), "#4a3226", w=9),
+        pelo=hair([(316, 430), (290, 340), (300, 236), (360, 168), (450, 146), (540, 168), (600, 236), (610, 340), (584, 430), (574, 340), (540, 272), (470, 250), (400, 262), (346, 300), (328, 350)], "#5a3e30"),
+        torso=lambda c: suit(c, "#5e6e46", None, "#e8dcc0"), manga="#5e6e46", puno="#5e6e46"),
+})
