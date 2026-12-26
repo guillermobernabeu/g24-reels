@@ -1,0 +1,417 @@
+{
+ "name": "extra_natalidad",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Franco daba un premio en dinero al matrimonio que tuviera más hijos.",
+     "keys": [
+      "Franco",
+      "premio",
+      "dinero",
+      "más",
+      "hijos."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "prole91",
+     "label": "El concurso",
+     "src": "ANIMACIÓN G24",
+     "n": 19,
+     "premio": "PREMIO|DE NATALIDAD"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Empezó en mil novecientos cuarenta y uno. Había un premio por hijos tenidos, y otro por hijos vivos.",
+     "keys": [
+      "1941.",
+      "tenidos,",
+      "vivos."
+     ],
+     "caption": "Empezó en 1941. Había un premio por hijos tenidos, y otro por hijos vivos."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 1941",
+      "headline": "Premio a la natalidad",
+      "note5": "Fuente: BOE",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Dos premios",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "titulo": "CADA AÑO",
+     "filas": [
+      [
+       "Más hijos tenidos",
+       1.6
+      ],
+      [
+       "Más hijos vivos",
+       3.0
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "gra",
+   "cam": [
+    -3.7,
+    38.5,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "gra1",
+     "text": "En mil novecientos cincuenta y tres premiaron a un matrimonio de Granada con diecinueve hijos. Y los recibió Franco en El Pardo.",
+     "keys": [
+      "1953",
+      "Granada",
+      "19",
+      "hijos.",
+      "Pardo."
+     ],
+     "caption": "En 1953 premiaron a un matrimonio de Granada con 19 hijos. Y los recibió Franco en El Pardo."
+    }
+   ],
+   "elements": {
+    "pill": "GRANADA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.6,
+      "lat": 37.18,
+      "label": "GRANADA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑO 1953",
+      "headline": "Diecinueve hijos",
+      "note5": "Fuente: Prensa Histórica",
+      "at": {
+       "line": "gra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "prole91",
+     "label": "Los de Granada",
+     "src": "ANIMACIÓN G24",
+     "n": 19,
+     "text": "Año 1953"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "din",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "din1",
+     "text": "En los sesenta, el primer premio era de cien mil pesetas.",
+     "keys": [
+      "primer",
+      "100.000",
+      "pesetas."
+     ],
+     "caption": "En los sesenta, el primer premio era de 100.000 pesetas."
+    },
+    {
+     "id": "din2",
+     "text": "Franco murió, y el premio siguió un tiempo. Lo entregaban los Reyes.",
+     "keys": [
+      "Franco",
+      "murió,",
+      "siguió",
+      "Reyes."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑO 1967",
+      "headline": "Cien mil pesetas",
+      "note5": "Fuente: BOE",
+      "at": {
+       "line": "din1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "El primer premio",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "titulo": "EN 1967",
+     "filas": [
+      [
+       "Primero: 100.000",
+       0.8
+      ],
+      [
+       "Segundo: 50.000",
+       1.8
+      ]
+     ]
+    },
+    {
+     "line": "din2",
+     "off": 0.0,
+     "word": {
+      "scene": "prole91",
+      "label": "Y siguió",
+      "src": "ANIMACIÓN G24",
+      "n": 16,
+      "premio": "PREMIO|DE NATALIDAD"
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Cuántos hermanos eran tus abuelos? Te leo en comentarios.",
+     "keys": [
+      "hermanos",
+      "abuelos?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Cuántos eran?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "prole91",
+     "label": "¿Y en tu casa?",
+     "src": "ANIMACIÓN G24",
+     "n": 12
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "👶 Franco daba un premio en dinero al matrimonio que tuviera más hijos.\n\n• Los premios de natalidad nacieron por un decreto de febrero de 1941\n• Había dos listas: más hijos tenidos y más hijos vivos\n• En 1953, entre los premiados había un matrimonio de Granada con 19 hijos\n• En 1967 el primer premio nacional era de 100.000 pesetas\n• Tras la muerte de Franco se siguieron entregando un tiempo\n\n¿Cuántos hermanos eran tus abuelos? 👇\n\nFuentes: BOE, Prensa Histórica, CEPC, 3Cat. Caricaturas y animaciones: G24.\n#franco #historiadeespaña #familianumerosa #curiosidades #g24",
+ "cover_text": [
+  "ESPAÑA, 1941",
+  "UN PREMIO POR TENER",
+  "MÁS HIJOS"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

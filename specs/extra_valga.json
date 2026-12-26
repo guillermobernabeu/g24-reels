@@ -1,0 +1,442 @@
+{
+ "name": "extra_valga",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    25,
+    57.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este columpio te lleva de un país a otro. Y vuelta.",
+     "keys": [
+      "columpio",
+      "país",
+      "otro.",
+      "vuelta."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "EE",
+      "flag": "ee",
+      "at": 0.5
+     },
+     {
+      "code": "LV",
+      "flag": "lv",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 26.05,
+      "lat": 57.777,
+      "label": "VALGA Y VALKA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "columpio91",
+     "label": "Un columpio, dos países",
+     "src": "ANIMACIÓN G24",
+     "a": "ee",
+     "b": "lv",
+     "na": "Estonia",
+     "nb": "Letonia"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    25,
+    57.7,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Está en una ciudad partida en dos. Un lado es Valga, Estonia. El otro es Valka, Letonia.",
+     "keys": [
+      "partida",
+      "Valga,",
+      "Estonia.",
+      "Valka,",
+      "Letonia."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "VALGA Y VALKA",
+    "countries": [
+     {
+      "code": "EE",
+      "flag": "ee",
+      "at": 0.5
+     },
+     {
+      "code": "LV",
+      "flag": "lv",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 26.05,
+      "lat": 57.777,
+      "label": "VALGA Y VALKA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "FRONTERA BÁLTICA",
+      "headline": "Una letra de diferencia",
+      "note5": "Fuente: Visit Estonia",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Una ciudad, dos nombres",
+     "src": "ANIMACIÓN G24",
+     "who": "coronel_uk",
+     "titulo": "UNA CIUDAD",
+     "filas": [
+      [
+       "Valga: Estonia",
+       1.4
+      ],
+      [
+       "Valka: Letonia",
+       2.6
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "uk",
+   "cam": [
+    25,
+    57.7,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "uk1",
+     "text": "En mil novecientos veinte la querían los dos países, y no había manera. Así que llamaron a un coronel británico.",
+     "keys": [
+      "1920",
+      "dos",
+      "países,",
+      "coronel",
+      "británico."
+     ],
+     "caption": "En 1920 la querían los dos países, y no había manera. Así que llamaron a un coronel británico."
+    },
+    {
+     "id": "uk2",
+     "text": "Y él la partió por un arroyo.",
+     "keys": [
+      "partió",
+      "arroyo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "VALGA Y VALKA",
+    "countries": [
+     {
+      "code": "EE",
+      "flag": "ee",
+      "at": 0.5
+     },
+     {
+      "code": "LV",
+      "flag": "lv",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 26.05,
+      "lat": 57.777,
+      "label": "VALGA Y VALKA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JULIO DE 1920",
+      "headline": "Lo decidió un inglés",
+      "note5": "Fuente: ERR News",
+      "at": {
+       "line": "uk1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "El coronel británico",
+     "src": "ANIMACIÓN G24",
+     "who": "coronel_uk",
+     "fondo": "liso"
+    },
+    {
+     "line": "uk2",
+     "off": 0.0,
+     "word": {
+      "scene": "columpio91",
+      "label": "La frontera es el arroyo",
+      "src": "ANIMACIÓN G24",
+      "a": "ee",
+      "b": "lv",
+      "na": "Estonia",
+      "nb": "Letonia",
+      "text": "Un arroyo"
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    25,
+    57.7,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Durante años hubo aduana en medio de la ciudad. En dos mil siete la quitaron. Y encima del arroyo pusieron un columpio.",
+     "keys": [
+      "aduana",
+      "2007",
+      "quitaron.",
+      "columpio."
+     ],
+     "caption": "Durante años hubo aduana en medio de la ciudad. En 2007 la quitaron. Y encima del arroyo pusieron un columpio."
+    }
+   ],
+   "elements": {
+    "pill": "VALGA Y VALKA",
+    "countries": [
+     {
+      "code": "EE",
+      "flag": "ee",
+      "at": 0.5
+     },
+     {
+      "code": "LV",
+      "flag": "lv",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 26.05,
+      "lat": 57.777,
+      "label": "VALGA Y VALKA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DICIEMBRE DE 2007",
+      "headline": "Adiós a la aduana",
+      "note5": "Fuente: Visit Estonia",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "columpio91",
+     "label": "Sin aduana desde 2007",
+     "src": "ANIMACIÓN G24",
+     "a": "ee",
+     "b": "lv",
+     "na": "Estonia",
+     "nb": "Letonia",
+     "text": "Desde 2007, sin controles"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    25,
+    57.5,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Qué frontera necesita un columpio? Te leo en comentarios.",
+     "keys": [
+      "frontera",
+      "columpio?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "VALGA Y VALKA",
+    "countries": [
+     {
+      "code": "EE",
+      "flag": "ee",
+      "at": 0.5
+     },
+     {
+      "code": "LV",
+      "flag": "lv",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 26.05,
+      "lat": 57.777,
+      "label": "VALGA Y VALKA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Dónde pondrías otro?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "columpio91",
+     "label": "¿Te subirías?",
+     "src": "ANIMACIÓN G24",
+     "a": "ee",
+     "b": "lv",
+     "na": "Estonia",
+     "nb": "Letonia"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🛝 Este columpio te lleva de un país a otro. Y vuelta.\n\n• Valga (Estonia) y Valka (Letonia) eran una sola ciudad\n• En julio de 1920 un coronel británico, Stephen Tallents, la partió por un arroyo\n• En diciembre de 2007 desaparecieron los controles de frontera\n• Hoy comparten plaza, y en el puente hay un columpio\n\n¿Qué frontera necesita un columpio? 👇\n\nFuentes: Visit Estonia, ERR News, Wikipedia. Caricaturas y animaciones: G24.\n#estonia #letonia #fronteras #curiosidades #g24",
+ "cover_text": [
+  "ESTONIA Y LETONIA",
+  "UN COLUMPIO",
+  "ENTRE DOS PAÍSES"
+ ],
+ "cover_cast": [
+  {
+   "who": "coronel_uk",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

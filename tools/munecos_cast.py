@@ -1406,3 +1406,6 @@ CAST.update(vecina_ms=dict(CAST["joven_50"], piel="#8a5a3c", colorete="#a0603f")
 # «Elena Francis», personaje inventado de la radio: sin parecido con nadie, traje rosa
 CAST.update(elena_francis=dict(CAST["joven_50"], torso=lambda c: suit(c, "#c86a8a", None, "#fbf6ea"), manga="#c86a8a", puno="#fbf6ea"),
             nino_hero=dict(CAST["escolar_us"]), guia_nm=dict(CAST["chofer"], piel="#c98f63", torso=lambda c: suit(c, "#a8763c", None, "#f2e6cc"), manga="#a8763c"))
+
+# Celador del Prado y coronel británico de 1920, genéricos, sin parecido con nadie
+CAST.update(celador_pr=dict(CAST["chofer"], torso=lambda c: suit(c, "#39507a", "#2c2f3a", "#f2f0ea"), manga="#39507a", puno="#f2f0ea"), coronel_uk=dict(CAST["soldado_uk14"]))

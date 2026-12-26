@@ -1,0 +1,441 @@
+{
+ "name": "extra_ginebra39",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    0,
+    42,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Los cuadros del Prado huyeron de una guerra. Y volvieron cuando empezaba otra.",
+     "keys": [
+      "Prado",
+      "guerra.",
+      "volvieron",
+      "otra."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.69,
+      "lat": 40.41,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "camion91",
+     "label": "Un museo en la carretera",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "sale",
+   "cam": [
+    -1.5,
+    40.8,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "sale1",
+     "text": "En mil novecientos treinta y seis caían bombas en Madrid, y se los llevaron en camión a Valencia.",
+     "keys": [
+      "bombas",
+      "Madrid,",
+      "camión",
+      "Valencia."
+     ],
+     "caption": "En 1936 caían bombas en Madrid, y se los llevaron en camión a Valencia."
+    },
+    {
+     "id": "sale2",
+     "text": "Por el camino, un balcón de Benicarló rompió un Goya.",
+     "keys": [
+      "balcón",
+      "Benicarló",
+      "Goya."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.69,
+      "lat": 40.41,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": 0.42,
+      "lat": 40.42,
+      "label": "BENICARLÓ",
+      "at": 1.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑO 1936",
+      "headline": "Cuadros en camión",
+      "note5": "Fuente: Universidad de Valladolid",
+      "at": {
+       "line": "sale1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "camion91",
+     "label": "De Madrid a Valencia",
+     "src": "ANIMACIÓN G24",
+     "text": "Año 1936"
+    },
+    {
+     "line": "sale2",
+     "off": 0.0,
+     "word": {
+      "scene": "camion91",
+      "label": "En Benicarló",
+      "src": "ANIMACIÓN G24",
+      "balcon": 1.4,
+      "text": "Un Goya, roto"
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "gin",
+   "cam": [
+    4,
+    44,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "gin1",
+     "text": "En febrero de mil novecientos treinta y nueve cruzaron a Francia en setenta y un camiones. Y de allí, en tren a Suiza.",
+     "keys": [
+      "1939",
+      "Francia",
+      "71",
+      "tren",
+      "Suiza."
+     ],
+     "caption": "En febrero de 1939 cruzaron a Francia en 71 camiones. Y de allí, en tren a Suiza."
+    }
+   ],
+   "elements": {
+    "pill": "GINEBRA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.14,
+      "lat": 46.2,
+      "label": "GINEBRA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "FEBRERO DE 1939",
+      "headline": "Setenta y un camiones",
+      "note5": "Fuente: Universidad de Berna",
+      "at": {
+       "line": "gin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "sala91",
+     "label": "Los cuadros, en Suiza",
+     "src": "ANIMACIÓN G24",
+     "text": "Verano de 1939"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cie",
+   "cam": [
+    6,
+    46,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "cie1",
+     "text": "Ginebra los expuso ese verano. Cerraron el treinta y uno de agosto.",
+     "keys": [
+      "Ginebra",
+      "verano.",
+      "31",
+      "agosto."
+     ],
+     "caption": "Ginebra los expuso ese verano. Cerraron el 31 de agosto."
+    },
+    {
+     "id": "cie2",
+     "text": "Al día siguiente empezó la Segunda Guerra Mundial. Y los cuadros volvieron en tren, cruzando Francia en guerra.",
+     "keys": [
+      "Segunda",
+      "Guerra",
+      "Mundial.",
+      "tren,",
+      "Francia"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GINEBRA",
+    "countries": [
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.14,
+      "lat": 46.2,
+      "label": "GINEBRA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "VERANO DE 1939",
+      "headline": "Al día siguiente, la guerra",
+      "note5": "Fuente: Artigrama",
+      "at": {
+       "line": "cie1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "sala91",
+     "label": "La exposición",
+     "src": "ANIMACIÓN G24",
+     "cierra": 1.8,
+     "fecha": "31 de agosto|de 1939"
+    },
+    {
+     "line": "cie2",
+     "off": 0.0,
+     "word": {
+      "scene": "linea78",
+      "label": "Por los pelos",
+      "src": "ANIMACIÓN G24",
+      "hitos": [
+       [
+        "31",
+        "Cierra la|exposición",
+        0.2
+       ],
+       [
+        "1",
+        "Empieza la|guerra mundial",
+        0.9
+       ],
+       [
+        "9",
+        "Llegan|a Madrid",
+        2.6
+       ]
+      ],
+      "marca": 1
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3,
+    40.5,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Qué cuadro salvarías tú primero? Te leo en comentarios.",
+     "keys": [
+      "cuadro",
+      "primero?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.69,
+      "lat": 40.41,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Cuál salvarías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "sala91",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🖼️ Los cuadros del Prado huyeron de una guerra. Y volvieron cuando empezaba otra.\n\n• En 1936 salieron de Madrid hacia Valencia. En Benicarló, un balcón dañó un Goya\n• En febrero de 1939, 71 camiones cruzaron a Francia y un tren los llevó a Ginebra\n• La exposición cerró el 31 de agosto de 1939. Al día siguiente empezó la Segunda Guerra Mundial\n• Volvieron a Madrid en tren en septiembre\n\n¿Qué cuadro salvarías tú primero? 👇\n\nFuentes: Universidad de Berna, Universidad de Valladolid, Artigrama. Caricaturas y animaciones: G24.\n#museodelprado #goya #historiadeespaña #guerracivil #g24",
+ "cover_text": [
+  "1936-1939",
+  "EL PRADO HUYÓ",
+  "EN CAMIÓN"
+ ],
+ "cover_cast": [
+  {
+   "who": "celador_pr",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}
