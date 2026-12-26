@@ -1,0 +1,407 @@
+{
+ "name": "extra_bahamontes",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    2,
+    45,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Un español iba primero en el Tour y se paró a comerse un helado.",
+     "keys": [
+      "español",
+      "primero",
+      "Tour",
+      "helado."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 5.5,
+      "lat": 45.1,
+      "label": "ROMEYÈRE",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "helado106",
+     "label": "En lo alto del puerto",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    2,
+    44,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Era Bahamontes, en mil novecientos cincuenta y cuatro. Subió un puerto el primero, se bajó de la bici y se pidió un helado.",
+     "keys": [
+      "Bahamontes,",
+      "1954.",
+      "primero,",
+      "bici",
+      "helado."
+     ],
+     "caption": "Era Bahamontes, en 1954. Subió un puerto el primero, se bajó de la bici y se pidió un helado."
+    }
+   ],
+   "elements": {
+    "pill": "FRANCIA",
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 5.5,
+      "lat": 45.1,
+      "label": "ROMEYÈRE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "TOUR DE FRANCIA DE 1954",
+      "headline": "Federico Martín Bahamontes",
+      "note5": "Fuente: El Debate",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "helado106",
+     "label": "Esperando a los demás",
+     "src": "ANIMACIÓN G24",
+     "text": "Año 1954"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ver",
+   "cam": [
+    2,
+    44,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "ver1",
+     "text": "Todos pensaron que era chulería. Pero tenía dos radios rotos y estaba esperando al coche del equipo.",
+     "keys": [
+      "chulería.",
+      "radios",
+      "rotos",
+      "coche"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "FRANCIA",
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 5.5,
+      "lat": 45.1,
+      "label": "ROMEYÈRE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "NO ERA CHULERÍA",
+      "headline": "Tenía la rueda rota",
+      "note5": "Fuente: The Guardian",
+      "at": {
+       "line": "ver1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "La verdad",
+     "src": "ANIMACIÓN G24",
+     "who": "bahamontes",
+     "titulo": "LA VERDAD",
+     "filas": [
+      [
+       "No era chulería",
+       0.6
+      ],
+      [
+       "Rueda rota",
+       1.8
+      ],
+      [
+       "Sin coche",
+       3.2
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    0,
+    44,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Cinco años después ganó el Tour. Fue el primer español en hacerlo.",
+     "keys": [
+      "Cinco",
+      "ganó",
+      "Tour.",
+      "primer",
+      "español"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "PARÍS",
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     },
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.35,
+      "lat": 48.86,
+      "label": "PARÍS",
+      "at": 0.1
+     },
+     {
+      "lon": -4.02,
+      "lat": 39.86,
+      "label": "TOLEDO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "TOUR DE FRANCIA DE 1959",
+      "headline": "El primer español",
+      "note5": "Fuente: Cyclingnews",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "linea78",
+     "label": "Y llegó su día",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       "1954",
+       "El|helado",
+       0.3
+      ],
+      [
+       "1959",
+       "Gana|el Tour",
+       1.2
+      ]
+     ],
+     "marca": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿De qué sabor te lo pedirías tú? Te leo en comentarios.",
+     "keys": [
+      "sabor",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.02,
+      "lat": 39.86,
+      "label": "TOLEDO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿De qué sabor?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "helado106",
+     "label": "El Águila de Toledo",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🍦 Un español iba primero en el Tour y se paró a comerse un helado.\n\n• Fue Federico Martín Bahamontes, en 1954, en lo alto del Col de Romeyère\n• No era chulería: tenía dos radios rotos y esperaba al coche de su equipo\n• En 1959 se convirtió en el primer español que ganó el Tour de Francia\n\n¿De qué sabor te lo pedirías? 👇\n\nFuentes: The Guardian, El Debate, Cyclingnews. Caricaturas y animaciones: G24.\n#bahamontes #tourdefrancia #ciclismo #historiadeespaña #g24",
+ "cover_text": [
+  "TOUR DE 1954",
+  "SE PARÓ A COMER",
+  "UN HELADO"
+ ],
+ "cover_cast": [
+  {
+   "who": "bahamontes",
+   "x": 540,
+   "gest": "saluda"
+  }
+ ]
+}

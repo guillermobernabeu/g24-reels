@@ -1,0 +1,428 @@
+{
+ "name": "extra_pomar",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Un niño español de doce años empató con el campeón del mundo de ajedrez.",
+     "keys": [
+      "niño",
+      "12",
+      "empató",
+      "campeón",
+      "ajedrez."
+     ],
+     "caption": "Un niño español de 12 años empató con el campeón del mundo de ajedrez."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.66,
+      "lat": 43.54,
+      "label": "GIJÓN",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "ajedrez106",
+     "label": "Gijón, julio de 1944",
+     "src": "ANIMACIÓN G24",
+     "sello": "Tablas"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Era Arturito Pomar, y fue en Gijón, en mil novecientos cuarenta y cuatro. El otro era Alekhine, el mejor del mundo.",
+     "keys": [
+      "Arturito",
+      "Pomar,",
+      "Gijón,",
+      "1944.",
+      "Alekhine,"
+     ],
+     "caption": "Era Arturito Pomar, y fue en Gijón, en 1944. El otro era Alekhine, el mejor del mundo."
+    }
+   ],
+   "elements": {
+    "pill": "GIJÓN",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.66,
+      "lat": 43.54,
+      "label": "GIJÓN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "TORNEO DE GIJÓN, 1944",
+      "headline": "Arturito Pomar",
+      "note5": "Fuente: Chess.com",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "La partida",
+     "src": "ANIMACIÓN G24",
+     "a": "arturito_pomar",
+     "b": "alexander_alekhine",
+     "na": "Pomar",
+     "nb": "Alekhine"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fam",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "fam1",
+     "text": "Lo sacaron en los periódicos, en la radio y en el cine. Y lo recibió Franco.",
+     "keys": [
+      "periódicos,",
+      "radio",
+      "cine.",
+      "Franco."
+     ]
+    },
+    {
+     "id": "fam2",
+     "text": "El régimen hasta le pagó a Alekhine para que le diera clases.",
+     "keys": [
+      "pagó",
+      "Alekhine",
+      "clases."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS CUARENTA",
+      "headline": "El niño del régimen",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "fam1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Una estrella",
+     "src": "ANIMACIÓN G24",
+     "who": "arturito_pomar",
+     "titulo": "FAMOSO",
+     "filas": [
+      [
+       "En el NO-DO",
+       0.8
+      ],
+      [
+       "En la radio",
+       1.6
+      ],
+      [
+       "Lo recibe Franco",
+       2.6
+      ]
+     ]
+    },
+    {
+     "scene": "duo",
+     "label": "Profesor particular",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_1940",
+     "b": "alexander_alekhine",
+     "na": "Franco",
+     "nb": "Alekhine",
+     "at": {
+      "line": "fam2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "De mayor fue gran maestro, y siete veces campeón de España.",
+     "keys": [
+      "gran",
+      "maestro,",
+      "siete",
+      "España."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "GRAN MAESTRO EN 1962",
+      "headline": "Siete veces campeón",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "linea78",
+     "label": "Y no fue un farol",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       "1944",
+       "Empata con|Alekhine",
+       0.3
+      ],
+      [
+       "1962",
+       "Gran|maestro",
+       1.2
+      ],
+      [
+       "2016",
+       "Muere en|Barcelona",
+       2.4
+      ]
+     ],
+     "marca": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Habías oído hablar de él? Te leo en comentarios.",
+     "keys": [
+      "oído",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.66,
+      "lat": 43.54,
+      "label": "GIJÓN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "ajedrez106",
+     "label": "¿Lo conocías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "♟️ Un niño español de 12 años empató con el campeón del mundo de ajedrez.\n\n• Arturito Pomar hizo tablas con Alexander Alekhine en el torneo de Gijón de 1944\n• Salió en prensa, radio y noticiarios, y Franco lo recibió. El régimen pagó a Alekhine para entrenarlo\n• Sigue siendo el más joven en empatar con un campeón del mundo en activo a ritmo clásico, según Wikipedia\n• Fue gran maestro en 1962 y ganó siete campeonatos de España\n\n¿Lo conocías? 👇\n\nFuentes: Chess.com, Edward Winter, Wikipedia. Caricaturas y animaciones: G24.\n#ajedrez #arturopomar #historiadeespaña #curiosidades #g24",
+ "cover_text": [
+  "GIJÓN, 1944",
+  "UN NIÑO CONTRA",
+  "EL CAMPEÓN"
+ ],
+ "cover_cast": [
+  {
+   "who": "arturito_pomar",
+   "x": 540,
+   "gest": "saluda"
+  }
+ ]
+}

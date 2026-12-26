@@ -1,0 +1,409 @@
+{
+ "name": "extra_kastelorizo",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    28,
+    35.5,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Esta isla es de Grecia, pero está a dos kilómetros de Turquía.",
+     "keys": [
+      "isla",
+      "Grecia,",
+      "2",
+      "kilómetros",
+      "Turquía."
+     ],
+     "caption": "Esta isla es de Grecia, pero está a 2 kilómetros de Turquía."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "GR",
+      "flag": "gr",
+      "at": 0.5
+     },
+     {
+      "code": "TR",
+      "flag": "tr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 29.59,
+      "lat": 36.15,
+      "label": "KASTELÓRIZO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "isleta106",
+     "label": "Kastelórizo",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    27,
+    35.5,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Se llama Kastelórizo. Viven unas quinientas personas, y muchas son militares.",
+     "keys": [
+      "Kastelórizo.",
+      "500",
+      "militares."
+     ],
+     "caption": "Se llama Kastelórizo. Viven unas 500 personas, y muchas son militares."
+    }
+   ],
+   "elements": {
+    "pill": "KASTELÓRIZO",
+    "countries": [
+     {
+      "code": "GR",
+      "flag": "gr",
+      "at": 0.5
+     },
+     {
+      "code": "TR",
+      "flag": "tr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 29.59,
+      "lat": 36.15,
+      "label": "KASTELÓRIZO",
+      "at": 0.1
+     },
+     {
+      "lon": 23.73,
+      "lat": 37.98,
+      "label": "ATENAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MAR MEDITERRÁNEO",
+      "headline": "Tan lejos de Atenas",
+      "note5": "Fuente: Arab News",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "isleta106",
+     "label": "Una isla diminuta",
+     "src": "ANIMACIÓN G24",
+     "text": "Unos 500 vecinos"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mar",
+   "cam": [
+    28,
+    35.5,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "mar1",
+     "text": "El lío es el mar. Grecia dice que esa isla le da derecho a un trozo enorme. Turquía dice que ni hablar.",
+     "keys": [
+      "mar.",
+      "Grecia",
+      "derecho",
+      "enorme.",
+      "Turquía"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MEDITERRÁNEO",
+    "countries": [
+     {
+      "code": "GR",
+      "flag": "gr",
+      "at": 0.5
+     },
+     {
+      "code": "TR",
+      "flag": "tr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 29.59,
+      "lat": 36.15,
+      "label": "KASTELÓRIZO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA DISPUTA",
+      "headline": "Una isla, mucho mar",
+      "note5": "Fuente: Daily Sabah",
+      "at": {
+       "line": "mar1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "El choque",
+     "src": "ANIMACIÓN G24",
+     "who": "pescador",
+     "titulo": "EL MAR",
+     "filas": [
+      [
+       "Grecia: es mío",
+       1.6
+      ],
+      [
+       "Turquía: no",
+       3.4
+      ],
+      [
+       "Siguen sin acuerdo",
+       5.0
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "vec",
+   "cam": [
+    28,
+    35.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "vec1",
+     "text": "Mientras los Gobiernos discuten, la costa turca se ve desde la ventana.",
+     "keys": [
+      "Gobiernos",
+      "costa",
+      "turca",
+      "ventana."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "KAŞ",
+    "countries": [
+     {
+      "code": "GR",
+      "flag": "gr",
+      "at": 0.5
+     },
+     {
+      "code": "TR",
+      "flag": "tr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 29.64,
+      "lat": 36.2,
+      "label": "KAŞ, TURQUÍA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "KASTELÓRIZO Y KAŞ",
+      "headline": "Enfrente de casa",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "vec1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "isleta106",
+     "label": "Vecinos",
+     "src": "ANIMACIÓN G24",
+     "text": "Uno enfrente del otro"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    28,
+    35.5,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Quién crees que tiene razón? Te leo en comentarios.",
+     "keys": [
+      "razón?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "KASTELÓRIZO",
+    "countries": [
+     {
+      "code": "GR",
+      "flag": "gr",
+      "at": 0.5
+     },
+     {
+      "code": "TR",
+      "flag": "tr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 29.59,
+      "lat": 36.15,
+      "label": "KASTELÓRIZO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿De quién es el mar?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "isleta106",
+     "label": "¿De quién es el mar?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏝️ Esta isla es de Grecia, pero está a 2 kilómetros de Turquía.\n\n• Kastelórizo tiene unos 500 habitantes y una guarnición militar\n• Grecia defiende que la isla le da derecho a una amplia zona de mar. Turquía responde que una isla tan pequeña y tan cerca de su costa no puede generar tanto\n• La disputa afecta a posibles recursos del Mediterráneo oriental\n\n¿Quién crees que tiene razón? 👇\n\nFuentes: Arab News, Daily Sabah, Wikipedia. Animaciones: G24.\n#grecia #turquia #fronteras #geopolitica #g24",
+ "cover_text": [
+  "GRECIA O TURQUÍA",
+  "LA ISLA QUE ESTÁ",
+  "A 2 KM DEL RIVAL"
+ ],
+ "cover_cast": []
+}

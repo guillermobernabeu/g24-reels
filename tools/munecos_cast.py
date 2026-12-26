@@ -1577,3 +1577,18 @@ CAST.update({
         pelo=mirror(P("M308,390 Q300,330 312,280 L334,280 Q326,340 330,386Z", "#6a6462", w=6)) + cap_navy(),
         torso=navy_coat, manga="#1f2a4a"),
 })
+
+CAST.update({
+    "arturito_pomar": dict(     # Arturo Pomar, niño prodigio del ajedrez, 12 años, 1944: pelo moreno con raya, cara redonda, chaqueta y corbata
+        piel="#f4ccae", cara=(122, 130, 120, 56, 574), ojos=(56, 372, 30, 22, 0.14), iris="#4a3628", cejas=(9, 4, "#2e2522"), nariz=(28, 462, 84), boca=(520, 46),
+        pelo=hair([(328, 392), (308, 316), (312, 224), (364, 162), (450, 142), (546, 158), (592, 224), (596, 316), (576, 392), (566, 306), (540, 252), (478, 244), (400, 266), (372, 238), (346, 300)], "#2e2522", "M372,200 Q450,150 548,210"),
+        torso=lambda c: suit(c, "#5a5048", "#7a2c34", "#f8f4ea"), manga="#5a5048", puno="#f8f4ea"),
+    "alexander_alekhine": dict( # Alexander Alekhine, campeón del mundo de ajedrez, 1944: pelo rubio canoso hacia atrás, ojos claros, traje oscuro
+        piel="#eec4a6", cara=(126, 136, 132, 70, 594), ojos=(56, 372, 26, 15, 0.28), iris="#6a92a8", cejas=(11, 2, "#b09a70"), nariz=(42, 480, 92), boca=(556, 50), arrugas=lines(96, 474, 544),
+        pelo=hair([(318, 396), (302, 316), (310, 226), (362, 164), (450, 144), (540, 162), (592, 226), (600, 316), (582, 396), (570, 296), (540, 224), (490, 196), (450, 192), (410, 196), (360, 224), (332, 296)], "#cdb888", "M370,196 Q450,150 532,196"),
+        torso=lambda c: suit(c, "#3c4252", "#5a3a3e", "#f6f2e8"), manga="#3c4252", puno="#f6f2e8"),
+    "bahamontes": dict(         # Federico Martín Bahamontes, ciclista, años 50: cara muy delgada, nariz grande, pelo negro rizado hacia atrás, maillot claro
+        piel="#dda880", cara=(110, 112, 98, 46, 594), ojos=(52, 370, 25, 15, 0.26), iris="#3e2c22", cejas=(14, 2, "#241e20"), nariz=(46, 488, 90), boca=(558, 54), arrugas=lines(76, 470, 552),
+        pelo=hair([(338, 392), (322, 312), (326, 222), (372, 156), (450, 134), (530, 152), (576, 222), (580, 312), (564, 392), (554, 300), (526, 232), (486, 206), (450, 202), (412, 208), (370, 234), (348, 300)], "#241e20", "M376,196 Q414,160 446,186 Q482,158 526,198"),
+        torso=lambda c: tunica(c, "#e8c64a", None, "#e8c64a"), manga="#e8c64a", puno="#e8c64a"),
+})
