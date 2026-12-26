@@ -1,0 +1,394 @@
+{
+ "name": "extra_pitcairn",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -100,
+    -10,
+    760
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Robaron un barco, lo quemaron, y se escondieron en una isla. Sus descendientes siguen allí.",
+     "keys": [
+      "Robaron",
+      "barco,",
+      "quemaron,",
+      "isla.",
+      "descendientes"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "CL",
+      "flag": "cl",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -130.1,
+      "lat": -25.07,
+      "label": "PITCAIRN",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "isla69",
+     "label": "Año 1790",
+     "src": "ANIMACIÓN G24",
+     "arde": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -100,
+    -10,
+    760
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es Pitcairn, en mitad del Pacífico. En mil setecientos noventa llegó el Bounty.",
+     "keys": [
+      "Pitcairn,",
+      "Pacífico.",
+      "1790",
+      "Bounty."
+     ],
+     "caption": "Es Pitcairn, en mitad del Pacífico. En 1790 llegó el Bounty."
+    },
+    {
+     "id": "que2",
+     "text": "La tripulación se había rebelado contra su capitán, y huía de la justicia.",
+     "keys": [
+      "rebelado",
+      "capitán,",
+      "justicia."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "OCÉANO PACÍFICO",
+    "countries": [
+     {
+      "code": "CL",
+      "flag": "cl",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -130.1,
+      "lat": -25.07,
+      "label": "PITCAIRN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑO 1790",
+      "headline": "El motín del Bounty",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "isla69",
+     "label": "El Bounty",
+     "src": "ANIMACIÓN G24",
+     "text": "Llegan nueve amotinados"
+    },
+    {
+     "scene": "atril",
+     "label": "Marineros en motín",
+     "src": "ANIMACIÓN G24",
+     "who": "marino_uk",
+     "fondo": "gb",
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que3",
+   "cam": [
+    -100,
+    -10,
+    760
+   ],
+   "lines": [
+    {
+     "id": "que31",
+     "text": "Se quedaron nueve, con un grupo de tahitianos. Y quemaron el barco para que nadie los encontrara.",
+     "keys": [
+      "nueve,",
+      "tahitianos.",
+      "quemaron",
+      "encontrara."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "OCÉANO PACÍFICO",
+    "countries": [
+     {
+      "code": "CL",
+      "flag": "cl",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -130.1,
+      "lat": -25.07,
+      "label": "PITCAIRN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SIN VUELTA ATRÁS",
+      "headline": "Quemaron su barco",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "que31",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "isla69",
+     "label": "Sin barco",
+     "src": "ANIMACIÓN G24",
+     "arde": 1,
+     "text": "Que nadie los encuentre"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    -100,
+    -10,
+    760
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Hoy es territorio británico, y viven unas cincuenta personas. Muchas descienden de aquellos marineros.",
+     "keys": [
+      "británico,",
+      "cincuenta",
+      "descienden",
+      "marineros."
+     ],
+     "caption": "Hoy es territorio británico, y viven unas 50 personas. Muchas descienden de aquellos marineros."
+    }
+   ],
+   "elements": {
+    "pill": "OCÉANO PACÍFICO",
+    "countries": [
+     {
+      "code": "CL",
+      "flag": "cl",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -130.1,
+      "lat": -25.07,
+      "label": "PITCAIRN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Unos 50 vecinos",
+      "note5": "Fuente: IFLScience",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "isla69",
+     "label": "Pitcairn, hoy",
+     "src": "ANIMACIÓN G24",
+     "casas": 1,
+     "text": "Unos 50 vecinos"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -100,
+    -10,
+    760
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te irías a vivir allí? Te leo en comentarios.",
+     "keys": [
+      "vivir",
+      "allí?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "OCÉANO PACÍFICO",
+    "countries": [
+     {
+      "code": "CL",
+      "flag": "cl",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -130.1,
+      "lat": -25.07,
+      "label": "PITCAIRN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te mudarías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "isla69",
+     "label": "¿Te mudarías?",
+     "src": "ANIMACIÓN G24",
+     "casas": 1
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏝️ Robaron un barco, lo quemaron y se escondieron en una isla. Sus descendientes siguen allí.\n\n• En 1790, nueve amotinados del Bounty llegaron a Pitcairn con un grupo de tahitianos\n• Quemaron el barco para que nadie los encontrara\n• La isla llegó a tener 233 vecinos en 1937; hoy son unos 50\n• Es un territorio británico, el último que queda en el Pacífico\n\n¿Te irías a vivir allí? 👇\n\nFuentes: Wikipedia, IFLScience, CIA World Factbook. Caricaturas y animaciones: G24.\n#pitcairn #bounty #islas #pacifico #g24",
+ "cover_text": [
+  "ISLA PITCAIRN, PACÍFICO",
+  "50 VECINOS",
+  "HIJOS DE UN MOTÍN"
+ ],
+ "cover_cast": [
+  {
+   "who": "marino_uk",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

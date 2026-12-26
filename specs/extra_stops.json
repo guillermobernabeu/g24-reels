@@ -1,0 +1,453 @@
+{
+ "name": "extra_stops",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    1,
+    43,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Francia ponía un stop, y cada noche los vecinos de un pueblo español lo arrancaban.",
+     "keys": [
+      "Francia",
+      "stop,",
+      "noche",
+      "español",
+      "arrancaban."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.98,
+      "lat": 42.46,
+      "label": "LLÍVIA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "stops69",
+     "label": "Cada noche",
+     "src": "ANIMACIÓN G24",
+     "noche": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    1,
+    43,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Llívia es un pueblo español rodeado de Francia. Un tratado les daba una carretera libre hasta España.",
+     "keys": [
+      "Llívia",
+      "rodeado",
+      "tratado",
+      "carretera",
+      "libre"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA Y FRANCIA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.98,
+      "lat": 42.46,
+      "label": "LLÍVIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "TRATADO DE 1866",
+      "headline": "Una carretera libre",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Un pueblo rodeado",
+     "src": "ANIMACIÓN G24",
+     "titulo": "CAMINO LIBRE",
+     "sub": "Tratado de 1866",
+     "flags": [
+      "es",
+      "fr"
+     ],
+     "sello": "SIN PARAR",
+     "sello_t": 2.2
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "sto",
+   "cam": [
+    1,
+    43,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "sto1",
+     "text": "Pero se cruzaba con una carretera francesa, y Francia puso un stop.",
+     "keys": [
+      "cruzaba",
+      "francesa,",
+      "stop."
+     ]
+    },
+    {
+     "id": "sto2",
+     "text": "Para los vecinos, libre es libre. Así que de noche, fuera el stop.",
+     "keys": [
+      "libre",
+      "noche,",
+      "fuera"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA Y FRANCIA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.98,
+      "lat": 42.46,
+      "label": "LLÍVIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS SETENTA",
+      "headline": "El stop francés",
+      "note5": "Fuente: Revue Conflits",
+      "at": {
+       "line": "sto1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "stops69",
+     "label": "Principios de los 70",
+     "src": "ANIMACIÓN G24",
+     "text": "Un cruce peligroso"
+    },
+    {
+     "scene": "stops69",
+     "label": "Por la noche",
+     "src": "ANIMACIÓN G24",
+     "noche": 1,
+     "at": {
+      "line": "sto2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "dia",
+   "cam": [
+    1,
+    43,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "dia1",
+     "text": "Francia lo volvía a poner, y ellos lo volvían a quitar.",
+     "keys": [
+      "poner,",
+      "quitar."
+     ]
+    },
+    {
+     "id": "dia2",
+     "text": "Se arregló en los años ochenta, con un puente por encima.",
+     "keys": [
+      "ochenta,",
+      "puente"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA Y FRANCIA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.98,
+      "lat": 42.46,
+      "label": "LLÍVIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "UNA Y OTRA VEZ",
+      "headline": "La guerra de los stops",
+      "note5": "Fuente: Revue Conflits",
+      "at": {
+       "line": "dia1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Una y otra vez",
+     "src": "ANIMACIÓN G24",
+     "who": "pescador",
+     "titulo": "CADA DÍA",
+     "filas": [
+      [
+       "Francia lo pone",
+       0.3
+      ],
+      [
+       "Lo arrancan",
+       1.4
+      ],
+      [
+       "Y vuelta a empezar",
+       2.4
+      ]
+     ]
+    },
+    {
+     "scene": "stops69",
+     "label": "La solución",
+     "src": "ANIMACIÓN G24",
+     "puente": 1,
+     "text": "Un puente",
+     "at": {
+      "line": "dia2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    1,
+    43,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tenían razón los vecinos? Te leo en comentarios.",
+     "keys": [
+      "razón",
+      "vecinos?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA Y FRANCIA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.98,
+      "lat": 42.46,
+      "label": "LLÍVIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Tenían razón?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "stops69",
+     "label": "¿Tenían razón?",
+     "src": "ANIMACIÓN G24",
+     "who": "pescador"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🛑 Francia ponía un stop, y cada noche los vecinos de un pueblo español lo arrancaban.\n\n• Llívia (Girona) está rodeada de Francia desde 1660\n• Un tratado de 1866 garantizó un camino de libre circulación hasta Puigcerdà\n• En los años setenta Francia puso señales de stop en un cruce peligroso, y los vecinos las quitaban una y otra vez\n• El conflicto terminó en los ochenta, con un puente y un cambio de prioridad\n\n¿Tenían razón? 👇\n\nFuentes: Wikipedia, Revue Conflits. Caricaturas y animaciones: G24.\n#llivia #girona #francia #fronteras #g24",
+ "cover_text": [
+  "LLÍVIA, AÑOS 70",
+  "UNA GUERRA",
+  "CONTRA UN STOP"
+ ],
+ "cover_cast": [
+  {
+   "who": "pescador",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}
