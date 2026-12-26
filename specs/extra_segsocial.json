@@ -1,0 +1,409 @@
+{
+ "name": "extra_segsocial",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "¿La Seguridad Social la creó Franco? Lo has oído mil veces, pero empezó mucho antes.",
+     "keys": [
+      "Seguridad",
+      "Social",
+      "Franco?",
+      "antes."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "¿Fue él?",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "fondo": "es"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "En mil novecientos ocho ya había un instituto para las pensiones. Y en mil novecientos diecinueve, la primera jubilación obligatoria.",
+     "keys": [
+      "1908",
+      "pensiones.",
+      "1919,",
+      "jubilación"
+     ],
+     "caption": "En 1908 ya había un instituto para las pensiones. Y en 1919, la primera jubilación obligatoria."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ANTES DE FRANCO",
+      "headline": "Empezó en 1908",
+      "note5": "Fuente: Seguridad Social",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "linea78",
+     "label": "Antes de Franco",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       1908,
+       "Instituto de|Previsión",
+       0.3
+      ],
+      [
+       1919,
+       "Retiro|obrero",
+       2.4
+      ],
+      [
+       1939,
+       "Llega|Franco",
+       4.6
+      ]
+     ],
+     "marca": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fra",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "fra1",
+     "text": "Durante la dictadura sí se amplió. Llegaron el seguro de enfermedad, el de vejez, y el paro.",
+     "keys": [
+      "dictadura",
+      "amplió.",
+      "enfermedad,",
+      "vejez,",
+      "paro."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SE AMPLIÓ",
+      "headline": "Durante la dictadura",
+      "note5": "Fuente: Seguridad Social",
+      "at": {
+       "line": "fra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Lo que sí añadió",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "titulo": "CON FRANCO",
+     "filas": [
+      [
+       "1942: enfermedad",
+       0.4
+      ],
+      [
+       "1947: vejez",
+       1.4
+      ],
+      [
+       "1961: desempleo",
+       2.4
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "O sea, que no la inventó él. La fueron haciendo entre muchos, durante todo el siglo veinte.",
+     "keys": [
+      "no",
+      "inventó",
+      "muchos,",
+      "siglo",
+      "XX."
+     ],
+     "caption": "O sea, que no la inventó él. La fueron haciendo entre muchos, durante todo el siglo XX."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL VEREDICTO",
+      "headline": "La hicieron muchos",
+      "note5": "Fuente: Maldita.es",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "El veredicto",
+     "src": "ANIMACIÓN G24",
+     "titulo": "¿LA CREÓ FRANCO?",
+     "sello": "NO, LA AMPLIÓ",
+     "sello_t": 1.6,
+     "tachar": 0
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿A ti también te lo habían contado? Te leo en comentarios.",
+     "keys": [
+      "contado?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te lo contaron?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "¿A ti te lo contaron?",
+     "src": "ANIMACIÓN G24",
+     "who": "pensionista",
+     "fondo": "liso"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏥 ¿La Seguridad Social la creó Franco? Lo has oído mil veces, pero empezó mucho antes.\n\n• 1908: Instituto Nacional de Previsión\n• 1919: retiro obrero, la primera pensión obligatoria\n• 1931-1932: seguro de accidentes de trabajo ampliado\n• Con la dictadura: seguro de enfermedad (1942), vejez e invalidez (1947) y desempleo (1961)\n\nNo la creó él, pero durante la dictadura sí se amplió.\n\n¿A ti también te lo habían contado? 👇\n\nFuentes: Seguridad Social, Maldita.es. Caricaturas y animaciones: G24.\n#seguridadsocial #pensiones #franco #historiadeespaña #g24",
+ "cover_text": [
+  "¿VERDAD O MITO?",
+  "LA SEGURIDAD SOCIAL",
+  "¿LA CREÓ FRANCO?"
+ ],
+ "cover_cast": [
+  {
+   "who": "pensionista",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

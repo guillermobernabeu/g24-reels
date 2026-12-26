@@ -1,0 +1,403 @@
+{
+ "name": "extra_run",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -80,
+    41,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Holanda se quedó sin Manhattan a cambio de una isla diminuta. Y pensó que había ganado.",
+     "keys": [
+      "Holanda",
+      "Manhattan",
+      "isla",
+      "diminuta.",
+      "ganado."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -73.97,
+      "lat": 40.78,
+      "label": "NUEVA YORK",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "trueque78",
+     "label": "El peor trato de la historia",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    122,
+    -3,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "La isla se llama Run, y está en Indonesia. Allí crecía la nuez moscada, que en Europa valía una fortuna.",
+     "keys": [
+      "Run,",
+      "Indonesia.",
+      "nuez",
+      "moscada,",
+      "fortuna."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "INDONESIA",
+    "countries": [
+     {
+      "code": "ID",
+      "flag": "id",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 129.68,
+      "lat": -4.55,
+      "label": "ISLA DE RUN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ISLAS BANDA",
+      "headline": "La isla de las especias",
+      "note5": "Fuente: National Geographic",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "trueque78",
+     "label": "Lo que valía entonces",
+     "src": "ANIMACIÓN G24",
+     "text": "Nuez moscada"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pac",
+   "cam": [
+    122,
+    -3,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "pac1",
+     "text": "Holandeses e ingleses estaban en guerra. Cada uno le había quitado algo al otro.",
+     "keys": [
+      "Holandeses",
+      "ingleses",
+      "guerra.",
+      "quitado"
+     ]
+    },
+    {
+     "id": "pac2",
+     "text": "Al firmar la paz, Holanda se quedó con Run, e Inglaterra con Nueva York.",
+     "keys": [
+      "paz,",
+      "Run,",
+      "Inglaterra",
+      "Nueva",
+      "York."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "INDONESIA",
+    "countries": [
+     {
+      "code": "ID",
+      "flag": "id",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 129.68,
+      "lat": -4.55,
+      "label": "ISLA DE RUN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1667",
+      "headline": "La paz de Breda",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "pac1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Dos imperios",
+     "src": "ANIMACIÓN G24",
+     "a": "holandes_1648",
+     "b": "marino_uk",
+     "na": "Holanda",
+     "nb": "Inglaterra"
+    },
+    {
+     "scene": "pergamino",
+     "label": "Julio de 1667",
+     "src": "ANIMACIÓN G24",
+     "titulo": "PAZ DE BREDA",
+     "sub": "Cada uno, lo suyo",
+     "flags": [
+      "nl",
+      "gb"
+     ],
+     "sello": "FIRMADO",
+     "sello_t": 1.8,
+     "at": {
+      "line": "pac2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    -80,
+    41,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Hoy en Run viven unas dos mil personas. Y en Manhattan, un piso cuesta una fortuna.",
+     "keys": [
+      "Run",
+      "2.000",
+      "Manhattan,",
+      "fortuna."
+     ],
+     "caption": "Hoy en Run viven unas 2.000 personas. Y en Manhattan, un piso cuesta una fortuna."
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -73.97,
+      "lat": 40.78,
+      "label": "NUEVA YORK",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Tres siglos después",
+      "note5": "Fuente: The ASEAN Post",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "trueque78",
+     "label": "Lo que vale ahora",
+     "src": "ANIMACIÓN G24",
+     "modo": "hoy",
+     "text": "Hoy"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -80,
+    41,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conoces un trato peor? Te leo en comentarios.",
+     "keys": [
+      "trato",
+      "peor?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -73.97,
+      "lat": 40.78,
+      "label": "NUEVA YORK",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Un trato peor?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "trueque78",
+     "label": "¿Tú qué habrías elegido?",
+     "src": "ANIMACIÓN G24",
+     "modo": "hoy"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏝️ Holanda se quedó sin Manhattan a cambio de una isla diminuta. Y pensó que había ganado.\n\n• La isla se llama Run y está en las islas Banda, en Indonesia\n• Allí crecía la nuez moscada, carísima en la Europa del siglo XVII\n• Los ingleses habían tomado Nueva York en 1664, y los holandeses controlaban Run\n• La paz de Breda, en 1667, dejó a cada uno con lo que tenía\n• Hoy en Run viven unas 2.000 personas\n\n¿Conoces un trato peor? 👇\n\nFuentes: National Geographic, The ASEAN Post, Wikipedia. Caricaturas y animaciones: G24.\n#nuevayork #manhattan #indonesia #curiosidades #g24",
+ "cover_text": [
+  "AÑO 1667",
+  "MANHATTAN A CAMBIO",
+  "DE UNA ISLA DE ESPECIAS"
+ ],
+ "cover_cast": [
+  {
+   "who": "holandes_1648",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

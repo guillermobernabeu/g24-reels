@@ -1,0 +1,426 @@
+{
+ "name": "extra_paga",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Tu paga extra de julio nació para celebrar el golpe de Franco.",
+     "keys": [
+      "paga",
+      "extra",
+      "julio",
+      "golpe",
+      "Franco."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "sobre78",
+     "label": "El sobre de julio",
+     "src": "ANIMACIÓN G24",
+     "extra": 1,
+     "mes": "JULIO"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "En mil novecientos cuarenta y siete la llamaron paga del dieciocho de julio. Era la fecha del golpe de mil novecientos treinta y seis.",
+     "keys": [
+      "1947",
+      "18",
+      "julio.",
+      "golpe",
+      "1936."
+     ],
+     "caption": "En 1947 la llamaron paga del 18 de julio. Era la fecha del golpe de 1936."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1947",
+      "headline": "Paga del 18 de julio",
+      "note5": "Fuente: Maldita.es",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "sobre78",
+     "label": "Julio de 1947",
+     "src": "ANIMACIÓN G24",
+     "extra": 1,
+     "mes": "18 DE JULIO"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cua",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "cua1",
+     "text": "La firmó el ministro Girón. La de Navidad había llegado un poco antes.",
+     "keys": [
+      "ministro",
+      "Girón.",
+      "Navidad",
+      "antes."
+     ]
+    },
+    {
+     "id": "cua2",
+     "text": "Pero no era un mes de sueldo. Era solo una semana.",
+     "keys": [
+      "mes",
+      "sueldo.",
+      "semana."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MINISTERIO DE TRABAJO",
+      "headline": "Lo firmó Girón",
+      "note5": "Fuentes: BOE · RAH",
+      "at": {
+       "line": "cua1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Girón, ministro de Trabajo",
+     "src": "ANIMACIÓN G24",
+     "who": "giron_velasco",
+     "fondo": "es"
+    },
+    {
+     "scene": "lista",
+     "label": "Poca cosa",
+     "src": "ANIMACIÓN G24",
+     "who": "giron_velasco",
+     "titulo": "LAS EXTRAS",
+     "filas": [
+      [
+       "Navidad: 1 semana",
+       0.3
+      ],
+      [
+       "Julio: 1 semana",
+       1.1
+      ]
+     ],
+     "at": {
+      "line": "cua2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "dem",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "dem1",
+     "text": "Con la democracia cambió el nombre y se quedó en la ley. Desde mil novecientos ochenta, dos pagas extra al año.",
+     "keys": [
+      "democracia",
+      "ley.",
+      "1980,",
+      "dos",
+      "año."
+     ],
+     "caption": "Con la democracia cambió el nombre y se quedó en la ley. Desde 1980, dos pagas extra al año."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ESTATUTO DE LOS TRABAJADORES",
+      "headline": "Dos al año, por ley",
+      "note5": "Fuente: The Local",
+      "at": {
+       "line": "dem1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "linea78",
+     "label": "Cómo ha cambiado",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       1945,
+       "Extra de|Navidad",
+       0.3
+      ],
+      [
+       1947,
+       "Extra de|julio",
+       1.0
+      ],
+      [
+       1980,
+       "Dos al año,|por ley",
+       2.0
+      ]
+     ],
+     "marca": 2
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú la prefieres aparte, o repartida en doce meses? Te leo en comentarios.",
+     "keys": [
+      "aparte,",
+      "doce",
+      "meses?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Aparte o repartida?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "sobre78",
+     "label": "¿Juntas o aparte?",
+     "src": "ANIMACIÓN G24",
+     "extra": 1,
+     "mes": "JULIO"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "💶 Tu paga extra de julio nació para celebrar el golpe de Franco.\n\n• Una orden de julio de 1947 creó la «gratificación de 18 de julio», la fecha del golpe de 1936\n• Era el equivalente a una semana de sueldo\n• La de Navidad se generalizó un poco antes, con una orden publicada en diciembre de 1945\n• El ministro de Trabajo era José Antonio Girón de Velasco\n• El Estatuto de los Trabajadores de 1980 fijó dos pagas extra al año\n\n¿Aparte o repartida en doce meses? 👇\n\nFuentes: Maldita.es, BOE, The Local. Caricaturas y animaciones: G24.\n#pagaextra #trabajo #franco #historiadeespaña #g24",
+ "cover_text": [
+  "TU PAGA EXTRA",
+  "DE JULIO",
+  "¿DE DÓNDE VIENE?"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}
