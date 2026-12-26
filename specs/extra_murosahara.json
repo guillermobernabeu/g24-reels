@@ -1,0 +1,426 @@
+{
+ "name": "extra_murosahara",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -10,
+    28,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En medio del Sáhara hay un muro de arena de dos mil setecientos kilómetros.",
+     "keys": [
+      "Sáhara",
+      "muro",
+      "arena",
+      "2.700"
+     ],
+     "caption": "En medio del Sáhara hay un muro de arena de 2.700 kilómetros."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.5
+     },
+     {
+      "code": "EH",
+      "flag": "eh",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -11.5,
+      "lat": 25.6,
+      "label": "EL MURO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "muro73",
+     "label": "En pleno desierto",
+     "src": "ANIMACIÓN G24",
+     "largo": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -10,
+    27,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "España se fue del Sáhara, y Marruecos y los saharauis entraron en guerra.",
+     "keys": [
+      "España",
+      "Sáhara,",
+      "Marruecos",
+      "saharauis",
+      "guerra."
+     ]
+    },
+    {
+     "id": "que2",
+     "text": "Marruecos lo fue levantando en los años ochenta, a trozos.",
+     "keys": [
+      "Marruecos",
+      "ochenta,",
+      "trozos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SÁHARA OCCIDENTAL",
+    "countries": [
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.5
+     },
+     {
+      "code": "EH",
+      "flag": "eh",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -11.5,
+      "lat": 25.6,
+      "label": "EL MURO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 1975",
+      "headline": "La guerra del Sáhara",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Hassan II, rey de Marruecos",
+     "src": "ANIMACIÓN G24",
+     "who": "hassan_ii",
+     "fondo": "ma"
+    },
+    {
+     "scene": "muro73",
+     "label": "1980 – 1987",
+     "src": "ANIMACIÓN G24",
+     "text": "Arena, piedra y garitas",
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "min",
+   "cam": [
+    -10,
+    27,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "min1",
+     "text": "Tiene soldados, radares y millones de minas alrededor.",
+     "keys": [
+      "soldados,",
+      "radares",
+      "millones",
+      "minas"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SÁHARA OCCIDENTAL",
+    "countries": [
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.5
+     },
+     {
+      "code": "EH",
+      "flag": "eh",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -11.5,
+      "lat": 25.6,
+      "label": "EL MURO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "PELIGRO",
+      "headline": "Rodeado de minas",
+      "note5": "Fuente: The National Interest",
+      "at": {
+       "line": "min1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "muro73",
+     "label": "Peligro",
+     "src": "ANIMACIÓN G24",
+     "text": "Millones de minas"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    -10,
+    27,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Marruecos controla el lado del mar. Los saharauis, el del desierto.",
+     "keys": [
+      "Marruecos",
+      "mar.",
+      "saharauis,",
+      "desierto."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SÁHARA OCCIDENTAL",
+    "countries": [
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.5
+     },
+     {
+      "code": "EH",
+      "flag": "eh",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -11.5,
+      "lat": 25.6,
+      "label": "EL MURO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Un país partido",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Hoy",
+     "src": "ANIMACIÓN G24",
+     "who": "archivero",
+     "titulo": "EL SÁHARA",
+     "filas": [
+      [
+       "Al oeste, Marruecos",
+       0.4
+      ],
+      [
+       "Al este, saharauis",
+       1.6
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -10,
+    28,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Habías oído hablar de este muro? Te leo en comentarios.",
+     "keys": [
+      "muro?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SÁHARA OCCIDENTAL",
+    "countries": [
+     {
+      "code": "MA",
+      "flag": "ma",
+      "at": 0.5
+     },
+     {
+      "code": "EH",
+      "flag": "eh",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -11.5,
+      "lat": 25.6,
+      "label": "EL MURO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "muro73",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24",
+     "largo": 1
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏜️ En el Sáhara hay un muro de arena de unos 2.700 kilómetros.\n\n• Marruecos lo levantó por tramos entre 1980 y 1987, durante la guerra con el Frente Polisario\n• Es de arena y piedra, con puestos militares y radares\n• Está rodeado de minas; se habla de millones, aunque nadie tiene la cifra exacta\n• Al oeste controla Marruecos; al este, el Polisario\n• Para la ONU, el Sáhara Occidental es un territorio pendiente de descolonizar\n\n¿Habías oído hablar de él? 👇\n\nFuentes: Público, The National Interest, Wikipedia. Caricaturas y animaciones: G24.\n#sahara #marruecos #fronteras #geopolitica #g24",
+ "cover_text": [
+  "SÁHARA OCCIDENTAL",
+  "UN MURO DE ARENA",
+  "DE 2.700 KILÓMETROS"
+ ],
+ "cover_cast": [
+  {
+   "who": "hassan_ii",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

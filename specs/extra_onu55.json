@@ -1,0 +1,466 @@
+{
+ "name": "extra_onu55",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "La España de Franco entró en la ONU en un lote, con otros quince países.",
+     "keys": [
+      "Franco",
+      "ONU",
+      "lote,",
+      "quince"
+     ],
+     "caption": "La España de Franco entró en la ONU en un lote, con otros 15 países."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "lote73",
+     "label": "Naciones Unidas, 1955",
+     "src": "ANIMACIÓN G24",
+     "flags": [
+      "al",
+      "at",
+      "bg",
+      "kh",
+      "lk",
+      "fi",
+      "hu",
+      "ie",
+      "it",
+      "jo",
+      "la",
+      "ly",
+      "np",
+      "pt",
+      "ro",
+      "es"
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Nueve años antes, la ONU no quería ni verla. Pidió a todos que sacaran a sus embajadores de Madrid.",
+     "keys": [
+      "Nueve",
+      "años",
+      "ONU",
+      "embajadores",
+      "Madrid."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1946",
+      "headline": "España, aislada",
+      "note5": "Fuente: El Orden Mundial",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Diciembre de 1946",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ESPAÑA, AISLADA",
+     "sello": "SIN EMBAJADORES",
+     "sello_t": 1.8,
+     "tachar": 0
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "por",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "por1",
+     "text": "Pero llegó la Guerra Fría, y Estados Unidos necesitaba amigos.",
+     "keys": [
+      "Guerra",
+      "Fría,",
+      "Estados",
+      "Unidos",
+      "amigos."
+     ]
+    },
+    {
+     "id": "por2",
+     "text": "Los dos bloques se vetaban a sus países. Así que los metieron a todos juntos.",
+     "keys": [
+      "bloques",
+      "vetaban",
+      "todos",
+      "juntos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DICIEMBRE DE 1955",
+      "headline": "Todos a la vez",
+      "note5": "Fuente: UNED",
+      "at": {
+       "line": "por1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "La Guerra Fría",
+     "src": "ANIMACIÓN G24",
+     "a": "dwight_eisenhower",
+     "b": "franco_1940",
+     "na": "Estados Unidos",
+     "nb": "Franco"
+    },
+    {
+     "scene": "lote73",
+     "label": "Todos a la vez",
+     "src": "ANIMACIÓN G24",
+     "flags": [
+      "al",
+      "at",
+      "bg",
+      "kh",
+      "lk",
+      "fi",
+      "hu",
+      "ie",
+      "it",
+      "jo",
+      "la",
+      "ly",
+      "np",
+      "pt",
+      "ro",
+      "es"
+     ],
+     "text": "Unos por otros",
+     "at": {
+      "line": "por2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "jun",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "jun1",
+     "text": "En el mismo paquete iban Italia, la Albania comunista, y hasta Nepal.",
+     "keys": [
+      "paquete",
+      "Italia,",
+      "Albania",
+      "comunista,",
+      "Nepal."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "16 PAÍSES",
+      "headline": "Un pack muy raro",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "jun1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "En el mismo lote",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "titulo": "LOS NUEVOS",
+     "filas": [
+      [
+       "Italia y Portugal",
+       0.3
+      ],
+      [
+       "Albania y Hungría",
+       1.3
+      ],
+      [
+       "Nepal y Camboya",
+       2.3
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Hicieron bien en dejarla entrar? Te leo en comentarios.",
+     "keys": [
+      "bien",
+      "entrar?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Hicieron bien?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "lote73",
+     "label": "¿Hicieron bien?",
+     "src": "ANIMACIÓN G24",
+     "flags": [
+      "al",
+      "at",
+      "bg",
+      "kh",
+      "lk",
+      "fi",
+      "hu",
+      "ie",
+      "it",
+      "jo",
+      "la",
+      "ly",
+      "np",
+      "pt",
+      "ro",
+      "es"
+     ]
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🇺🇳 La España de Franco entró en la ONU en un lote, con otros 15 países.\n\n• En 1946 la ONU recomendó retirar a los embajadores de Madrid\n• En plena Guerra Fría, cada bloque frenaba a los candidatos del otro\n• El 14 de diciembre de 1955 se desbloqueó con un paquete de 16 países\n• Iban juntos Italia, Portugal, Irlanda, Austria, Albania, Hungría, Nepal o Camboya\n• Japón y Mongolia se quedaron fuera\n\n¿Hicieron bien en dejarla entrar? 👇\n\nFuentes: UNED, UCM, El Orden Mundial. Caricaturas y animaciones: G24.\n#onu #franco #guerrafria #historiadeespaña #g24",
+ "cover_text": [
+  "DICIEMBRE DE 1955",
+  "FRANCO ENTRÓ EN LA ONU",
+  "EN UN PACK DE 16"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 540,
+   "gest": "saluda"
+  }
+ ]
+}

@@ -1,0 +1,431 @@
+{
+ "name": "extra_ninosrusia",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    10,
+    50,
+    3400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Casi tres mil niños españoles se fueron a Rusia por poco tiempo. Muchos tardaron veinte años en volver.",
+     "keys": [
+      "tres",
+      "mil",
+      "niños",
+      "Rusia",
+      "veinte",
+      "volver."
+     ],
+     "caption": "Casi 3.000 niños españoles se fueron a Rusia por poco tiempo. Muchos tardaron 20 años en volver."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.03,
+      "lat": 43.33,
+      "label": "SANTURCE",
+      "at": 0.3
+     },
+     {
+      "lon": 30.3,
+      "lat": 59.9,
+      "label": "LENINGRADO",
+      "at": 0.6
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.1
+   ],
+   "media": [
+    {
+     "scene": "muelle73",
+     "label": "Santurce, 1937",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    10,
+    48,
+    4000
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Era la Guerra Civil. La República los mandó lejos de las bombas.",
+     "keys": [
+      "Guerra",
+      "Civil.",
+      "República",
+      "lejos",
+      "bombas."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA Y RUSIA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.03,
+      "lat": 43.33,
+      "label": "SANTURCE",
+      "at": 0.1
+     },
+     {
+      "lon": 30.3,
+      "lat": 59.9,
+      "label": "LENINGRADO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1937 – 1938",
+      "headline": "Lejos de las bombas",
+      "note5": "Fuente: Niños de Rusia",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "muelle73",
+     "label": "Lejos de las bombas",
+     "src": "ANIMACIÓN G24",
+     "text": "Guerra Civil"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rus",
+   "cam": [
+    30,
+    55,
+    4000
+   ],
+   "lines": [
+    {
+     "id": "rus1",
+     "text": "Allí los recibieron bien, en casas solo para ellos.",
+     "keys": [
+      "recibieron",
+      "bien,",
+      "casas"
+     ]
+    },
+    {
+     "id": "rus2",
+     "text": "Pero ganó Franco, y ya no pudieron volver.",
+     "keys": [
+      "ganó",
+      "Franco,",
+      "volver."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LA UNIÓN SOVIÉTICA",
+    "countries": [
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 30.3,
+      "lat": 59.9,
+      "label": "LENINGRADO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "UNIÓN SOVIÉTICA",
+      "headline": "Las casas de niños",
+      "note5": "Fuente: Niños de Rusia",
+      "at": {
+       "line": "rus1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "muelle73",
+     "label": "La llegada",
+     "src": "ANIMACIÓN G24",
+     "nieve": 1,
+     "text": "Las casas de niños"
+    },
+    {
+     "scene": "pergamino",
+     "label": "Abril de 1939",
+     "src": "ANIMACIÓN G24",
+     "titulo": "FIN DE LA GUERRA",
+     "sub": "Gana Franco",
+     "flags": [
+      "es",
+      "es"
+     ],
+     "sello": "SIN VUELTA",
+     "sello_t": 1.6,
+     "at": {
+      "line": "rus2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "vue",
+   "cam": [
+    10,
+    48,
+    4000
+   ],
+   "lines": [
+    {
+     "id": "vue1",
+     "text": "La mayoría no pudo volver hasta mil novecientos cincuenta y seis. Ya eran adultos.",
+     "keys": [
+      "volver",
+      "1956.",
+      "adultos."
+     ],
+     "caption": "La mayoría no pudo volver hasta 1956. Ya eran adultos."
+    },
+    {
+     "id": "vue2",
+     "text": "Otros se quedaron allí para siempre.",
+     "keys": [
+      "quedaron",
+      "siempre."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA Y RUSIA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.03,
+      "lat": 43.33,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1956",
+      "headline": "Volvieron adultos",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "vue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "maletas",
+     "label": "Desde 1956",
+     "src": "ANIMACIÓN G24",
+     "destino": "ESPAÑA"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    10,
+    48,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías su historia? Te leo en comentarios.",
+     "keys": [
+      "historia?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA Y RUSIA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.03,
+      "lat": 43.33,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "muelle73",
+     "label": "¿Te habrías ido?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🧳 Casi 3.000 niños españoles se fueron a Rusia por poco tiempo. Muchos tardaron 20 años en volver.\n\n• Entre 1937 y 1938 la República evacuó a la URSS a 2.895 niños en cuatro viajes\n• El 13 de junio de 1937 salió de Santurce el barco Habana\n• Con la victoria de Franco, lo temporal se convirtió en exilio\n• La mayoría no tuvo ocasión de volver hasta 1956\n• En 2004 todavía vivían 239 en la antigua Unión Soviética\n\n¿Conocías su historia? 👇\n\nFuentes: Asociación Niños de Rusia, Wikipedia. Caricaturas y animaciones: G24.\n#niñosderusia #guerracivil #historiadeespaña #g24",
+ "cover_text": [
+  "GUERRA CIVIL, 1937",
+  "SE IBAN POR POCO TIEMPO",
+  "TARDARON 20 AÑOS"
+ ],
+ "cover_cast": [
+  {
+   "who": "escolar_us",
+   "x": 540,
+   "gest": "saluda"
+  }
+ ]
+}
