@@ -1392,3 +1392,13 @@ CAST.update({
         pelo=hair([(324, 400), (306, 322), (322, 240), (378, 188), (450, 176), (524, 188), (578, 240), (594, 322), (576, 400), (564, 314), (524, 260), (450, 244), (376, 260), (336, 314)], "#1f1719", "M372,214 Q450,186 528,214"),
         torso=lambda c: suit(c, "#e6dcc4", "#3a3240", "#fbfaf6"), manga="#e6dcc4", puno="#fbfaf6"),
 })
+
+CAST.update({
+    "calvo_serer": dict(        # Rafael Calvo Serer, presidente del diario Madrid, 1968: calvo con pelo oscuro a los lados, gafas gruesas y traje
+        piel="#e8bd98", cara=(122, 134, 122, 58, 584), ojos=(58, 372, 28, 19, 0.22), iris="#33241c", cejas=(12, 0, "#2f2728"), nariz=(35, 474, 92), boca=(542, 56),
+        pelo=hair([(320, 430), (298, 372), (302, 300), (328, 262), (344, 320), (338, 410)], "#3a3236") + hair([(580, 430), (602, 372), (598, 300), (572, 262), (556, 320), (562, 410)], "#3a3236"),
+        delante=E(392, 374, 47, 39, "none", "#241e1e", 11) + E(508, 374, 47, 39, "none", "#241e1e", 11) + P("M439,368 Q450,360 461,368", None, "#241e1e", 10),
+        torso=lambda c: suit(c, "#3c4452", "#4a5a8a", "#eef0f2"), manga="#3c4452", puno="#eef0f2"),
+})
+# Vecina de Montserrat y vecino de Rivera, sin parecido con nadie
+CAST.update(vecina_ms=dict(CAST["joven_50"], piel="#8a5a3c", colorete="#a0603f"), vecino_uy=dict(CAST["granjero_it"], piel="#e2b08a"))

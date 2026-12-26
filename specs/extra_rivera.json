@@ -1,0 +1,411 @@
+{
+ "name": "extra_rivera",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -53,
+    -28,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En esta plaza das un paso y cambias de país. Y nadie te pide el pasaporte.",
+     "keys": [
+      "plaza",
+      "paso",
+      "país.",
+      "pasaporte."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "UY",
+      "flag": "uy",
+      "at": 0.5
+     },
+     {
+      "code": "BR",
+      "flag": "br",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -55.55,
+      "lat": -30.9,
+      "label": "RIVERA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "plaza88",
+     "label": "Un paso y cambias de país",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -53,
+    -28,
+    1600
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Media plaza es de Uruguay y media de Brasil. Son dos ciudades pegadas, sin valla ni barrera.",
+     "keys": [
+      "Uruguay",
+      "Brasil.",
+      "dos",
+      "ciudades",
+      "barrera."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "URUGUAY",
+    "countries": [
+     {
+      "code": "UY",
+      "flag": "uy",
+      "at": 0.5
+     },
+     {
+      "code": "BR",
+      "flag": "br",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -55.55,
+      "lat": -30.9,
+      "label": "RIVERA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "RIVERA Y LIVRAMENTO",
+      "headline": "Mitad y mitad",
+      "note5": "Fuente: Billiken",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "plaza88",
+     "label": "Mitad y mitad",
+     "src": "ANIMACIÓN G24",
+     "text": "Desde 1943"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "vid",
+   "cam": [
+    -53,
+    -28,
+    1600
+   ],
+   "lines": [
+    {
+     "id": "vid1",
+     "text": "Puedes vivir en un país y comer en el otro. Los brasileños cruzan para comprar sin impuestos.",
+     "keys": [
+      "vivir",
+      "comer",
+      "brasileños",
+      "comprar",
+      "impuestos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "URUGUAY",
+    "countries": [
+     {
+      "code": "UY",
+      "flag": "uy",
+      "at": 0.5
+     },
+     {
+      "code": "BR",
+      "flag": "br",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -55.55,
+      "lat": -30.9,
+      "label": "RIVERA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SIN CONTROLES",
+      "headline": "La Frontera de la Paz",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "vid1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Un día cualquiera",
+     "src": "ANIMACIÓN G24",
+     "who": "vecino_uy",
+     "titulo": "EN UN DÍA",
+     "filas": [
+      [
+       "Duermo en Uruguay",
+       0.4
+      ],
+      [
+       "Como en Brasil",
+       1.4
+      ],
+      [
+       "Dos idiomas",
+       2.4
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "adu",
+   "cam": [
+    -53,
+    -28,
+    1600
+   ],
+   "lines": [
+    {
+     "id": "adu1",
+     "text": "Solo hay que sellar si sigues de viaje. ¿Y dónde está la oficina? Dentro de un centro comercial.",
+     "keys": [
+      "sellar",
+      "viaje.",
+      "oficina?",
+      "centro",
+      "comercial."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "URUGUAY",
+    "countries": [
+     {
+      "code": "UY",
+      "flag": "uy",
+      "at": 0.5
+     },
+     {
+      "code": "BR",
+      "flag": "br",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -55.55,
+      "lat": -30.9,
+      "label": "RIVERA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 2016",
+      "headline": "La aduana, de compras",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "adu1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pasaporte",
+     "label": "Si quieres seguir viaje",
+     "src": "ANIMACIÓN G24",
+     "who": "vecino_uy",
+     "text": "Un sello y a seguir"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -53,
+    -28,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿En qué lado vivirías tú? Te leo en comentarios.",
+     "keys": [
+      "lado",
+      "vivirías",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "URUGUAY",
+    "countries": [
+     {
+      "code": "UY",
+      "flag": "uy",
+      "at": 0.5
+     },
+     {
+      "code": "BR",
+      "flag": "br",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -55.55,
+      "lat": -30.9,
+      "label": "RIVERA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Qué lado eliges?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "plaza88",
+     "label": "¿Vivirías ahí?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🇺🇾🇧🇷 En esta plaza das un paso y cambias de país. Y nadie te pide el pasaporte.\n\n• Es la Plaza Internacional, entre Rivera (Uruguay) y Santana do Livramento (Brasil)\n• Se inauguró el 26 de febrero de 1943 y es mitad de cada país\n• Entre las dos ciudades no hay vallas ni controles\n• Si sigues de viaje sí tienes que sellar, y la oficina está en un centro comercial\n\n¿En qué lado vivirías tú? 👇\n\nFuentes: Wikipedia, Billiken. Caricaturas y animaciones: G24.\n#uruguay #brasil #fronteras #curiosidades #g24",
+ "cover_text": [
+  "URUGUAY Y BRASIL",
+  "UNA PLAZA",
+  "DE DOS PAÍSES"
+ ],
+ "cover_cast": [
+  {
+   "who": "vecino_uy",
+   "x": 540,
+   "gest": "saluda"
+  }
+ ]
+}

@@ -1,0 +1,412 @@
+{
+ "name": "extra_diariomadrid",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -1,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Franco cerró este periódico. Y su edificio acabó volado con dinamita.",
+     "keys": [
+      "Franco",
+      "cerró",
+      "periódico.",
+      "volado",
+      "dinamita."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.68,
+      "lat": 40.43,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "diario88",
+     "label": "Abril de 1973",
+     "src": "ANIMACIÓN G24",
+     "cae": 2.0
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -1,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Era el diario Madrid. En el sesenta y ocho publicó que el presidente francés, De Gaulle, debía retirarse.",
+     "keys": [
+      "Madrid.",
+      "francés,",
+      "De",
+      "Gaulle,",
+      "retirarse."
+     ],
+     "caption": "Era el diario Madrid. En el 68 publicó que el presidente francés, De Gaulle, debía retirarse."
+    },
+    {
+     "id": "que2",
+     "text": "Todo el mundo entendió que hablaba de Franco.",
+     "keys": [
+      "entendió",
+      "Franco."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.68,
+      "lat": 40.43,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑO 1968",
+      "headline": "Hablaba de otro general",
+      "note5": "Fuente: Fundación Diario Madrid",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Mayo de 1968",
+     "src": "ANIMACIÓN G24",
+     "titulo": "NO A DE GAULLE",
+     "sello": "2 MESES SIN SALIR",
+     "sello_t": 2.4,
+     "tachar": 0
+    },
+    {
+     "scene": "atril",
+     "label": "Rafael Calvo Serer",
+     "src": "ANIMACIÓN G24",
+     "who": "calvo_serer",
+     "fondo": "liso",
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cie",
+   "cam": [
+    -1,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "cie1",
+     "text": "Lo castigaron dos meses sin salir. Y en mil novecientos setenta y uno el Gobierno lo cerró para siempre.",
+     "keys": [
+      "dos",
+      "meses",
+      "1971",
+      "cerró",
+      "siempre."
+     ],
+     "caption": "Lo castigaron dos meses sin salir. Y en 1971 el Gobierno lo cerró para siempre."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.68,
+      "lat": 40.43,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "NOVIEMBRE DE 1971",
+      "headline": "Cerrado para siempre",
+      "note5": "Fuente: Min. de la Presidencia",
+      "at": {
+       "line": "cie1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "diario88",
+     "label": "25 de noviembre de 1971",
+     "src": "ANIMACIÓN G24",
+     "cierra": 1.4,
+     "text": "Cerrado por orden del Gobierno"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "vol",
+   "cam": [
+    -1,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "vol1",
+     "text": "Dos años después derribaron la sede. Y ya en democracia, el Tribunal Supremo le dio una indemnización.",
+     "keys": [
+      "derribaron",
+      "democracia,",
+      "Supremo",
+      "indemnización."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.68,
+      "lat": 40.43,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1973 Y 1985",
+      "headline": "La razón llegó tarde",
+      "note5": "Fuentes: Ara · Min. Presidencia",
+      "at": {
+       "line": "vol1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "linea78",
+     "label": "La última noticia",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       1971,
+       "Lo|cierran",
+       0.3
+      ],
+      [
+       1973,
+       "Vuelan|la sede",
+       1.2
+      ],
+      [
+       1985,
+       "Le dan|la razón",
+       2.6
+      ]
+     ],
+     "marca": 2
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -1,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías este periódico? Te leo en comentarios.",
+     "keys": [
+      "periódico?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.68,
+      "lat": 40.43,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "diario88",
+     "label": "¿Lo conocías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "📰 Franco cerró este periódico. Y su edificio acabó volado con dinamita.\n\n• En 1968 el diario Madrid publicó un artículo de Rafael Calvo Serer que pedía la retirada de De Gaulle, y se leyó como un mensaje a Franco\n• Le costó meses de suspensión\n• El Gobierno lo cerró definitivamente en noviembre de 1971\n• La sede se derribó con una voladura controlada en abril de 1973\n• En 1985 el Supremo fijó una indemnización de 580 millones de pesetas\n\n¿Conocías este periódico? 👇\n\nFuentes: Fundación Diario Madrid, Ministerio de la Presidencia, Ara. Caricaturas y animaciones: G24.\n#periodismo #franquismo #censura #historiadeespaña #g24",
+ "cover_text": [
+  "MADRID, 1971",
+  "FRANCO CERRÓ",
+  "UN PERIÓDICO ENTERO"
+ ],
+ "cover_cast": [
+  {
+   "who": "calvo_serer",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

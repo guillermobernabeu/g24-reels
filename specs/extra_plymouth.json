@@ -1,0 +1,414 @@
+{
+ "name": "extra_plymouth",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -66,
+    14,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Esta capital tiene cero habitantes. Está enterrada bajo la ceniza de un volcán.",
+     "keys": [
+      "capital",
+      "cero",
+      "habitantes.",
+      "ceniza",
+      "volcán."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "MS",
+      "flag": "ms",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -62.22,
+      "lat": 16.71,
+      "label": "MONTSERRAT",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "ceniza88",
+     "label": "Bajo la ceniza",
+     "src": "ANIMACIÓN G24",
+     "cubre": 1.0
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -66,
+    14,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es Plymouth, la capital de Montserrat, una islita británica del Caribe.",
+     "keys": [
+      "Plymouth,",
+      "Montserrat,",
+      "británica",
+      "Caribe."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CARIBE",
+    "countries": [
+     {
+      "code": "MS",
+      "flag": "ms",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -62.22,
+      "lat": 16.71,
+      "label": "PLYMOUTH",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "PLYMOUTH",
+      "headline": "Una islita británica",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "ceniza88",
+     "label": "Antes de 1995",
+     "src": "ANIMACIÓN G24",
+     "text": "Plymouth, antes"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "vol",
+   "cam": [
+    -66,
+    14,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "vol1",
+     "text": "En mil novecientos noventa y cinco despertó el volcán. Dos años después, la ciudad quedó sepultada y vacía para siempre.",
+     "keys": [
+      "1995",
+      "volcán.",
+      "sepultada",
+      "vacía",
+      "siempre."
+     ],
+     "caption": "En 1995 despertó el volcán. Dos años después, la ciudad quedó sepultada y vacía para siempre."
+    }
+   ],
+   "elements": {
+    "pill": "CARIBE",
+    "countries": [
+     {
+      "code": "MS",
+      "flag": "ms",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -62.22,
+      "lat": 16.71,
+      "label": "PLYMOUTH",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1995 – 1997",
+      "headline": "Sepultada",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "vol1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "ceniza88",
+     "label": "Agosto de 1997",
+     "src": "ANIMACIÓN G24",
+     "cubre": 0.5,
+     "text": "Más de un metro de ceniza"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cap",
+   "cam": [
+    -66,
+    14,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "cap1",
+     "text": "Lo raro es que nadie le ha quitado el título. Es el único pueblo fantasma del mundo que sigue siendo capital.",
+     "keys": [
+      "título.",
+      "único",
+      "fantasma",
+      "capital."
+     ]
+    },
+    {
+     "id": "cap2",
+     "text": "El Gobierno se mudó al norte de la isla.",
+     "keys": [
+      "Gobierno",
+      "norte"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CARIBE",
+    "countries": [
+     {
+      "code": "MS",
+      "flag": "ms",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -62.22,
+      "lat": 16.71,
+      "label": "PLYMOUTH",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "TODAVÍA HOY",
+      "headline": "Sigue siendo la capital",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "cap1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Un pueblo fantasma",
+     "src": "ANIMACIÓN G24",
+     "who": "vecina_ms",
+     "titulo": "PLYMOUTH",
+     "filas": [
+      [
+       "Capital: sí",
+       0.5
+      ],
+      [
+       "Vecinos: cero",
+       1.6
+      ]
+     ]
+    },
+    {
+     "scene": "linea78",
+     "label": "Lo que pasó después",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       1997,
+       "Se|abandona",
+       0.1
+      ],
+      [
+       1998,
+       "Gobierno,|al norte",
+       0.8
+      ]
+     ],
+     "marca": 1,
+     "at": {
+      "line": "cap2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -66,
+    14,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te atreverías a visitarla? Te leo en comentarios.",
+     "keys": [
+      "atreverías",
+      "visitarla?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CARIBE",
+    "countries": [
+     {
+      "code": "MS",
+      "flag": "ms",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -62.22,
+      "lat": 16.71,
+      "label": "PLYMOUTH",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Entrarías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "ceniza88",
+     "label": "¿Entrarías?",
+     "src": "ANIMACIÓN G24",
+     "cubre": -3
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🌋 Esta capital tiene cero habitantes. Está enterrada bajo la ceniza de un volcán.\n\n• Es Plymouth, capital de Montserrat, territorio británico en el Caribe\n• El volcán Soufrière Hills despertó en 1995 y la ciudad se abandonó en 1997\n• Quedó destruida en torno a un 80 %, bajo 1,4 metros de ceniza\n• Sigue siendo la capital oficial, aunque el Gobierno está en Brades y se construye otra en Little Bay\n\n¿Te atreverías a visitarla? 👇\n\nFuentes: Wikipedia, South China Morning Post. Caricaturas y animaciones: G24.\n#montserrat #volcan #caribe #curiosidades #g24",
+ "cover_text": [
+  "MONTSERRAT, CARIBE",
+  "UNA CAPITAL",
+  "CON CERO HABITANTES"
+ ],
+ "cover_cast": [
+  {
+   "who": "vecina_ms",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}
