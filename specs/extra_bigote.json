@@ -1,0 +1,331 @@
+{
+ "name": "extra_bigote",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El hombre del tiempo se jugó el bigote en la tele. Y lo perdió.",
+     "keys": [
+      "tiempo",
+      "bigote",
+      "tele.",
+      "perdió."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "bigote104",
+     "label": "Una promesa en la tele",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Era Eugenio Martín Rubio, de Televisión Española. En Madrid llevaba mucho sin llover.",
+     "keys": [
+      "Eugenio",
+      "Martín",
+      "Rubio,",
+      "Madrid",
+      "llover."
+     ]
+    },
+    {
+     "id": "que2",
+     "text": "Y una noche lo prometió: mañana llueve, y si no, me afeito el bigote.",
+     "keys": [
+      "prometió:",
+      "llueve,",
+      "afeito",
+      "bigote."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "TVE, AÑOS SESENTA",
+      "headline": "Eugenio Martín Rubio",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tiempo104",
+     "label": "Meses sin llover",
+     "src": "ANIMACIÓN G24",
+     "text": "Madrid, años 60"
+    },
+    {
+     "scene": "atril",
+     "label": "Eugenio Martín Rubio",
+     "src": "ANIMACIÓN G24",
+     "who": "martin_rubio",
+     "fondo": "liso",
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "dia",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "dia1",
+     "text": "Al día siguiente no cayó ni una gota.",
+     "keys": [
+      "siguiente",
+      "ni",
+      "gota."
+     ]
+    },
+    {
+     "id": "dia2",
+     "text": "Y salió en la tele afeitado, delante de toda España.",
+     "keys": [
+      "afeitado,",
+      "España."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AL DÍA SIGUIENTE",
+      "headline": "Ni una gota",
+      "note5": "Fuente: The Objective",
+      "at": {
+       "line": "dia1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tiempo104",
+     "label": "Al día siguiente",
+     "src": "ANIMACIÓN G24",
+     "text": "Ni una gota"
+    },
+    {
+     "scene": "bigote104",
+     "label": "Palabra es palabra",
+     "src": "ANIMACIÓN G24",
+     "at": {
+      "line": "dia2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te acuerdas de él? Te leo en comentarios.",
+     "keys": [
+      "acuerdas",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te acuerdas de él?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "tiempo104",
+     "label": "¿Te acuerdas?",
+     "src": "ANIMACIÓN G24",
+     "lluvia": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🌧️ El hombre del tiempo se jugó el bigote en la tele. Y lo perdió.\n\n• Eugenio Martín Rubio daba el tiempo en Televisión Española, primero como sustituto de Mariano Medina\n• Durante una larga sequía en Madrid prometió que al día siguiente llovería, y que si no se afeitaba el bigote\n• No llovió, y al día siguiente salió sin él\n\n¿Te acuerdas? 👇\n\nFuentes: The Objective (entrevista a José Antonio Maldonado), Wikipedia. Caricaturas y animaciones: G24.\n#tve #eltiempo #nostalgia #años60 #g24",
+ "cover_text": [
+  "TVE, AÑOS 60",
+  "SE JUGÓ EL BIGOTE",
+  "Y NO LLOVIÓ"
+ ],
+ "cover_cast": [
+  {
+   "who": "martin_rubio",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

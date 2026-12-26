@@ -1,0 +1,335 @@
+{
+ "name": "extra_carpanta",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -2,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "La censura de Franco le prohibió a un personaje de tebeo decir que tenía hambre.",
+     "keys": [
+      "censura",
+      "Franco",
+      "prohibió",
+      "tebeo",
+      "hambre."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.39,
+      "label": "BARCELONA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "palabra104",
+     "label": "La censura del tebeo",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -2,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Se llamaba Carpanta. Vivía debajo de un puente y soñaba con comerse un pollo.",
+     "keys": [
+      "Carpanta.",
+      "puente",
+      "pollo."
+     ]
+    },
+    {
+     "id": "que2",
+     "text": "Lo dibujaba Escobar, el de Zipi y Zape, en plena posguerra.",
+     "keys": [
+      "Escobar,",
+      "Zipi",
+      "Zape,",
+      "posguerra."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BARCELONA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.39,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "TEBEO PULGARCITO, 1947",
+      "headline": "Carpanta",
+      "note5": "Fuente: La Vanguardia",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "puente104",
+     "label": "Soñando con un pollo",
+     "src": "ANIMACIÓN G24",
+     "text": "Tebeos de 1947"
+    },
+    {
+     "scene": "atril",
+     "label": "José Escobar",
+     "src": "ANIMACIÓN G24",
+     "who": "jose_escobar",
+     "fondo": "liso",
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cen",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "cen1",
+     "text": "Hasta que la censura dijo: en la España de Franco, nadie pasa hambre.",
+     "keys": [
+      "censura",
+      "España",
+      "Franco,",
+      "nadie",
+      "hambre."
+     ]
+    },
+    {
+     "id": "cen2",
+     "text": "Casi lo quitan. Al final, tuvo que cambiar una palabra: ya no tenía hambre, tenía apetito.",
+     "keys": [
+      "Casi",
+      "palabra:",
+      "hambre,",
+      "apetito."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA CENSURA",
+      "headline": "Nadie pasa hambre",
+      "note5": "Fuente: La Vanguardia, 1994",
+      "at": {
+       "line": "cen1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "El censor",
+     "src": "ANIMACIÓN G24",
+     "who": "censor",
+     "fondo": "liso"
+    },
+    {
+     "scene": "palabra104",
+     "label": "La solución",
+     "src": "ANIMACIÓN G24",
+     "text": "Cambio de palabra",
+     "at": {
+      "line": "cen2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -2,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú leías a Carpanta? Te leo en comentarios.",
+     "keys": [
+      "Carpanta?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.39,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo leías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "puente104",
+     "label": "¿Lo leías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🍗 La censura de Franco le prohibió a un personaje de tebeo decir que tenía hambre.\n\n• Carpanta, de José Escobar, nació en 1947 en el tebeo Pulgarcito: un vagabundo que vivía bajo un puente y soñaba con un pollo asado\n• La censura protestó: en la España de Franco nadie pasaba hambre\n• El personaje estuvo a punto de desaparecer. Se salvó cambiando «hambre» por «apetito»\n\n¿Lo leías? 👇\n\nFuentes: La Vanguardia (1994), Rúbrica Contemporánea (UAB), Wikipedia. Dibujos propios: G24.\n#carpanta #tebeos #censura #historiadeespaña #g24",
+ "cover_text": [
+  "ESPAÑA, AÑOS 50",
+  "PROHIBIDO DECIR",
+  "«TENGO HAMBRE»"
+ ],
+ "cover_cast": [
+  {
+   "who": "censor",
+   "x": 540,
+   "gest": "senala"
+  }
+ ]
+}

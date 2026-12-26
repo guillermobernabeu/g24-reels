@@ -1,0 +1,396 @@
+{
+ "name": "extra_oeste",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    130,
+    -30,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Un trozo enorme de Australia votó para irse del país. Ganó el sí, y no pasó nada.",
+     "keys": [
+      "Australia",
+      "votó",
+      "irse",
+      "sí,",
+      "nada."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 115.86,
+      "lat": -31.95,
+      "label": "PERTH",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "separa104",
+     "label": "Australia, partida",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    130,
+    -30,
+    1350
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Era Australia Occidental. Estaba muy lejos de la capital, y la crisis del veintinueve la había hundido.",
+     "keys": [
+      "Occidental.",
+      "lejos",
+      "capital,",
+      "crisis",
+      "29"
+     ],
+     "caption": "Era Australia Occidental. Estaba muy lejos de la capital, y la crisis del 29 la había hundido."
+    }
+   ],
+   "elements": {
+    "pill": "PERTH",
+    "countries": [
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 115.86,
+      "lat": -31.95,
+      "label": "PERTH",
+      "at": 0.1
+     },
+     {
+      "lon": 149.13,
+      "lat": -35.28,
+      "label": "CANBERRA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS TREINTA",
+      "headline": "Lejos de todo",
+      "note5": "Fuente: History Today",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Las quejas",
+     "src": "ANIMACIÓN G24",
+     "who": "granjero_au",
+     "titulo": "EL OESTE",
+     "filas": [
+      [
+       "Muy lejos",
+       0.5
+      ],
+      [
+       "Crisis de 1929",
+       2.2
+      ],
+      [
+       "Aranceles caros",
+       3.2
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "vot",
+   "cam": [
+    130,
+    -30,
+    1350
+   ],
+   "lines": [
+    {
+     "id": "vot1",
+     "text": "En mil novecientos treinta y tres, dos de cada tres votaron irse. Pero el mismo día ganó las elecciones el partido que no quería.",
+     "keys": [
+      "1933,",
+      "tres",
+      "irse.",
+      "elecciones",
+      "no"
+     ],
+     "caption": "En 1933, dos de cada tres votaron irse. Pero el mismo día ganó las elecciones el partido que no quería."
+    }
+   ],
+   "elements": {
+    "pill": "PERTH",
+    "countries": [
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 115.86,
+      "lat": -31.95,
+      "label": "PERTH",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "8 DE ABRIL DE 1933",
+      "headline": "Dos votos en un día",
+      "note5": "Fuente: Comisión Electoral de WA",
+      "at": {
+       "line": "vot1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "separa104",
+     "label": "8 de abril de 1933",
+     "src": "ANIMACIÓN G24",
+     "text": "El 66 % dice que sí"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "lon",
+   "cam": [
+    8,
+    47,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "lon1",
+     "text": "Aun así, mandaron la petición a Londres. Y Londres contestó que eso ya no le tocaba a él.",
+     "keys": [
+      "petición",
+      "Londres.",
+      "no"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LONDRES",
+    "countries": [
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.12,
+      "lat": 51.5,
+      "label": "LONDRES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑO 1935",
+      "headline": "Londres se lava las manos",
+      "note5": "Fuente: Parlamento de Australia",
+      "at": {
+       "line": "lon1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Londres, 1935",
+     "src": "ANIMACIÓN G24",
+     "titulo": "NO ES COSA NUESTRA",
+     "sello": "DEVUELTO",
+     "sello_t": 1.8,
+     "tachar": 0
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    130,
+    -30,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "Y ahí siguen. ¿Lo sabías? Te leo en comentarios.",
+     "keys": [
+      "siguen.",
+      "sabías?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "AUSTRALIA",
+    "countries": [
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 115.86,
+      "lat": -31.95,
+      "label": "PERTH",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "separa104",
+     "label": "Y ahí siguen",
+     "src": "ANIMACIÓN G24",
+     "vuelve": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🦘 Un trozo enorme de Australia votó para irse del país. Ganó el sí, y no pasó nada.\n\n• El 8 de abril de 1933, el 66 % de los votantes de Australia Occidental pidió la independencia\n• Ese mismo día ganó las elecciones el partido laborista, que estaba en contra\n• Llevaron la petición a Londres. En 1935, una comisión del Parlamento británico dijo que no le correspondía decidir\n\n¿Lo sabías? 👇\n\nFuentes: Comisión Electoral de Australia Occidental, Parlamento de Australia, History Today. Caricaturas y animaciones: G24.\n#australia #fronteras #independencia #historia #g24",
+ "cover_text": [
+  "AUSTRALIA, 1933",
+  "VOTARON IRSE",
+  "Y AHÍ SIGUEN"
+ ],
+ "cover_cast": [
+  {
+   "who": "granjero_au",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

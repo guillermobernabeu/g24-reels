@@ -1557,3 +1557,16 @@ CAST.update({
         delante=P("M450,520 Q408,506 380,530 Q396,546 450,538 Q504,546 520,530 Q492,506 450,520Z", "#cfcac6", w=5),
         torso=lambda c: suit(c, "#565c68", "#26344e", "#f8f4ea"), manga="#565c68", puno="#f8f4ea"),
 })
+
+CAST.update({
+    "jose_escobar": dict(       # José Escobar, dibujante, años 50: pelo oscuro hacia atrás con entradas, gafas redondas, bigotillo, bata clara
+        piel="#edc4a4", cara=(122, 130, 122, 62, 592), ojos=(56, 376, 25, 15, 0.24), iris="#4a382a", cejas=(11, 2, "#3a3230"), nariz=(42, 480, 92), boca=(558, 50), arrugas=lines(92, 474, 542), gafas=glasses(57, 376, 40, 36, "#3a3230"),
+        pelo=hair([(322, 396), (306, 318), (316, 236), (366, 176), (450, 160), (536, 176), (586, 236), (594, 318), (578, 396), (566, 300), (528, 226), (476, 216), (450, 206), (424, 216), (372, 226), (334, 300)], "#3a3230", "M380,202 Q450,170 522,202"),
+        delante=P("M450,526 Q414,518 396,530 Q424,538 450,536 Q476,538 504,530 Q486,518 450,526Z", "#3a3230", w=4),
+        torso=lambda c: suit(c, "#cfd3d8", "#3a4a6a", "#f8f6f0"), manga="#cfd3d8", puno="#f8f6f0"),
+    "martin_rubio": dict(       # Eugenio Martín Rubio, hombre del tiempo de TVE, años 60: pelo negro peinado a un lado, bigote espeso, traje oscuro
+        piel="#ecc2a0", cara=(124, 134, 128, 66, 592), ojos=(56, 376, 25, 15, 0.26), iris="#46342a", cejas=(14, 2, "#2c2628"), nariz=(42, 480, 92), boca=(564, 52), arrugas=lines(92, 476, 544),
+        pelo=hair([(320, 398), (302, 318), (310, 226), (362, 162), (450, 142), (546, 158), (594, 226), (602, 318), (582, 398), (570, 296), (548, 232), (500, 212), (420, 226), (380, 206), (350, 236), (330, 300)], "#2c2628", "M372,196 Q460,146 552,206"),
+        delante=P("M450,518 Q404,506 372,534 Q398,548 450,540 Q502,548 528,534 Q496,506 450,518Z", "#2c2628", w=5),
+        torso=lambda c: suit(c, "#3e4456", "#8a3a3e", "#f8f6f0"), manga="#3e4456", puno="#f8f6f0"),
+})
