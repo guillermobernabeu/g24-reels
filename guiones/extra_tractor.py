@@ -1,6 +1,6 @@
 # «El agricultor que agrandó Bélgica con un tractor»
 # Fuentes (26-12-2026, por el buscador): CBS News, Ara, Vice, Connexion France
-#  Erquelinnes / Bousignies-sur-Roc; mayo de 2021; piedra de 1819, unos 150 kg; 2,29 m dentro de Francia; lo ven aficionados a la historia; la frontera legal no cambia; el dueño del terreno niega haberla movido
+#  Erquelinnes / Bousignies-sur-Roc; mayo de 2021; piedra de 1819, unos 150 kg; 2,29 m dentro de Francia; lo ven aficionados a la historia; la frontera legal no cambia
 import os, sys
 sys.path.insert(0, os.getcwd())
 from g24historia import L, at, pin, sc, story, title, who
@@ -29,5 +29,5 @@ GUION = {
               [sc("campo71", "¿Tú lo devolverías?", mueve=1)],
               [L("¿Tú la habrías devuelto? Te leo en comentarios.", ["devuelto?", "comentarios."], card=title("¿La devolverías?", "G24"))], drift=(0, 0, .92)),
     ],
-    "post": "🚜 Un agricultor apartó una piedra con el tractor. Y Francia se hizo más pequeña.\n\n• La piedra, de 1819, marcaba la frontera entre Bélgica y Francia, en Erquelinnes\n• En 2021 apareció 2,29 metros dentro de Francia: según la prensa, estorbaba al paso del tractor\n• Lo descubrieron unos aficionados a la historia con mapas antiguos\n• Sobre el papel la frontera no cambió. El dueño del terreno dijo que él no la había movido\n\n¿Tú la habrías devuelto? 👇\n\nFuentes: CBS News, Ara, Vice. Caricaturas y animaciones: G24.\n#belgica #francia #fronteras #curiosidades #g24",
+    "post": "🚜 Un agricultor apartó una piedra con el tractor. Y Francia se hizo más pequeña.\n\n• La piedra, de 1819, marcaba la frontera entre Bélgica y Francia, en Erquelinnes\n• En 2021 apareció 2,29 metros dentro de Francia: según la prensa, estorbaba al paso del tractor\n• Lo descubrieron unos aficionados a la historia con mapas antiguos\n• Sobre el papel la frontera no cambió. Los alcaldes bromearon y le pidieron que la devolviera a su sitio\n\n¿Tú la habrías devuelto? 👇\n\nFuentes: CBS News, Ara, Vice. Caricaturas y animaciones: G24.\n#belgica #francia #fronteras #curiosidades #g24",
 }
