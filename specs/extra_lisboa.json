@@ -1,0 +1,432 @@
+{
+ "name": "extra_lisboa",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -6,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Casi cuarenta años en el poder, y Franco solo hizo un viaje de Estado. A Portugal.",
+     "keys": [
+      "cuarenta",
+      "años",
+      "Franco",
+      "un",
+      "viaje",
+      "Portugal."
+     ],
+     "caption": "Casi 40 años en el poder, y Franco solo hizo un viaje de Estado. A Portugal."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -9.14,
+      "lat": 38.72,
+      "label": "LISBOA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "crucero70",
+     "label": "Octubre de 1949",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -6,
+    40,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "En mil novecientos cuarenta y nueve llegó a Lisboa en un barco de guerra.",
+     "keys": [
+      "1949",
+      "Lisboa",
+      "barco",
+      "guerra."
+     ],
+     "caption": "En 1949 llegó a Lisboa en un barco de guerra."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA Y PORTUGAL",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -9.14,
+      "lat": 38.72,
+      "label": "LISBOA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "OCTUBRE DE 1949",
+      "headline": "En barco a Lisboa",
+      "note5": "Fuente: Universidad de Extremadura",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "crucero70",
+     "label": "El Miguel de Cervantes",
+     "src": "ANIMACIÓN G24",
+     "text": "Un crucero de guerra"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "por",
+   "cam": [
+    -6,
+    40,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "por1",
+     "text": "Casi nadie quería invitarle. Portugal sí: allí mandaba otro dictador, Salazar.",
+     "keys": [
+      "nadie",
+      "invitarle.",
+      "Portugal",
+      "dictador,",
+      "Salazar."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA Y PORTUGAL",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -9.14,
+      "lat": 38.72,
+      "label": "LISBOA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ESPAÑA, AISLADA",
+      "headline": "Un vecino amigo",
+      "note5": "Fuente: Universidad de Extremadura",
+      "at": {
+       "line": "por1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Dos dictaduras vecinas",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_1940",
+     "b": "oliveira_salazar",
+     "na": "Franco",
+     "nb": "Salazar"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "coi",
+   "cam": [
+    -6,
+    40,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "coi1",
+     "text": "Volvió con un premio: la Universidad de Coimbra lo hizo doctor en Derecho.",
+     "keys": [
+      "premio:",
+      "Coimbra",
+      "doctor",
+      "Derecho."
+     ]
+    },
+    {
+     "id": "coi2",
+     "text": "Y no hizo ninguna otra visita oficial a un país.",
+     "keys": [
+      "ninguna",
+      "otra",
+      "oficial"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA Y PORTUGAL",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.42,
+      "lat": 40.21,
+      "label": "COIMBRA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "COIMBRA",
+      "headline": "Doctor en Derecho",
+      "note5": "Fuente: Universidade de Coimbra",
+      "at": {
+       "line": "coi1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Universidad de Coimbra",
+     "src": "ANIMACIÓN G24",
+     "titulo": "DOCTOR EN DERECHO",
+     "sub": "Honoris causa",
+     "flags": [
+      "pt",
+      "es"
+     ],
+     "sello": "FRANCO",
+     "sello_t": 1.6
+    },
+    {
+     "scene": "atril",
+     "label": "De vuelta a casa",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "fondo": "es",
+     "at": {
+      "line": "coi2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -6,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Sabías que viajó tan poco? Te leo en comentarios.",
+     "keys": [
+      "viajó",
+      "poco?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA Y PORTUGAL",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -9.14,
+      "lat": 38.72,
+      "label": "LISBOA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "crucero70",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚢 Casi 40 años en el poder, y Franco solo hizo un viaje de Estado: a Portugal.\n\n• Fue del 22 al 27 de octubre de 1949\n• Llegó a Lisboa en el crucero «Miguel de Cervantes»\n• El régimen lo usó como propaganda para romper el aislamiento internacional\n• La Universidad de Coimbra lo nombró doctor honoris causa en Derecho\n• Sus citas con Hitler (Hendaya, 1940) y Mussolini (Bordighera, 1941) fueron reuniones, no visitas de Estado\n\n¿Lo sabías? 👇\n\nFuentes: Universidad de Extremadura, Universidade de Coimbra. Caricaturas y animaciones: G24.\n#franco #portugal #lisboa #historiadeespaña #g24",
+ "cover_text": [
+  "LISBOA, 1949",
+  "EL ÚNICO VIAJE",
+  "DE ESTADO DE FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 300,
+   "gest": "explica"
+  },
+  {
+   "who": "oliveira_salazar",
+   "x": 780,
+   "gest": "saluda"
+  }
+ ]
+}

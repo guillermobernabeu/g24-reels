@@ -1,0 +1,421 @@
+{
+ "name": "extra_cospaia",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    12.5,
+    43,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Un país nació porque dos vecinos se confundieron de río. Y duró casi cuatrocientos años.",
+     "keys": [
+      "país",
+      "confundieron",
+      "río.",
+      "cuatrocientos",
+      "años."
+     ],
+     "caption": "Un país nació porque dos vecinos se confundieron de río. Y duró casi 400 años."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.18,
+      "lat": 43.55,
+      "label": "COSPAIA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "rios70",
+     "label": "Una frontera, dos ríos",
+     "src": "ANIMACIÓN G24",
+     "franja": 1,
+     "a": 1.6,
+     "text": "COSPAIA"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    12.5,
+    43,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Hacia mil cuatrocientos cuarenta, el papa entregó unas tierras a Florencia. La frontera sería un arroyo llamado Rio.",
+     "keys": [
+      "1440,",
+      "papa",
+      "Florencia.",
+      "arroyo",
+      "Rio."
+     ],
+     "caption": "Hacia 1440, el papa entregó unas tierras a Florencia. La frontera sería un arroyo llamado Rio."
+    },
+    {
+     "id": "que2",
+     "text": "Pero había dos arroyos con ese nombre. Y cada uno eligió el suyo.",
+     "keys": [
+      "dos",
+      "arroyos",
+      "nombre.",
+      "suyo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ITALIA",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.18,
+      "lat": 43.55,
+      "label": "COSPAIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HACIA 1440",
+      "headline": "Un arroyo de frontera",
+      "note5": "Fuente: Finestre sull’Arte",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El trato",
+     "src": "ANIMACIÓN G24",
+     "titulo": "LA FRONTERA",
+     "sub": "Será el río Rio",
+     "flags": [],
+     "sello": "FIRMADO",
+     "sello_t": 2.4
+    },
+    {
+     "scene": "rios70",
+     "label": "Pero había dos",
+     "src": "ANIMACIÓN G24",
+     "franja": 1,
+     "a": 2.6,
+     "text": "¿DE QUIÉN?",
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "lib",
+   "cam": [
+    12.5,
+    43,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "lib1",
+     "text": "La franja de en medio quedó sin dueño, y sus vecinos se declararon independientes. Sin impuestos ni ejército.",
+     "keys": [
+      "sin",
+      "dueño,",
+      "independientes.",
+      "impuestos",
+      "ejército."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ITALIA",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.18,
+      "lat": 43.55,
+      "label": "COSPAIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SIN DUEÑO",
+      "headline": "Medio kilómetro de ancho",
+      "note5": "Fuente: Finestre sull’Arte",
+      "at": {
+       "line": "lib1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Cospaia, un país libre",
+     "src": "ANIMACIÓN G24",
+     "who": "granjero_it",
+     "titulo": "NO HAY…",
+     "filas": [
+      [
+       "Impuestos",
+       0.3
+      ],
+      [
+       "Ejército",
+       1.2
+      ],
+      [
+       "Cárcel",
+       2.0
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    12.5,
+    43,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Se hicieron famosos por el tabaco. Hasta que en mil ochocientos veintiséis se lo repartieron los vecinos.",
+     "keys": [
+      "tabaco.",
+      "1826",
+      "repartieron"
+     ],
+     "caption": "Se hicieron famosos por el tabaco. Hasta que en 1826 se lo repartieron los vecinos."
+    }
+   ],
+   "elements": {
+    "pill": "ITALIA",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.18,
+      "lat": 43.55,
+      "label": "COSPAIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1826",
+      "headline": "Adiós a Cospaia",
+      "note5": "Fuente: Umbria Tourism",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "rios70",
+     "label": "Un país de tabaco",
+     "src": "ANIMACIÓN G24",
+     "franja": 1,
+     "a": 0,
+     "tabaco": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    12.5,
+    43,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te habrías quedado a vivir? Te leo en comentarios.",
+     "keys": [
+      "quedado",
+      "vivir?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ITALIA",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.18,
+      "lat": 43.55,
+      "label": "COSPAIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te habrías quedado?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "rios70",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24",
+     "franja": 1,
+     "a": 0,
+     "text": "COSPAIA"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🗺️ Un país nació porque dos vecinos se confundieron de río.\n\n• Hacia 1440 el papa Eugenio IV cedió unas tierras a Florencia, con un arroyo llamado Rio como frontera\n• Había dos arroyos con ese nombre, y la franja de en medio quedó sin dueño\n• Los vecinos de Cospaia se declararon independientes: sin ejército ni cárcel\n• Vivieron del tabaco hasta 1826, cuando se repartió entre la Toscana y el papa\n\n¿Te habrías quedado a vivir? 👇\n\nFuentes: Finestre sull’Arte, Wikipedia, Umbria Tourism. Caricaturas y animaciones: G24.\n#cospaia #italia #fronteras #historia #g24",
+ "cover_text": [
+  "COSPAIA, ITALIA",
+  "UN PAÍS NACIDO",
+  "POR UN DESPISTE"
+ ],
+ "cover_cast": [
+  {
+   "who": "granjero_it",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

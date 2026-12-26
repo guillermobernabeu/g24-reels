@@ -1,0 +1,395 @@
+{
+ "name": "extra_belchite",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Franco prometió arreglar este pueblo. Y luego prohibió tocarlo.",
+     "keys": [
+      "Franco",
+      "prometió",
+      "arreglar",
+      "prohibió",
+      "tocarlo."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.75,
+      "lat": 41.3,
+      "label": "BELCHITE",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "belchite70",
+     "label": "Belchite, Zaragoza",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es Belchite. En la guerra civil, una batalla lo dejó destrozado.",
+     "keys": [
+      "Belchite.",
+      "guerra",
+      "civil,",
+      "batalla",
+      "destrozado."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.75,
+      "lat": 41.3,
+      "label": "BELCHITE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1937",
+      "headline": "La batalla de Belchite",
+      "note5": "Fuente: BBC Mundo",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "belchite70",
+     "label": "Después de la batalla",
+     "src": "ANIMACIÓN G24",
+     "text": "Verano de 1937"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rui",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "rui1",
+     "text": "Franco quiso dejar las ruinas a la vista, como recuerdo de la guerra contado por él.",
+     "keys": [
+      "Franco",
+      "ruinas",
+      "vista,",
+      "recuerdo"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.75,
+      "lat": 41.3,
+      "label": "BELCHITE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "PROHIBIDO RECONSTRUIR",
+      "headline": "Ruinas como propaganda",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "rui1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "La orden",
+     "src": "ANIMACIÓN G24",
+     "titulo": "NO TOCAR",
+     "sub": "Ruinas de Belchite",
+     "flags": [],
+     "sello": "PROHIBIDO",
+     "sello_t": 1.6
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "nue",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "nue1",
+     "text": "Al lado hizo otro pueblo, nuevo. Lo levantaron presos republicanos.",
+     "keys": [
+      "lado",
+      "nuevo.",
+      "presos",
+      "republicanos."
+     ]
+    },
+    {
+     "id": "nue2",
+     "text": "Mientras tanto, había gente viviendo entre las ruinas. Los últimos se fueron en mil novecientos sesenta y cuatro.",
+     "keys": [
+      "gente",
+      "ruinas.",
+      "últimos",
+      "1964."
+     ],
+     "caption": "Mientras tanto, había gente viviendo entre las ruinas. Los últimos se fueron en 1964."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.75,
+      "lat": 41.3,
+      "label": "BELCHITE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "BELCHITE NUEVO",
+      "headline": "El pueblo de al lado",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "nue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "belchite70",
+     "label": "Dos Belchites",
+     "src": "ANIMACIÓN G24",
+     "nuevo": 1
+    },
+    {
+     "scene": "belchite70",
+     "label": "Vivir entre ruinas",
+     "src": "ANIMACIÓN G24",
+     "text": "Hasta 1964",
+     "at": {
+      "line": "nue2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú lo dejarías así? Te leo en comentarios.",
+     "keys": [
+      "dejarías",
+      "así?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.75,
+      "lat": 41.3,
+      "label": "BELCHITE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo dejarías así?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "belchite70",
+     "label": "Belchite, hoy",
+     "src": "ANIMACIÓN G24",
+     "text": "Se puede visitar"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏚️ Franco prometió arreglar este pueblo. Y luego prohibió tocarlo.\n\n• Belchite (Zaragoza) quedó destrozado en la batalla de 1937\n• El régimen decidió conservar las ruinas como símbolo de la guerra\n• Al lado se construyó un pueblo nuevo, con mano de obra de presos republicanos\n• Los últimos vecinos dejaron el pueblo viejo en 1964\n\n¿Tú lo dejarías así? 👇\n\nFuentes: Público, BBC Mundo, USC. Caricaturas y animaciones: G24.\n#belchite #zaragoza #guerracivil #historiadeespaña #g24",
+ "cover_text": [
+  "BELCHITE, ZARAGOZA",
+  "EL PUEBLO QUE",
+  "FRANCO DEJÓ EN RUINAS"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 540,
+   "gest": "senala"
+  }
+ ]
+}
