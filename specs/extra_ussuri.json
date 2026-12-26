@@ -1,0 +1,426 @@
+{
+ "name": "extra_ussuri",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    128,
+    44,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Rusia le devolvió territorio a China. Y fue Putin quien lo firmó.",
+     "keys": [
+      "Rusia",
+      "devolvió",
+      "China.",
+      "Putin",
+      "firmó."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.5
+     },
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 134.75,
+      "lat": 48.37,
+      "label": "LA ISLA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "isla81",
+     "label": "En la unión de dos ríos",
+     "src": "ANIMACIÓN G24",
+     "parte": 2.4
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    128,
+    44,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Era una isla en un río, justo en la frontera. Los soviéticos la ocuparon en mil novecientos veintinueve.",
+     "keys": [
+      "isla",
+      "río,",
+      "frontera.",
+      "soviéticos",
+      "1929."
+     ],
+     "caption": "Era una isla en un río, justo en la frontera. Los soviéticos la ocuparon en 1929."
+    }
+   ],
+   "elements": {
+    "pill": "RUSIA",
+    "countries": [
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.5
+     },
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 134.75,
+      "lat": 48.37,
+      "label": "LA ISLA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "RÍO AMUR",
+      "headline": "Una isla en el río",
+      "note5": "Fuente: Jamestown Foundation",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "isla81",
+     "label": "Frente a Jabárovsk",
+     "src": "ANIMACIÓN G24",
+     "text": "Toda soviética"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pel",
+   "cam": [
+    128,
+    44,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "pel1",
+     "text": "China la reclamó durante décadas. Tenían más de cuatro mil kilómetros de frontera, y no se ponían de acuerdo.",
+     "keys": [
+      "China",
+      "décadas.",
+      "4.000",
+      "frontera,"
+     ],
+     "caption": "China la reclamó durante décadas. Tenían más de 4.000 kilómetros de frontera, y no se ponían de acuerdo."
+    },
+    {
+     "id": "pel2",
+     "text": "Al final la partieron por la mitad.",
+     "keys": [
+      "partieron",
+      "mitad."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CHINA",
+    "countries": [
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.5
+     },
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 134.75,
+      "lat": 48.37,
+      "label": "LA ISLA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "4.300 KM DE FRONTERA",
+      "headline": "Décadas de pelea",
+      "note5": "Fuente: Trend",
+      "at": {
+       "line": "pel1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Vladímir Putin",
+     "src": "ANIMACIÓN G24",
+     "who": "vladimir_putin",
+     "fondo": "ru"
+    },
+    {
+     "scene": "pergamino",
+     "label": "El trato",
+     "src": "ANIMACIÓN G24",
+     "titulo": "MITAD Y MITAD",
+     "sub": "Frontera cerrada",
+     "flags": [
+      "ru",
+      "cn"
+     ],
+     "sello": "FIRMADO",
+     "sello_t": 1.2,
+     "at": {
+      "line": "pel2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    128,
+    44,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "En dos mil ocho pusieron los mojones. Un lado es Rusia, y el otro, China.",
+     "keys": [
+      "2008",
+      "mojones.",
+      "Rusia,",
+      "China."
+     ],
+     "caption": "En 2008 pusieron los mojones. Un lado es Rusia, y el otro, China."
+    }
+   ],
+   "elements": {
+    "pill": "CHINA",
+    "countries": [
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.5
+     },
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 134.75,
+      "lat": 48.37,
+      "label": "LA ISLA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2008",
+      "headline": "Se acabó la pelea",
+      "note5": "Fuente: China Daily",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "isla81",
+     "label": "14 de octubre de 2008",
+     "src": "ANIMACIÓN G24",
+     "parte": 0.8,
+     "text": "Mitad para cada uno"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    128,
+    44,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú crees que Putin lo haría hoy? Te leo en comentarios.",
+     "keys": [
+      "Putin",
+      "hoy?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "RUSIA",
+    "countries": [
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.5
+     },
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 134.75,
+      "lat": 48.37,
+      "label": "LA ISLA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo haría hoy?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "isla81",
+     "label": "¿Buen trato?",
+     "src": "ANIMACIÓN G24",
+     "parte": 0.3
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🗺️ Rusia le devolvió territorio a China. Y fue Putin quien lo firmó.\n\n• Es la isla Bolshói Ussuriiski, que los chinos llaman Heixiazi\n• Está donde se juntan los ríos Amur y Ussuri, frente a la ciudad rusa de Jabárovsk\n• La Unión Soviética la ocupó en 1929, y China nunca lo aceptó\n• El acuerdo se firmó en 2004 y se cerró en 2008: mitad para cada uno\n\n¿Crees que Putin lo haría hoy? 👇\n\nFuentes: China Daily, Jamestown Foundation, Trend, Wikipedia. Caricaturas y animaciones: G24.\n#rusia #china #putin #fronteras #g24",
+ "cover_text": [
+  "RUSIA Y CHINA, 2008",
+  "RUSIA DEVOLVIÓ",
+  "MEDIA ISLA"
+ ],
+ "cover_cast": [
+  {
+   "who": "vladimir_putin",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}
