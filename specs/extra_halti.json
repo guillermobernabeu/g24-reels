@@ -1,0 +1,403 @@
+{
+ "name": "extra_halti",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    20,
+    63,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Un país quiso regalarle a su vecino una montaña por su cumpleaños.",
+     "keys": [
+      "país",
+      "regalarle",
+      "montaña",
+      "cumpleaños."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "NO",
+      "flag": "no",
+      "at": 0.5
+     },
+     {
+      "code": "FI",
+      "flag": "fi",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 21.27,
+      "lat": 69.31,
+      "label": "HALTI",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "monte102",
+     "label": "El monte Halti",
+     "src": "ANIMACIÓN G24",
+     "lazo": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    20,
+    63,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Finlandia cumplía cien años en dos mil diecisiete. Su punto más alto está en una ladera, y la cumbre es de Noruega.",
+     "keys": [
+      "Finlandia",
+      "100",
+      "2017.",
+      "ladera,",
+      "cumbre",
+      "Noruega."
+     ],
+     "caption": "Finlandia cumplía 100 años en 2017. Su punto más alto está en una ladera, y la cumbre es de Noruega."
+    }
+   ],
+   "elements": {
+    "pill": "HALTI",
+    "countries": [
+     {
+      "code": "NO",
+      "flag": "no",
+      "at": 0.5
+     },
+     {
+      "code": "FI",
+      "flag": "fi",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 21.27,
+      "lat": 69.31,
+      "label": "HALTI",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MONTE HALTI",
+      "headline": "La cumbre se quedó fuera",
+      "note5": "Fuente: Smithsonian",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "monte102",
+     "label": "La frontera, hoy",
+     "src": "ANIMACIÓN G24",
+     "text": "La cumbre está en Noruega"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ide",
+   "cam": [
+    20,
+    63,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "ide1",
+     "text": "Un noruego jubilado tuvo una idea: mover la frontera unos cuarenta metros y regalarles la cima.",
+     "keys": [
+      "jubilado",
+      "idea:",
+      "frontera",
+      "40",
+      "metros",
+      "cima."
+     ],
+     "caption": "Un noruego jubilado tuvo una idea: mover la frontera unos 40 metros y regalarles la cima."
+    }
+   ],
+   "elements": {
+    "pill": "HALTI",
+    "countries": [
+     {
+      "code": "NO",
+      "flag": "no",
+      "at": 0.5
+     },
+     {
+      "code": "FI",
+      "flag": "fi",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 21.27,
+      "lat": 69.31,
+      "label": "HALTI",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA IDEA",
+      "headline": "Mover la frontera",
+      "note5": "Fuente: IBTimes",
+      "at": {
+       "line": "ide1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "monte102",
+     "label": "La idea del regalo",
+     "src": "ANIMACIÓN G24",
+     "mueve": true,
+     "lazo": true,
+     "text": "Unos 40 metros"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    16,
+    62,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Pero la primera ministra dijo que no. La Constitución noruega no deja dar ni un trozo del país.",
+     "keys": [
+      "primera",
+      "ministra",
+      "no.",
+      "Constitución",
+      "trozo"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "OSLO",
+    "countries": [
+     {
+      "code": "NO",
+      "flag": "no",
+      "at": 0.5
+     },
+     {
+      "code": "FI",
+      "flag": "fi",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 10.75,
+      "lat": 59.91,
+      "label": "OSLO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "OCTUBRE DE 2016",
+      "headline": "Noruega dice que no",
+      "note5": "Fuente: Gobierno de Noruega",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Erna Solberg",
+     "src": "ANIMACIÓN G24",
+     "who": "erna_solberg",
+     "fondo": "no"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    20,
+    63,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú la habrías regalado? Te leo en comentarios.",
+     "keys": [
+      "regalado?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "HALTI",
+    "countries": [
+     {
+      "code": "NO",
+      "flag": "no",
+      "at": 0.5
+     },
+     {
+      "code": "FI",
+      "flag": "fi",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 21.27,
+      "lat": 69.31,
+      "label": "HALTI",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Tú la regalarías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "monte102",
+     "label": "¿La regalarías?",
+     "src": "ANIMACIÓN G24",
+     "lazo": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎁 Un país quiso regalarle a su vecino una montaña por su cumpleaños.\n\n• El punto más alto de Finlandia está en la ladera del Halti, pero la cumbre queda en Noruega\n• Un geodesta noruego jubilado propuso mover la frontera unos 40 metros por los 100 años de Finlandia\n• En octubre de 2016 la primera ministra, Erna Solberg, lo descartó por los problemas legales: la Constitución dice que el reino es indivisible\n\n¿Tú la habrías regalado? 👇\n\nFuentes: Gobierno de Noruega, Eye on the Arctic, Smithsonian, IBTimes. Caricaturas y animaciones: G24.\n#noruega #finlandia #fronteras #geografia #g24",
+ "cover_text": [
+  "NORUEGA, 2016",
+  "UNA MONTAÑA",
+  "DE REGALO"
+ ],
+ "cover_cast": [
+  {
+   "who": "erna_solberg",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

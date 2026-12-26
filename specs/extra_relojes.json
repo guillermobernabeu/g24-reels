@@ -1,0 +1,370 @@
+{
+ "name": "extra_relojes",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    14,
+    43,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Una pelea entre dos vecinos atrasó seis minutos los relojes de media Europa.",
+     "keys": [
+      "pelea",
+      "seis",
+      "minutos",
+      "relojes",
+      "Europa."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "RS",
+      "flag": "rs",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 21.17,
+      "lat": 42.66,
+      "label": "KOSOVO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "relojes102",
+     "label": "Marzo de 2018",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    14,
+    42,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Pasó en dos mil dieciocho, de España a Turquía. Se retrasaban los del horno y los despertadores enchufados.",
+     "keys": [
+      "2018,",
+      "España",
+      "Turquía.",
+      "horno",
+      "enchufados."
+     ],
+     "caption": "Pasó en 2018, de España a Turquía. Se retrasaban los del horno y los despertadores enchufados."
+    }
+   ],
+   "elements": {
+    "pill": "EUROPA",
+    "countries": [
+     {
+      "code": "RS",
+      "flag": "rs",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 21.17,
+      "lat": 42.66,
+      "label": "KOSOVO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ENERO A MARZO DE 2018",
+      "headline": "Seis minutos tarde",
+      "note5": "Fuente: National Geographic",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "relojes102",
+     "label": "El horno, no el móvil",
+     "src": "ANIMACIÓN G24",
+     "text": "Los enchufados se atrasan"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "red",
+   "cam": [
+    14,
+    42,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "red1",
+     "text": "Esos relojes cuentan el tiempo con el ritmo de la corriente. Y casi toda Europa comparte la misma red.",
+     "keys": [
+      "ritmo",
+      "corriente.",
+      "Europa",
+      "red."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "EUROPA",
+    "countries": [
+     {
+      "code": "RS",
+      "flag": "rs",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 21.17,
+      "lat": 42.66,
+      "label": "KOSOVO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CÓMO FUNCIONA",
+      "headline": "Todos enchufados a lo mismo",
+      "note5": "Fuente: ENTSO-E, vía NPR",
+      "at": {
+       "line": "red1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "red102",
+     "label": "Una sola red",
+     "src": "ANIMACIÓN G24",
+     "text": "Al ritmo de la corriente"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pel",
+   "cam": [
+    20.8,
+    42.5,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "pel1",
+     "text": "Kosovo gastaba más luz de la que producía. Serbia tenía que compensarlo, y no lo hizo. Toda la red fue más lenta.",
+     "keys": [
+      "Kosovo",
+      "luz",
+      "Serbia",
+      "compensarlo,",
+      "lenta."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "KOSOVO",
+    "countries": [
+     {
+      "code": "RS",
+      "flag": "rs",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 21.17,
+      "lat": 42.66,
+      "label": "PRISTINA",
+      "at": 0.1
+     },
+     {
+      "lon": 20.46,
+      "lat": 44.8,
+      "label": "BELGRADO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL MOTIVO",
+      "headline": "Serbia y Kosovo no se hablan",
+      "note5": "Fuente: Reuters",
+      "at": {
+       "line": "pel1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "red102",
+     "label": "Faltaba luz",
+     "src": "ANIMACIÓN G24",
+     "text": "Serbia y Kosovo"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    14,
+    42,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Se te atrasó el horno? Te leo en comentarios.",
+     "keys": [
+      "horno?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "EUROPA",
+    "countries": [
+     {
+      "code": "RS",
+      "flag": "rs",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 21.17,
+      "lat": 42.66,
+      "label": "KOSOVO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Se te atrasó el horno?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "relojes102",
+     "label": "¿Y el tuyo?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "⏰ Una pelea entre dos vecinos atrasó seis minutos los relojes de media Europa.\n\n• Entre enero y marzo de 2018 se retrasaron los relojes que cuentan el tiempo con la corriente: hornos, radios, despertadores enchufados\n• Afectó a unos 25 países, de España a Turquía, porque comparten la misma red eléctrica\n• Según ENTSO-E, Kosovo consumía más de lo que generaba y Serbia, que debía compensarlo, no lo hizo\n• Los móviles y los relojes de pilas siguieron en hora\n\n¿Se te atrasó el horno? 👇\n\nFuentes: ENTSO-E (vía NPR), National Geographic, Reuters. Animaciones: G24.\n#kosovo #serbia #europa #curiosidades #g24",
+ "cover_text": [
+  "EUROPA, 2018",
+  "LOS RELOJES",
+  "SE ATRASARON"
+ ],
+ "cover_cast": []
+}

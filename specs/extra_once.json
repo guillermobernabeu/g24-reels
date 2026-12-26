@@ -1,0 +1,410 @@
+{
+ "name": "extra_once",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El cupón de los ciegos nació en plena Guerra Civil. Y lo firmó Franco.",
+     "keys": [
+      "cupón",
+      "ciegos",
+      "Guerra",
+      "Civil.",
+      "Franco."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 42.34,
+      "label": "BURGOS",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "cupon102",
+     "label": "Los primeros cupones",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Antes, muchos ciegos vivían de rifas en la calle.",
+     "keys": [
+      "ciegos",
+      "rifas",
+      "calle."
+     ]
+    },
+    {
+     "id": "que2",
+     "text": "En mil novecientos treinta y ocho se unieron todos en una sola organización: la ONCE.",
+     "keys": [
+      "1938",
+      "todos",
+      "ONCE."
+     ],
+     "caption": "En 1938 se unieron todos en una sola organización: la ONCE."
+    }
+   ],
+   "elements": {
+    "pill": "BURGOS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 42.34,
+      "label": "BURGOS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "13 DE DICIEMBRE DE 1938",
+      "headline": "Nace la ONCE",
+      "note5": "Fuente: ONCE",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "Las rifas de la calle",
+     "src": "ANIMACIÓN G24",
+     "titulo": "LA RIFA",
+     "sub": "Antes de la guerra"
+    },
+    {
+     "scene": "atril",
+     "label": "Diciembre de 1938",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "fondo": "liso",
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cup",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "cup1",
+     "text": "El primer sorteo fue en mayo del treinta y nueve, un mes después de la guerra. Salió el número novecientos veintidós.",
+     "keys": [
+      "primer",
+      "sorteo",
+      "39,",
+      "guerra.",
+      "922."
+     ],
+     "caption": "El primer sorteo fue en mayo del 39, un mes después de la guerra. Salió el número 922."
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MAYO DE 1939",
+      "headline": "El primer número: 922",
+      "note5": "Fuente: Grupo Social ONCE",
+      "at": {
+       "line": "cup1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cupon102",
+     "label": "8 de mayo de 1939",
+     "src": "ANIMACIÓN G24",
+     "num": "922",
+     "text": "Tres cifras"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Más de ochenta y cinco años después, el cupón sigue en la calle.",
+     "keys": [
+      "85",
+      "años",
+      "cupón",
+      "calle."
+     ],
+     "caption": "Más de 85 años después, el cupón sigue en la calle."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Y ahí sigue",
+      "note5": "Fuente: ONCE",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "linea78",
+     "label": "Más de 85 años",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       "1938",
+       "Nace|la ONCE",
+       0.3
+      ],
+      [
+       "1939",
+       "Primer|sorteo",
+       0.9
+      ],
+      [
+       "Hoy",
+       "Sigue en|la calle",
+       1.8
+      ]
+     ],
+     "marca": 2
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te ha tocado alguna vez? Te leo en comentarios.",
+     "keys": [
+      "tocado",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te ha tocado?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cupon102",
+     "label": "¿Te ha tocado?",
+     "src": "ANIMACIÓN G24",
+     "num": "???"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎟️ El cupón de los ciegos nació en plena Guerra Civil.\n\n• Antes ya había rifas callejeras de asociaciones de ciegos en varias regiones\n• El decreto que creó la ONCE se firmó en Burgos el 13 de diciembre de 1938, día de Santa Lucía\n• El primer sorteo fue el 8 de mayo de 1939 y salió el 922. Los cupones tenían tres cifras\n\n¿Te ha tocado alguna vez? 👇\n\nFuentes: ONCE, Grupo Social ONCE. Caricaturas y animaciones: G24.\n#once #cupon #guerracivil #historiadeespaña #g24",
+ "cover_text": [
+  "ESPAÑA, 1938",
+  "LA ONCE NACIÓ",
+  "EN PLENA GUERRA"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 540,
+   "gest": "quieto"
+  }
+ ]
+}
