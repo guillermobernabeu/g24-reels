@@ -1,0 +1,444 @@
+{
+ "name": "extra_caprivi",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    19,
+    -20,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "¿Ves ese brazo que le sale a Namibia? Es la metedura de pata de un alemán.",
+     "keys": [
+      "brazo",
+      "Namibia?",
+      "metedura",
+      "pata",
+      "alemán."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "NA",
+      "flag": "na",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 22.6,
+      "lat": -17.9,
+      "label": "ESTE BRAZO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.15
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Leo von Caprivi, 1890",
+     "src": "ANIMACIÓN G24",
+     "who": "leo_caprivi",
+     "fondo": "liso"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "tra",
+   "cam": [
+    21,
+    -20,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "tra1",
+     "text": "Era mil ochocientos noventa, y los europeos se repartían África.",
+     "keys": [
+      "1890,",
+      "europeos",
+      "repartían",
+      "África."
+     ],
+     "caption": "Era 1890, y los europeos se repartían África."
+    },
+    {
+     "id": "tra2",
+     "text": "Alemania pidió esa tira de tierra a los ingleses, para llegar al río Zambeze.",
+     "keys": [
+      "Alemania",
+      "tira",
+      "ingleses,",
+      "Zambeze."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "NAMIBIA",
+    "countries": [
+     {
+      "code": "NA",
+      "flag": "na",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 22.6,
+      "lat": -17.9,
+      "label": "FRANJA DE CAPRIVI",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1890",
+      "headline": "El reparto de África",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "tra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "El trato, 1890",
+     "src": "ANIMACIÓN G24",
+     "a": "leo_caprivi",
+     "b": "percy_cox",
+     "na": "Alemania",
+     "nb": "Reino Unido"
+    },
+    {
+     "scene": "pergamino",
+     "label": "Julio de 1890",
+     "src": "ANIMACIÓN G24",
+     "titulo": "TRATADO DE 1890",
+     "sub": "Alemania y Reino Unido",
+     "flags": [
+      "de",
+      "gb"
+     ],
+     "sello": "FIRMADO",
+     "sello_t": 1.4,
+     "at": {
+      "line": "tra2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rio",
+   "cam": [
+    26,
+    -19,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "rio1",
+     "text": "El plan era bajar en barco por el río, hasta la otra punta de África.",
+     "keys": [
+      "plan",
+      "barco",
+      "río,",
+      "África."
+     ]
+    },
+    {
+     "id": "rio2",
+     "text": "Pero nadie miró bien el mapa. Un poco más abajo están las cataratas Victoria.",
+     "keys": [
+      "nadie",
+      "mapa.",
+      "cataratas",
+      "Victoria."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "NAMIBIA",
+    "countries": [
+     {
+      "code": "NA",
+      "flag": "na",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 22.6,
+      "lat": -17.9,
+      "label": "CAPRIVI",
+      "at": 0.1
+     },
+     {
+      "lon": 25.86,
+      "lat": -17.92,
+      "label": "CATARATAS VICTORIA",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DE COSTA A COSTA",
+      "headline": "El plan perfecto",
+      "note5": "Fuente: Siyabona",
+      "at": {
+       "line": "rio1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "El plan",
+     "src": "ANIMACIÓN G24",
+     "who": "leo_caprivi",
+     "titulo": "EL PLAN",
+     "filas": [
+      [
+       "Río Zambeze",
+       0.4
+      ],
+      [
+       "Océano Índico",
+       1.5
+      ],
+      [
+       "Tanzania, alemana",
+       2.6
+      ]
+     ]
+    },
+    {
+     "scene": "cascada",
+     "label": "Las cataratas Victoria",
+     "src": "ANIMACIÓN G24",
+     "barco": 1,
+     "text": "Más de 100 metros",
+     "at": {
+      "line": "rio2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "nom",
+   "cam": [
+    21,
+    -20,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "nom1",
+     "text": "Para llegar al mar no sirvió. Y encima le pusieron su nombre: la franja de Caprivi.",
+     "keys": [
+      "mar",
+      "nombre:",
+      "Caprivi."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "NAMIBIA",
+    "countries": [
+     {
+      "code": "NA",
+      "flag": "na",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 22.6,
+      "lat": -17.9,
+      "label": "FRANJA DE CAPRIVI",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY, NAMIBIA",
+      "headline": "La franja de Caprivi",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "nom1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Le pusieron su nombre",
+     "src": "ANIMACIÓN G24",
+     "who": "leo_caprivi",
+     "fondo": "liso"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    19,
+    -20,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Qué otro país tiene una forma rara? Te leo en comentarios.",
+     "keys": [
+      "país",
+      "forma",
+      "rara?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "NAMIBIA",
+    "countries": [
+     {
+      "code": "NA",
+      "flag": "na",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 22.6,
+      "lat": -17.9,
+      "label": "ESTE BRAZO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Qué otro país es raro?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cascada",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🗺️ ¿Ves ese brazo que le sale a Namibia? Es la metedura de pata de un alemán.\n\n• En julio de 1890, Alemania consiguió del Reino Unido esa franja de tierra en el tratado de Heligoland-Zanzíbar\n• El canciller Leo von Caprivi quería llegar al río Zambeze y, por él, al océano Índico\n• El problema: río abajo están las cataratas Victoria, y no se puede navegar\n• La franja lleva su nombre\n\n¿Qué otro país tiene una forma rara? 👇\n\nFuentes: Wikipedia, Modern Ghana, Siyabona. Caricaturas y animaciones: G24.\n#namibia #mapas #geografia #curiosidades #g24",
+ "cover_text": [
+  "NAMIBIA, 1890",
+  "UN PAÍS CON BRAZO",
+  "POR UN ERROR"
+ ],
+ "cover_cast": [
+  {
+   "who": "leo_caprivi",
+   "x": 540,
+   "gest": "ambas"
+  }
+ ]
+}

@@ -1,0 +1,431 @@
+{
+ "name": "extra_pals",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    3,
+    41.5,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Desde esta playa de Girona, Estados Unidos le hablaba a los rusos.",
+     "keys": [
+      "playa",
+      "Girona,",
+      "Estados",
+      "Unidos",
+      "rusos."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 3.19,
+      "lat": 41.98,
+      "label": "PALS",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "antenas",
+     "label": "Playa de Pals, Girona",
+     "src": "ANIMACIÓN G24",
+     "ondas": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rad",
+   "cam": [
+    20,
+    48,
+    750
+   ],
+   "lines": [
+    {
+     "id": "rad1",
+     "text": "Se llamaba Radio Liberty. Eran unas antenas enormes, al lado de las sombrillas.",
+     "keys": [
+      "Radio",
+      "Liberty.",
+      "antenas",
+      "sombrillas."
+     ]
+    },
+    {
+     "id": "rad2",
+     "text": "Emitía en ruso, con noticias que allí estaban censuradas.",
+     "keys": [
+      "ruso,",
+      "noticias",
+      "censuradas."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 3.19,
+      "lat": 41.98,
+      "label": "PALS",
+      "at": 0.1
+     },
+     {
+      "lon": 37.62,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 1959",
+      "headline": "Antenas en la playa",
+      "note5": "Fuente: Barcelona Secreta",
+      "at": {
+       "line": "rad1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "antenas",
+     "label": "Radio Liberty, 1959",
+     "src": "ANIMACIÓN G24",
+     "ondas": 1,
+     "text": "Desde 1959"
+    },
+    {
+     "scene": "emisora",
+     "label": "Al otro lado",
+     "src": "ANIMACIÓN G24",
+     "ondas": 1,
+     "dial": "MOSCÚ",
+     "text": "Noticias prohibidas",
+     "at": {
+      "line": "rad2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fra",
+   "cam": [
+    1,
+    41,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "fra1",
+     "text": "Franco lo permitió. Era anticomunista, y quería llevarse bien con los americanos.",
+     "keys": [
+      "Franco",
+      "permitió.",
+      "anticomunista,",
+      "americanos."
+     ]
+    },
+    {
+     "id": "fra2",
+     "text": "Lo curioso es que hablaba de libertad, desde una dictadura.",
+     "keys": [
+      "curioso",
+      "libertad,",
+      "dictadura."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 3.19,
+      "lat": 41.98,
+      "label": "PALS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "GUERRA FRÍA",
+      "headline": "Con permiso de Franco",
+      "note5": "Fuente: Surt de Casa",
+      "at": {
+       "line": "fra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Los nuevos amigos",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_mayor",
+     "b": "dwight_eisenhower",
+     "na": "Franco",
+     "nb": "Eisenhower"
+    },
+    {
+     "scene": "emisora",
+     "label": "Libertad, desde una dictadura",
+     "src": "ANIMACIÓN G24",
+     "ondas": 1,
+     "dial": "LIBERTY",
+     "at": {
+      "line": "fra2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    1,
+    41,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "La apagaron en dos mil uno. Y cinco años después, volaron las antenas.",
+     "keys": [
+      "2001.",
+      "volaron",
+      "antenas."
+     ],
+     "caption": "La apagaron en 2001. Y cinco años después, volaron las antenas."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 3.19,
+      "lat": 41.98,
+      "label": "PALS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2001 – 2006",
+      "headline": "Se acabó la radio",
+      "note5": "Fuente: Radio World",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "antenas",
+     "label": "Marzo de 2006",
+     "src": "ANIMACIÓN G24",
+     "caen": 1,
+     "text": "Derribadas en 2006"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    3,
+    41.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Llegaste a ver las antenas? Te leo en comentarios.",
+     "keys": [
+      "ver",
+      "antenas?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 3.19,
+      "lat": 41.98,
+      "label": "PALS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Las viste?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "antenas",
+     "label": "¿Las llegaste a ver?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "📻 Desde esta playa de Girona, Estados Unidos le hablaba a los rusos.\n\n• Radio Liberty emitió desde la playa de Pals entre 1959 y mayo de 2001, con programas para la Unión Soviética\n• Se instaló en plena dictadura de Franco, aliado de Estados Unidos en la Guerra Fría\n• Sus enormes antenas se volaron en marzo de 2006. Hoy la zona es parte de un parque natural\n\n¿Llegaste a verlas? 👇\n\nFuentes: Barcelona Secreta, Radio World, Surt de Casa. Caricaturas y animaciones: G24.\n#pals #costabrava #guerrafria #historiadeespaña #g24",
+ "cover_text": [
+  "PLAYA DE PALS, GIRONA",
+  "LA RADIO DE EE. UU.",
+  "QUE HABLABA A LA URSS"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_mayor",
+   "x": 300,
+   "gest": "duda"
+  },
+  {
+   "who": "dwight_eisenhower",
+   "x": 780,
+   "gest": "saluda"
+  }
+ ]
+}
