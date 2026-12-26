@@ -145,12 +145,12 @@
    "lines": [
     {
      "id": "abr1",
-     "text": "Lo de la gracia de Dios lo ponían con una sola letra: la ge.",
+     "text": "Lo de la gracia de Dios no cabía entero, así que ponían solo la primera letra.",
      "keys": [
       "gracia",
       "Dios",
-      "letra:",
-      "ge."
+      "primera",
+      "letra."
      ]
     },
     {
@@ -406,5 +406,6 @@
    "x": 540,
    "gest": "quieto"
   }
- ]
+ ],
+ "voz": "lucia"
 }

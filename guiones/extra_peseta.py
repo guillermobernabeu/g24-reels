@@ -20,7 +20,7 @@ GUION = {
               [L("Su cara estaba en las monedas. Y alrededor ponía: Caudillo de España, por la gracia de Dios.", ["cara", "monedas.", "Caudillo", "gracia", "Dios."], card=title("Por la «G.» de Dios", "Fuente: Numista", "PESETA DE 1947"))]),
         story("abr", "España", [-3.7, 40, 2900], ["es"], [pin(MAD, "ESPAÑA")],
               [sc("lista", "No cabía todo", who=F, titulo="«G.»", filas=[["De «gracia»", .6], ["Solo una letra", 2.0]]), sc("duo", "Y cambia la cara", at("abr2"), a=F, b="juan_carlos", na="Franco", nb="Juan Carlos")],
-              [L("Lo de la gracia de Dios lo ponían con una sola letra: la ge.", ["gracia", "Dios", "letra:", "ge."], card=title("Una letra sola", "Fuente: Numista", "LA ABREVIATURA")),
+              [L("Lo de la gracia de Dios no cabía entero, así que ponían solo la primera letra.", ["gracia", "Dios", "primera", "letra."], card=title("Una letra sola", "Fuente: Numista", "LA ABREVIATURA")),
                L("Con el rey Juan Carlos salieron monedas nuevas. Pero las viejas seguían valiendo.", ["rey", "nuevas.", "viejas", "valiendo."])]),
         story("fin", "España", [-3.7, 40, 2900], ["es"], [pin(MAD, "ESPAÑA")],
               [sc("peseta65", "1 de enero de 1997", who=F, retira=2.2, sello="SIN VALOR")],
