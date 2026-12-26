@@ -1,0 +1,404 @@
+{
+ "name": "extra_skorzeny",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    3,
+    42,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Uno de los nazis que rescataron a Mussolini acabó viviendo en Madrid. Tan tranquilo.",
+     "keys": [
+      "rescataron",
+      "Mussolini",
+      "Madrid.",
+      "tranquilo."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "maleta96",
+     "label": "Un viaje sin vuelta",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    11,
+    42,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Era Otto Skorzeny, oficial nazi. En mil novecientos cuarenta y tres sacó a Mussolini de un hotel de montaña. Llegaron en planeador.",
+     "keys": [
+      "Otto",
+      "Skorzeny,",
+      "1943",
+      "hotel",
+      "planeador."
+     ],
+     "caption": "Era Otto Skorzeny, oficial nazi. En 1943 sacó a Mussolini de un hotel de montaña. Llegaron en planeador."
+    }
+   ],
+   "elements": {
+    "pill": "ITALIA",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 13.56,
+      "lat": 42.44,
+      "label": "GRAN SASSO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SEPTIEMBRE DE 1943",
+      "headline": "El rescate de Mussolini",
+      "note5": "Fuente: Time",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Italia, 1943",
+     "src": "ANIMACIÓN G24",
+     "a": "otto_skorzeny",
+     "b": "benito_mussolini",
+     "na": "Skorzeny",
+     "nb": "Mussolini"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hui",
+   "cam": [
+    1,
+    44,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "hui1",
+     "text": "Lo juzgaron, y salió absuelto. Luego se escapó de un campo de prisioneros. Y acabó en España, protegido por el régimen.",
+     "keys": [
+      "absuelto.",
+      "escapó",
+      "prisioneros.",
+      "España,",
+      "protegido"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 2.0
+     },
+     {
+      "lon": 8.65,
+      "lat": 49.87,
+      "label": "DARMSTADT",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "PROTEGIDO POR EL RÉGIMEN",
+      "headline": "Refugio en España",
+      "note5": "Fuente: The Diplomat in Spain",
+      "at": {
+       "line": "hui1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "maleta96",
+     "label": "La huida",
+     "src": "ANIMACIÓN G24",
+     "text": "1948 – 1950"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mad",
+   "cam": [
+    -3.7,
+    40,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "mad1",
+     "text": "Vivió en la Gran Vía, haciendo negocios. Y murió en Madrid en mil novecientos setenta y cinco.",
+     "keys": [
+      "Gran",
+      "Vía,",
+      "negocios.",
+      "1975."
+     ],
+     "caption": "Vivió en la Gran Vía, haciendo negocios. Y murió en Madrid en 1975."
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HASTA 1975",
+      "headline": "Una vida tranquila",
+      "note5": "Fuentes: Público · Wikipedia",
+      "at": {
+       "line": "mad1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Su nueva vida",
+     "src": "ANIMACIÓN G24",
+     "who": "otto_skorzeny",
+     "titulo": "EN MADRID",
+     "filas": [
+      [
+       "Casa en Gran Vía",
+       0.8
+      ],
+      [
+       "Negocios",
+       2.0
+      ],
+      [
+       "Muere en 1975",
+       3.4
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías esta historia? Te leo en comentarios.",
+     "keys": [
+      "historia?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "maleta96",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🧳 Uno de los nazis que rescataron a Mussolini acabó viviendo en Madrid.\n\n• Otto Skorzeny, oficial de las SS, participó en 1943 en el rescate de Mussolini en el Gran Sasso\n• Un tribunal militar lo absolvió en 1947. En 1948 se fugó de un campo de internamiento\n• Hacia 1950 se instaló en España, con la protección del régimen, y se dedicó a los negocios\n• Murió en Madrid en julio de 1975\n\n¿Conocías esta historia? 👇\n\nFuentes: Público, Time, The Diplomat in Spain, Wikipedia. Caricaturas y animaciones: G24.\n#madrid #franco #segundaguerramundial #historia #g24",
+ "cover_text": [
+  "MADRID, AÑOS 50",
+  "EL NAZI QUE VIVÍA",
+  "EN LA GRAN VÍA"
+ ],
+ "cover_cast": [
+  {
+   "who": "otto_skorzeny",
+   "x": 540,
+   "gest": "quieto"
+  }
+ ]
+}

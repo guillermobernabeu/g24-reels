@@ -1,0 +1,417 @@
+{
+ "name": "extra_flota",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    32,
+    31,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Catorce barcos entraron en el canal de Suez. Tardaron ocho años en salir.",
+     "keys": [
+      "14",
+      "Suez.",
+      "ocho",
+      "años"
+     ],
+     "caption": "14 barcos entraron en el canal de Suez. Tardaron ocho años en salir."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "EG",
+      "flag": "eg",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 32.38,
+      "lat": 30.33,
+      "label": "SUEZ",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "lago96",
+     "label": "El Gran Lago Amargo",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    32,
+    31,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "En mil novecientos sesenta y siete les pilló una guerra a mitad de camino, y el canal quedó cortado.",
+     "keys": [
+      "1967",
+      "guerra",
+      "cortado."
+     ],
+     "caption": "En 1967 les pilló una guerra a mitad de camino, y el canal quedó cortado."
+    },
+    {
+     "id": "que2",
+     "text": "La arena del desierto los volvió amarillos.",
+     "keys": [
+      "arena",
+      "desierto",
+      "amarillos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "EGIPTO",
+    "countries": [
+     {
+      "code": "EG",
+      "flag": "eg",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 32.38,
+      "lat": 30.33,
+      "label": "GRAN LAGO AMARGO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "GUERRA DE LOS SEIS DÍAS",
+      "headline": "La Flota Amarilla",
+      "note5": "Fuente: Al Jazeera",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lago96",
+     "label": "Bloqueados",
+     "src": "ANIMACIÓN G24",
+     "text": "Junio de 1967"
+    },
+    {
+     "line": "que2",
+     "off": 0.0,
+     "word": {
+      "scene": "lago96",
+      "label": "La Flota Amarilla",
+      "src": "ANIMACIÓN G24",
+      "arena": true
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "jue",
+   "cam": [
+    32,
+    31,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "jue1",
+     "text": "Las tripulaciones se hicieron amigas. Montaron un club, y hasta unos juegos olímpicos.",
+     "keys": [
+      "amigas.",
+      "club,",
+      "juegos",
+      "olímpicos."
+     ]
+    },
+    {
+     "id": "jue2",
+     "text": "Y dibujaron sus propios sellos de correos.",
+     "keys": [
+      "dibujaron",
+      "sellos",
+      "correos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "EGIPTO",
+    "countries": [
+     {
+      "code": "EG",
+      "flag": "eg",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 32.38,
+      "lat": 30.33,
+      "label": "GRAN LAGO AMARGO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "OCTUBRE DE 1968",
+      "headline": "Un país flotante",
+      "note5": "Fuentes: Al Jazeera · Mental Floss",
+      "at": {
+       "line": "jue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "juegos96",
+     "label": "Sus propias olimpiadas",
+     "src": "ANIMACIÓN G24",
+     "text": "Octubre de 1968"
+    },
+    {
+     "line": "jue2",
+     "off": 0.0,
+     "word": {
+      "scene": "sello96",
+      "label": "Y sus propios sellos",
+      "src": "ANIMACIÓN G24"
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    32,
+    31,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Cuando abrieron el canal, en mil novecientos setenta y cinco, solo dos salieron con su propio motor.",
+     "keys": [
+      "1975,",
+      "dos",
+      "propio",
+      "motor."
+     ],
+     "caption": "Cuando abrieron el canal, en 1975, solo dos salieron con su propio motor."
+    }
+   ],
+   "elements": {
+    "pill": "EGIPTO",
+    "countries": [
+     {
+      "code": "EG",
+      "flag": "eg",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 32.38,
+      "lat": 30.33,
+      "label": "GRAN LAGO AMARGO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑO 1975",
+      "headline": "Solo dos arrancaron",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Año 1975",
+     "src": "ANIMACIÓN G24",
+     "who": "marinero_is",
+     "titulo": "LA SALIDA",
+     "filas": [
+      [
+       "Barcos: 14",
+       0.8
+      ],
+      [
+       "Con motor: 2",
+       2.4
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    32,
+    31,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Cuánto aguantarías tú? Te leo en comentarios.",
+     "keys": [
+      "aguantarías",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "EGIPTO",
+    "countries": [
+     {
+      "code": "EG",
+      "flag": "eg",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 32.38,
+      "lat": 30.33,
+      "label": "SUEZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Cuánto aguantarías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "lago96",
+     "label": "¿Cuánto aguantarías?",
+     "src": "ANIMACIÓN G24",
+     "arena": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚢 14 barcos entraron en el canal de Suez. Tardaron ocho años en salir.\n\n• En junio de 1967 estalló la guerra de los Seis Días y el canal quedó bloqueado\n• Quedaron parados en el Gran Lago Amargo. La arena les dio el nombre: la Flota Amarilla\n• Las tripulaciones se iban relevando. Crearon un club, unos juegos olímpicos en 1968 y sus propios sellos\n• El canal reabrió en 1975. Solo dos pudieron marcharse por sus propios medios\n\n¿Cuánto aguantarías tú? 👇\n\nFuentes: Al Jazeera, IMarEST, Mental Floss, Wikipedia. Caricaturas y animaciones: G24.\n#suez #egipto #barcos #curiosidades #g24",
+ "cover_text": [
+  "CANAL DE SUEZ",
+  "ATRAPADOS",
+  "OCHO AÑOS"
+ ],
+ "cover_cast": [
+  {
+   "who": "marinero_is",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

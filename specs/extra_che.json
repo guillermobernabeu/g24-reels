@@ -1,0 +1,405 @@
+{
+ "name": "extra_che",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El Che Guevara se fue de compras por Madrid. Con Franco en el poder.",
+     "keys": [
+      "Che",
+      "Guevara",
+      "compras",
+      "Madrid.",
+      "Franco"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "paseo96",
+     "label": "Un turista raro",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Fue en junio de mil novecientos cincuenta y nueve. Iba de viaje a Egipto, y tenía unas horas libres.",
+     "keys": [
+      "junio",
+      "1959.",
+      "Egipto,",
+      "horas",
+      "libres."
+     ],
+     "caption": "Fue en junio de 1959. Iba de viaje a Egipto, y tenía unas horas libres."
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "13 DE JUNIO DE 1959",
+      "headline": "Una escala de un día",
+      "note5": "Fuente: ESdiario",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "paseo96",
+     "label": "De paso",
+     "src": "ANIMACIÓN G24",
+     "text": "Junio de 1959"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "tur",
+   "cam": [
+    -3.7,
+    40,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "tur1",
+     "text": "Vio la universidad y una plaza de toros. Y acabó en Galerías Preciados, vestido de guerrillero.",
+     "keys": [
+      "universidad",
+      "toros.",
+      "Galerías",
+      "Preciados,",
+      "guerrillero."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA RUTA",
+      "headline": "De turismo",
+      "note5": "Fuente: SPAIN arts & culture",
+      "at": {
+       "line": "tur1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Su ruta",
+     "src": "ANIMACIÓN G24",
+     "who": "che_guevara",
+     "titulo": "MADRID",
+     "filas": [
+      [
+       "La universidad",
+       1.2
+      ],
+      [
+       "Plaza de toros",
+       2.2
+      ],
+      [
+       "De tiendas",
+       3.6
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fot",
+   "cam": [
+    -3.7,
+    40,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "fot1",
+     "text": "El régimen no quería ni que se notara.",
+     "keys": [
+      "régimen",
+      "no",
+      "notara."
+     ]
+    },
+    {
+     "id": "fot2",
+     "text": "Pero lo seguía un fotógrafo de dieciocho años. Por eso hoy tenemos las fotos.",
+     "keys": [
+      "fotógrafo",
+      "18",
+      "fotos."
+     ],
+     "caption": "Pero lo seguía un fotógrafo de 18 años. Por eso hoy tenemos las fotos."
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "VISITA DISCRETA",
+      "headline": "Sin hacer ruido",
+      "note5": "Fuente: Cubanet",
+      "at": {
+       "line": "fot1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "El régimen",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "fondo": "liso"
+    },
+    {
+     "line": "fot2",
+     "off": 0.0,
+     "word": {
+      "scene": "paseo96",
+      "label": "Las fotos",
+      "src": "ANIMACIÓN G24",
+      "text": "Foto: César Lucas, 18 años"
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Sabías que estuvo aquí? Te leo en comentarios.",
+     "keys": [
+      "aquí?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "paseo96",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🧥 El Che Guevara se fue de compras por Madrid. Con Franco en el poder.\n\n• El 13 de junio de 1959 hizo escala en Madrid, de camino a Egipto\n• Visitó la Ciudad Universitaria y una plaza de toros, y compró en Galerías Preciados\n• El Gobierno quería que la visita pasara desapercibida\n• Lo acompañaron el periodista Antonio Olano y un fotógrafo de 18 años, César Lucas\n\n¿Sabías que estuvo aquí? 👇\n\nFuentes: ESdiario, SPAIN arts & culture, Diário de Notícias, Cubanet. Caricaturas y animaciones: G24.\n#cheguevara #madrid #franco #historiadeespaña #g24",
+ "cover_text": [
+  "MADRID, 1959",
+  "EL CHE, DE COMPRAS",
+  "CON FRANCO EN EL PODER"
+ ],
+ "cover_cast": [
+  {
+   "who": "che_guevara",
+   "x": 540,
+   "gest": "saluda"
+  }
+ ]
+}
