@@ -1,0 +1,400 @@
+{
+ "name": "extra_husochina",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    103,
+    34,
+    900
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Aquí son las diez de la mañana, y todavía es de noche. La culpa es de un reloj.",
+     "keys": [
+      "diez",
+      "mañana,",
+      "noche.",
+      "reloj."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 116.4,
+      "lat": 39.9,
+      "label": "PEKÍN",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "manana99",
+     "label": "Las diez de la mañana",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    103,
+    34,
+    950
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "China es tan ancha que le tocarían cinco horas distintas. Y antes las tenía.",
+     "keys": [
+      "China",
+      "ancha",
+      "cinco",
+      "horas"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CHINA",
+    "countries": [
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 116.4,
+      "lat": 39.9,
+      "label": "PEKÍN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CHINA",
+      "headline": "Cinco husos horarios",
+      "note5": "Fuente: El Orden Mundial",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "husos99",
+     "label": "Antes, cinco horas distintas",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "una",
+   "cam": [
+    103,
+    34,
+    950
+   ],
+   "lines": [
+    {
+     "id": "una1",
+     "text": "En mil novecientos cuarenta y nueve, el nuevo gobierno comunista las juntó en una. Todos con la hora de Pekín.",
+     "keys": [
+      "1949,",
+      "comunista",
+      "una.",
+      "Pekín."
+     ],
+     "caption": "En 1949, el nuevo gobierno comunista las juntó en una. Todos con la hora de Pekín."
+    }
+   ],
+   "elements": {
+    "pill": "CHINA",
+    "countries": [
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 116.4,
+      "lat": 39.9,
+      "label": "PEKÍN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 1949",
+      "headline": "Una hora para todos",
+      "note5": "Fuente: timeanddate",
+      "at": {
+       "line": "una1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "husos99",
+     "label": "Desde 1949",
+     "src": "ANIMACIÓN G24",
+     "una": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "dos",
+   "cam": [
+    92,
+    38,
+    1100
+   ],
+   "lines": [
+    {
+     "id": "dos1",
+     "text": "El problema está en el oeste, donde en invierno amanece sobre las diez.",
+     "keys": [
+      "oeste,",
+      "invierno",
+      "diez."
+     ]
+    },
+    {
+     "id": "dos2",
+     "text": "Así que allí muchos usan otra hora, dos menos. Y al quedar hay que preguntar en cuál.",
+     "keys": [
+      "otra",
+      "hora,",
+      "dos",
+      "menos.",
+      "cuál."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SINKIANG",
+    "countries": [
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 87.6,
+      "lat": 43.8,
+      "label": "URUMCHI",
+      "at": 0.1
+     },
+     {
+      "lon": 116.4,
+      "lat": 39.9,
+      "label": "PEKÍN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EN EL OESTE",
+      "headline": "Amanece a las diez",
+      "note5": "Fuentes: Quartz · Canal 26",
+      "at": {
+       "line": "dos1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "manana99",
+     "label": "Invierno, en el oeste",
+     "src": "ANIMACIÓN G24",
+     "text": "Sale el sol a las diez"
+    },
+    {
+     "scene": "linea78",
+     "label": "A la misma hora",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       "12:00",
+       "Hora|oficial",
+       0.4
+      ],
+      [
+       "10:00",
+       "Hora|local",
+       1.4
+      ]
+     ],
+     "marca": 1,
+     "at": {
+      "line": "dos2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    103,
+    34,
+    900
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Aguantarías desayunar de noche? Te leo en comentarios.",
+     "keys": [
+      "desayunar",
+      "noche?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CHINA",
+    "countries": [
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 116.4,
+      "lat": 39.9,
+      "label": "PEKÍN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Aguantarías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "husos99",
+     "label": "¿Y tú?",
+     "src": "ANIMACIÓN G24",
+     "una": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🕙 Aquí son las diez de la mañana, y todavía es de noche.\n\n• Por su tamaño, a China le corresponderían unos cinco husos horarios, y los tuvo\n• Desde 1949 solo hay una hora oficial: la de Pekín\n• En el extremo oeste, en invierno, el sol sale hacia las diez\n• Allí mucha gente usa una hora no oficial, dos horas por detrás\n\n¿Aguantarías desayunar de noche? 👇\n\nFuentes: El Orden Mundial, Quartz, timeanddate, Canal 26. Animaciones: G24.\n#china #geografia #curiosidades #mapas #g24",
+ "cover_text": [
+  "CHINA",
+  "UN PAÍS GIGANTE",
+  "CON UNA SOLA HORA"
+ ],
+ "cover_cast": []
+}

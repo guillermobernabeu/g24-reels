@@ -1,0 +1,396 @@
+{
+ "name": "extra_viento",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "La frase más famosa del cine no salía en la película. Al menos, en España.",
+     "keys": [
+      "frase",
+      "famosa",
+      "no",
+      "película.",
+      "España."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "La película",
+     "src": "ANIMACIÓN G24",
+     "titulo": "LO QUE EL VIENTO",
+     "sub": "SE LLEVÓ"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Francamente, querida, me importa un bledo. Seguro que la has oído.",
+     "keys": [
+      "Francamente,",
+      "querida,",
+      "bledo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LO QUE EL VIENTO SE LLEVÓ",
+      "headline": "«Me importa un bledo»",
+      "note5": "Fuente: Espinof",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Rhett Butler",
+     "src": "ANIMACIÓN G24",
+     "who": "clark_gable",
+     "fondo": "liso"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cen",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "cen1",
+     "text": "Pues la censura de Franco no la dejó pasar así, y la suavizaron.",
+     "keys": [
+      "censura",
+      "Franco",
+      "suavizaron."
+     ]
+    },
+    {
+     "id": "cen2",
+     "text": "Aquí se estrenó en mil novecientos cincuenta. Once años tarde.",
+     "keys": [
+      "1950.",
+      "Once",
+      "años"
+     ],
+     "caption": "Aquí se estrenó en 1950. Once años tarde."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA CENSURA",
+      "headline": "Una frase suavizada",
+      "note5": "Fuente: Universidad de Valladolid",
+      "at": {
+       "line": "cen1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "La censura",
+     "src": "ANIMACIÓN G24",
+     "who": "censor",
+     "fondo": "liso"
+    },
+    {
+     "scene": "periodico",
+     "label": "Once años después",
+     "src": "ANIMACIÓN G24",
+     "titulo": "¡POR FIN, EN CINES!",
+     "tachar": 0,
+     "sello": "1950",
+     "sello_t": 0.8,
+     "at": {
+      "line": "cen2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "La vio más de un millón de personas. Y la frase del bledo se hizo famosa después.",
+     "keys": [
+      "millón",
+      "bledo",
+      "famosa",
+      "después."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑO 1950",
+      "headline": "Un exitazo",
+      "note5": "Fuente: Espinof",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "En la sala",
+     "src": "ANIMACIÓN G24",
+     "titulo": "FIN",
+     "sub": "1950",
+     "text": "Más de un millón de espectadores"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Cuál es tu frase de cine favorita? Te leo en comentarios.",
+     "keys": [
+      "frase",
+      "favorita?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Y la tuya?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "¿Tu frase favorita?",
+     "src": "ANIMACIÓN G24",
+     "titulo": "¿Y LA TUYA?"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎬 La frase más famosa del cine no salía en la película. Al menos, en España.\n\n• «Lo que el viento se llevó» se estrenó en Estados Unidos en 1939 y en España en 1950\n• La censura rechazó la traducción literal de la frase final de Rhett Butler, y el doblaje la suavizó\n• «Me importa un bledo» se hizo popular más tarde: no formaba parte del doblaje autorizado\n• Aun así, fue un éxito, con más de un millón de espectadores\n\n¿Cuál es tu frase de cine favorita? 👇\n\nFuentes: revista Hermēneus (Universidad de Valladolid), Espinof. Caricaturas y animaciones: G24.\n#cine #loqueelvientosellevo #censura #franco #g24",
+ "cover_text": [
+  "CINE, 1950",
+  "LA FRASE MÁS FAMOSA",
+  "QUE NADIE DIJO"
+ ],
+ "cover_cast": [
+  {
+   "who": "clark_gable",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

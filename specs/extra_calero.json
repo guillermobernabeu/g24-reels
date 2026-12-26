@@ -1,0 +1,454 @@
+{
+ "name": "extra_calero",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -84.5,
+    11.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Un fallo de Google Maps acabó en medio de una pelea entre dos países.",
+     "keys": [
+      "fallo",
+      "Google",
+      "Maps",
+      "pelea",
+      "países."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "CR",
+      "flag": "cr",
+      "at": 0.5
+     },
+     {
+      "code": "NI",
+      "flag": "ni",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -83.68,
+      "lat": 10.92,
+      "label": "ISLA CALERO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "pantalla99",
+     "label": "El mapa equivocado",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -84.5,
+    11.5,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "En dos mil diez, Nicaragua dragaba un río y se metió en una isla que Costa Rica dice que es suya.",
+     "keys": [
+      "2010,",
+      "Nicaragua",
+      "isla",
+      "Costa",
+      "Rica"
+     ],
+     "caption": "En 2010, Nicaragua dragaba un río y se metió en una isla que Costa Rica dice que es suya."
+    },
+    {
+     "id": "que2",
+     "text": "Al mando iba un exguerrillero, Edén Pastora.",
+     "keys": [
+      "exguerrillero,",
+      "Edén",
+      "Pastora."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "RÍO SAN JUAN",
+    "countries": [
+     {
+      "code": "CR",
+      "flag": "cr",
+      "at": 0.5
+     },
+     {
+      "code": "NI",
+      "flag": "ni",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -83.68,
+      "lat": 10.92,
+      "label": "ISLA CALERO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "OTOÑO DE 2010",
+      "headline": "La isla Calero",
+      "note5": "Fuente: The Tico Times",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "draga99",
+     "label": "La draga, en el río",
+     "src": "ANIMACIÓN G24",
+     "text": "Octubre de 2010"
+    },
+    {
+     "scene": "atril",
+     "label": "Edén Pastora",
+     "src": "ANIMACIÓN G24",
+     "who": "eden_pastora",
+     "fondo": "ni",
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "goo",
+   "cam": [
+    -84.5,
+    11.5,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "goo1",
+     "text": "Y en Google Maps la isla salía en Nicaragua. Google admitió el error y lo cambió.",
+     "keys": [
+      "Google",
+      "Maps",
+      "error",
+      "cambió."
+     ]
+    },
+    {
+     "id": "goo2",
+     "text": "Pastora lo negó: decía que él miraba los tratados, no el mapa.",
+     "keys": [
+      "negó:",
+      "tratados,",
+      "mapa."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "RÍO SAN JUAN",
+    "countries": [
+     {
+      "code": "CR",
+      "flag": "cr",
+      "at": 0.5
+     },
+     {
+      "code": "NI",
+      "flag": "ni",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -83.68,
+      "lat": 10.92,
+      "label": "ISLA CALERO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "NOVIEMBRE DE 2010",
+      "headline": "Google admite el fallo",
+      "note5": "Fuente: La Nación",
+      "at": {
+       "line": "goo1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pantalla99",
+     "label": "Google rectifica",
+     "src": "ANIMACIÓN G24",
+     "arregla": true
+    },
+    {
+     "scene": "periodico",
+     "label": "La respuesta de Pastora",
+     "src": "ANIMACIÓN G24",
+     "titulo": "«ES UNA TONTERÍA»",
+     "tachar": 0,
+     "sello": "2010",
+     "sello_t": 1.0,
+     "at": {
+      "line": "goo2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "jue",
+   "cam": [
+    -84.5,
+    11.5,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "jue1",
+     "text": "Lo resolvió el tribunal de La Haya. La isla era de Costa Rica, y Nicaragua tuvo que pagar los daños.",
+     "keys": [
+      "La",
+      "Haya.",
+      "Costa",
+      "Rica,",
+      "pagar"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LA HAYA",
+    "countries": [
+     {
+      "code": "CR",
+      "flag": "cr",
+      "at": 0.5
+     },
+     {
+      "code": "NI",
+      "flag": "ni",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -83.68,
+      "lat": 10.92,
+      "label": "ISLA CALERO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2015 Y 2018",
+      "headline": "Gana Costa Rica",
+      "note5": "Fuentes: swissinfo · El Financiero",
+      "at": {
+       "line": "jue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "linea78",
+     "label": "Los jueces deciden",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       "2010",
+       "Empieza|la pelea",
+       0.3
+      ],
+      [
+       "2015",
+       "Gana|Costa Rica",
+       1.6
+      ],
+      [
+       "2018",
+       "Nicaragua|paga",
+       3.8
+      ]
+     ],
+     "marca": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -84.5,
+    11.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿A ti dónde te ha metido el GPS? Te leo en comentarios.",
+     "keys": [
+      "GPS?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "COSTA RICA",
+    "countries": [
+     {
+      "code": "CR",
+      "flag": "cr",
+      "at": 0.5
+     },
+     {
+      "code": "NI",
+      "flag": "ni",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -83.68,
+      "lat": 10.92,
+      "label": "ISLA CALERO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te fías del mapa?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "pantalla99",
+     "label": "¿Te fías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🗺️ Un fallo de Google Maps acabó en medio de una pelea entre dos países.\n\n• En 2010 Nicaragua dragaba el río San Juan y entró en una zona que Costa Rica consideraba suya\n• Google Maps situaba la isla Calero en Nicaragua. La empresa reconoció el error y lo corrigió\n• Edén Pastora, jefe del dragado, negó haberse guiado por ese mapa\n• En 2015 la Corte de La Haya dio la razón a Costa Rica, y en 2018 fijó una indemnización de unos 379.000 dólares\n\n¿A ti dónde te ha metido el GPS? 👇\n\nFuentes: La Nación (Costa Rica), The Tico Times, swissinfo, El Financiero. Caricaturas y animaciones: G24.\n#costarica #nicaragua #googlemaps #fronteras #g24",
+ "cover_text": [
+  "COSTA RICA, 2010",
+  "GOOGLE MAPS",
+  "LES CAMBIÓ LA FRONTERA"
+ ],
+ "cover_cast": [
+  {
+   "who": "eden_pastora",
+   "x": 540,
+   "gest": "senala"
+  }
+ ]
+}
