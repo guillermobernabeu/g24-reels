@@ -1,0 +1,441 @@
+{
+ "name": "extra_pintores",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    4,
+    46,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Franco, Hitler y Churchill tenían el mismo pasatiempo: pintar cuadros.",
+     "keys": [
+      "Franco,",
+      "Hitler",
+      "Churchill",
+      "pintar",
+      "cuadros."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     },
+     {
+      "code": "AT",
+      "flag": "at",
+      "at": 1.0
+     }
+    ],
+    "pins": []
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "estudio",
+     "label": "Un pasatiempo raro",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "cuadro": "buho"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hit",
+   "cam": [
+    10,
+    47,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "hit1",
+     "text": "Hitler quiso vivir de ello. La Academia de Viena le dijo que no. Dos veces. Y acabó vendiendo postales.",
+     "keys": [
+      "Hitler",
+      "Viena",
+      "no.",
+      "Dos",
+      "postales."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "AUSTRIA",
+    "countries": [
+     {
+      "code": "AT",
+      "flag": "at",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 16.37,
+      "lat": 48.2,
+      "label": "VIENA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "VIENA",
+      "headline": "Rechazado dos veces",
+      "note5": "Fuente: The Spectator",
+      "at": {
+       "line": "hit1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "estudio",
+     "label": "Viena, antes de 1914",
+     "src": "ANIMACIÓN G24",
+     "who": "adolf_hitler",
+     "cuadro": "postal",
+     "sello": "NO APTO"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "chu",
+   "cam": [
+    0,
+    50,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "chu1",
+     "text": "Churchill pintaba por gusto. Incluso en plena guerra.",
+     "keys": [
+      "Churchill",
+      "gusto.",
+      "guerra."
+     ]
+    },
+    {
+     "id": "chu2",
+     "text": "En dos mil veintiuno, un cuadro suyo se vendió por siete millones de libras.",
+     "keys": [
+      "2021,",
+      "siete",
+      "millones",
+      "libras."
+     ],
+     "caption": "En 2021, un cuadro suyo se vendió por siete millones de libras."
+    }
+   ],
+   "elements": {
+    "pill": "REINO UNIDO",
+    "countries": [
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.13,
+      "lat": 51.5,
+      "label": "LONDRES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MARRUECOS, 1943",
+      "headline": "Pintar en plena guerra",
+      "note5": "Fuente: The Spectator",
+      "at": {
+       "line": "chu1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "estudio",
+     "label": "Un cuadro de Marruecos",
+     "src": "ANIMACIÓN G24",
+     "who": "winston_churchill",
+     "cuadro": "mezquita"
+    },
+    {
+     "scene": "lista",
+     "label": "Subasta de 2021",
+     "src": "ANIMACIÓN G24",
+     "who": "winston_churchill",
+     "titulo": "VENDIDO",
+     "filas": [
+      [
+       "Una mezquita",
+       0.3
+      ],
+      [
+       "Pintada en 1943",
+       1.0
+      ],
+      [
+       "7 millones de libras",
+       1.7
+      ]
+     ],
+     "at": {
+      "line": "chu2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fra",
+   "cam": [
+    -3.7,
+    40,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "fra1",
+     "text": "Franco empezó en los años cuarenta. Después de comer, se encerraba a pintar.",
+     "keys": [
+      "Franco",
+      "cuarenta.",
+      "comer,",
+      "pintar."
+     ]
+    },
+    {
+     "id": "fra2",
+     "text": "Le salían cacerías, paisajes, y hasta un búho.",
+     "keys": [
+      "cacerías,",
+      "paisajes,",
+      "búho."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "EL PARDO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL PARDO",
+      "headline": "La sobremesa de Franco",
+      "note5": "Fuente: El Debate",
+      "at": {
+       "line": "fra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "estudio",
+     "label": "Franco, después de comer",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "cuadro": "caza"
+    },
+    {
+     "scene": "estudio",
+     "label": "Su cuadro más raro",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "cuadro": "buho",
+     "at": {
+      "line": "fra2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Sabías que pintaban? Te leo en comentarios.",
+     "keys": [
+      "pintaban?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "EL PARDO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_1940",
+     "b": "winston_churchill",
+     "na": "Franco",
+     "nb": "Churchill"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎨 Franco, Hitler y Churchill tenían el mismo pasatiempo: pintar cuadros.\n\n• La Academia de Bellas Artes de Viena rechazó a Hitler dos veces. Se ganaba la vida con postales\n• Churchill pintaba por afición. En 2021, un cuadro suyo de una mezquita de Marruecos se vendió por 7 millones de libras\n• Franco empezó en los años cuarenta y pintaba en la sobremesa: escenas de caza, paisajes y hasta un búho\n\n¿Lo sabías? 👇\n\nFuentes: El Debate, The Spectator, History Today. Los cuadros del vídeo son dibujos nuestros. Caricaturas y animaciones: G24.\n#franco #churchill #arte #historia #g24",
+ "cover_text": [
+  "FRANCO, HITLER Y CHURCHILL",
+  "LOS TRES PINTABAN",
+  "¿QUIÉN LO HACÍA MEJOR?"
+ ],
+ "cover_cast": [
+  {
+   "who": "winston_churchill",
+   "x": 300,
+   "gest": "explica"
+  },
+  {
+   "who": "franco_1940",
+   "x": 780,
+   "gest": "duda"
+  }
+ ]
+}

@@ -1,0 +1,410 @@
+{
+ "name": "extra_rombos",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Si en la tele salían dos rombos, los niños se iban a la cama.",
+     "keys": [
+      "tele",
+      "dos",
+      "rombos,",
+      "niños",
+      "cama."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "rombos",
+     "label": "España, años 60",
+     "src": "ANIMACIÓN G24",
+     "n": 2,
+     "cama": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "uno",
+   "cam": [
+    -3.7,
+    40,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "uno1",
+     "text": "Era un aviso de la tele de Franco. Un rombo en la esquina: prohibido a menores de catorce.",
+     "keys": [
+      "aviso",
+      "Franco.",
+      "rombo",
+      "esquina:",
+      "catorce."
+     ]
+    },
+    {
+     "id": "uno2",
+     "text": "Dos rombos: prohibido a menores de dieciocho.",
+     "keys": [
+      "Dos",
+      "rombos:",
+      "dieciocho."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "TELEVISIÓN ESPAÑOLA",
+      "headline": "Un rombo, dos rombos",
+      "note5": "Fuente: Revista de Educación, 1965",
+      "at": {
+       "line": "uno1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "rombos",
+     "label": "Un rombo",
+     "src": "ANIMACIÓN G24",
+     "n": 1,
+     "edad": "-14"
+    },
+    {
+     "scene": "rombos",
+     "label": "Dos rombos",
+     "src": "ANIMACIÓN G24",
+     "n": 2,
+     "edad": "-18",
+     "at": {
+      "line": "uno2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cam",
+   "cam": [
+    -3.7,
+    40,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "cam1",
+     "text": "Luego bajaron las edades, a trece y dieciséis. Querían la misma regla que en el cine.",
+     "keys": [
+      "bajaron",
+      "trece",
+      "dieciséis.",
+      "cine."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA NORMA CAMBIA",
+      "headline": "Como en el cine",
+      "note5": "Fuente: Revista de Educación, 1965",
+      "at": {
+       "line": "cam1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "El cambio",
+     "src": "ANIMACIÓN G24",
+     "who": "censor",
+     "titulo": "NUEVAS EDADES",
+     "filas": [
+      [
+       "Un rombo: 13 años",
+       0.5
+      ],
+      [
+       "Dos rombos: 16",
+       1.6
+      ],
+      [
+       "Como en el cine",
+       2.8
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "tel",
+   "cam": [
+    -3.7,
+    40,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "tel1",
+     "text": "Y para que nadie protestara, unos dibujos mandaban a dormir a los niños: la Familia Telerín.",
+     "keys": [
+      "dibujos",
+      "dormir",
+      "niños:",
+      "Familia",
+      "Telerín."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1964",
+      "headline": "Los que mandaban a dormir",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "tel1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "rombos",
+     "label": "Hora de dormir",
+     "src": "ANIMACIÓN G24",
+     "n": 0,
+     "cama": 1,
+     "text": "Familia Telerín, 1964"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿A ti te mandaban a la cama? Te leo en comentarios.",
+     "keys": [
+      "cama?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te acuerdas?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "rombos",
+     "label": "¿Te acuerdas?",
+     "src": "ANIMACIÓN G24",
+     "n": 2
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "📺 Si en la tele salían dos rombos, los niños se iban a la cama.\n\n• Un rombo blanco en la esquina: no apto para menores de 14 años. Dos rombos: para menores de 18\n• Más tarde las edades bajaron a 13 y 16, para acercarse a la norma del cine\n• Desde 1964, los dibujos de la Familia Telerín avisaban a los pequeños de la hora de dormir\n\n¿A ti te mandaban a la cama? 👇\n\nFuentes: Revista de Educación (1965), Wikipedia. Caricaturas y animaciones: G24.\n#tele #rombos #nostalgia #historiadeespaña #g24",
+ "cover_text": [
+  "LA TELE DE FRANCO",
+  "DOS ROMBOS",
+  "Y A LA CAMA"
+ ],
+ "cover_cast": [
+  {
+   "who": "censor",
+   "x": 540,
+   "gest": "senala"
+  }
+ ]
+}

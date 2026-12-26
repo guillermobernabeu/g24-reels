@@ -1,0 +1,456 @@
+{
+ "name": "extra_kentucky",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -92,
+    37,
+    900
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Nueve personas viven en un trozo de Kentucky que no toca Kentucky.",
+     "keys": [
+      "Nueve",
+      "personas",
+      "trozo",
+      "Kentucky."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -89.5,
+      "lat": 36.55,
+      "label": "KENTUCKY BEND",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.15
+   ],
+   "media": [
+    {
+     "scene": "meandro",
+     "label": "Kentucky Bend",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -92,
+    37,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "El río Misisipi da una curva enorme, y rodea este sitio por tres lados.",
+     "keys": [
+      "Misisipi",
+      "curva",
+      "rodea",
+      "tres",
+      "lados."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -89.5,
+      "lat": 36.55,
+      "label": "KENTUCKY BEND",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "RÍO MISISIPI",
+      "headline": "Dentro de una curva",
+      "note5": "Fuente: Kentucky Tourism",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "meandro",
+     "label": "La curva del Misisipi",
+     "src": "ANIMACIÓN G24",
+     "text": "Agua por tres lados"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "err",
+   "cam": [
+    -92,
+    37,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "err1",
+     "text": "Cuando pintaron la frontera, nadie sabía bien por dónde iba el río. Tiraron una línea recta, y se quedó suelto.",
+     "keys": [
+      "frontera,",
+      "nadie",
+      "río.",
+      "recta,",
+      "suelto."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -89.5,
+      "lat": 36.55,
+      "label": "KENTUCKY BEND",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SIGLO XIX",
+      "headline": "Una frontera a ciegas",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "err1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "meandro",
+     "label": "La línea recta",
+     "src": "ANIMACIÓN G24",
+     "raya": 1.6
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "via",
+   "cam": [
+    -92,
+    37,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "via1",
+     "text": "Para ir en coche al resto de Kentucky, tienen que pasar por otro estado: Tennessee.",
+     "keys": [
+      "coche",
+      "resto",
+      "otro",
+      "estado:",
+      "Tennessee."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -89.5,
+      "lat": 36.55,
+      "label": "KENTUCKY BEND",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA ÚNICA CARRETERA",
+      "headline": "Siempre por Tennessee",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "via1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "meandro",
+     "label": "Por el estado de al lado",
+     "src": "ANIMACIÓN G24",
+     "coche": 1,
+     "text": "Por Tennessee"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pob",
+   "cam": [
+    -92,
+    37,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "pob1",
+     "text": "En mil ochocientos ochenta vivían trescientas personas. En dos mil veinte quedaban nueve.",
+     "keys": [
+      "1880",
+      "trescientas",
+      "2020",
+      "nueve."
+     ],
+     "caption": "En 1880 vivían trescientas personas. En 2020 quedaban nueve."
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -89.5,
+      "lat": 36.55,
+      "label": "KENTUCKY BEND",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CENSO DE 2020",
+      "headline": "De 303 a 9",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "pob1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Cada vez menos",
+     "src": "ANIMACIÓN G24",
+     "who": "granjero_au",
+     "titulo": "VECINOS",
+     "filas": [
+      [
+       "1880: 303",
+       0.6
+      ],
+      [
+       "2020: 9",
+       2.0
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -92,
+    37,
+    900
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú te quedarías a vivir? Te leo en comentarios.",
+     "keys": [
+      "vivir?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -89.5,
+      "lat": 36.55,
+      "label": "KENTUCKY BEND",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te quedarías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "meandro",
+     "label": "¿Te quedarías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🌾 Nueve personas viven en un trozo de Kentucky que no toca Kentucky.\n\n• Se llama Kentucky Bend. El Misisipi lo rodea por tres lados y, por el sur, limita con Tennessee\n• La frontera se trazó cuando aún no se sabía bien por dónde iba el río, y este trozo quedó separado\n• Por carretera solo se llega pasando por Tennessee\n• En 1880 tenía 303 vecinos. En el censo de 2020, nueve\n\n¿Te quedarías a vivir? 👇\n\nFuentes: Wikipedia, Kentucky Tourism. Caricaturas y animaciones: G24.\n#estadosunidos #kentucky #fronteras #mapas #g24",
+ "cover_text": [
+  "ESTADOS UNIDOS",
+  "9 VECINOS",
+  "EN UN TROZO SUELTO"
+ ],
+ "cover_cast": [
+  {
+   "who": "granjero_au",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}
