@@ -1,0 +1,444 @@
+{
+ "name": "extra_social",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "¿Mujer, soltera, y quieres carné de conducir? Con Franco, primero tenías que hacer esto.",
+     "keys": [
+      "soltera,",
+      "conducir?",
+      "Franco,",
+      "esto."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "ESPAÑA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "docs63",
+     "label": "En la ventanilla",
+     "src": "ANIMACIÓN G24",
+     "who": "joven_50",
+     "docs": [
+      "PASAPORTE",
+      "CONDUCIR"
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Se llamaba Servicio Social. Era como la mili, pero cosiendo, cocinando y ayudando gratis.",
+     "keys": [
+      "Servicio",
+      "Social.",
+      "mili,",
+      "cosiendo,",
+      "gratis."
+     ]
+    },
+    {
+     "id": "que2",
+     "text": "Era para solteras de diecisiete a treinta y cinco años. Y duraba unos seis meses.",
+     "keys": [
+      "solteras",
+      "17",
+      "35",
+      "seis",
+      "meses."
+     ],
+     "caption": "Era para solteras de 17 a 35 años. Y duraba unos seis meses."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DE 1937 A 1978",
+      "headline": "El Servicio Social",
+      "note5": "Fuente: Universidad de Murcia",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "costura63",
+     "label": "Seis meses de esto",
+     "src": "ANIMACIÓN G24",
+     "who": "joven_50"
+    },
+    {
+     "scene": "lista",
+     "label": "¿A quién le tocaba?",
+     "src": "ANIMACIÓN G24",
+     "who": "joven_50",
+     "titulo": "SERVICIO SOCIAL",
+     "filas": [
+      [
+       "Solteras",
+       0.3
+      ],
+      [
+       "De 17 a 35 años",
+       1.2
+      ],
+      [
+       "Unos seis meses",
+       2.4
+      ]
+     ],
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "sin",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "sin1",
+     "text": "Si no lo hacías, no te daban ni el pasaporte ni el carné de conducir.",
+     "keys": [
+      "no",
+      "pasaporte",
+      "carné",
+      "conducir."
+     ]
+    },
+    {
+     "id": "sin2",
+     "text": "Solo te librabas con algún permiso especial. O casándote.",
+     "keys": [
+      "librabas",
+      "permiso",
+      "casándote."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LO QUE PERDÍAS",
+      "headline": "Sin servicio, sin carné",
+      "note5": "Fuente: El Español",
+      "at": {
+       "line": "sin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "docs63",
+     "label": "Sin servicio, nada",
+     "src": "ANIMACIÓN G24",
+     "docs": [
+      "PASAPORTE",
+      "CONDUCIR"
+     ],
+     "text": "Sin servicio, no"
+    },
+    {
+     "scene": "docs63",
+     "label": "La otra salida",
+     "src": "ANIMACIÓN G24",
+     "who": "joven_50",
+     "gest": "explica",
+     "docs": [
+      "BODA"
+     ],
+     "sello": "LIBRE",
+     "ok": 1,
+     "at": {
+      "line": "sin2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Duró cuarenta años. Se acabó en mil novecientos setenta y ocho.",
+     "keys": [
+      "cuarenta",
+      "años.",
+      "1978."
+     ],
+     "caption": "Duró 40 años. Se acabó en 1978."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1978",
+      "headline": "Cuarenta años así",
+      "note5": "Fuente: Universidad de Murcia",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "1978",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ADIÓS AL SERVICIO SOCIAL",
+     "tachar": 0,
+     "sello": "1978",
+     "sello_t": 0.8
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "Pregunta a tu madre o a tu abuela si lo hizo. Te leo en comentarios.",
+     "keys": [
+      "madre",
+      "abuela",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Le tocó a tu abuela?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "costura63",
+     "label": "¿A quién le tocó?",
+     "src": "ANIMACIÓN G24",
+     "who": "joven_50",
+     "gest": "saluda"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🧵 ¿Mujer, soltera, y quieres carné de conducir? Con Franco, primero tenías que hacer esto.\n\n• El Servicio Social existió de 1937 a 1978. Era para mujeres solteras de 17 a 35 años\n• Duraba unos seis meses: clases de costura y cocina, y trabajo sin sueldo\n• Hacía falta para el pasaporte, el carné de conducir o algunos empleos\n• Las casadas quedaban libres, y también había exenciones por otros motivos\n\nPregunta a tu madre o a tu abuela 👇\n\nFuentes: Universidad de Murcia, El Español, El Faro de Ceuta. Caricaturas y animaciones: G24.\n#serviciosocial #mujeres #franquismo #historiadeespaña #g24",
+ "cover_text": [
+  "ESPAÑA, HASTA 1978",
+  "LA MILI",
+  "DE LAS MUJERES"
+ ],
+ "cover_cast": [
+  {
+   "who": "joven_50",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

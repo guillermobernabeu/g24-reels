@@ -1,0 +1,406 @@
+{
+ "name": "extra_trenvat",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    12,
+    42,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este país tiene tren. Pero toda su vía mide trescientos metros.",
+     "keys": [
+      "tren.",
+      "vía",
+      "300",
+      "metros."
+     ],
+     "caption": "Este país tiene tren. Pero toda su vía mide 300 metros."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.45,
+      "lat": 41.9,
+      "label": "VATICANO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "trenvat",
+     "label": "Ciudad del Vaticano",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    12,
+    42,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es el Vaticano. Las vías entran por una puerta en la muralla, que se abre solo para el tren.",
+     "keys": [
+      "Vaticano.",
+      "puerta",
+      "muralla,",
+      "tren."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "VATICANO",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.45,
+      "lat": 41.9,
+      "label": "VATICANO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL PAÍS MÁS PEQUEÑO",
+      "headline": "Una puerta para el tren",
+      "note5": "Fuente: vatican.va",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "trenvat",
+     "label": "La puerta de la muralla",
+     "src": "ANIMACIÓN G24",
+     "text": "El tren sale por aquí"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "por",
+   "cam": [
+    12,
+    42,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "por1",
+     "text": "En mil novecientos veintinueve Italia lo reconoció como país. Y le prometió una estación.",
+     "keys": [
+      "1929",
+      "Italia",
+      "país.",
+      "estación."
+     ],
+     "caption": "En 1929 Italia lo reconoció como país. Y le prometió una estación."
+    },
+    {
+     "id": "por2",
+     "text": "La abrieron cinco años después. Casi siempre la han usado para mercancías.",
+     "keys": [
+      "cinco",
+      "años",
+      "mercancías."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "VATICANO",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.45,
+      "lat": 41.9,
+      "label": "VATICANO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "TRATADO DE LETRÁN",
+      "headline": "Un país con estación",
+      "note5": "Fuente: vatican.va",
+      "at": {
+       "line": "por1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El pacto de 1929",
+     "src": "ANIMACIÓN G24",
+     "titulo": "TRATADO DE LETRÁN",
+     "sub": "Italia y el Vaticano, 1929",
+     "flags": [
+      "it"
+     ],
+     "sello": "CON TREN",
+     "sello_t": 1.2
+    },
+    {
+     "scene": "trenvat",
+     "label": "Lista en 1934",
+     "src": "ANIMACIÓN G24",
+     "text": "1934",
+     "at": {
+      "line": "por2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "com",
+   "cam": [
+    12,
+    42,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "com1",
+     "text": "Son tres campos de fútbol seguidos. Un tren muy largo ni siquiera cabe entero.",
+     "keys": [
+      "tres",
+      "campos",
+      "tren",
+      "cabe",
+      "entero."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "VATICANO",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.45,
+      "lat": 41.9,
+      "label": "VATICANO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "RÉCORD MUNDIAL",
+      "headline": "La red más corta",
+      "note5": "Fuente: Billiken",
+      "at": {
+       "line": "com1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Para comparar",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "300 METROS",
+     "filas": [
+      [
+       "Tres campos de fútbol",
+       0.6
+      ],
+      [
+       "Un tren largo no cabe",
+       2.4
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    12,
+    42,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Sabías que el Vaticano tenía tren? Te leo en comentarios.",
+     "keys": [
+      "Vaticano",
+      "tren?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "VATICANO",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.45,
+      "lat": 41.9,
+      "label": "VATICANO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "trenvat",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚂 Este país tiene tren. Pero toda su vía mide 300 metros.\n\n• La red ferroviaria del Vaticano es la más corta del mundo\n• Las vías entran por una puerta abierta en la muralla y conectan con la estación Roma San Pietro\n• Italia se comprometió a construir la estación en el Tratado de Letrán, de 1929. Se entregó en 1934\n• Se ha usado sobre todo para mercancías\n\n¿Lo sabías? 👇\n\nFuentes: vatican.va, Wikipedia, Billiken. Animaciones: G24.\n#vaticano #trenes #roma #geografia #g24",
+ "cover_text": [
+  "EL VATICANO",
+  "UN PAÍS CON",
+  "300 METROS DE VÍA"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

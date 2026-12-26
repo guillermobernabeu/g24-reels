@@ -1,0 +1,437 @@
+{
+ "name": "extra_constanza",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    10,
+    48,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En medio de este lago no sabes en qué país estás. Y los gobiernos, tampoco.",
+     "keys": [
+      "lago",
+      "país",
+      "gobiernos,",
+      "tampoco."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     },
+     {
+      "code": "AT",
+      "flag": "at",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 9.4,
+      "lat": 47.6,
+      "label": "LAGO CONSTANZA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "tres61",
+     "label": "El lago de Constanza",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    10,
+    48,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es el lago de Constanza. Tiene tres países alrededor, y nunca han firmado dónde está la frontera.",
+     "keys": [
+      "Constanza.",
+      "tres",
+      "países",
+      "nunca",
+      "frontera."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LAGO DE CONSTANZA",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     },
+     {
+      "code": "AT",
+      "flag": "at",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 9.4,
+      "lat": 47.6,
+      "label": "LAGO CONSTANZA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EN EL CORAZÓN DE EUROPA",
+      "headline": "La frontera sin firmar",
+      "note5": "Fuente: Geography Realm",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tres61",
+     "label": "Tres orillas, tres países",
+     "src": "ANIMACIÓN G24",
+     "duda": 0
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cad",
+   "cam": [
+    10,
+    48,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "cad1",
+     "text": "Suiza dice que va por la mitad. Austria, que el agua es de los tres. Y Alemania no lo aclara.",
+     "keys": [
+      "Suiza",
+      "mitad.",
+      "Austria,",
+      "tres.",
+      "Alemania",
+      "aclara."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LAGO DE CONSTANZA",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     },
+     {
+      "code": "AT",
+      "flag": "at",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 9.4,
+      "lat": 47.6,
+      "label": "LAGO CONSTANZA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "¿DE QUIÉN ES EL AGUA?",
+      "headline": "Tres opiniones",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "cad1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Cada uno a lo suyo",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "¿DE QUIÉN ES?",
+     "filas": [
+      [
+       "Suiza: por la mitad",
+       0.5
+      ],
+      [
+       "Austria: de los tres",
+       2.2
+      ],
+      [
+       "Alemania: no lo aclara",
+       4.2
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "asi",
+   "cam": [
+    10,
+    48,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "asi1",
+     "text": "Y no se pelean. Se reparten la pesca y los barcos con acuerdos, y tan amigos.",
+     "keys": [
+      "pelean.",
+      "pesca",
+      "barcos",
+      "acuerdos,",
+      "amigos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LAGO DE CONSTANZA",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     },
+     {
+      "code": "AT",
+      "flag": "at",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 9.4,
+      "lat": 47.6,
+      "label": "LAGO CONSTANZA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SIN PELEAS",
+      "headline": "Y tan amigos",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "asi1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tres61",
+     "label": "Y no pasa nada",
+     "src": "ANIMACIÓN G24",
+     "duda": 0,
+     "text": "Pescan y navegan juntos"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    10,
+    48,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Lo dejarías así, o pondrías una raya? Te leo en comentarios.",
+     "keys": [
+      "así,",
+      "raya?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LAGO DE CONSTANZA",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     },
+     {
+      "code": "AT",
+      "flag": "at",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 9.4,
+      "lat": 47.6,
+      "label": "LAGO CONSTANZA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Pondrías una raya?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "tres61",
+     "label": "¿Tú qué harías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚣 En medio de este lago no sabes en qué país estás. Y los gobiernos, tampoco.\n\n• El lago de Constanza toca Suiza, Alemania y Austria\n• En su parte principal, los tres países nunca han acordado por dónde pasa la frontera\n• Suiza defiende que va por la mitad. Austria, que esa agua es de los tres. Alemania no tiene una postura clara\n• La pesca y la navegación se regulan con acuerdos\n\n¿Lo dejarías así? 👇\n\nFuentes: Wikipedia, Geography Realm. Animaciones: G24.\n#fronteras #lago #suiza #alemania #austria #g24",
+ "cover_text": [
+  "SUIZA, ALEMANIA, AUSTRIA",
+  "NADIE SABE",
+  "DÓNDE ESTÁ LA FRONTERA"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}
