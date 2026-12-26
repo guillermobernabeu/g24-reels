@@ -1,0 +1,436 @@
+{
+ "name": "extra_redondela",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -5.5,
+    41,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Con Franco desaparecieron cuatro millones de kilos de aceite. Y eran del Estado.",
+     "keys": [
+      "Franco",
+      "cuatro",
+      "millones",
+      "kilos",
+      "aceite.",
+      "Estado."
+     ],
+     "caption": "Con Franco desaparecieron 4 millones de kilos de aceite. Y eran del Estado."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.61,
+      "lat": 42.28,
+      "label": "REDONDELA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "tanque",
+     "label": "Galicia, marzo de 1972",
+     "src": "ANIMACIÓN G24",
+     "vacio": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "dep",
+   "cam": [
+    -5.5,
+    41,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "dep1",
+     "text": "Una empresa gallega se lo guardaba al Gobierno en sus depósitos.",
+     "keys": [
+      "empresa",
+      "gallega",
+      "Gobierno",
+      "depósitos."
+     ]
+    },
+    {
+     "id": "dep2",
+     "text": "Un día miraron dentro, y no estaba.",
+     "keys": [
+      "miraron",
+      "dentro,",
+      "estaba."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.61,
+      "lat": 42.28,
+      "label": "REDONDELA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CASO REACE",
+      "headline": "El aceite del Estado",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "dep1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tanque",
+     "label": "La empresa Reace",
+     "src": "ANIMACIÓN G24"
+    },
+    {
+     "scene": "tanque",
+     "label": "Al abrir los depósitos",
+     "src": "ANIMACIÓN G24",
+     "vacio": 1,
+     "text": "¿Y el aceite?",
+     "at": {
+      "line": "dep2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "her",
+   "cam": [
+    -5.5,
+    41,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "her1",
+     "text": "Y resulta que en el consejo de esa empresa estaba Nicolás Franco.",
+     "keys": [
+      "consejo",
+      "empresa",
+      "Nicolás",
+      "Franco."
+     ]
+    },
+    {
+     "id": "her2",
+     "text": "El hermano del dictador.",
+     "keys": [
+      "hermano",
+      "dictador."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.61,
+      "lat": 42.28,
+      "label": "REDONDELA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL CONSEJO",
+      "headline": "Un apellido conocido",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "her1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tanque",
+     "label": "Nicolás Franco",
+     "src": "ANIMACIÓN G24",
+     "who": "nicolas_franco",
+     "text": "Consejero de Reace"
+    },
+    {
+     "scene": "duo",
+     "label": "Los hermanos Franco",
+     "src": "ANIMACIÓN G24",
+     "a": "nicolas_franco",
+     "b": "franco_mayor",
+     "na": "Nicolás",
+     "nb": "Francisco",
+     "at": {
+      "line": "her2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "jui",
+   "cam": [
+    -5.5,
+    41,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "jui1",
+     "text": "Hubo juicio en mil novecientos setenta y cuatro. Él dijo que estaba enfermo, y no fue a declarar.",
+     "keys": [
+      "juicio",
+      "1974.",
+      "enfermo,",
+      "declarar."
+     ],
+     "caption": "Hubo juicio en 1974. Él dijo que estaba enfermo, y no fue a declarar."
+    },
+    {
+     "id": "jui2",
+     "text": "A él no lo juzgaron. Y el caso se cerró lleno de dudas.",
+     "keys": [
+      "juzgaron.",
+      "cerró",
+      "dudas."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.65,
+      "lat": 42.43,
+      "label": "PONTEVEDRA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "PONTEVEDRA, 1974",
+      "headline": "El que no fue",
+      "note5": "Fuente: archivo Linz",
+      "at": {
+       "line": "jui1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Octubre de 1974",
+     "src": "ANIMACIÓN G24",
+     "titulo": "EL JUICIO DEL ACEITE",
+     "sello": "PONTEVEDRA",
+     "sello_t": 1.6,
+     "tachar": false
+    },
+    {
+     "scene": "tanque",
+     "label": "El que faltó",
+     "src": "ANIMACIÓN G24",
+     "who": "nicolas_franco",
+     "vacio": 1,
+     "at": {
+      "line": "jui2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    39.4,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías este caso? Te leo en comentarios.",
+     "keys": [
+      "caso?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.61,
+      "lat": 42.28,
+      "label": "REDONDELA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "tanque",
+     "label": "¿Dónde acabó?",
+     "src": "ANIMACIÓN G24",
+     "vacio": 1
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🫒 Con Franco desaparecieron 4 millones de kilos de aceite. Y eran del Estado.\n\n• En marzo de 1972 se descubrió que faltaban más de 4 millones de kilos de aceite de oliva de los depósitos de la empresa Reace, en Galicia. Es el «caso del aceite de Redondela»\n• En el consejo de administración estaba Nicolás Franco, hermano del dictador\n• El juicio fue en Pontevedra en octubre de 1974. Él alegó enfermedad y no declaró. No fue juzgado\n\n¿Lo conocías? 👇\n\nFuentes: Wikipedia, archivo de prensa Linz (Fundación Juan March). Caricaturas y animaciones: G24.\n#franco #redondela #galicia #historiadeespaña #g24",
+ "cover_text": [
+  "GALICIA, 1972",
+  "4 MILLONES DE KILOS",
+  "DE ACEITE, DESAPARECIDOS"
+ ],
+ "cover_cast": [
+  {
+   "who": "nicolas_franco",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

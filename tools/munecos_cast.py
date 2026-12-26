@@ -1181,3 +1181,15 @@ CAST.update({
 CAST.update({
     "jugador_uk50": dict(CAST["jugador_sv"], piel="#f2caa8", torso=lambda c: jersey(c, "#f6f6f4", "#2a3a6a"), manga="#f6f6f4", puno="#2a3a6a"),   # Inglaterra, 1950, generico
 })
+
+CAST.update({
+    "nicolas_franco": dict(     # Nicolas Franco, 1972: mayor, calvo con pelo blanco a los lados, papada, traje cruzado
+        piel="#ecb890", cara=(138, 150, 144, 72, 588), ojos=(60, 366, 26, 17, 0.32), iris="#3a2a20", cejas=(14, 0, "#b8b0a8"), nariz=(42, 482, 110), boca=(556, 60), arrugas=lines(92, 466, 562),
+        pelo=P(smooth([(306, 430), (282, 380), (288, 300), (320, 276), (334, 350), (330, 424)]), "#dcd8d2") + P(smooth([(594, 430), (618, 380), (612, 300), (580, 276), (566, 350), (570, 424)]), "#dcd8d2"),
+        torso=lambda c: suit(c, "#3c4654", "#6a2a38", "#f6f4ee"), manga="#3c4654", puno="#f6f4ee"),
+    "chofer": dict(             # chofer de Madrid, 1924, generico: gorra de plato, bigote y gafas de conducir en la gorra
+        piel="#e6b48c", cara=(114, 120, 106, 48, 588), ojos=(56, 374, 27, 19, 0.24), iris="#4a3a2a", cejas=(13, 0, "#3a2a22"), nariz=(38, 482, 106), boca=(562, 50),
+        delante=P("M450,512 Q404,498 372,528 Q400,548 450,532 Q500,548 528,528 Q496,498 450,512Z", "#3a2a22", w=7),
+        pelo=mirror(P("M322,430 Q310,360 322,300 L344,300 Q340,360 348,424Z", "#3a2a22", w=6)) + P("M298,286 Q288,170 450,160 Q612,170 602,286Z", "#4a4a58") + P("M296,262 L604,262 L604,300 L296,300Z", "#2e2e3a") + P("M330,300 Q450,268 570,300 Q540,340 450,338 Q360,340 330,300Z", "#22222a"),
+        torso=lambda c: suit(c, "#4a4a58", None, "#f6f4ee"), manga="#4a4a58", puno="#f6f4ee"),
+})

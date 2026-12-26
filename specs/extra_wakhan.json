@@ -1,0 +1,433 @@
+{
+ "name": "extra_wakhan",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    68,
+    33,
+    1400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "¿Ves este pasillo de Afganistán? Lo hicieron para que dos imperios no se tocaran.",
+     "keys": [
+      "pasillo",
+      "Afganistán?",
+      "dos",
+      "imperios",
+      "tocaran."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "AF",
+      "flag": "af",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 73.3,
+      "lat": 37.1,
+      "label": "ESTE PASILLO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.15
+   ],
+   "media": [
+    {
+     "scene": "pasillo",
+     "label": "Corredor de Wakhan",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "imp",
+   "cam": [
+    70,
+    34,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "imp1",
+     "text": "A finales del siglo diecinueve, Rusia bajaba por Asia, y los ingleses tenían la India.",
+     "keys": [
+      "siglo",
+      "XIX,",
+      "Rusia",
+      "ingleses",
+      "India."
+     ],
+     "caption": "A finales del siglo XIX, Rusia bajaba por Asia, y los ingleses tenían la India."
+    }
+   ],
+   "elements": {
+    "pill": "AFGANISTÁN",
+    "countries": [
+     {
+      "code": "AF",
+      "flag": "af",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 73.3,
+      "lat": 37.1,
+      "label": "WAKHAN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SIGLO XIX",
+      "headline": "Dos imperios, muy cerca",
+      "note5": "Fuente: Al Jazeera",
+      "at": {
+       "line": "imp1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pasillo",
+     "label": "El Gran Juego",
+     "src": "ANIMACIÓN G24",
+     "a": "ru",
+     "b": "gb",
+     "na": "RUSIA",
+     "nb": "REINO UNIDO"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "col",
+   "cam": [
+    70,
+    34,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "col1",
+     "text": "Para no chocar, pusieron en medio una tira de tierra y se la dieron a Afganistán.",
+     "keys": [
+      "chocar,",
+      "medio",
+      "tira",
+      "Afganistán."
+     ]
+    },
+    {
+     "id": "col2",
+     "text": "Mide trescientos cincuenta kilómetros de largo. Y en un punto, solo quince de ancho.",
+     "keys": [
+      "trescientos",
+      "cincuenta",
+      "largo.",
+      "quince",
+      "ancho."
+     ],
+     "caption": "Mide 350 kilómetros de largo. Y en un punto, solo 15 de ancho."
+    }
+   ],
+   "elements": {
+    "pill": "AFGANISTÁN",
+    "countries": [
+     {
+      "code": "AF",
+      "flag": "af",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 73.3,
+      "lat": 37.1,
+      "label": "WAKHAN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1895",
+      "headline": "Un colchón de montañas",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "col1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El acuerdo",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ACUERDO DE 1895",
+     "sub": "Rusia y Reino Unido",
+     "flags": [
+      "ru",
+      "gb"
+     ],
+     "sello": "NO SE TOCAN",
+     "sello_t": 1.6
+    },
+    {
+     "scene": "lista",
+     "label": "Las medidas",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "EL PASILLO",
+     "filas": [
+      [
+       "350 km de largo",
+       0.4
+      ],
+      [
+       "15 km en lo estrecho",
+       1.6
+      ]
+     ],
+     "at": {
+      "line": "col2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    72,
+    35,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Al final del pasillo está China. Y al cruzar, el reloj salta tres horas y media.",
+     "keys": [
+      "final",
+      "China.",
+      "reloj",
+      "tres",
+      "horas",
+      "media."
+     ]
+    },
+    {
+     "id": "hoy2",
+     "text": "Los dos imperios desaparecieron. El pasillo sigue ahí.",
+     "keys": [
+      "imperios",
+      "desaparecieron.",
+      "pasillo",
+      "ahí."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "AFGANISTÁN",
+    "countries": [
+     {
+      "code": "AF",
+      "flag": "af",
+      "at": 0.5
+     },
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 73.3,
+      "lat": 37.1,
+      "label": "WAKHAN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "FRONTERA CON CHINA",
+      "headline": "Un salto en el reloj",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pasillo",
+     "label": "Al final, China",
+     "src": "ANIMACIÓN G24",
+     "a": "af",
+     "b": "cn",
+     "na": "AFGANISTÁN",
+     "nb": "CHINA",
+     "text": "3 horas y media de diferencia"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    68,
+    33,
+    1400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te habías fijado en él? Te leo en comentarios.",
+     "keys": [
+      "fijado",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "AFGANISTÁN",
+    "countries": [
+     {
+      "code": "AF",
+      "flag": "af",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 73.3,
+      "lat": 37.1,
+      "label": "ESTE PASILLO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te habías fijado?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "pasillo",
+     "label": "¿Lo habías visto?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏔️ ¿Ves este pasillo de Afganistán? Lo hicieron para que dos imperios no se tocaran.\n\n• A finales del siglo XIX, el Imperio ruso y la India británica estaban cada vez más cerca\n• En 1895 quedó fijado el corredor de Wakhan, una franja afgana que los separaba\n• Mide unos 350 kilómetros de largo y, en lo más estrecho, unos 15 de ancho\n• Acaba en China: al cruzar, el reloj cambia tres horas y media\n\n¿Te habías fijado? 👇\n\nFuentes: Wikipedia, Al Jazeera. Animaciones: G24.\n#afganistan #mapas #fronteras #geografia #g24",
+ "cover_text": [
+  "AFGANISTÁN",
+  "EL PASILLO RARO",
+  "QUE LLEGA A CHINA"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}
