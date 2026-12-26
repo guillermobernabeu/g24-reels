@@ -1,0 +1,415 @@
+{
+ "name": "extra_boor",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Un misterioso periodista escribía contra los masones. Era Franco, con nombre falso.",
+     "keys": [
+      "misterioso",
+      "masones.",
+      "Franco,",
+      "falso."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Un tal Jakim Boor",
+     "src": "ANIMACIÓN G24",
+     "titulo": "EL PELIGRO MASÓN",
+     "tachar": 0,
+     "sello": "FIRMA: J. BOOR",
+     "sello_t": 1.0
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Firmaba como Jakim Boor, en el diario Arriba, el periódico del régimen.",
+     "keys": [
+      "Jakim",
+      "Boor,",
+      "Arriba,",
+      "régimen."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DIARIO «ARRIBA»",
+      "headline": "El señor Boor",
+      "note5": "Fuente: Universidad de Zaragoza",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pasaporte",
+     "label": "¿Quién es Jakim Boor?",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "text": "Nombre: Jakim Boor"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "obs",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "obs1",
+     "text": "Estaba obsesionado. Para él, los masones tenían la culpa de casi todos los males de España.",
+     "keys": [
+      "obsesionado.",
+      "masones",
+      "culpa",
+      "España."
+     ]
+    },
+    {
+     "id": "obs2",
+     "text": "Y resulta que su hermano Ramón había sido masón.",
+     "keys": [
+      "hermano",
+      "Ramón",
+      "masón."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CONTRA LOS MASONES",
+      "headline": "Una obsesión",
+      "note5": "Fuente: UNED",
+      "at": {
+       "line": "obs1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Según Boor",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "titulo": "¿LA CULPA?",
+     "filas": [
+      [
+       "Los masones",
+       0.5
+      ],
+      [
+       "Los comunistas",
+       1.6
+      ],
+      [
+       "Y el extranjero",
+       2.7
+      ]
+     ]
+    },
+    {
+     "scene": "duo",
+     "label": "En su propia casa",
+     "src": "ANIMACIÓN G24",
+     "a": "ramon_franco",
+     "b": "franco_1940",
+     "na": "Ramón, masón",
+     "nb": "Francisco",
+     "at": {
+      "line": "obs2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "lib",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "lib1",
+     "text": "En mil novecientos cincuenta y dos juntó los artículos en un libro. También con el nombre falso.",
+     "keys": [
+      "1952",
+      "artículos",
+      "libro.",
+      "falso."
+     ],
+     "caption": "En 1952 juntó los artículos en un libro. También con el nombre falso."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1952",
+      "headline": "Hasta publicó un libro",
+      "note5": "Fuente: Universidad de Zaragoza",
+      "at": {
+       "line": "lib1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "libro",
+     "label": "Madrid, 1952",
+     "src": "ANIMACIÓN G24",
+     "titulo": "MASONERÍA",
+     "sub": "J. Boor, 1952"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Sabías que el autor era él? Te leo en comentarios.",
+     "keys": [
+      "autor",
+      "él?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24",
+     "titulo": "FIRMA: JAKIM BOOR",
+     "tachar": 0,
+     "sello": "¡ERA FRANCO!",
+     "sello_t": 0.7
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "✍️ Un misterioso periodista escribía contra los masones. Era Franco, con nombre falso.\n\n• Firmaba como Jakim Boor en el diario Arriba, el periódico del régimen\n• En 1952 aquellos artículos se reunieron en el libro «Masonería»\n• Su régimen persiguió con dureza a los masones\n• Su propio hermano Ramón había sido masón\n\n¿Lo sabías? 👇\n\nFuentes: Universidad de Zaragoza, UNED (museo de historia de la masonería), El Mirón de Soria. Caricaturas y animaciones: G24.\n#franco #masoneria #prensa #historiadeespaña #g24",
+ "cover_text": [
+  "¿QUIÉN ERA J. BOOR?",
+  "FRANCO ESCRIBÍA",
+  "CON NOMBRE FALSO"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

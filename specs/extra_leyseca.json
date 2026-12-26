@@ -1,0 +1,504 @@
+{
+ "name": "extra_leyseca",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -66,
+    45,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En esta isla hay casas hechas con cajas de whisky.",
+     "keys": [
+      "isla",
+      "casas",
+      "cajas",
+      "whisky."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -56.2,
+      "lat": 46.8,
+      "label": "SAINT-PIERRE",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "cajas67",
+     "label": "Saint-Pierre, años 20",
+     "src": "ANIMACIÓN G24",
+     "casa": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -66,
+    45,
+    1100
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es Saint-Pierre. Está pegada a Canadá, pero es Francia. De verdad: con euros y todo.",
+     "keys": [
+      "Saint-Pierre.",
+      "Canadá,",
+      "Francia.",
+      "euros"
+     ],
+     "caption": "Es Saint-Pierre. Está pegada a Canadá, pero es Francia. De verdad: con euros y todo."
+    }
+   ],
+   "elements": {
+    "pill": "SAINT-PIERRE Y MIQUELON",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -56.2,
+      "lat": 46.8,
+      "label": "SAINT-PIERRE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUNTO A CANADÁ",
+      "headline": "Un trozo de Francia",
+      "note5": "Fuente: Smithsonian",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Francia, en América",
+     "src": "ANIMACIÓN G24",
+     "who": "marino_fr",
+     "fondo": "fr"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ley",
+   "cam": [
+    -76,
+    42,
+    900
+   ],
+   "lines": [
+    {
+     "id": "ley1",
+     "text": "En los años veinte, Estados Unidos prohibió el alcohol. En la isla, no.",
+     "keys": [
+      "Estados",
+      "Unidos",
+      "prohibió",
+      "alcohol.",
+      "no."
+     ]
+    },
+    {
+     "id": "ley2",
+     "text": "Así que se convirtió en el almacén de los contrabandistas.",
+     "keys": [
+      "almacén",
+      "contrabandistas."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -56.2,
+      "lat": 46.8,
+      "label": "SAINT-PIERRE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1920 – 1933",
+      "headline": "La ley seca",
+      "note5": "Fuente: Smithsonian",
+      "at": {
+       "line": "ley1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cajas67",
+     "label": "El almacén",
+     "src": "ANIMACIÓN G24",
+     "text": "Whisky, ron, ginebra…"
+    },
+    {
+     "scene": "lista",
+     "label": "El negocio",
+     "src": "ANIMACIÓN G24",
+     "who": "marino_fr",
+     "titulo": "EL NEGOCIO",
+     "filas": [
+      [
+       "Llega en barco",
+       0.3
+      ],
+      [
+       "Se guarda aquí",
+       1.2
+      ],
+      [
+       "Sale de noche",
+       2.1
+      ]
+     ],
+     "at": {
+      "line": "ley2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "caj",
+   "cam": [
+    -66,
+    45,
+    1100
+   ],
+   "lines": [
+    {
+     "id": "caj1",
+     "text": "Pasaban las botellas a sacos, y sobraban miles de cajas. Con esa madera arreglaban las casas.",
+     "keys": [
+      "botellas",
+      "sacos,",
+      "cajas.",
+      "madera",
+      "casas."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SAINT-PIERRE Y MIQUELON",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -56.2,
+      "lat": 46.8,
+      "label": "SAINT-PIERRE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "NADA SE TIRA",
+      "headline": "Casas de cajas",
+      "note5": "Fuente: CBC",
+      "at": {
+       "line": "caj1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cajas67",
+     "label": "Sobraban cajas",
+     "src": "ANIMACIÓN G24",
+     "casa": 1,
+     "text": "Paredes de madera de licor"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -66,
+    45,
+    1100
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "En mil novecientos treinta y tres se acabó la ley seca. Y la fiesta.",
+     "keys": [
+      "1933",
+      "ley",
+      "seca.",
+      "fiesta."
+     ],
+     "caption": "En 1933 se acabó la ley seca. Y la fiesta."
+    }
+   ],
+   "elements": {
+    "pill": "SAINT-PIERRE Y MIQUELON",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -56.2,
+      "lat": 46.8,
+      "label": "SAINT-PIERRE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1933",
+      "headline": "Se acabó la fiesta",
+      "note5": "Fuente: CBC",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "1933",
+     "src": "ANIMACIÓN G24",
+     "titulo": "VUELVE EL ALCOHOL",
+     "tachar": 0,
+     "sello": "FIN DEL NEGOCIO",
+     "sello_t": 0.8
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -66,
+    45,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Sabías que había Francia al lado de Canadá? Te leo en comentarios.",
+     "keys": [
+      "Francia",
+      "Canadá?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SAINT-PIERRE Y MIQUELON",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -56.2,
+      "lat": 46.8,
+      "label": "SAINT-PIERRE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cajas67",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🥃 En esta isla hay casas hechas con cajas de whisky.\n\n• Saint-Pierre y Miquelon está pegada a Canadá, pero es territorio francés y usa el euro\n• Durante la ley seca de Estados Unidos fue un gran almacén de alcohol para los contrabandistas\n• Las botellas se pasaban a sacos, y con la madera de miles de cajas se arreglaron casas\n• En 1933 acabó la prohibición, y también el negocio\n\n¿Lo sabías? 👇\n\nFuentes: Smithsonian Magazine, CBC. Caricaturas y animaciones: G24.\n#francia #canada #leyseca #islas #g24",
+ "cover_text": [
+  "FRANCIA, JUNTO A CANADÁ",
+  "LA ISLA QUE",
+  "SE FORRÓ CON LA LEY SECA"
+ ],
+ "cover_cast": [
+  {
+   "who": "marino_fr",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

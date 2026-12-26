@@ -1,0 +1,408 @@
+{
+ "name": "extra_marino",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -4.5,
+    41,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Franco no quería ser militar de tierra. Quería ser marino. Pero le cerraron la puerta.",
+     "keys": [
+      "Franco",
+      "tierra.",
+      "marino.",
+      "cerraron",
+      "puerta."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.24,
+      "lat": 43.48,
+      "label": "FERROL",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "naval67",
+     "label": "Escuela Naval",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1907",
+     "cierra": 1.6
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -4.5,
+    41,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Nació en Ferrol, en una familia de la Marina. Lo normal era seguir el camino.",
+     "keys": [
+      "Ferrol,",
+      "familia",
+      "Marina.",
+      "camino."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.24,
+      "lat": 43.48,
+      "label": "FERROL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "FERROL",
+      "headline": "Una familia de mar",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Francisco, 14 años",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1907",
+     "fondo": "liso"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cie",
+   "cam": [
+    -4.5,
+    41,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "cie1",
+     "text": "Pero España acababa de perder sus barcos y sus colonias. La escuela naval no cogía a nadie.",
+     "keys": [
+      "perder",
+      "barcos",
+      "colonias.",
+      "nadie."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.24,
+      "lat": 43.48,
+      "label": "FERROL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DE 1906 A 1913",
+      "headline": "Escuela cerrada",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "cie1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "naval67",
+     "label": "De 1906 a 1913",
+     "src": "ANIMACIÓN G24",
+     "cierra": 1.2,
+     "text": "No entra nadie nuevo"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "tol",
+   "cam": [
+    -4.5,
+    41,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "tol1",
+     "text": "Así que en mil novecientos siete, con catorce años, se fue a Toledo. A la Infantería.",
+     "keys": [
+      "1907,",
+      "14",
+      "Toledo.",
+      "Infantería."
+     ],
+     "caption": "Así que en 1907, con 14 años, se fue a Toledo. A la Infantería."
+    },
+    {
+     "id": "tol2",
+     "text": "De ahí a Marruecos. Y de Marruecos, a la guerra civil.",
+     "keys": [
+      "Marruecos.",
+      "guerra",
+      "civil."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.24,
+      "lat": 43.48,
+      "label": "FERROL",
+      "at": 0.1
+     },
+     {
+      "lon": -4.02,
+      "lat": 39.86,
+      "label": "TOLEDO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "TOLEDO, 1907",
+      "headline": "El plan B",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "tol1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Plan B",
+     "src": "ANIMACIÓN G24",
+     "titulo": "INFANTERÍA",
+     "sub": "Academia de Toledo, 1907",
+     "flags": [
+      "es"
+     ],
+     "sello": "ADMITIDO",
+     "sello_t": 1.2
+    },
+    {
+     "scene": "duo",
+     "label": "Treinta años después",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_1907",
+     "b": "franco_1940",
+     "na": "1907",
+     "nb": "1940",
+     "at": {
+      "line": "tol2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Y si aquella puerta hubiera estado abierta? Te leo en comentarios.",
+     "keys": [
+      "puerta",
+      "abierta?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.24,
+      "lat": 43.48,
+      "label": "FERROL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Y si…?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "naval67",
+     "label": "¿Y si hubiera estado abierta?",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1907"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "⚓ Franco no quería ser militar de tierra. Quería ser marino. Pero le cerraron la puerta.\n\n• Nació en Ferrol, en una familia ligada a la Marina\n• Tras la derrota de 1898, la Escuela Naval no admitió alumnos nuevos entre 1906 y 1913\n• En 1907, con 14 años, entró en la Academia de Infantería de Toledo\n• De allí pasó a Marruecos, donde hizo carrera\n\n¿Y si aquella puerta hubiera estado abierta? 👇\n\nFuente: Wikipedia (Francisco Franco). Caricaturas y animaciones: G24.\n#franco #ferrol #marina #historiadeespaña #g24",
+ "cover_text": [
+  "FERROL, 1907",
+  "FRANCO QUERÍA",
+  "SER MARINO"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1907",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

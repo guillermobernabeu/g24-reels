@@ -1301,3 +1301,10 @@ CAST.update({
         pelo=mirror(P("M326,420 Q306,350 318,290 L342,290 Q336,350 348,410Z", "#6a4430", w=6)) + P("M298,300 Q284,150 450,140 Q616,150 602,300 Q450,240 298,300Z", "#5aa08c") + P("M300,298 Q450,240 600,298", None, "#3f7a6a", 10),
         torso=lambda c: suit(c, "#5aa08c", None, "#5aa08c"), manga="#5aa08c"),
 })
+
+CAST.update({
+    "franco_1907": dict(        # Francisco Franco con 14 años, 1907: cadete delgado, orejas grandes, pelo negro con raya
+        piel="#f0c4a0", cara=(106, 116, 98, 42, 568), ojos=(58, 362, 34, 25, 0.12), iris="#3a2a20", cejas=(12, 2, "#2a2222"), nariz=(30, 462, 88), boca=(526, 46),
+        pelo=hair([(330, 410), (308, 330), (316, 236), (370, 178), (450, 164), (536, 176), (584, 236), (592, 330), (572, 410), (560, 310), (512, 252), (420, 244), (366, 284), (344, 330)], "#2a2226", "M392,250 Q400,210 436,176"),
+        torso=lambda c: suit(c, "#3a4a72", None, "#3a4a72") + P("M372,630 L528,630 L528,676 L372,676Z", "#b83a36") + "".join(E(450, y, 9, 9, "#e8c25a", w=5) for y in range(720, 1120, 58)), manga="#3a4a72", puno="#b83a36"),
+})
