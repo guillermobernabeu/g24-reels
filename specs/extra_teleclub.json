@@ -1,0 +1,406 @@
+{
+ "name": "extra_teleclub",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Con Franco, muchos pueblos tenían una sola tele. Y la había puesto el Gobierno.",
+     "keys": [
+      "pueblos",
+      "sola",
+      "tele.",
+      "Gobierno."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "ESPAÑA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "teleclub66",
+     "label": "Un teleclub",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Se llamaban teleclubs. Un local, unas sillas, y todos los vecinos mirando la misma pantalla.",
+     "keys": [
+      "teleclubs.",
+      "sillas,",
+      "vecinos",
+      "pantalla."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 1964",
+      "headline": "El teleclub",
+      "note5": "Fuente: Universidad de Salamanca",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "teleclub66",
+     "label": "Desde 1964",
+     "src": "ANIMACIÓN G24",
+     "titulo": "TVE",
+     "text": "El teleclub"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "quien",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "quien1",
+     "text": "El aparato lo prestaba el ministerio de Manuel Fraga. Casi nadie podía comprarse uno.",
+     "keys": [
+      "ministerio",
+      "Fraga.",
+      "nadie",
+      "comprarse"
+     ]
+    },
+    {
+     "id": "quien2",
+     "text": "El trato era claro: diversión a cambio de propaganda.",
+     "keys": [
+      "trato",
+      "diversión",
+      "propaganda."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MANUEL FRAGA",
+      "headline": "Tele prestada",
+      "note5": "Fuente: Universidad de Murcia",
+      "at": {
+       "line": "quien1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "El ministro Fraga",
+     "src": "ANIMACIÓN G24",
+     "who": "fraga_traje",
+     "fondo": "es"
+    },
+    {
+     "scene": "lista",
+     "label": "El trato",
+     "src": "ANIMACIÓN G24",
+     "who": "fraga_traje",
+     "titulo": "EL TRATO",
+     "filas": [
+      [
+       "Tú: tele gratis",
+       0.4
+      ],
+      [
+       "Yo: propaganda",
+       1.8
+      ]
+     ],
+     "at": {
+      "line": "quien2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mas",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "mas1",
+     "text": "Pero la gente lo hizo suyo. También había charlas, libros y cursos.",
+     "keys": [
+      "gente",
+      "suyo.",
+      "charlas,",
+      "libros",
+      "cursos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MÁS QUE UNA TELE",
+      "headline": "El punto de encuentro",
+      "note5": "Fuente: Universidad de Murcia",
+      "at": {
+       "line": "mas1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "teleclub66",
+     "label": "No solo era ver la tele",
+     "src": "ANIMACIÓN G24",
+     "titulo": "HOY",
+     "sub": "charla y libros"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Hubo teleclub en tu pueblo? Te leo en comentarios.",
+     "keys": [
+      "teleclub",
+      "pueblo?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Y en tu pueblo?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "teleclub66",
+     "label": "¿Hubo en tu pueblo?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "📺 Con Franco, muchos pueblos tenían una sola tele. Y la había puesto el Gobierno.\n\n• Los teleclubs se extendieron por la España rural desde 1964\n• El televisor lo cedía el Ministerio de Información y Turismo, que dirigía Manuel Fraga\n• Un estudio de la Universidad de Murcia lo resume así: entretenimiento a cambio de propaganda\n• También dieron a muchos pueblos un sitio para charlas, lectura y cursos\n\n¿Hubo uno en tu pueblo? 👇\n\nFuentes: Universidad de Murcia, Universidad de Salamanca, revista Espacio, Tiempo y Forma. Caricaturas y animaciones: G24.\n#teleclub #television #pueblos #historiadeespaña #g24",
+ "cover_text": [
+  "ESPAÑA, AÑOS 60",
+  "UNA TELE",
+  "PARA TODO EL PUEBLO"
+ ],
+ "cover_cast": [
+  {
+   "who": "fraga_traje",
+   "x": 300,
+   "gest": "explica"
+  },
+  {
+   "who": "pensionista",
+   "x": 780,
+   "gest": "saluda"
+  }
+ ]
+}

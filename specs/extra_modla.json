@@ -1,0 +1,431 @@
+{
+ "name": "extra_modla",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    10,
+    50,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En este pueblo vivían cincuenta personas. Y tenía su propio muro de Berlín.",
+     "keys": [
+      "cincuenta",
+      "propio",
+      "muro",
+      "Berlín."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 11.88,
+      "lat": 50.42,
+      "label": "MÖDLAREUTH",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "modla66",
+     "label": "Mödlareuth, 1966",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    10,
+    50,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Lo cruza un arroyo. Tras la guerra, una orilla quedó en la Alemania del Oeste, y la otra en la del Este.",
+     "keys": [
+      "arroyo.",
+      "guerra,",
+      "Oeste,",
+      "Este."
+     ]
+    },
+    {
+     "id": "que2",
+     "text": "Primero hubo una valla. Y luego, un muro de más de tres metros.",
+     "keys": [
+      "valla.",
+      "muro",
+      "tres",
+      "metros."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ALEMANIA",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 11.88,
+      "lat": 50.42,
+      "label": "MÖDLAREUTH",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "PEQUEÑO BERLÍN",
+      "headline": "El arroyo frontera",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "modla66",
+     "label": "Un arroyo en medio",
+     "src": "ANIMACIÓN G24",
+     "muro": 0
+    },
+    {
+     "scene": "modla66",
+     "label": "Media aldea en cada país",
+     "src": "ANIMACIÓN G24",
+     "text": "Hormigón, 1966",
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "viv",
+   "cam": [
+    10,
+    50,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "viv1",
+     "text": "Tenías a tu familia enfrente, a unos metros. Y no podías ir a verla.",
+     "keys": [
+      "familia",
+      "metros.",
+      "no",
+      "verla."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ALEMANIA",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 11.88,
+      "lat": 50.42,
+      "label": "MÖDLAREUTH",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MÁS DE 20 AÑOS",
+      "headline": "A unos metros",
+      "note5": "Fuente: deutschland.de",
+      "at": {
+       "line": "viv1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Vecinos y extranjeros",
+     "src": "ANIMACIÓN G24",
+     "a": "joven_50",
+     "b": "guardia_ddr",
+     "na": "Vecina",
+     "nb": "Guardia"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    10,
+    50,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "El muro cayó en mil novecientos noventa, con una excavadora.",
+     "keys": [
+      "muro",
+      "1990,",
+      "excavadora."
+     ],
+     "caption": "El muro cayó en 1990, con una excavadora."
+    },
+    {
+     "id": "fin2",
+     "text": "Pero el pueblo sigue en dos regiones. Votan por separado, y los niños van a colegios distintos.",
+     "keys": [
+      "dos",
+      "regiones.",
+      "separado,",
+      "colegios",
+      "distintos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ALEMANIA",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 11.88,
+      "lat": 50.42,
+      "label": "MÖDLAREUTH",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1990",
+      "headline": "Adiós al muro",
+      "note5": "Fuente: La República",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "modla66",
+     "label": "17 de junio de 1990",
+     "src": "ANIMACIÓN G24",
+     "cae": 1.2
+    },
+    {
+     "scene": "lista",
+     "label": "Todavía hoy",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "AÚN HOY",
+     "filas": [
+      [
+       "Dos códigos postales",
+       0.5
+      ],
+      [
+       "Dos prefijos",
+       1.6
+      ],
+      [
+       "Dos colegios",
+       2.6
+      ]
+     ],
+     "at": {
+      "line": "fin2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    10,
+    50,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te imaginas un muro en mitad de tu calle? Te leo en comentarios.",
+     "keys": [
+      "muro",
+      "calle?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ALEMANIA",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 11.88,
+      "lat": 50.42,
+      "label": "MÖDLAREUTH",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te lo imaginas?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "modla66",
+     "label": "¿Te imaginas?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🧱 En este pueblo vivían 50 personas. Y tenía su propio Muro de Berlín.\n\n• Mödlareuth está partido por un arroyo. Tras la Segunda Guerra Mundial, una orilla quedó en Alemania del Oeste y la otra en la del Este\n• Primero hubo una valla y, desde 1966, un muro de hormigón de más de tres metros\n• En diciembre de 1989 se abrió un paso, y en junio de 1990 se derribó\n• Hoy sigue entre Baviera y Turingia: dos códigos postales, dos prefijos y dos colegios\n\n¿Te lo imaginas en tu calle? 👇\n\nFuentes: deutschland.de, La República, Wikipedia. Caricaturas y animaciones: G24.\n#alemania #murodeberlin #fronteras #historia #g24",
+ "cover_text": [
+  "MÖDLAREUTH, ALEMANIA",
+  "50 VECINOS",
+  "Y SU PROPIO MURO"
+ ],
+ "cover_cast": [
+  {
+   "who": "guardia_ddr",
+   "x": 300,
+   "gest": "quieto"
+  },
+  {
+   "who": "joven_50",
+   "x": 780,
+   "gest": "duda"
+  }
+ ]
+}
