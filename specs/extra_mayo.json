@@ -1,0 +1,444 @@
+{
+ "name": "extra_mayo",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Franco borró el uno de mayo del calendario. Y puso su propia fiesta.",
+     "keys": [
+      "Franco",
+      "1",
+      "mayo",
+      "propia",
+      "fiesta."
+     ],
+     "caption": "Franco borró el 1 de mayo del calendario. Y puso su propia fiesta."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "ESPAÑA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "hoja62",
+     "label": "España, 1937",
+     "src": "ANIMACIÓN G24",
+     "dia": "1",
+     "mes": "MAYO",
+     "nota": "FIESTA DEL TRABAJO",
+     "cambia": 1.0,
+     "dia2": "18",
+     "mes2": "JULIO",
+     "nota2": "FIESTA DEL TRABAJO"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "El uno de mayo era la fiesta de los obreros. En plena guerra civil, la quitó.",
+     "keys": [
+      "1",
+      "obreros.",
+      "guerra",
+      "quitó."
+     ],
+     "caption": "El 1 de mayo era la fiesta de los obreros. En plena guerra civil, la quitó."
+    },
+    {
+     "id": "que2",
+     "text": "La cambió al dieciocho de julio. Justo el día de su golpe de Estado.",
+     "keys": [
+      "18",
+      "julio.",
+      "golpe",
+      "Estado."
+     ],
+     "caption": "La cambió al 18 de julio. Justo el día de su golpe de Estado."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1937",
+      "headline": "Adiós al 1 de mayo",
+      "note5": "Fuente: The Olive Press",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Otra fecha",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "fondo": "es"
+    },
+    {
+     "scene": "hoja62",
+     "label": "El 18 de julio",
+     "src": "ANIMACIÓN G24",
+     "dia": "18",
+     "mes": "JULIO",
+     "nota": "DÍA DEL GOLPE DE 1936",
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pag",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "pag1",
+     "text": "Y en mil novecientos cuarenta y siete añadió una paga, para que lo celebraran. De ahí viene la extra de verano.",
+     "keys": [
+      "1947",
+      "paga,",
+      "celebraran.",
+      "extra",
+      "verano."
+     ],
+     "caption": "Y en 1947 añadió una paga, para que lo celebraran. De ahí viene la extra de verano."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1947",
+      "headline": "La paga del 18 de julio",
+      "note5": "Fuente: Maldita.es",
+      "at": {
+       "line": "pag1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "La paga de julio",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "titulo": "JULIO DE 1947",
+     "filas": [
+      [
+       "Una semana de sueldo",
+       0.8
+      ],
+      [
+       "Para celebrarlo",
+       2.4
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "igl",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "igl1",
+     "text": "En los cincuenta, el Papa convirtió el uno de mayo en San José Obrero. Y Franco lo aceptó, con misa.",
+     "keys": [
+      "Papa",
+      "1",
+      "José",
+      "Obrero.",
+      "misa."
+     ],
+     "caption": "En los 50, el Papa convirtió el 1 de mayo en San José Obrero. Y Franco lo aceptó, con misa."
+    },
+    {
+     "id": "igl2",
+     "text": "La fiesta de los trabajadores volvió con la democracia.",
+     "keys": [
+      "trabajadores",
+      "volvió",
+      "democracia."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1955 – 1956",
+      "headline": "San José Obrero",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "igl1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "hoja62",
+     "label": "Vuelve, pero distinto",
+     "src": "ANIMACIÓN G24",
+     "dia": "1",
+     "mes": "MAYO",
+     "nota": "SAN JOSÉ OBRERO",
+     "text": "Con misa, sin protestas"
+    },
+    {
+     "scene": "hoja62",
+     "label": "Y vuelve de verdad",
+     "src": "ANIMACIÓN G24",
+     "dia": "1",
+     "mes": "MAYO",
+     "nota": "DÍA DEL TRABAJO",
+     "text": "1978",
+     "at": {
+      "line": "igl2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Sabías de dónde venía la paga? Te leo en comentarios.",
+     "keys": [
+      "dónde",
+      "paga?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "hoja62",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24",
+     "dia": "18",
+     "mes": "JULIO",
+     "nota": "PAGA EXTRA"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "📅 Franco borró el 1 de mayo del calendario. Y puso su propia fiesta.\n\n• En 1937, en su zona, se suprimió el 1 de mayo. La fiesta del trabajo pasó al 18 de julio, el aniversario del golpe de 1936\n• En julio de 1947, una orden fijó una gratificación de una semana de sueldo para celebrarlo. Es el origen de la paga extra de verano\n• En 1955 el Papa declaró el 1 de mayo San José Obrero, y el régimen lo aceptó como fiesta religiosa\n• En 1978 volvió a ser el Día del Trabajo\n\n¿Lo sabías? 👇\n\nFuentes: Maldita.es, The Olive Press, Wikipedia. Caricaturas y animaciones: G24.\n#1demayo #pagaextra #franco #historiadeespaña #g24",
+ "cover_text": [
+  "ESPAÑA, 1937",
+  "SE CARGÓ",
+  "EL 1 DE MAYO"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 540,
+   "gest": "senala"
+  }
+ ]
+}

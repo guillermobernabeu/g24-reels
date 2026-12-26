@@ -1,0 +1,437 @@
+{
+ "name": "extra_hemingway",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3,
+    41,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El escritor que hizo famosos los Sanfermines tenía prohibida España.",
+     "keys": [
+      "escritor",
+      "Sanfermines",
+      "prohibida",
+      "España."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.64,
+      "lat": 42.82,
+      "label": "PAMPLONA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "encierro",
+     "label": "Pamplona",
+     "src": "ANIMACIÓN G24",
+     "who": "ernest_hemingway"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3,
+    41,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Era Hemingway. En la guerra civil se puso del lado de la República.",
+     "keys": [
+      "Hemingway.",
+      "guerra",
+      "República."
+     ]
+    },
+    {
+     "id": "que2",
+     "text": "Franco ganó. Y él pasó a ser persona no grata, con sus libros censurados.",
+     "keys": [
+      "Franco",
+      "persona",
+      "grata,",
+      "censurados."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.64,
+      "lat": 42.82,
+      "label": "PAMPLONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ERNEST HEMINGWAY",
+      "headline": "Un escritor incómodo",
+      "note5": "Fuente: Ayto. de Pamplona",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Ernest Hemingway",
+     "src": "ANIMACIÓN G24",
+     "who": "ernest_hemingway",
+     "fondo": "liso"
+    },
+    {
+     "scene": "duo",
+     "label": "Enemigos",
+     "src": "ANIMACIÓN G24",
+     "a": "ernest_hemingway",
+     "b": "franco_1940",
+     "na": "Hemingway",
+     "nb": "Franco",
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "vue",
+   "cam": [
+    -3,
+    41.5,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "vue1",
+     "text": "En mil novecientos cincuenta y tres se plantó en la frontera de Irún. Y para su sorpresa, lo dejaron pasar.",
+     "keys": [
+      "1953",
+      "Irún.",
+      "sorpresa,",
+      "pasar."
+     ],
+     "caption": "En 1953 se plantó en la frontera de Irún. Y para su sorpresa, lo dejaron pasar."
+    },
+    {
+     "id": "vue2",
+     "text": "Volvió a los Sanfermines veintidós años después.",
+     "keys": [
+      "Sanfermines",
+      "22",
+      "después."
+     ],
+     "caption": "Volvió a los Sanfermines 22 años después."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.79,
+      "lat": 43.34,
+      "label": "IRÚN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1953",
+      "headline": "Cruza por Irún",
+      "note5": "Fuente: Rebelión",
+      "at": {
+       "line": "vue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "La frontera de Irún",
+     "src": "ANIMACIÓN G24",
+     "a": "ernest_hemingway",
+     "b": "guardia_civil",
+     "na": "Hemingway",
+     "nb": "Guardia"
+    },
+    {
+     "scene": "encierro",
+     "label": "San Fermín, 1953",
+     "src": "ANIMACIÓN G24",
+     "text": "22 años después",
+     "at": {
+      "line": "vue2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "por",
+   "cam": [
+    -3,
+    41,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "por1",
+     "text": "Ese año Franco firmaba un pacto con Estados Unidos. No era momento de echar a un americano famoso.",
+     "keys": [
+      "Franco",
+      "pacto",
+      "Estados",
+      "Unidos.",
+      "famoso."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.64,
+      "lat": 42.82,
+      "label": "PAMPLONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL PACTO CON EE. UU.",
+      "headline": "No era el momento",
+      "note5": "Fuente: El Independiente",
+      "at": {
+       "line": "por1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "¿Por qué lo dejaron?",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "titulo": "1953",
+     "filas": [
+      [
+       "Pacto con EE. UU.",
+       0.6
+      ],
+      [
+       "Hay que caer bien",
+       2.4
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú correrías delante de un toro? Te leo en comentarios.",
+     "keys": [
+      "correrías",
+      "toro?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.64,
+      "lat": 42.82,
+      "label": "PAMPLONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Tú correrías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "encierro",
+     "label": "¿Has corrido alguna vez?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🐂 El escritor que hizo famosos los Sanfermines tenía prohibida España.\n\n• Ernest Hemingway apoyó a la República en la guerra civil. Después fue persona no grata y sus libros se censuraron\n• En 1953 cruzó la frontera por Irún, y le sorprendió que no le pusieran problemas\n• Volvió a los Sanfermines 22 años después\n• Ese mismo año, España firmó los pactos con Estados Unidos\n\n¿Tú correrías delante de un toro? 👇\n\nFuentes: Ayuntamiento de Pamplona, sanfermin.com, Rebelión, El Independiente. Caricaturas y animaciones: G24.\n#hemingway #sanfermin #pamplona #historiadeespaña #g24",
+ "cover_text": [
+  "PAMPLONA, 1953",
+  "HEMINGWAY",
+  "VUELVE A LA ESPAÑA DE FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "ernest_hemingway",
+   "x": 300,
+   "gest": "saluda"
+  },
+  {
+   "who": "franco_1940",
+   "x": 780,
+   "gest": "quieto"
+  }
+ ]
+}

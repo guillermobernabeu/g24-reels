@@ -1,0 +1,482 @@
+{
+ "name": "extra_encerrados",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    42,
+    45,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Desde este país, para ver el mar, tienes que cruzar al menos otros dos.",
+     "keys": [
+      "mar,",
+      "cruzar",
+      "otros",
+      "dos."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "LI",
+      "flag": "li",
+      "at": 0.5
+     },
+     {
+      "code": "UZ",
+      "flag": "uz",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 9.52,
+      "lat": 47.14,
+      "label": "LIECHTENSTEIN",
+      "at": 0.3
+     },
+     {
+      "lon": 69.24,
+      "lat": 41.3,
+      "label": "UZBEKISTÁN",
+      "at": 0.6
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "muros62",
+     "label": "Doble encierro",
+     "src": "ANIMACIÓN G24",
+     "flag": "uz",
+     "nombre": "UZBEKISTÁN",
+     "vecinos": [
+      "kz",
+      "kg",
+      "tj",
+      "af",
+      "tm"
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    62,
+    42,
+    1400
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es Uzbekistán. No tiene costa. Y sus cinco vecinos, tampoco.",
+     "keys": [
+      "Uzbekistán.",
+      "costa.",
+      "cinco",
+      "tampoco."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "UZBEKISTÁN",
+    "countries": [
+     {
+      "code": "UZ",
+      "flag": "uz",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 69.24,
+      "lat": 41.3,
+      "label": "UZBEKISTÁN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "UZBEKISTÁN",
+      "headline": "Cinco vecinos sin mar",
+      "note5": "Fuente: WorldAtlas",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "muros62",
+     "label": "Uzbekistán",
+     "src": "ANIMACIÓN G24",
+     "flag": "uz",
+     "nombre": "UZBEKISTÁN",
+     "vecinos": [
+      "kz",
+      "kg",
+      "tj",
+      "af",
+      "tm"
+     ],
+     "text": "Cinco vecinos, ninguno con mar"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "dos",
+   "cam": [
+    10,
+    47,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "dos1",
+     "text": "Solo hay otro igual en el mundo: Liechtenstein, metido entre Suiza y Austria.",
+     "keys": [
+      "otro",
+      "igual",
+      "Liechtenstein,",
+      "Suiza",
+      "Austria."
+     ]
+    },
+    {
+     "id": "dos2",
+     "text": "Países sin mar hay más de cuarenta. Pero con doble encierro, solo estos dos.",
+     "keys": [
+      "cuarenta.",
+      "doble",
+      "encierro,",
+      "dos."
+     ],
+     "caption": "Países sin mar hay más de 40. Pero con doble encierro, solo estos dos."
+    }
+   ],
+   "elements": {
+    "pill": "LIECHTENSTEIN",
+    "countries": [
+     {
+      "code": "LI",
+      "flag": "li",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     },
+     {
+      "code": "AT",
+      "flag": "at",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 9.52,
+      "lat": 47.14,
+      "label": "LIECHTENSTEIN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LIECHTENSTEIN",
+      "headline": "Entre Suiza y Austria",
+      "note5": "Fuente: Guinness",
+      "at": {
+       "line": "dos1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "muros62",
+     "label": "Liechtenstein",
+     "src": "ANIMACIÓN G24",
+     "flag": "li",
+     "nombre": "LIECHTENSTEIN",
+     "vecinos": [
+      "at",
+      "ch"
+     ],
+     "text": "Solo dos vecinos"
+    },
+    {
+     "scene": "lista",
+     "label": "Los sin mar",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "PAÍSES SIN MAR",
+     "filas": [
+      [
+       "Hay más de 40",
+       0.4
+      ],
+      [
+       "Doble encierro: 2",
+       1.6
+      ]
+     ],
+     "at": {
+      "line": "dos2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cur",
+   "cam": [
+    42,
+    45,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "cur1",
+     "text": "Uno es más grande que Alemania. El otro lo cruzas andando en un día.",
+     "keys": [
+      "grande",
+      "Alemania.",
+      "andando",
+      "día."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "UZBEKISTÁN",
+    "countries": [
+     {
+      "code": "LI",
+      "flag": "li",
+      "at": 0.5
+     },
+     {
+      "code": "UZ",
+      "flag": "uz",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 9.52,
+      "lat": 47.14,
+      "label": "LIECHTENSTEIN",
+      "at": 0.1
+     },
+     {
+      "lon": 69.24,
+      "lat": 41.3,
+      "label": "UZBEKISTÁN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MISMO PROBLEMA",
+      "headline": "El grande y el enano",
+      "note5": "Fuente: WorldAtlas",
+      "at": {
+       "line": "cur1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "muros62",
+     "label": "La diferencia",
+     "src": "ANIMACIÓN G24",
+     "flag": "li",
+     "nombre": "LIECHTENSTEIN",
+     "vecinos": [
+      "at",
+      "ch"
+     ],
+     "text": "160 km²"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    42,
+    45,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Podrías vivir tan lejos del mar? Te leo en comentarios.",
+     "keys": [
+      "vivir",
+      "mar?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "UZBEKISTÁN",
+    "countries": [
+     {
+      "code": "LI",
+      "flag": "li",
+      "at": 0.5
+     },
+     {
+      "code": "UZ",
+      "flag": "uz",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 9.52,
+      "lat": 47.14,
+      "label": "LIECHTENSTEIN",
+      "at": 0.1
+     },
+     {
+      "lon": 69.24,
+      "lat": 41.3,
+      "label": "UZBEKISTÁN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Podrías sin mar?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "muros62",
+     "label": "¿Podrías?",
+     "src": "ANIMACIÓN G24",
+     "flag": "uz",
+     "nombre": "UZBEKISTÁN",
+     "vecinos": [
+      "kz",
+      "kg",
+      "tj",
+      "af",
+      "tm"
+     ]
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🌊 Desde este país, para ver el mar, tienes que cruzar al menos otros dos.\n\n• Uzbekistán no tiene costa, y ninguno de sus cinco vecinos tampoco\n• Solo hay otro caso igual: Liechtenstein, entre Suiza y Austria\n• Países sin mar hay más de 40. Con «doble encierro», solo dos\n\n¿Podrías vivir tan lejos del mar? 👇\n\nFuentes: WorldAtlas, Guinness World Records. Animaciones: G24.\n#uzbekistan #liechtenstein #geografia #mapas #g24",
+ "cover_text": [
+  "SOLO HAY DOS",
+  "PAÍSES ENCERRADOS",
+  "DOS VECES"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}
