@@ -1,0 +1,390 @@
+{
+ "name": "extra_aguila",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "La Constitución se firmó con el águila en la portada. Y Franco llevaba tres años muerto.",
+     "keys": [
+      "Constitución",
+      "águila",
+      "portada.",
+      "Franco",
+      "tres"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "aguila75",
+     "label": "Diciembre de 1978",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Aquel escudo lo puso Franco en plena guerra. Aunque el águila la usaba ya Isabel la Católica.",
+     "keys": [
+      "escudo",
+      "Franco",
+      "águila",
+      "Isabel",
+      "Católica."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 1938",
+      "headline": "El águila de San Juan",
+      "note5": "Fuente: Academia de Heráldica",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Isabel la Católica",
+     "src": "ANIMACIÓN G24",
+     "who": "isabel_catolica",
+     "fondo": "es"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "sig",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "sig1",
+     "text": "Con la democracia cambió casi todo. Pero la Constitución no decía nada del escudo, y ahí siguió.",
+     "keys": [
+      "democracia",
+      "Constitución",
+      "nada",
+      "escudo,",
+      "siguió."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1977 – 1981",
+      "headline": "Nadie lo cambió",
+      "note5": "Fuente: La Moncloa",
+      "at": {
+       "line": "sig1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "La Transición",
+     "src": "ANIMACIÓN G24",
+     "who": "adolfo_suarez",
+     "titulo": "CAMBIÓ TODO",
+     "filas": [
+      [
+       "Hay elecciones",
+       0.3
+      ],
+      [
+       "Hay Constitución",
+       1.2
+      ],
+      [
+       "¿Y el escudo?",
+       2.2
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "El de ahora llegó en mil novecientos ochenta y uno, con una ley. Y dieron tres años para cambiarlo en todas partes.",
+     "keys": [
+      "1981,",
+      "ley.",
+      "tres",
+      "años",
+      "cambiarlo"
+     ],
+     "caption": "El de ahora llegó en 1981, con una ley. Y dieron tres años para cambiarlo en todas partes."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LEY 33/1981",
+      "headline": "Por fin, el actual",
+      "note5": "Fuente: BOE",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "aguila75",
+     "label": "Octubre de 1981",
+     "src": "ANIMACIÓN G24",
+     "vuela": 1.6,
+     "text": "Escudo nuevo"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Sabías que tardaron tanto? Te leo en comentarios.",
+     "keys": [
+      "tardaron",
+      "tanto?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "aguila75",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24",
+     "vuela": 2
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🦅 La Constitución se firmó con el águila en la portada. Y Franco llevaba tres años muerto.\n\n• Franco adoptó ese escudo en 1938, en plena guerra\n• El águila de San Juan ya la usaba Isabel la Católica\n• En 1977 el Gobierno de Suárez lo retocó, pero mantuvo el águila\n• La Constitución describe la bandera, pero no el escudo\n• El actual llegó con la Ley 33/1981, de 5 de octubre, que dio tres años para cambiarlo\n\n¿Lo sabías? 👇\n\nFuentes: BOE, La Moncloa, Real Academia Matritense de Heráldica. Caricaturas y animaciones: G24.\n#constitucion #transicion #escudo #historiadeespaña #g24",
+ "cover_text": [
+  "ESPAÑA, 1978",
+  "LA CONSTITUCIÓN",
+  "SALIÓ CON EL ÁGUILA"
+ ],
+ "cover_cast": [
+  {
+   "who": "adolfo_suarez",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

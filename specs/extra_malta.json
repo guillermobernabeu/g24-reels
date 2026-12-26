@@ -1,0 +1,439 @@
+{
+ "name": "extra_malta",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    12,
+    41,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Tiene pasaportes, sellos y embajadas. Lo que no tiene es país.",
+     "keys": [
+      "pasaportes,",
+      "sellos",
+      "embajadas.",
+      "no",
+      "país."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "MT",
+      "flag": "mt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.48,
+      "lat": 41.9,
+      "label": "ROMA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "pasaporte",
+     "label": "Orden de Malta",
+     "src": "ANIMACIÓN G24",
+     "who": "archivero",
+     "text": "Solo unos 500"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    12,
+    41,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es la Orden de Malta. Unos caballeros que nacieron en las Cruzadas, y mandaban en la isla de Malta.",
+     "keys": [
+      "Orden",
+      "Malta.",
+      "caballeros",
+      "Cruzadas,",
+      "isla"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ITALIA Y MALTA",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "MT",
+      "flag": "mt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 14.4,
+      "lat": 35.9,
+      "label": "MALTA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CASI MIL AÑOS",
+      "headline": "Caballeros de Malta",
+      "note5": "Fuente: El Orden Mundial",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "palacio75",
+     "label": "Una orden de caballeros",
+     "src": "ANIMACIÓN G24",
+     "text": "Orden de Malta"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "nap",
+   "cam": [
+    12,
+    41,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "nap1",
+     "text": "Napoleón los echó en mil setecientos noventa y ocho, y se quedaron sin tierra.",
+     "keys": [
+      "Napoleón",
+      "echó",
+      "1798,",
+      "tierra."
+     ],
+     "caption": "Napoleón los echó en 1798, y se quedaron sin tierra."
+    },
+    {
+     "id": "nap2",
+     "text": "Hoy viven en un palacio en Roma, que funciona casi como una embajada.",
+     "keys": [
+      "palacio",
+      "Roma,",
+      "embajada."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ITALIA Y MALTA",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "MT",
+      "flag": "mt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 14.4,
+      "lat": 35.9,
+      "label": "MALTA",
+      "at": 0.1
+     },
+     {
+      "lon": 12.48,
+      "lat": 41.9,
+      "label": "ROMA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1798",
+      "headline": "Los echa Napoleón",
+      "note5": "Fuente: CNN",
+      "at": {
+       "line": "nap1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Napoleón, 1798",
+     "src": "ANIMACIÓN G24",
+     "who": "napoleon",
+     "fondo": "fr"
+    },
+    {
+     "scene": "palacio75",
+     "label": "Roma",
+     "src": "ANIMACIÓN G24",
+     "who": "archivero",
+     "text": "Su palacio",
+     "at": {
+      "line": "nap2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    12,
+    41,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Tienen silla de observador en la ONU, y relaciones con más de cien países.",
+     "keys": [
+      "observador",
+      "ONU,",
+      "cien",
+      "países."
+     ],
+     "caption": "Tienen silla de observador en la ONU, y relaciones con más de 100 países."
+    }
+   ],
+   "elements": {
+    "pill": "ITALIA Y MALTA",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "MT",
+      "flag": "mt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.48,
+      "lat": 41.9,
+      "label": "ROMA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Más de 100 países",
+      "note5": "Fuente: El Orden Mundial",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Sin territorio, pero...",
+     "src": "ANIMACIÓN G24",
+     "who": "archivero",
+     "titulo": "TIENEN",
+     "filas": [
+      [
+       "Silla en la ONU",
+       0.3
+      ],
+      [
+       "500 pasaportes",
+       1.3
+      ],
+      [
+       "Sellos propios",
+       2.3
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    12,
+    41,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Para ti es un país? Te leo en comentarios.",
+     "keys": [
+      "país?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ITALIA Y MALTA",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "MT",
+      "flag": "mt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.48,
+      "lat": 41.9,
+      "label": "ROMA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Es un país?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "palacio75",
+     "label": "¿País o no?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🛂 Tiene pasaportes, sellos y embajadas. Lo que no tiene es país.\n\n• La Orden de Malta es una orden de caballeros nacida en la época de las Cruzadas\n• Gobernó Malta hasta que Napoleón la echó en 1798\n• Su sede está en Roma y funciona de forma parecida a una embajada\n• Es observadora en la ONU y tiene relaciones con más de 100 países\n• Su pasaporte lo llevan unas 500 personas\n• No es un Estado como los demás: no tiene territorio propio\n\n¿Para ti es un país? 👇\n\nFuentes: CNN, El Orden Mundial. Caricaturas y animaciones: G24.\n#ordendemalta #roma #curiosidades #geopolitica #g24",
+ "cover_text": [
+  "LA ORDEN DE MALTA",
+  "TIENE PASAPORTE",
+  "PERO NO TIENE PAÍS"
+ ],
+ "cover_cast": [
+  {
+   "who": "archivero",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

@@ -1,0 +1,398 @@
+{
+ "name": "extra_kijong",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    127.5,
+    37.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este pueblo de Corea del Norte es bonito, moderno, y seguramente falso.",
+     "keys": [
+      "pueblo",
+      "Corea",
+      "Norte",
+      "falso."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "KP",
+      "flag": "kp",
+      "at": 0.5
+     },
+     {
+      "code": "KR",
+      "flag": "kr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 126.65,
+      "lat": 37.94,
+      "label": "KIJONG-DONG",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "decorado75",
+     "label": "Junto a la frontera",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    127.5,
+    37.5,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Está pegado a la frontera, para que lo vean desde el Sur. El Norte dice que allí viven doscientas familias.",
+     "keys": [
+      "frontera,",
+      "Sur.",
+      "Norte",
+      "200",
+      "familias."
+     ],
+     "caption": "Está pegado a la frontera, para que lo vean desde el Sur. El Norte dice que allí viven 200 familias."
+    }
+   ],
+   "elements": {
+    "pill": "LAS DOS COREAS",
+    "countries": [
+     {
+      "code": "KP",
+      "flag": "kp",
+      "at": 0.5
+     },
+     {
+      "code": "KR",
+      "flag": "kr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 126.65,
+      "lat": 37.94,
+      "label": "KIJONG-DONG",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA FRONTERA DE COREA",
+      "headline": "Un pueblo de escaparate",
+      "note5": "Fuente: WorldAtlas",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "decorado75",
+     "label": "El pueblo de la paz",
+     "src": "ANIMACIÓN G24",
+     "text": "Se ve desde el Sur"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "tru",
+   "cam": [
+    127.5,
+    37.5,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "tru1",
+     "text": "Con prismáticos se ve otra cosa. Ventanas pintadas, y luces que se encienden siempre a la misma hora.",
+     "keys": [
+      "prismáticos",
+      "Ventanas",
+      "pintadas,",
+      "luces",
+      "hora."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LAS DOS COREAS",
+    "countries": [
+     {
+      "code": "KP",
+      "flag": "kp",
+      "at": 0.5
+     },
+     {
+      "code": "KR",
+      "flag": "kr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 126.65,
+      "lat": 37.94,
+      "label": "KIJONG-DONG",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CON PRISMÁTICOS",
+      "headline": "Nadie en casa",
+      "note5": "Fuente: Atlas Obscura",
+      "at": {
+       "line": "tru1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "decorado75",
+     "label": "Con prismáticos",
+     "src": "ANIMACIÓN G24",
+     "truco": 1,
+     "text": "¿Ventanas pintadas?"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mas",
+   "cam": [
+    127.5,
+    37.5,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "mas1",
+     "text": "En los ochenta, el Sur puso una bandera a cien metros de altura. Y el Norte contestó con otra a ciento sesenta.",
+     "keys": [
+      "Sur",
+      "100",
+      "metros",
+      "Norte",
+      "160."
+     ],
+     "caption": "En los 80, el Sur puso una bandera a 100 metros de altura. Y el Norte contestó con otra a 160."
+    }
+   ],
+   "elements": {
+    "pill": "LAS DOS COREAS",
+    "countries": [
+     {
+      "code": "KP",
+      "flag": "kp",
+      "at": 0.5
+     },
+     {
+      "code": "KR",
+      "flag": "kr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 126.65,
+      "lat": 37.94,
+      "label": "KIJONG-DONG",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS OCHENTA",
+      "headline": "A ver quién más alto",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "mas1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "mastil75",
+     "label": "La guerra de los mástiles",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    127.5,
+    37.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú crees que vive alguien? Te leo en comentarios.",
+     "keys": [
+      "vive",
+      "alguien?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LAS DOS COREAS",
+    "countries": [
+     {
+      "code": "KP",
+      "flag": "kp",
+      "at": 0.5
+     },
+     {
+      "code": "KR",
+      "flag": "kr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 126.65,
+      "lat": 37.94,
+      "label": "KIJONG-DONG",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Vive alguien?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "decorado75",
+     "label": "¿Qué crees tú?",
+     "src": "ANIMACIÓN G24",
+     "truco": 1
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏢 Este pueblo de Corea del Norte es bonito, moderno y seguramente falso.\n\n• Se llama Kijong-dong y está junto a la frontera con Corea del Sur\n• El Norte dice que viven 200 familias\n• Quienes lo observan desde el Sur hablan de ventanas pintadas y luces con temporizador\n• En los 80 el Sur levantó allí un mástil de unos 100 metros, y el Norte respondió con uno de 160\n\n¿Tú crees que vive alguien? 👇\n\nFuentes: Atlas Obscura, WorldAtlas, Wikipedia. Caricaturas y animaciones: G24.\n#coreadelnorte #corea #fronteras #curiosidades #g24",
+ "cover_text": [
+  "COREA DEL NORTE",
+  "UN PUEBLO FALSO",
+  "CON VENTANAS PINTADAS"
+ ],
+ "cover_cast": [
+  {
+   "who": "periodista_75",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}
