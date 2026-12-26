@@ -1,0 +1,413 @@
+{
+ "name": "extra_refugio",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    9,
+    45,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este refugio era italiano. Sin moverse del sitio, medio edificio acabó en Suiza.",
+     "keys": [
+      "refugio",
+      "italiano.",
+      "moverse",
+      "Suiza."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.71,
+      "lat": 45.93,
+      "label": "TESTA GRIGIA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "refugio74",
+     "label": "Un refugio en los Alpes",
+     "src": "ANIMACIÓN G24",
+     "mueve": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    9,
+    45,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "En los Alpes, la frontera la marca el agua. Si el deshielo cae a un lado, es Italia. Si cae al otro, es Suiza.",
+     "keys": [
+      "frontera",
+      "agua.",
+      "Italia.",
+      "Suiza."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ITALIA Y SUIZA",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.71,
+      "lat": 45.93,
+      "label": "TESTA GRIGIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LOS ALPES",
+      "headline": "La frontera es el agua",
+      "note5": "Fuente: Swissinfo",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "refugio74",
+     "label": "La frontera",
+     "src": "ANIMACIÓN G24",
+     "text": "Manda el agua"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "der",
+   "cam": [
+    9,
+    45,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "der1",
+     "text": "Pero el glaciar se derrite, y la raya se ha ido moviendo.",
+     "keys": [
+      "glaciar",
+      "derrite,",
+      "raya",
+      "moviendo."
+     ]
+    },
+    {
+     "id": "der2",
+     "text": "Pasó por debajo del refugio, y dos tercios quedaron en suelo suizo.",
+     "keys": [
+      "refugio,",
+      "dos",
+      "tercios",
+      "suizo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ITALIA Y SUIZA",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.71,
+      "lat": 45.93,
+      "label": "TESTA GRIGIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "GLACIAR DEL TEÓDULO",
+      "headline": "El hielo se encoge",
+      "note5": "Fuente: Euronews",
+      "at": {
+       "line": "der1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "refugio74",
+     "label": "El glaciar se derrite",
+     "src": "ANIMACIÓN G24",
+     "mueve": 1,
+     "text": "La raya se corre"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "neg",
+   "cam": [
+    9,
+    45,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "neg1",
+     "text": "Los dos países tardaron años en ponerse de acuerdo para dibujarla otra vez.",
+     "keys": [
+      "países",
+      "años",
+      "acuerdo",
+      "otra",
+      "vez."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ITALIA Y SUIZA",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.71,
+      "lat": 45.93,
+      "label": "TESTA GRIGIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2018 – 2023",
+      "headline": "A dibujarla otra vez",
+      "note5": "Fuente: CBS News",
+      "at": {
+       "line": "neg1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Comisión de fronteras",
+     "src": "ANIMACIÓN G24",
+     "titulo": "NUEVA FRONTERA",
+     "sub": "Italia y Suiza",
+     "flags": [
+      "it",
+      "ch"
+     ],
+     "sello": "ACUERDO",
+     "sello_t": 1.6
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    9,
+    45,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú qué preferirías, dormir en Italia o en Suiza? Te leo en comentarios.",
+     "keys": [
+      "Italia",
+      "Suiza?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ITALIA Y SUIZA",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.71,
+      "lat": 45.93,
+      "label": "TESTA GRIGIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Italia o Suiza?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "refugio74",
+     "label": "¿Pizza o fondue?",
+     "src": "ANIMACIÓN G24",
+     "mueve": 1
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏔️ Este refugio era italiano. Sin moverse del sitio, medio edificio acabó en Suiza.\n\n• Es el refugio Guide del Cervino, en Testa Grigia, entre Zermatt y Cervinia\n• La frontera sigue la línea que separa hacia dónde cae el agua del deshielo\n• El glaciar del Teódulo mengua y esa línea se ha movido\n• Dos tercios del edificio quedaron en suelo suizo\n• Las negociaciones empezaron en 2018 y la comisión conjunta pactó el cambio en 2023\n\n¿Dormirías en Italia o en Suiza? 👇\n\nFuentes: Swissinfo, Euronews, CBS News, AFP. Caricaturas y animaciones: G24.\n#suiza #italia #alpes #fronteras #g24",
+ "cover_text": [
+  "ITALIA Y SUIZA",
+  "CAMBIÓ DE PAÍS",
+  "SIN MOVERSE"
+ ],
+ "cover_cast": [
+  {
+   "who": "granjero_it",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}
