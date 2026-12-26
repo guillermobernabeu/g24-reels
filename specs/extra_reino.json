@@ -1,0 +1,431 @@
+{
+ "name": "extra_reino",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "España fue un reino durante veintiocho años sin tener rey.",
+     "keys": [
+      "reino",
+      "28",
+      "años",
+      "sin",
+      "rey."
+     ],
+     "caption": "España fue un reino durante 28 años sin tener rey."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "trono103",
+     "label": "El trono vacío",
+     "src": "ANIMACIÓN G24",
+     "anos": 28
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ley",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "ley1",
+     "text": "En mil novecientos cuarenta y siete, una ley de Franco dijo que España era un reino.",
+     "keys": [
+      "1947,",
+      "Franco",
+      "reino."
+     ],
+     "caption": "En 1947, una ley de Franco dijo que España era un reino."
+    },
+    {
+     "id": "ley2",
+     "text": "Pero mandaba él, de por vida. Y él elegiría al siguiente rey.",
+     "keys": [
+      "mandaba",
+      "vida.",
+      "elegiría",
+      "rey."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑO 1947",
+      "headline": "Reino, pero sin rey",
+      "note5": "Fuente: Ley de Sucesión",
+      "at": {
+       "line": "ley1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Franco, 1947",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "fondo": "liso"
+    },
+    {
+     "scene": "lista",
+     "label": "Lo que decía la ley",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "titulo": "LA LEY",
+     "filas": [
+      [
+       "España, reino",
+       0.3
+      ],
+      [
+       "Franco, jefe",
+       1.1
+      ],
+      [
+       "De por vida",
+       1.9
+      ],
+      [
+       "Elige sucesor",
+       3.0
+      ]
+     ],
+     "at": {
+      "line": "ley2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "vot",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "vot1",
+     "text": "Lo llevaron a votación. Salió que sí con el noventa y cinco por ciento. Eso sí, era una dictadura.",
+     "keys": [
+      "votación.",
+      "95%.",
+      "dictadura."
+     ],
+     "caption": "Lo llevaron a votación. Salió que sí con el 95%. Eso sí, era una dictadura."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "6 DE JULIO DE 1947",
+      "headline": "Un referéndum en dictadura",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "vot1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "El referéndum",
+     "src": "ANIMACIÓN G24",
+     "titulo": "GANA EL SÍ",
+     "sello": "95 %",
+     "sello_t": 1.4,
+     "tachar": 0
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "El trono estuvo vacío hasta mil novecientos setenta y cinco, cuando murió Franco.",
+     "keys": [
+      "trono",
+      "vacío",
+      "1975,",
+      "Franco."
+     ],
+     "caption": "El trono estuvo vacío hasta 1975, cuando murió Franco."
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "28 AÑOS DESPUÉS",
+      "headline": "El rey llegó en 1975",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "linea78",
+     "label": "La espera",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       "1947",
+       "España,|un reino",
+       0.3
+      ],
+      [
+       "1969",
+       "Franco elige|a Juan Carlos",
+       1.0
+      ],
+      [
+       "1975",
+       "Ya hay|rey",
+       2.6
+      ]
+     ],
+     "marca": 2
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Sabías que fuimos un reino sin rey? Te leo en comentarios.",
+     "keys": [
+      "reino",
+      "rey?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "trono103",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "👑 España fue un reino durante 28 años sin tener rey.\n\n• La Ley de Sucesión de 1947 declaró a España «constituida en Reino»\n• Franco seguía como jefe del Estado de por vida y se guardaba el derecho a proponer al sucesor\n• Se votó el 6 de julio de 1947: según los datos oficiales ganó el sí con el 95 % de los votos válidos, en plena dictadura\n• No hubo rey hasta noviembre de 1975\n\n¿Lo sabías? 👇\n\nFuentes: texto de la Ley de Sucesión, Wikipedia. Caricaturas y animaciones: G24.\n#franco #monarquia #historiadeespaña #curiosidades #g24",
+ "cover_text": [
+  "ESPAÑA, 1947",
+  "UN REINO",
+  "SIN REY"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 540,
+   "gest": "quieto"
+  }
+ ]
+}

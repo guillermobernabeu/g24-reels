@@ -1,0 +1,388 @@
+{
+ "name": "extra_antillas",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -66,
+    14,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Dinamarca ya le vendió tres islas a Estados Unidos. Y Groenlandia estaba en el trato.",
+     "keys": [
+      "Dinamarca",
+      "vendió",
+      "tres",
+      "islas",
+      "Groenlandia"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "VI",
+      "flag": "vi",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -64.8,
+      "lat": 18.0,
+      "label": "ISLAS VÍRGENES",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "venta103",
+     "label": "Tres islas del Caribe",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -66,
+    14,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Eran suyas, en el Caribe, al lado de Puerto Rico. Las vendió por veinticinco millones de dólares en oro.",
+     "keys": [
+      "Caribe,",
+      "Puerto",
+      "Rico.",
+      "25",
+      "millones",
+      "oro."
+     ],
+     "caption": "Eran suyas, en el Caribe, al lado de Puerto Rico. Las vendió por 25 millones de dólares en oro."
+    }
+   ],
+   "elements": {
+    "pill": "CARIBE",
+    "countries": [
+     {
+      "code": "VI",
+      "flag": "vi",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -64.8,
+      "lat": 18.0,
+      "label": "ISLAS VÍRGENES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "31 DE MARZO DE 1917",
+      "headline": "Tres islas danesas",
+      "note5": "Fuente: nordics.info",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "venta103",
+     "label": "La venta de 1917",
+     "src": "ANIMACIÓN G24",
+     "text": "25 millones de dólares"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mie",
+   "cam": [
+    -72,
+    27,
+    1250
+   ],
+   "lines": [
+    {
+     "id": "mie1",
+     "text": "Estados Unidos temía que las cogiera Alemania. Y su ministro dejó caer que, sin venta, podían ocuparlas.",
+     "keys": [
+      "Alemania.",
+      "ministro",
+      "venta,",
+      "ocuparlas."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "WASHINGTON",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -77.04,
+      "lat": 38.9,
+      "label": "WASHINGTON",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "PRIMERA GUERRA MUNDIAL",
+      "headline": "O me las vendes...",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "mie1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Robert Lansing",
+     "src": "ANIMACIÓN G24",
+     "who": "robert_lansing",
+     "fondo": "us"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "gro",
+   "cam": [
+    -28,
+    58,
+    1100
+   ],
+   "lines": [
+    {
+     "id": "gro1",
+     "text": "Dinamarca pidió algo a cambio: que aceptaran que toda Groenlandia era danesa. Y Estados Unidos firmó.",
+     "keys": [
+      "Dinamarca",
+      "cambio:",
+      "Groenlandia",
+      "danesa.",
+      "firmó."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GROENLANDIA",
+    "countries": [
+     {
+      "code": "GL",
+      "flag": "gl",
+      "at": 0.5
+     },
+     {
+      "code": "DK",
+      "flag": "dk",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -51.7,
+      "lat": 64.2,
+      "label": "NUUK",
+      "at": 0.1
+     },
+     {
+      "lon": 12.57,
+      "lat": 55.68,
+      "label": "COPENHAGUE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DECLARACIÓN DE 1916",
+      "headline": "Lo que firmó Estados Unidos",
+      "note5": "Fuente: nordics.info",
+      "at": {
+       "line": "gro1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Un papel firmado",
+     "src": "ANIMACIÓN G24",
+     "titulo": "GROENLANDIA",
+     "sello": "SIN OBJECIÓN",
+     "sello_t": 1.6,
+     "tachar": 0
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -66,
+    14,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "Hoy son las Islas Vírgenes de Estados Unidos. ¿Lo sabías? Te leo en comentarios.",
+     "keys": [
+      "Islas",
+      "Vírgenes",
+      "sabías?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CARIBE",
+    "countries": [
+     {
+      "code": "VI",
+      "flag": "vi",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -64.8,
+      "lat": 18.0,
+      "label": "ISLAS VÍRGENES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "venta103",
+     "label": "Hoy, Islas Vírgenes",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏝️ Dinamarca ya le vendió tres islas a Estados Unidos. Y Groenlandia estaba en el trato.\n\n• Las Antillas Danesas pasaron a Estados Unidos el 31 de marzo de 1917 por 25 millones de dólares en oro. Hoy son las Islas Vírgenes de EE. UU.\n• Washington temía que Alemania se hiciera con ellas\n• A cambio, el secretario de Estado Robert Lansing firmó que no se opondría a que Dinamarca extendiera su control a toda Groenlandia\n\n¿Lo sabías? 👇\n\nFuentes: nordics.info (Universidad de Aarhus), Wikipedia. Caricaturas y animaciones: G24.\n#groenlandia #dinamarca #estadosunidos #fronteras #g24",
+ "cover_text": [
+  "CARIBE, 1917",
+  "DINAMARCA VENDIÓ",
+  "TRES ISLAS"
+ ],
+ "cover_cast": [
+  {
+   "who": "robert_lansing",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

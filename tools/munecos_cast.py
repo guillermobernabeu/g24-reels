@@ -1545,3 +1545,15 @@ CAST.update({
         pelo=P("M306,480 Q272,458 278,400 Q256,330 288,262 Q300,184 372,150 Q450,118 530,150 Q602,184 614,266 Q642,330 620,402 Q626,458 592,480 Q600,410 588,352 Q572,290 520,248 Q470,216 410,214 Q400,270 332,308 Q314,360 312,410 Q312,450 306,480Z", "#e2c07c") + P("M410,214 Q360,240 326,300 M420,168 Q520,164 578,250", None, "#bd9a58", 6),
         torso=lambda c: suit(c, "#2f5f9a", None, "#f6f2ea"), manga="#2f5f9a", puno="#f6f2ea"),
 })
+
+CAST.update({
+    "alejandro_finisterre": dict(   # Alejandro Finisterre, poeta gallego de 17-18 años, 1937: pelo castaño ondulado, cara delgada, camisa clara y chaleco
+        piel="#f0c8a6", cara=(112, 116, 108, 56, 588), ojos=(54, 378, 27, 17, 0.2), iris="#5a4632", cejas=(12, 3, "#4a3426"), nariz=(38, 478, 88), boca=(552, 50),
+        pelo=hair([(336, 396), (318, 316), (318, 226), (360, 160), (450, 132), (548, 150), (592, 214), (590, 316), (570, 396), (560, 300), (530, 250), (470, 232), (420, 252), (376, 232), (348, 300)], "#5a3e2a", "M356,206 Q420,150 480,196 M490,190 Q540,170 572,232"),
+        torso=lambda c: suit(c, "#7a6a52", None, "#f4efe2"), manga="#f4efe2", puno="#f4efe2"),
+    "robert_lansing": dict(     # Robert Lansing, secretario de Estado de EE. UU., 1917: pelo blanco con raya en medio, bigote canoso, traje gris
+        piel="#eec6a8", cara=(120, 126, 120, 62, 594), ojos=(56, 376, 25, 15, 0.26), iris="#5a7286", cejas=(12, 2, "#a8a4a2"), nariz=(42, 482, 92), boca=(562, 48), arrugas=lines(92, 474, 544),
+        pelo=hair([(326, 398), (306, 316), (314, 224), (366, 160), (440, 146), (450, 176), (460, 146), (540, 160), (590, 224), (596, 316), (576, 398), (566, 300), (540, 226), (450, 196), (362, 226), (338, 300)], "#dcd9d6", "M450,176 L450,200 M380,186 Q414,160 442,170 M520,186 Q488,160 458,170"),
+        delante=P("M450,520 Q408,506 380,530 Q396,546 450,538 Q504,546 520,530 Q492,506 450,520Z", "#cfcac6", w=5),
+        torso=lambda c: suit(c, "#565c68", "#26344e", "#f8f4ea"), manga="#565c68", puno="#f8f4ea"),
+})

@@ -1,0 +1,400 @@
+{
+ "name": "extra_futbolin",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -1.5,
+    40.5,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El futbolín español lo inventó un chaval herido en la Guerra Civil.",
+     "keys": [
+      "futbolín",
+      "chaval",
+      "herido",
+      "Guerra",
+      "Civil."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.84,
+      "lat": 41.59,
+      "label": "MONTSERRAT",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "futbolin103",
+     "label": "El futbolín",
+     "src": "ANIMACIÓN G24",
+     "muletas": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -1.5,
+    40.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Se llamaba Alejandro Finisterre, era gallego y lo llevaron a un hospital en Montserrat.",
+     "keys": [
+      "Alejandro",
+      "Finisterre,",
+      "gallego",
+      "Montserrat."
+     ]
+    },
+    {
+     "id": "que2",
+     "text": "Allí muchos heridos ya no podían jugar al fútbol. Y él pensó: que jueguen en una mesa.",
+     "keys": [
+      "heridos",
+      "fútbol.",
+      "mesa."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MONTSERRAT",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.84,
+      "lat": 41.59,
+      "label": "MONTSERRAT",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑO 1937",
+      "headline": "Un poeta de Finisterre",
+      "note5": "Fuente: RFEF",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Alejandro Finisterre",
+     "src": "ANIMACIÓN G24",
+     "who": "alejandro_finisterre",
+     "fondo": "liso"
+    },
+    {
+     "scene": "futbolin103",
+     "label": "La idea",
+     "src": "ANIMACIÓN G24",
+     "muletas": true,
+     "text": "Fútbol sin correr",
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pat",
+   "cam": [
+    -1.5,
+    40.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "pat1",
+     "text": "Se lo montó un carpintero y lo patentó en Barcelona. Pero perdió la guerra y se fue al exilio.",
+     "keys": [
+      "carpintero",
+      "patentó",
+      "Barcelona.",
+      "exilio."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BARCELONA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.39,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "BARCELONA, 1937",
+      "headline": "Patente y exilio",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "pat1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "futbolin103",
+     "label": "El primer futbolín",
+     "src": "ANIMACIÓN G24",
+     "text": "Patentado en 1937"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ame",
+   "cam": [
+    -88,
+    13,
+    1400
+   ],
+   "lines": [
+    {
+     "id": "ame1",
+     "text": "Acabó vendiendo futbolines en América. Mientras, en España, el juego llenaba los bares.",
+     "keys": [
+      "vendiendo",
+      "América.",
+      "España,",
+      "bares."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "AMÉRICA",
+    "countries": [
+     {
+      "code": "GT",
+      "flag": "gt",
+      "at": 0.5
+     },
+     {
+      "code": "MX",
+      "flag": "mx",
+      "at": 0.75
+     },
+     {
+      "code": "EC",
+      "flag": "ec",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": -90.5,
+      "lat": 14.6,
+      "label": "GUATEMALA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL EXILIO",
+      "headline": "El inventor, al otro lado",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "ame1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "futbolin103",
+     "label": "Lejos de casa",
+     "src": "ANIMACIÓN G24",
+     "text": "Guatemala"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -1.5,
+    40.5,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú juegas delante o en la portería? Te leo en comentarios.",
+     "keys": [
+      "delante",
+      "portería?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.84,
+      "lat": 41.59,
+      "label": "MONTSERRAT",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Delante o portero?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "futbolin103",
+     "label": "¿Delantera o portería?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "⚽ El futbolín español lo inventó un chaval herido en la Guerra Civil.\n\n• Alejandro Finisterre, poeta gallego, estaba ingresado en un hospital de Montserrat con otros heridos que ya no podían jugar al fútbol\n• Un carpintero le ayudó a construir el primero y lo patentó en Barcelona en 1937\n• Se exilió y vivió en Francia, Ecuador, Guatemala y México\n• En otros países hubo inventos parecidos antes, por eso se discute quién fue el primero del mundo\n\n¿Delante o portero? 👇\n\nFuentes: museo de la RFEF, Wikipedia. Caricaturas y animaciones: G24.\n#futbolin #guerracivil #inventos #historiadeespaña #g24",
+ "cover_text": [
+  "MONTSERRAT, 1937",
+  "EL FUTBOLÍN",
+  "NACIÓ EN LA GUERRA"
+ ],
+ "cover_cast": [
+  {
+   "who": "alejandro_finisterre",
+   "x": 540,
+   "gest": "saluda"
+  }
+ ]
+}
