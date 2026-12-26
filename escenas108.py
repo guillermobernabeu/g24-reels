@@ -30,7 +30,7 @@ def sadhill108(it, t, w, h):
 
 def puente108(it, t, w, h):
     im = grad(w, h, (150, 204, 226), (240, 232, 204)).copy(); d = ImageDraw.Draw(im); d.polygon([(-10, 240), (160, 130), (330, 230), (540, 140), (w + 10, 250), (w + 10, 330), (-10, 330)], fill=(146, 160, 96), outline=INK, width=7); d.rectangle((-5, 300, w + 5, h + 5), fill=(76, 150, 180), outline=INK, width=6); [d.arc(((i * 120 + t * 40) % 960 - 80, 400 + (i % 3) * 30, (i * 120 + t * 40) % 960, 424 + (i % 3) * 30), 200, 340, fill=(230, 244, 250), width=5) for i in range(8)]; [d.polygon(p, fill=(198, 166, 104), outline=INK, width=8) for p in ([(-10, 270), (120, 270), (170, 510), (-10, 510)], [(w + 10, 270), (720, 270), (670, 510), (w + 10, 510)])]
-    b = max(0, t - 1.1); r = random.Random(7)
+    b = max(0, t - 2.0); r = random.Random(7)
     for i in range(24):
         x0 = 126 + i * 25; vx, vy = r.uniform(-160, 160), r.uniform(-420, -220); x, y = x0 + vx * b, 262 + vy * b + 420 * b * b; a = r.uniform(-6, 6) * b; c, s = math.cos(a), math.sin(a)
         d.polygon([(x + p * c - q * s, y + p * s + q * c) for p, q in ((-12, -9), (12, -9), (12, 9), (-12, 9))], fill=(176, 122, 72), outline=INK, width=4)
