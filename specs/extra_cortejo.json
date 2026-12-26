@@ -1,0 +1,431 @@
+{
+ "name": "extra_cortejo",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -1,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Llevaron un ataúd a hombros durante cuatrocientos sesenta y siete kilómetros. Andando, de día y de noche.",
+     "keys": [
+      "ataúd",
+      "hombros",
+      "467",
+      "kilómetros.",
+      "noche."
+     ],
+     "caption": "Llevaron un ataúd a hombros durante 467 kilómetros. Andando, de día y de noche."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.48,
+      "lat": 38.35,
+      "label": "ALICANTE",
+      "at": 0.3
+     },
+     {
+      "lon": -4.15,
+      "lat": 40.59,
+      "label": "EL ESCORIAL",
+      "at": 0.8
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "cortejo89",
+     "label": "Noviembre de 1939",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -2,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Era José Antonio Primo de Rivera, el fundador de la Falange. Lo habían fusilado en Alicante en la guerra.",
+     "keys": [
+      "José",
+      "Antonio",
+      "Falange.",
+      "fusilado",
+      "Alicante"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.48,
+      "lat": 38.35,
+      "label": "ALICANTE",
+      "at": 0.1
+     },
+     {
+      "lon": -4.15,
+      "lat": 40.59,
+      "label": "EL ESCORIAL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "NOVIEMBRE DE 1939",
+      "headline": "El fundador de la Falange",
+      "note5": "Fuente: El Español",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "La orden",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ESPAÑA, 1939",
+     "sub": "De Alicante a El Escorial",
+     "sello": "ORDENADO",
+     "sello_t": 2.0
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "via",
+   "cam": [
+    -2,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "via1",
+     "text": "Tardaron once días en llegar a El Escorial. Iban con antorchas, pueblo a pueblo.",
+     "keys": [
+      "once",
+      "días",
+      "Escorial.",
+      "pueblo."
+     ]
+    },
+    {
+     "id": "via2",
+     "text": "Para Franco fue propaganda pura, nada más ganar la guerra.",
+     "keys": [
+      "Franco",
+      "propaganda",
+      "guerra."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.48,
+      "lat": 38.35,
+      "label": "ALICANTE",
+      "at": 0.1
+     },
+     {
+      "lon": -4.15,
+      "lat": 40.59,
+      "label": "EL ESCORIAL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DE ALICANTE A EL ESCORIAL",
+      "headline": "Once días andando",
+      "note5": "Fuente: El Independiente",
+      "at": {
+       "line": "via1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cortejo89",
+     "label": "Once días de camino",
+     "src": "ANIMACIÓN G24",
+     "text": "Por turnos, sin parar"
+    },
+    {
+     "scene": "atril",
+     "label": "Franco",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "fondo": "liso",
+     "at": {
+      "line": "via2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "des",
+   "cam": [
+    -2,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "des1",
+     "text": "Y no fue la última mudanza. Luego lo llevaron al Valle de los Caídos. Y en dos mil veintitrés, a un cementerio de Madrid.",
+     "keys": [
+      "última",
+      "mudanza.",
+      "Valle",
+      "Caídos.",
+      "2023,",
+      "cementerio",
+      "Madrid."
+     ],
+     "caption": "Y no fue la última mudanza. Luego lo llevaron al Valle de los Caídos. Y en 2023, a un cementerio de Madrid."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.15,
+      "lat": 40.59,
+      "label": "EL ESCORIAL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1959 Y 2023",
+      "headline": "Y se volvió a mudar",
+      "note5": "Fuente: Noticias Caracol",
+      "at": {
+       "line": "des1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "linea78",
+     "label": "Una tumba que no para",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       1939,
+       "El|Escorial",
+       0.2
+      ],
+      [
+       1959,
+       "Valle de|los Caídos",
+       1.2
+      ],
+      [
+       2023,
+       "Madrid",
+       2.2
+      ]
+     ],
+     "marca": 2
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -1,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Pasaron por tu pueblo? Te leo en comentarios.",
+     "keys": [
+      "pueblo?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.15,
+      "lat": 40.59,
+      "label": "EL ESCORIAL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Pasaron por el tuyo?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cortejo89",
+     "label": "¿Conocías esta historia?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🕯️ Llevaron un ataúd a hombros durante 467 kilómetros. Andando, de día y de noche.\n\n• Era el de José Antonio Primo de Rivera, fundador de Falange, fusilado en Alicante en noviembre de 1936\n• Franco ordenó llevarlo de Alicante a El Escorial, del 20 al 30 de noviembre de 1939\n• Fue un gran acto de propaganda en la España de la posguerra\n• En 1959 pasó al Valle de los Caídos, y en 2023 a un cementerio de Madrid\n\n¿Pasaron por tu pueblo? 👇\n\nFuentes: El Español, El Independiente, Ara. Caricaturas y animaciones: G24.\n#historiadeespaña #posguerra #franquismo #elescorial #g24",
+ "cover_text": [
+  "ESPAÑA, 1939",
+  "467 KILÓMETROS",
+  "A PIE CON UN ATAÚD"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 540,
+   "gest": "quieto"
+  }
+ ]
+}

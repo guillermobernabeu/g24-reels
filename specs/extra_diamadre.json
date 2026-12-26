@@ -1,0 +1,437 @@
+{
+ "name": "extra_diamadre",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El Día de la Madre era el ocho de diciembre. Lo cambió de fecha una pelea entre tiendas.",
+     "keys": [
+      "Madre",
+      "8",
+      "diciembre.",
+      "pelea",
+      "tiendas."
+     ],
+     "caption": "El Día de la Madre era el 8 de diciembre. Lo cambió de fecha una pelea entre tiendas."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "hojas89",
+     "label": "Cambio de fecha",
+     "src": "ANIMACIÓN G24",
+     "a": [
+      "DICIEMBRE",
+      "8"
+     ],
+     "b": [
+      "MAYO",
+      "PRIMER DOMINGO"
+     ],
+     "cambia": 1.8
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Con Franco se puso el día de la Inmaculada. Madres y Virgen, todo junto.",
+     "keys": [
+      "Franco",
+      "Inmaculada.",
+      "Virgen,"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "8 DE DICIEMBRE",
+      "headline": "El día de la Inmaculada",
+      "note5": "Fuente: El Independiente",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "hojas89",
+     "label": "Después de la guerra",
+     "src": "ANIMACIÓN G24",
+     "a": [
+      "DICIEMBRE",
+      "8"
+     ],
+     "b": [
+      "LA VIRGEN",
+      "INMACULADA"
+     ],
+     "ta": "LAS MADRES",
+     "cambia": 99
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "tie",
+   "cam": [
+    -3,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "tie1",
+     "text": "Galerías Preciados copió la fecha de Cuba, que era en mayo. El Corte Inglés seguía en diciembre.",
+     "keys": [
+      "Galerías",
+      "Preciados",
+      "Cuba,",
+      "mayo.",
+      "Corte",
+      "Inglés",
+      "diciembre."
+     ]
+    },
+    {
+     "id": "tie2",
+     "text": "Hubo años con dos Días de la Madre.",
+     "keys": [
+      "dos",
+      "Madre."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DOS FECHAS",
+      "headline": "Galerías contra El Corte Inglés",
+      "note5": "Fuente: The Olive Press",
+      "at": {
+       "line": "tie1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tiendas89",
+     "label": "Dos tiendas, dos fechas",
+     "src": "ANIMACIÓN G24",
+     "na": "GALERÍAS PRECIADOS",
+     "nb": "EL CORTE INGLÉS",
+     "fa": "MAYO",
+     "fb": "DICIEMBRE"
+    },
+    {
+     "scene": "lista",
+     "label": "Buen negocio",
+     "src": "ANIMACIÓN G24",
+     "who": "joven_50",
+     "titulo": "EN MAYO",
+     "filas": [
+      [
+       "No hay Navidad",
+       0.2
+      ],
+      [
+       "Se vende más",
+       0.9
+      ]
+     ],
+     "at": {
+      "line": "tie2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "En mil novecientos sesenta y cinco la Iglesia dijo basta: las madres, a mayo. Y diciembre, solo para la Virgen.",
+     "keys": [
+      "1965",
+      "Iglesia",
+      "mayo.",
+      "Virgen."
+     ],
+     "caption": "En 1965 la Iglesia dijo basta: las madres, a mayo. Y diciembre, solo para la Virgen."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑO 1965",
+      "headline": "Ganó mayo",
+      "note5": "Fuentes: The Olive Press · Trendencias",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "hojas89",
+     "label": "Año 1965",
+     "src": "ANIMACIÓN G24",
+     "a": [
+      "DICIEMBRE",
+      "8"
+     ],
+     "b": [
+      "MAYO",
+      "PRIMER DOMINGO"
+     ],
+     "tb": "LAS MADRES",
+     "cambia": 0.8,
+     "text": "Y así hasta hoy"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú eras de Galerías o de El Corte Inglés? Te leo en comentarios.",
+     "keys": [
+      "Galerías",
+      "Corte",
+      "Inglés?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿De cuál eras?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "tiendas89",
+     "label": "¿Tú con cuál ibas?",
+     "src": "ANIMACIÓN G24",
+     "na": "GALERÍAS PRECIADOS",
+     "nb": "EL CORTE INGLÉS",
+     "fa": "MAYO",
+     "fb": "DICIEMBRE"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "💐 El Día de la Madre era el 8 de diciembre. Lo cambió de fecha una pelea entre tiendas.\n\n• Tras la guerra civil se celebraba el día de la Inmaculada\n• Galerías Preciados copió la costumbre cubana: el primer domingo de mayo. El Corte Inglés siguió en diciembre\n• En 1965 la Iglesia fijó mayo, para que diciembre fuera solo de la Virgen. Otras fuentes hablan de acercarse a Europa o de puro negocio\n\n¿Tú eras de Galerías o de El Corte Inglés? 👇\n\nFuentes: The Olive Press, Trendencias, El Independiente. Caricaturas y animaciones: G24.\n#diadelamadre #galeriaspreciados #historiadeespaña #curiosidades #g24",
+ "cover_text": [
+  "ESPAÑA, 1965",
+  "EL DÍA DE LA MADRE",
+  "ERA EN DICIEMBRE"
+ ],
+ "cover_cast": [
+  {
+   "who": "joven_50",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

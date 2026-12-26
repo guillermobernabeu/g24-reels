@@ -1,0 +1,470 @@
+{
+ "name": "extra_schengen",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    7,
+    48,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "¿Por qué puedes ir a Francia sin enseñar el pasaporte? Por un papel que se firmó en un barco.",
+     "keys": [
+      "Francia",
+      "pasaporte?",
+      "papel",
+      "barco."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "LU",
+      "flag": "lu",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.37,
+      "lat": 49.47,
+      "label": "SCHENGEN",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "barco89",
+     "label": "Tres países, un río",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    7,
+    48,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es el acuerdo de Schengen, de mil novecientos ochenta y cinco. Schengen es un pueblecito de Luxemburgo.",
+     "keys": [
+      "Schengen,",
+      "1985.",
+      "pueblecito",
+      "Luxemburgo."
+     ],
+     "caption": "Es el acuerdo de Schengen, de 1985. Schengen es un pueblecito de Luxemburgo."
+    }
+   ],
+   "elements": {
+    "pill": "LUXEMBURGO",
+    "countries": [
+     {
+      "code": "LU",
+      "flag": "lu",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.37,
+      "lat": 49.47,
+      "label": "SCHENGEN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "14 DE JUNIO DE 1985",
+      "headline": "Schengen es un pueblo",
+      "note5": "Fuente: CVCE",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "barco89",
+     "label": "14 de junio de 1985",
+     "src": "ANIMACIÓN G24",
+     "firma": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "por",
+   "cam": [
+    7,
+    48,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "por1",
+     "text": "¿Y por qué ahí? Porque en ese punto del río se juntan Francia, Alemania y Luxemburgo.",
+     "keys": [
+      "río",
+      "Francia,",
+      "Alemania",
+      "Luxemburgo."
+     ]
+    },
+    {
+     "id": "por2",
+     "text": "Firmaron cinco países. España entró años después.",
+     "keys": [
+      "cinco",
+      "España",
+      "después."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LUXEMBURGO",
+    "countries": [
+     {
+      "code": "LU",
+      "flag": "lu",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.37,
+      "lat": 49.47,
+      "label": "SCHENGEN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL RÍO MOSELA",
+      "headline": "Un río, tres países",
+      "note5": "Fuente: Gobierno de Luxemburgo",
+      "at": {
+       "line": "por1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "barco89",
+     "label": "Donde se juntan los tres",
+     "src": "ANIMACIÓN G24",
+     "text": "El río Mosela"
+    },
+    {
+     "scene": "lista",
+     "label": "Los primeros",
+     "src": "ANIMACIÓN G24",
+     "who": "marino_fr",
+     "titulo": "LOS CINCO",
+     "filas": [
+      [
+       "Francia, Alemania",
+       0.2
+      ],
+      [
+       "Bélgica, Holanda",
+       0.8
+      ],
+      [
+       "Luxemburgo",
+       1.4
+      ]
+     ],
+     "at": {
+      "line": "por2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "bar",
+   "cam": [
+    7,
+    48,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "bar1",
+     "text": "El barco lo vendieron. Pero en dos mil veinticinco volvió al pueblo, y ahora es famoso.",
+     "keys": [
+      "vendieron.",
+      "2025",
+      "volvió",
+      "famoso."
+     ],
+     "caption": "El barco lo vendieron. Pero en 2025 volvió al pueblo, y ahora es famoso."
+    }
+   ],
+   "elements": {
+    "pill": "LUXEMBURGO",
+    "countries": [
+     {
+      "code": "LU",
+      "flag": "lu",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.37,
+      "lat": 49.47,
+      "label": "SCHENGEN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1985 – 2025",
+      "headline": "El barco volvió",
+      "note5": "Fuente: Gobierno de Luxemburgo",
+      "at": {
+       "line": "bar1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "linea78",
+     "label": "La vida del barco",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       1985,
+       "Se firma|a bordo",
+       0.2
+      ],
+      [
+       1992,
+       "Vendido|a Alemania",
+       1.2
+      ],
+      [
+       2025,
+       "Vuelve|a casa",
+       2.6
+      ]
+     ],
+     "marca": 2
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    7,
+    48,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te acuerdas de cuando había aduana? Te leo en comentarios.",
+     "keys": [
+      "acuerdas",
+      "aduana?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LUXEMBURGO",
+    "countries": [
+     {
+      "code": "LU",
+      "flag": "lu",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.37,
+      "lat": 49.47,
+      "label": "SCHENGEN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te acuerdas?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "barco89",
+     "label": "¿Te acuerdas de la aduana?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚢 ¿Por qué puedes ir a Francia sin enseñar el pasaporte? Por un papel que se firmó en un barco.\n\n• El acuerdo de Schengen se firmó el 14 de junio de 1985 a bordo del Princesse Marie-Astrid, en el río Mosela\n• Schengen es un pueblo de Luxemburgo, justo donde se juntan Francia y Alemania\n• Firmaron Alemania Occidental, Bélgica, Francia, Luxemburgo y Países Bajos\n• El barco se vendió en 1992, y volvió restaurado al pueblo en 2025\n\nOjo: aunque no haya control fijo, sigue siendo obligatorio llevar DNI o pasaporte.\n\n¿Te acuerdas de cuando había aduana? 👇\n\nFuentes: Gobierno de Luxemburgo, CVCE. Caricaturas y animaciones: G24.\n#schengen #europa #fronteras #curiosidades #g24",
+ "cover_text": [
+  "SCHENGEN, 1985",
+  "EUROPA SIN FRONTERAS",
+  "NACIÓ EN UN BARCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "marino_fr",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}
