@@ -10,7 +10,7 @@ P = "leo_caprivi"
 GUION = {
     "name": "extra_caprivi",
     "cover_text": ["NAMIBIA, 1890", "UN PAÍS CON BRAZO", "POR UN ERROR"],
-    "cover_cast": [{"who": P, "x": 540, "gest": "ambas"}],
+    "cover_cast": [{"who": P, "x": 540, "gest": "brazos"}],
     "hook": {"cam": [19, -20, 1300], "drift": [0, 0, 1.15], "countries": ["na"], "pins": [pin(CAP, "ESTE BRAZO", 0.3)],
              "media": [sc("atril", "Leo von Caprivi, 1890", who=P, fondo="liso")],
              "lines": [L("¿Ves ese brazo que le sale a Namibia? Es la metedura de pata de un alemán.", ["brazo", "Namibia?", "metedura", "pata", "alemán."])]},

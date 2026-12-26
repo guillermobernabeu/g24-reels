@@ -10,7 +10,7 @@ C = "conductora"
 GUION = {
     "name": "extra_darien",
     "cover_text": ["PANAMÁ – COLOMBIA", "LA CARRETERA ROTA", "FALTAN 100 KILÓMETROS"],
-    "cover_cast": [{"who": C, "x": 540, "gest": "ambas"}],
+    "cover_cast": [{"who": C, "x": 540, "gest": "brazos"}],
     "hook": {"cam": [-88, 20, 420], "drift": [0, 0, 1.15], "countries": ["pa", "co"], "pins": [pin(YAV, "EL DARIÉN", 0.3)],
              "media": [sc("panam", "La Panamericana", km="FIN")],
              "lines": [L("Puedes ir en coche de Alaska a Argentina. Bueno, casi.", ["coche", "Alaska", "Argentina.", "casi."])]},

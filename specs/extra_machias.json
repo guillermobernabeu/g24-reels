@@ -1,0 +1,418 @@
+{
+ "name": "extra_machias",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -74,
+    47,
+    1100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Canadá y Estados Unidos llevan dos siglos peleando por esta isla. Tiene un faro y muchos pájaros.",
+     "keys": [
+      "Canadá",
+      "Estados",
+      "Unidos",
+      "dos",
+      "siglos",
+      "isla.",
+      "faro"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -67.1,
+      "lat": 44.5,
+      "label": "LA ISLA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.15
+   ],
+   "media": [
+    {
+     "scene": "faro",
+     "label": "Isla Machias Seal",
+     "src": "ANIMACIÓN G24",
+     "barcos": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "far",
+   "cam": [
+    -72,
+    45,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "far1",
+     "text": "El faro funciona solo. Pero Canadá manda allí a dos personas a vivir, para que se note que es suyo.",
+     "keys": [
+      "faro",
+      "solo.",
+      "Canadá",
+      "personas",
+      "suyo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CANADÁ",
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -67.1,
+      "lat": 44.5,
+      "label": "MACHIAS SEAL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 1832",
+      "headline": "Un faro para marcar",
+      "note5": "Fuente: Atlas Obscura",
+      "at": {
+       "line": "far1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "faro",
+     "label": "El faro, de 1832",
+     "src": "ANIMACIÓN G24",
+     "text": "Funciona solo"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "lan",
+   "cam": [
+    -72,
+    45,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "lan1",
+     "text": "Lo que importa está debajo: langostas. En esas aguas pescan los dos países a la vez.",
+     "keys": [
+      "debajo:",
+      "langostas.",
+      "pescan",
+      "dos",
+      "vez."
+     ]
+    },
+    {
+     "id": "lan2",
+     "text": "Y cada uno, con sus propias normas.",
+     "keys": [
+      "cada",
+      "propias",
+      "normas."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CANADÁ",
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -67.1,
+      "lat": 44.5,
+      "label": "MACHIAS SEAL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA ZONA GRIS",
+      "headline": "La guerra de la langosta",
+      "note5": "Fuente: CBC",
+      "at": {
+       "line": "lan1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "faro",
+     "label": "La zona gris",
+     "src": "ANIMACIÓN G24",
+     "barcos": 1,
+     "text": "Aquí pescan los dos"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "juz",
+   "cam": [
+    -72,
+    45,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "juz1",
+     "text": "En mil novecientos ochenta y cuatro un tribunal les repartió el mar. Pero ellos no preguntaron por la isla.",
+     "keys": [
+      "1984",
+      "tribunal",
+      "mar.",
+      "no",
+      "preguntaron",
+      "isla."
+     ],
+     "caption": "En 1984 un tribunal les repartió el mar. Pero ellos no preguntaron por la isla."
+    }
+   ],
+   "elements": {
+    "pill": "CANADÁ",
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -67.1,
+      "lat": 44.5,
+      "label": "MACHIAS SEAL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1984",
+      "headline": "Nadie quiso preguntar",
+      "note5": "Fuente: Bangor Daily News",
+      "at": {
+       "line": "juz1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "La Haya, 1984",
+     "src": "ANIMACIÓN G24",
+     "titulo": "TRIBUNAL DE LA HAYA",
+     "sub": "Frontera marítima, 1984",
+     "flags": [
+      "ca",
+      "us"
+     ],
+     "sello": "FALTA LA ISLA",
+     "sello_t": 2.2
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -74,
+    47,
+    1200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿A quién se la darías tú? Te leo en comentarios.",
+     "keys": [
+      "quién",
+      "darías",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CANADÁ",
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -67.1,
+      "lat": 44.5,
+      "label": "LA ISLA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿A quién se la das?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "faro",
+     "label": "¿De quién es?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🦞 Canadá y Estados Unidos llevan dos siglos peleando por esta isla. Tiene un faro y muchos pájaros.\n\n• La isla Machias Seal está frente a Maine y Nuevo Brunswick. El faro es de 1832\n• Es automático, pero Canadá mantiene fareros allí para reforzar que es suya\n• Alrededor hay una «zona gris» donde pescan langosta los dos países\n• En 1984 el Tribunal de La Haya fijó su frontera marítima en la zona, pero los dos países dejaron la isla fuera del caso\n\n¿A quién se la darías? 👇\n\nFuentes: CBC, Bangor Daily News, Atlas Obscura, The World. Animaciones: G24.\n#canada #estadosunidos #fronteras #geografia #g24",
+ "cover_text": [
+  "CANADÁ – ESTADOS UNIDOS",
+  "PELEAN POR UNA ISLA",
+  "Y POR SUS LANGOSTAS"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

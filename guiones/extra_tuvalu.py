@@ -10,7 +10,7 @@ N, V = "nauruano", "camarera"
 GUION = {
     "name": "extra_tuvalu",
     "cover_text": ["TUVALU, PACÍFICO", "RICOS POR 2 LETRAS", "EL PAÍS DEL .TV"],
-    "cover_cast": [{"who": "conductora", "x": 540, "gest": "ambas"}],
+    "cover_cast": [{"who": "conductora", "x": 540, "gest": "brazos"}],
     "hook": {"cam": [160, -16, 1300], "drift": [0, 0, 1.12], "countries": ["au", "nz", "tv"], "pins": [pin(TUV, "TUVALU", 0.3)],
              "media": [sc("atolon", "Tuvalu, Pacífico", monedas=1)],
              "lines": [L("Este país gana millones con dos letras. Y ni siquiera las eligió.", ["millones", "dos", "letras.", "eligió."])]},

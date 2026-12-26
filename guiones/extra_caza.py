@@ -11,7 +11,7 @@ F, M, C = "franco_mayor", "fraga_traje", "carmen_franco"
 GUION = {
     "name": "extra_caza",
     "cover_text": ["MUDELA, 1964", "SE LE FUE EL TIRO", "A LA HIJA DE FRANCO"],
-    "cover_cast": [{"who": M, "x": 300, "gest": "duda"}, {"who": C, "x": 780, "gest": "ambas"}],
+    "cover_cast": [{"who": M, "x": 300, "gest": "duda"}, {"who": C, "x": 780, "gest": "brazos"}],
     "hook": {"cam": [-3.7, 39.4, 2400], "drift": [0, 0, 1.12], "countries": ["es"], "pins": [pin(MUD, "CIUDAD REAL", 0.3)],
              "media": [sc("caza", "Ciudad Real, 1964", who=[M], pum=True)],
              "lines": [L("Cuentan que un ministro de Franco le pegó un tiro a su hija. En el culo.", ["ministro", "Franco", "tiro", "hija.", "culo."])]},

@@ -10,7 +10,7 @@ C = "conductora"
 GUION = {
     "name": "extra_oyapoque",
     "cover_text": ["GUAYANA FRANCESA", "FRANCIA LIMITA", "CON BRASIL"],
-    "cover_cast": [{"who": C, "x": 540, "gest": "ambas"}],
+    "cover_cast": [{"who": C, "x": 540, "gest": "brazos"}],
     "hook": {"cam": [-55, -2, 700], "drift": [0, 0, 1.15], "countries": ["br", "gf"], "pins": [pin(GUY, "GUAYANA FRANCESA", 0.3)],
              "media": [sc("oyapoque", "Francia y Brasil")],
              "lines": [L("La frontera más larga de Francia no es con España. Es con Brasil.", ["frontera", "Francia", "España.", "Brasil."])]},

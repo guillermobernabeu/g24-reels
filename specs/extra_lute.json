@@ -1,0 +1,462 @@
+{
+ "name": "extra_lute",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    39.4,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este hombre saltó de un tren en marcha. Y acabó estudiando Derecho.",
+     "keys": [
+      "saltó",
+      "tren",
+      "marcha.",
+      "Derecho."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "ESPAÑA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "fuga",
+     "label": "El Lute",
+     "src": "ANIMACIÓN G24",
+     "who": "eleuterio_sanchez",
+     "salta": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "con",
+   "cam": [
+    -3.7,
+    39.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "con1",
+     "text": "Era el Lute. No sabía leer, y lo condenaron a muerte por un atraco con un muerto.",
+     "keys": [
+      "Lute.",
+      "leer,",
+      "muerte",
+      "atraco"
+     ]
+    },
+    {
+     "id": "con2",
+     "text": "Él siempre dijo que no disparó. Franco le cambió la pena por treinta años.",
+     "keys": [
+      "no",
+      "disparó.",
+      "Franco",
+      "treinta",
+      "años."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS 60",
+      "headline": "Condenado a muerte",
+      "note5": "Fuente: UPI, 1981",
+      "at": {
+       "line": "con1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Eleuterio Sánchez",
+     "src": "ANIMACIÓN G24",
+     "who": "eleuterio_sanchez",
+     "fondo": "liso"
+    },
+    {
+     "scene": "duo",
+     "label": "La pena, conmutada",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_mayor",
+     "b": "eleuterio_sanchez",
+     "na": "Franco",
+     "nb": "El Lute",
+     "at": {
+      "line": "con2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fug",
+   "cam": [
+    -3.7,
+    39.2,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "fug1",
+     "text": "Saltó del tren, cruzó un lago a nado y se fue en moto. Lo pillaron a los doce días.",
+     "keys": [
+      "tren,",
+      "lago",
+      "nado",
+      "moto.",
+      "doce",
+      "días."
+     ]
+    },
+    {
+     "id": "fug2",
+     "text": "Y se volvió a escapar, de una cárcel de la que no salía nadie.",
+     "keys": [
+      "escapar,",
+      "cárcel",
+      "nadie."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.23,
+      "lat": 36.6,
+      "label": "EL PUERTO DE SANTA MARÍA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "PRIMERA FUGA",
+      "headline": "La gran fuga",
+      "note5": "Fuente: UPI, 1981",
+      "at": {
+       "line": "fug1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "fuga",
+     "label": "La primera fuga",
+     "src": "ANIMACIÓN G24",
+     "who": "eleuterio_sanchez",
+     "moto": 1,
+     "text": "12 días huyendo"
+    },
+    {
+     "scene": "periodico",
+     "label": "1971",
+     "src": "ANIMACIÓN G24",
+     "titulo": "SE FUGA EL LUTE",
+     "sello": "OTRA VEZ",
+     "sello_t": 1.6,
+     "tachar": false,
+     "at": {
+      "line": "fug2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "lib",
+   "cam": [
+    -3.7,
+    39.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "lib1",
+     "text": "Dentro aprendió a leer, estudió Derecho y escribió libros.",
+     "keys": [
+      "leer,",
+      "Derecho",
+      "libros."
+     ]
+    },
+    {
+     "id": "lib2",
+     "text": "Lo indultaron en mil novecientos ochenta y uno. Y hasta Boney M le hizo una canción.",
+     "keys": [
+      "indultaron",
+      "1981.",
+      "Boney",
+      "canción."
+     ],
+     "caption": "Lo indultaron en 1981. Y hasta Boney M. le hizo una canción."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EN PRISIÓN",
+      "headline": "De no leer a Derecho",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "lib1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "En la cárcel",
+     "src": "ANIMACIÓN G24",
+     "who": "eleuterio_sanchez",
+     "titulo": "DENTRO",
+     "filas": [
+      [
+       "Aprendió a leer",
+       0.4
+      ],
+      [
+       "Estudió Derecho",
+       1.4
+      ],
+      [
+       "Escribió libros",
+       2.4
+      ]
+     ]
+    },
+    {
+     "scene": "pergamino",
+     "label": "Junio de 1981",
+     "src": "ANIMACIÓN G24",
+     "titulo": "INDULTO",
+     "sub": "Junio de 1981",
+     "flags": [
+      "es"
+     ],
+     "sello": "LIBRE",
+     "sello_t": 1.2,
+     "at": {
+      "line": "lib2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    39.4,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te sonaba su historia? Te leo en comentarios.",
+     "keys": [
+      "historia?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te sonaba?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "¿Conocías su historia?",
+     "src": "ANIMACIÓN G24",
+     "who": "eleuterio_sanchez",
+     "fondo": "liso"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚂 Este hombre saltó de un tren en marcha. Y acabó estudiando Derecho.\n\n• Eleuterio Sánchez, «el Lute», fue condenado a muerte por un atraco en el que murió una persona. Él siempre negó haber disparado. Franco conmutó la pena por 30 años de cárcel\n• Se fugó saltando de un tren y lo detuvieron 12 días después. En 1971 se escapó del penal de El Puerto de Santa María\n• En prisión aprendió a leer, estudió Derecho y escribió sus memorias\n• Lo indultaron en junio de 1981. Boney M. le dedicó una canción en 1979\n\n¿Te sonaba su historia? 👇\n\nFuentes: UPI (1981), Wikipedia. Caricaturas y animaciones: G24.\n#ellute #historiadeespaña #franco #curiosidades #g24",
+ "cover_text": [
+  "EL LUTE",
+  "SALTÓ DE UN TREN",
+  "EN MARCHA"
+ ],
+ "cover_cast": [
+  {
+   "who": "eleuterio_sanchez",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

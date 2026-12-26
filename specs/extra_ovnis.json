@@ -1,0 +1,359 @@
+{
+ "name": "extra_ovnis",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -5,
+    38,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En la España de Franco, los ovnis eran secreto oficial. Lo llevaba el ejército.",
+     "keys": [
+      "Franco,",
+      "ovnis",
+      "secreto",
+      "ejército."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "ovni",
+     "label": "España, años 60",
+     "src": "ANIMACIÓN G24",
+     "avion": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ver",
+   "cam": [
+    -8,
+    35,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "ver1",
+     "text": "En mil novecientos sesenta y ocho hubo una oleada de avisos. Gente que veía luces raras en el cielo.",
+     "keys": [
+      "1968",
+      "avisos.",
+      "luces",
+      "cielo."
+     ],
+     "caption": "En 1968 hubo una oleada de avisos. Gente que veía luces raras en el cielo."
+    },
+    {
+     "id": "ver2",
+     "text": "El Ejército del Aire lo investigaba. Y luego lo guardaba bajo llave.",
+     "keys": [
+      "Ejército",
+      "Aire",
+      "investigaba.",
+      "llave."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": -15.5,
+      "lat": 28.1,
+      "label": "CANARIAS",
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1968",
+      "headline": "Luces en el cielo",
+      "note5": "Fuente: Diario de Avisos",
+      "at": {
+       "line": "ver1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "ovni",
+     "label": "Marzo de 1968",
+     "src": "ANIMACIÓN G24",
+     "text": "Avisos por toda España"
+    },
+    {
+     "scene": "ovni",
+     "label": "Todo, a una carpeta",
+     "src": "ANIMACIÓN G24",
+     "carpeta": "RESERVADO",
+     "at": {
+      "line": "ver2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "abr",
+   "cam": [
+    -5,
+    38,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "abr1",
+     "text": "Los papeles empezaron a salir en mil novecientos noventa y dos. Hoy los puedes leer en internet.",
+     "keys": [
+      "papeles",
+      "1992.",
+      "leer",
+      "internet."
+     ],
+     "caption": "Los papeles empezaron a salir en 1992. Hoy los puedes leer en internet."
+    },
+    {
+     "id": "abr2",
+     "text": "Son unos ochenta casos y mil novecientas páginas. ¿Y marcianos? Ninguno.",
+     "keys": [
+      "80",
+      "casos",
+      "1.900",
+      "páginas.",
+      "Ninguno."
+     ],
+     "caption": "Son unos 80 casos y 1.900 páginas. ¿Y marcianos? Ninguno."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 1992",
+      "headline": "Ya no es secreto",
+      "note5": "Fuente: El Debate",
+      "at": {
+       "line": "abr1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "ovni",
+     "label": "Septiembre de 1992",
+     "src": "ANIMACIÓN G24",
+     "carpeta": "PÚBLICO"
+    },
+    {
+     "scene": "lista",
+     "label": "Lo que hay dentro",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "LOS PAPELES",
+     "filas": [
+      [
+       "80 casos",
+       0.4
+      ],
+      [
+       "1.900 páginas",
+       1.2
+      ],
+      [
+       "Marcianos: 0",
+       2.6
+      ]
+     ],
+     "at": {
+      "line": "abr2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -5,
+    38,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú has visto alguno? Te leo en comentarios.",
+     "keys": [
+      "visto",
+      "alguno?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Tú has visto alguno?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "ovni",
+     "label": "¿Tú has visto algo?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🛸 En la España de Franco, los ovnis eran secreto oficial. Lo llevaba el ejército.\n\n• El Ejército del Aire investigaba los avisos y los clasificaba como materia reservada. Uno de los casos conocidos es de marzo de 1968, en Canarias\n• En septiembre de 1992 se desclasificó el primer expediente\n• Hoy se pueden consultar en internet unos 80 expedientes, cerca de 1.900 páginas, en la web del Ministerio de Defensa\n• Ninguno demuestra que hubiera extraterrestres\n\n¿Tú has visto algo raro? 👇\n\nFuentes: Diario de Avisos, El Debate, Diari de Tarragona. Caricaturas y animaciones: G24.\n#ovnis #franco #historiadeespaña #misterio #g24",
+ "cover_text": [
+  "ESPAÑA, 1968",
+  "OVNIS EN SECRETO",
+  "LO INVESTIGÓ EL EJÉRCITO"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_mayor",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

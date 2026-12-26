@@ -11,7 +11,7 @@ FR, P = "franco_mayor", "pablo_picasso"
 GUION = {
     "name": "extra_guernica",
     "cover_text": ["NUEVA YORK – MADRID, 1981", "EL GUERNICA VOLÓ", "Y NADIE LO SABÍA"],
-    "cover_cast": [{"who": P, "x": 540, "gest": "ambas"}],
+    "cover_cast": [{"who": P, "x": 540, "gest": "brazos"}],
     "hook": {"cam": [-38, 44, 560], "drift": [0, 0, 1.12], "countries": ["us", "es"], "pins": [pin(NY, "NUEVA YORK", 0.3), pin(MAD, "MADRID", 0.6)],
              "media": [sc("bodega", "Vuelo Nueva York – Madrid", rotulo="¿?")],
              "lines": [L("Trescientas personas volaron a Madrid con el Guernica. Y nadie se lo dijo.", ["300", "Madrid", "Guernica.", "nadie"], "300 personas volaron a Madrid con el Guernica. Y nadie se lo dijo.")]},
