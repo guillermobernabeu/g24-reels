@@ -1,0 +1,385 @@
+{
+ "name": "extra_einstein",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -2,
+    40.5,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Einstein vino de gira por España. Y no lo entendió casi nadie.",
+     "keys": [
+      "Einstein",
+      "gira",
+      "España.",
+      "nadie."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "aula98",
+     "label": "La gran conferencia",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -1,
+    41,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Llegó a Barcelona en mil novecientos veintitrés. Olvidó avisar de la hora, y nadie fue a buscarlo. Durmió en una pensión.",
+     "keys": [
+      "Barcelona",
+      "1923.",
+      "nadie",
+      "pensión."
+     ],
+     "caption": "Llegó a Barcelona en 1923. Olvidó avisar de la hora, y nadie fue a buscarlo. Durmió en una pensión."
+    }
+   ],
+   "elements": {
+    "pill": "BARCELONA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "22 DE FEBRERO DE 1923",
+      "headline": "Nadie en la estación",
+      "note5": "Fuente: El Debate",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Febrero de 1923",
+     "src": "ANIMACIÓN G24",
+     "who": "albert_einstein",
+     "fondo": "liso"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mad",
+   "cam": [
+    -2,
+    40.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "mad1",
+     "text": "En Madrid lo recibió el rey, y lo llevaban de fiesta en fiesta.",
+     "keys": [
+      "Madrid",
+      "rey,",
+      "fiesta"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.1
+     },
+     {
+      "lon": -0.88,
+      "lat": 41.65,
+      "label": "ZARAGOZA",
+      "at": 2.0
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MARZO DE 1923",
+      "headline": "Una estrella en Madrid",
+      "note5": "Fuentes: Einstein Papers · Xataka",
+      "at": {
+       "line": "mad1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Con el rey",
+     "src": "ANIMACIÓN G24",
+     "a": "albert_einstein",
+     "b": "alfonso_xiii",
+     "na": "Einstein",
+     "nb": "Alfonso XIII"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cas",
+   "cam": [
+    -3,
+    40.5,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "cas1",
+     "text": "Cuentan que una castañera lo reconoció por la calle, y le gritó: ¡viva el inventor del automóvil!",
+     "keys": [
+      "castañera",
+      "reconoció",
+      "inventor",
+      "automóvil!"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SE CUENTA QUE…",
+      "headline": "La castañera de Madrid",
+      "note5": "Fuente: Xataka (sin confirmar)",
+      "at": {
+       "line": "cas1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "castanera98",
+     "label": "La anécdota",
+     "src": "ANIMACIÓN G24",
+     "dice": [
+      "¡Viva el inventor",
+      "del automóvil!"
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -2,
+    40.5,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú entiendes la relatividad? Te leo en comentarios.",
+     "keys": [
+      "relatividad?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Tú la entiendes?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "aula98",
+     "label": "¿Y tú?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🧠 Einstein vino de gira por España. Y no lo entendió casi nadie.\n\n• Llegó a Barcelona el 22 de febrero de 1923. No avisó de la hora y nadie fue a recibirlo\n• Pasó por Barcelona, Madrid y Zaragoza\n• En Madrid fue nombrado académico ante Alfonso XIII y doctor honoris causa\n• La anécdota de la castañera es famosa, pero los historiadores no la han podido confirmar\n\n¿Tú entiendes la relatividad? 👇\n\nFuentes: Xataka, El Debate, Einstein Papers (Princeton), DIPC. Caricaturas y animaciones: G24.\n#einstein #madrid #barcelona #historiadeespaña #g24",
+ "cover_text": [
+  "ESPAÑA, 1923",
+  "EINSTEIN DE GIRA",
+  "Y NADIE LO ENTENDÍA"
+ ],
+ "cover_cast": [
+  {
+   "who": "albert_einstein",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

@@ -1,0 +1,399 @@
+{
+ "name": "extra_peral",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -4,
+    39,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "España tuvo un submarino eléctrico que lanzaba torpedos. Y lo dejó oxidarse.",
+     "keys": [
+      "submarino",
+      "eléctrico",
+      "torpedos.",
+      "oxidarse."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.2,
+      "lat": 36.5,
+      "label": "CÁDIZ",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "sub98",
+     "label": "Cádiz, 1888",
+     "src": "ANIMACIÓN G24",
+     "torpedo": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -4,
+    38.5,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Lo inventó un marino de Cartagena, Isaac Peral. Se botó en mil ochocientos ochenta y ocho.",
+     "keys": [
+      "marino",
+      "Isaac",
+      "Peral.",
+      "1888."
+     ],
+     "caption": "Lo inventó un marino de Cartagena, Isaac Peral. Se botó en 1888."
+    }
+   ],
+   "elements": {
+    "pill": "CÁDIZ",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.2,
+      "lat": 36.5,
+      "label": "CÁDIZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "8 DE SEPTIEMBRE DE 1888",
+      "headline": "El invento de Isaac Peral",
+      "note5": "Fuente: FECYT",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Isaac Peral",
+     "src": "ANIMACIÓN G24",
+     "who": "isaac_peral",
+     "fondo": "liso"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pru",
+   "cam": [
+    -4,
+    38.5,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "pru1",
+     "text": "Las pruebas salieron bien, y el país lo celebró.",
+     "keys": [
+      "pruebas",
+      "bien,",
+      "celebró."
+     ]
+    },
+    {
+     "id": "pru2",
+     "text": "Pero un informe de la Marina lo tumbó. Y Peral se marchó.",
+     "keys": [
+      "informe",
+      "Marina",
+      "tumbó.",
+      "marchó."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CÁDIZ",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.2,
+      "lat": 36.5,
+      "label": "CÁDIZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUNIO DE 1890",
+      "headline": "Pruebas completas",
+      "note5": "Fuente: Congreso de los Diputados",
+      "at": {
+       "line": "pru1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "sub98",
+     "label": "Las pruebas",
+     "src": "ANIMACIÓN G24",
+     "torpedo": true,
+     "text": "Junio de 1890"
+    },
+    {
+     "line": "pru2",
+     "off": 0.0,
+     "word": {
+      "scene": "periodico",
+      "label": "La respuesta",
+      "src": "ANIMACIÓN G24",
+      "titulo": "PROYECTO PARADO",
+      "tachar": 0,
+      "sello": "NO",
+      "sello_t": 1.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3,
+    38.5,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Le quitaron las piezas, y hasta ordenaron destruirlo. Se salvó de milagro.",
+     "keys": [
+      "piezas,",
+      "destruirlo.",
+      "salvó"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CARTAGENA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.2,
+      "lat": 36.5,
+      "label": "CÁDIZ",
+      "at": 0.1
+     },
+     {
+      "lon": -0.98,
+      "lat": 37.6,
+      "label": "CARTAGENA",
+      "at": 2.0
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑO 1913",
+      "headline": "Condenado a la chatarra",
+      "note5": "Fuente: Atlas Obscura",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "sub98",
+     "label": "Abandonado",
+     "src": "ANIMACIÓN G24",
+     "viejo": true,
+     "text": "Orden de destruirlo: 1913"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3,
+    38.5,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "Hoy está en un museo, en Cartagena. ¿Lo has visto?",
+     "keys": [
+      "museo,",
+      "Cartagena.",
+      "visto?"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CARTAGENA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.98,
+      "lat": 37.6,
+      "label": "CARTAGENA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo has visto?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "sub98",
+     "label": "Museo Naval de Cartagena",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "⚓ España tuvo un submarino eléctrico que lanzaba torpedos. Y lo dejó oxidarse.\n\n• Isaac Peral, marino de Cartagena, lo botó en Cádiz el 8 de septiembre de 1888\n• Las pruebas de 1890 se dieron por buenas y el Congreso lo felicitó\n• Un dictamen técnico de la Marina frenó el proyecto, y Peral dejó la Armada\n• En 1913 se ordenó destruirlo, pero no se cumplió\n• Hoy se conserva en el Museo Naval de Cartagena\n\n¿Lo has visto? 👇\n\nFuentes: FECYT, Congreso de los Diputados, Atlas Obscura. Caricaturas y animaciones: G24.\n#isaacperal #submarino #cartagena #historiadeespaña #g24",
+ "cover_text": [
+  "CÁDIZ, 1888",
+  "EL SUBMARINO",
+  "QUE ESPAÑA TIRÓ"
+ ],
+ "cover_cast": [
+  {
+   "who": "isaac_peral",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

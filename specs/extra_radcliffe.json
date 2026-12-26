@@ -1,0 +1,422 @@
+{
+ "name": "extra_radcliffe",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    76,
+    24,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Un abogado inglés partió la India en dos. Y no la había pisado nunca.",
+     "keys": [
+      "abogado",
+      "inglés",
+      "India",
+      "nunca."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "IN",
+      "flag": "in",
+      "at": 0.5
+     },
+     {
+      "code": "PK",
+      "flag": "pk",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 77.2,
+      "lat": 28.6,
+      "label": "NUEVA DELHI",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "raya98",
+     "label": "La raya",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    76,
+    25,
+    1100
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Se llamaba Cyril Radcliffe. En mil novecientos cuarenta y siete, el Imperio británico se iba, y le dio cinco semanas.",
+     "keys": [
+      "Radcliffe.",
+      "1947,",
+      "británico",
+      "cinco",
+      "semanas."
+     ],
+     "caption": "Se llamaba Cyril Radcliffe. En 1947, el Imperio británico se iba, y le dio cinco semanas."
+    }
+   ],
+   "elements": {
+    "pill": "INDIA",
+    "countries": [
+     {
+      "code": "IN",
+      "flag": "in",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 77.2,
+      "lat": 28.6,
+      "label": "NUEVA DELHI",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JULIO DE 1947",
+      "headline": "Cinco semanas",
+      "note5": "Fuente: BBC Mundo",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Cyril Radcliffe",
+     "src": "ANIMACIÓN G24",
+     "who": "cyril_radcliffe",
+     "fondo": "liso"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "map",
+   "cam": [
+    73,
+    28,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "map1",
+     "text": "Con mapas viejos dibujó la frontera entre India y Pakistán. Se enseñó dos días después de la independencia.",
+     "keys": [
+      "mapas",
+      "viejos",
+      "frontera",
+      "dos",
+      "días"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "INDIA Y PAKISTÁN",
+    "countries": [
+     {
+      "code": "IN",
+      "flag": "in",
+      "at": 0.5
+     },
+     {
+      "code": "PK",
+      "flag": "pk",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 74.34,
+      "lat": 31.55,
+      "label": "LAHORE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "17 DE AGOSTO DE 1947",
+      "headline": "Una frontera a ciegas",
+      "note5": "Fuentes: La Nación · Wikipedia",
+      "at": {
+       "line": "map1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "raya98",
+     "label": "India y Pakistán",
+     "src": "ANIMACIÓN G24",
+     "text": "Agosto de 1947"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    76,
+    26,
+    1100
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Millones de personas tuvieron que cambiar de lado.",
+     "keys": [
+      "Millones",
+      "cambiar",
+      "lado."
+     ]
+    },
+    {
+     "id": "fin2",
+     "text": "Él no quiso cobrar, y no volvió jamás.",
+     "keys": [
+      "cobrar,",
+      "jamás."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "INDIA Y PAKISTÁN",
+    "countries": [
+     {
+      "code": "IN",
+      "flag": "in",
+      "at": 0.5
+     },
+     {
+      "code": "PK",
+      "flag": "pk",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 77.2,
+      "lat": 28.6,
+      "label": "NUEVA DELHI",
+      "at": 0.1
+     },
+     {
+      "lon": 74.34,
+      "lat": 31.55,
+      "label": "LAHORE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA PARTICIÓN",
+      "headline": "Millones de desplazados",
+      "note5": "Fuentes: BBC Mundo · Scroll.in",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "linea78",
+     "label": "Cinco semanas de 1947",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       "Julio",
+       "Llega|a la India",
+       0.3
+      ],
+      [
+       "Agosto",
+       "Traza|la frontera",
+       1.4
+      ],
+      [
+       "Después",
+       "Se va|para siempre",
+       4.0
+      ]
+     ],
+     "marca": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    76,
+    24,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "Esa raya sigue ahí. ¿Conocías su historia? Te leo en comentarios.",
+     "keys": [
+      "raya",
+      "ahí.",
+      "historia?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "INDIA Y PAKISTÁN",
+    "countries": [
+     {
+      "code": "IN",
+      "flag": "in",
+      "at": 0.5
+     },
+     {
+      "code": "PK",
+      "flag": "pk",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 77.2,
+      "lat": 28.6,
+      "label": "NUEVA DELHI",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "raya98",
+     "label": "La línea Radcliffe",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "✏️ Un abogado inglés partió la India en dos. Y no la había pisado nunca.\n\n• Cyril Radcliffe llegó el 8 de julio de 1947, con cinco semanas para trazar la frontera\n• Trabajó con mapas y censos anticuados, sin recorrer el terreno\n• La línea se hizo pública el 17 de agosto, dos días después de la independencia\n• Entre 12 y 14 millones de personas tuvieron que desplazarse, en medio de una violencia enorme\n\n¿Conocías esta historia? 👇\n\nFuentes: BBC Mundo, La Nación, Wikipedia, Scroll.in. Caricaturas y animaciones: G24.\n#india #pakistan #fronteras #historia #g24",
+ "cover_text": [
+  "INDIA, 1947",
+  "PARTIÓ UN PAÍS",
+  "EN CINCO SEMANAS"
+ ],
+ "cover_cast": [
+  {
+   "who": "cyril_radcliffe",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}
