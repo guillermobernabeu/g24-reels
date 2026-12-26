@@ -1,0 +1,495 @@
+{
+ "name": "extra_darien",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -88,
+    20,
+    420
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Puedes ir en coche de Alaska a Argentina. Bueno, casi.",
+     "keys": [
+      "coche",
+      "Alaska",
+      "Argentina.",
+      "casi."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "PA",
+      "flag": "pa",
+      "at": 0.5
+     },
+     {
+      "code": "CO",
+      "flag": "co",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -77.69,
+      "lat": 8.16,
+      "label": "EL DARIÉN",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.15
+   ],
+   "media": [
+    {
+     "scene": "panam",
+     "label": "La Panamericana",
+     "src": "ANIMACIÓN G24",
+     "km": "FIN"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cor",
+   "cam": [
+    -76.5,
+    7,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "cor1",
+     "text": "La carretera se corta entre Panamá y Colombia. Faltan unos cien kilómetros.",
+     "keys": [
+      "corta",
+      "Panamá",
+      "Colombia.",
+      "100",
+      "kilómetros."
+     ],
+     "caption": "La carretera se corta entre Panamá y Colombia. Faltan unos 100 kilómetros."
+    },
+    {
+     "id": "cor2",
+     "text": "Ahí solo hay selva, ríos y barro. Se llama el tapón del Darién.",
+     "keys": [
+      "selva,",
+      "ríos",
+      "barro.",
+      "Darién."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "PANAMÁ",
+    "countries": [
+     {
+      "code": "PA",
+      "flag": "pa",
+      "at": 0.5
+     },
+     {
+      "code": "CO",
+      "flag": "co",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -77.69,
+      "lat": 8.16,
+      "label": "YAVIZA",
+      "at": 0.1
+     },
+     {
+      "lon": -76.73,
+      "lat": 8.09,
+      "label": "TURBO",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "PANAMÁ – COLOMBIA",
+      "headline": "El tapón del Darién",
+      "note5": "Fuente: JSTOR Daily",
+      "at": {
+       "line": "cor1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "panam",
+     "label": "Aquí se acaba",
+     "src": "ANIMACIÓN G24",
+     "km": "FIN",
+     "text": "Yaviza, Panamá"
+    },
+    {
+     "scene": "panam",
+     "label": "Selva, ríos y barro",
+     "src": "ANIMACIÓN G24",
+     "km": "100 km",
+     "text": "El tapón del Darién",
+     "at": {
+      "line": "cor2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "vac",
+   "cam": [
+    -76.5,
+    7,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "vac1",
+     "text": "¿Por qué no se acabó? Al principio, por las vacas.",
+     "keys": [
+      "acabó?",
+      "vacas."
+     ]
+    },
+    {
+     "id": "vac2",
+     "text": "Estados Unidos temía que por ahí subiera una enfermedad del ganado, la fiebre aftosa.",
+     "keys": [
+      "Estados",
+      "Unidos",
+      "enfermedad",
+      "ganado,",
+      "aftosa."
+     ]
+    },
+    {
+     "id": "vac3",
+     "text": "Luego se protegió la selva, y la carretera se quedó sin hacer.",
+     "keys": [
+      "protegió",
+      "selva,",
+      "carretera",
+      "sin",
+      "hacer."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "COLOMBIA",
+    "countries": [
+     {
+      "code": "PA",
+      "flag": "pa",
+      "at": 0.5
+     },
+     {
+      "code": "CO",
+      "flag": "co",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -77.69,
+      "lat": 8.16,
+      "label": "YAVIZA",
+      "at": 0.1
+     },
+     {
+      "lon": -76.73,
+      "lat": 8.09,
+      "label": "TURBO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS 70",
+      "headline": "Culpa de las vacas",
+      "note5": "Fuente: GAO, 1977",
+      "at": {
+       "line": "vac1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Por qué no se acabó",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "LOS MOTIVOS",
+     "filas": [
+      [
+       "Las vacas",
+       0.4
+      ],
+      [
+       "La selva",
+       1.2
+      ],
+      [
+       "La seguridad",
+       2.0
+      ]
+     ]
+    },
+    {
+     "scene": "periodico",
+     "label": "El miedo a la aftosa",
+     "src": "ANIMACIÓN G24",
+     "titulo": "VACAS ENFERMAS",
+     "sello": "AFTOSA",
+     "sello_t": 1.6,
+     "tachar": false,
+     "at": {
+      "line": "vac2",
+      "off": 0.0
+     }
+    },
+    {
+     "scene": "panam",
+     "label": "Selva protegida",
+     "src": "ANIMACIÓN G24",
+     "km": "STOP",
+     "at": {
+      "line": "vac3",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "bar",
+   "cam": [
+    -76.5,
+    7,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "bar1",
+     "text": "Así que, si haces el viaje, tu coche tiene que ir ese trozo en barco.",
+     "keys": [
+      "viaje,",
+      "coche",
+      "trozo",
+      "barco."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "PANAMÁ",
+    "countries": [
+     {
+      "code": "PA",
+      "flag": "pa",
+      "at": 0.5
+     },
+     {
+      "code": "CO",
+      "flag": "co",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -77.69,
+      "lat": 8.16,
+      "label": "YAVIZA",
+      "at": 0.1
+     },
+     {
+      "lon": -76.73,
+      "lat": 8.09,
+      "label": "TURBO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Ese trozo, en barco",
+      "note5": "Fuente: JSTOR Daily",
+      "at": {
+       "line": "bar1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "panam",
+     "label": "El coche, en barco",
+     "src": "ANIMACIÓN G24",
+     "barco": 1,
+     "text": "El coche va por mar"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -80,
+    9,
+    380
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú terminarías la carretera? Te leo en comentarios.",
+     "keys": [
+      "terminarías",
+      "carretera?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "PANAMÁ",
+    "countries": [
+     {
+      "code": "PA",
+      "flag": "pa",
+      "at": 0.5
+     },
+     {
+      "code": "CO",
+      "flag": "co",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -77.69,
+      "lat": 8.16,
+      "label": "EL DARIÉN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La terminarías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "panam",
+     "label": "¿La terminarías?",
+     "src": "ANIMACIÓN G24",
+     "km": "¿?"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚗 Puedes ir en coche de Alaska a Argentina. Bueno, casi.\n\n• La Panamericana se corta entre Yaviza (Panamá) y Turbo (Colombia): algo más de 100 kilómetros de selva sin carretera\n• En los años 70 no se terminó, entre otras cosas, por miedo a que la fiebre aftosa del ganado llegara a Norteamérica\n• Después pesaron la protección de la selva y la seguridad\n• Quien hace el viaje completo manda el coche en barco\n\n¿Tú la terminarías? 👇\n\nFuentes: JSTOR Daily, GAO, Semana, La Prensa (Panamá). Animaciones: G24.\n#panamericana #darien #geografia #curiosidades #g24",
+ "cover_text": [
+  "PANAMÁ – COLOMBIA",
+  "LA CARRETERA ROTA",
+  "FALTAN 100 KILÓMETROS"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "ambas"
+  }
+ ]
+}

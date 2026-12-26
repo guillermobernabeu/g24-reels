@@ -1,0 +1,411 @@
+{
+ "name": "extra_sentinel",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    86,
+    17,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Si te acercas a esta isla, te reciben a flechazos. Y está prohibido ir.",
+     "keys": [
+      "isla,",
+      "flechazos.",
+      "prohibido"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "IN",
+      "flag": "in",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 92.24,
+      "lat": 11.55,
+      "label": "SENTINEL DEL NORTE",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "sentinel",
+     "label": "Sentinel del Norte",
+     "src": "ANIMACIÓN G24",
+     "flechas": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ind",
+   "cam": [
+    86,
+    17,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "ind1",
+     "text": "Es de la India, pero la gente que vive allí no quiere saber nada de nadie.",
+     "keys": [
+      "India,",
+      "gente",
+      "nada",
+      "nadie."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "INDIA",
+    "countries": [
+     {
+      "code": "IN",
+      "flag": "in",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 92.24,
+      "lat": 11.55,
+      "label": "SENTINEL DEL NORTE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ISLAS ANDAMÁN",
+      "headline": "No quieren visitas",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "ind1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "sentinel",
+     "label": "Una isla de la India",
+     "src": "ANIMACIÓN G24",
+     "text": "No quieren visitas"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "coc",
+   "cam": [
+    86,
+    17,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "coc1",
+     "text": "En mil novecientos noventa y uno, unos científicos les llevaron cocos. Y los cogieron.",
+     "keys": [
+      "1991,",
+      "científicos",
+      "cocos.",
+      "cogieron."
+     ],
+     "caption": "En 1991, unos científicos les llevaron cocos. Y los cogieron."
+    },
+    {
+     "id": "coc2",
+     "text": "Pero en cuanto se quedaban mucho rato, les echaban.",
+     "keys": [
+      "mucho",
+      "rato,",
+      "echaban."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "INDIA",
+    "countries": [
+     {
+      "code": "IN",
+      "flag": "in",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 92.24,
+      "lat": 11.55,
+      "label": "SENTINEL DEL NORTE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ENERO DE 1991",
+      "headline": "El día de los cocos",
+      "note5": "Fuente: Quartz",
+      "at": {
+       "line": "coc1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "sentinel",
+     "label": "Cocos de regalo, 1991",
+     "src": "ANIMACIÓN G24",
+     "cocos": 1,
+     "text": "4 de enero de 1991"
+    },
+    {
+     "scene": "sentinel",
+     "label": "Hasta aquí",
+     "src": "ANIMACIÓN G24",
+     "flechas": 1,
+     "at": {
+      "line": "coc2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hel",
+   "cam": [
+    86,
+    17,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "hel1",
+     "text": "Tras el tsunami de dos mil cuatro, un helicóptero fue a ver si seguían vivos. Le tiraron flechas.",
+     "keys": [
+      "tsunami",
+      "2004,",
+      "helicóptero",
+      "vivos.",
+      "flechas."
+     ],
+     "caption": "Tras el tsunami de 2004, un helicóptero fue a ver si seguían vivos. Le tiraron flechas."
+    },
+    {
+     "id": "hel2",
+     "text": "Hoy la India prohíbe acercarse. También por ellos: un simple catarro podría matarlos.",
+     "keys": [
+      "India",
+      "prohíbe",
+      "catarro",
+      "matarlos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "INDIA",
+    "countries": [
+     {
+      "code": "IN",
+      "flag": "in",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 92.24,
+      "lat": 11.55,
+      "label": "SENTINEL DEL NORTE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DICIEMBRE DE 2004",
+      "headline": "Seguían vivos",
+      "note5": "Fuente: Big Think",
+      "at": {
+       "line": "hel1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "sentinel",
+     "label": "Tras el tsunami de 2004",
+     "src": "ANIMACIÓN G24",
+     "heli": 1,
+     "flechas": 1
+    },
+    {
+     "scene": "sentinel",
+     "label": "Prohibido acercarse",
+     "src": "ANIMACIÓN G24",
+     "veto": 1,
+     "at": {
+      "line": "hel2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    86,
+    17,
+    1350
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Hacen bien en dejarlos en paz? Te leo en comentarios.",
+     "keys": [
+      "bien",
+      "paz?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "INDIA",
+    "countries": [
+     {
+      "code": "IN",
+      "flag": "in",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 92.24,
+      "lat": 11.55,
+      "label": "SENTINEL DEL NORTE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Los dejamos en paz?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "sentinel",
+     "label": "¿Los dejamos en paz?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏹 Si te acercas a esta isla, te reciben a flechazos. Y está prohibido ir.\n\n• Sentinel del Norte pertenece a la India, en las islas Andamán. Su pueblo vive aislado y rechaza las visitas\n• El 4 de enero de 1991 un equipo de antropólogos logró el primer contacto pacífico, con cocos de regalo. Las visitas acabaron en los años 90\n• Tras el tsunami de 2004, un helicóptero comprobó que seguían vivos: le lanzaron flechas\n• Acercarse es ilegal, para respetarlos y para no llevarles enfermedades\n\n¿Hacen bien en dejarlos en paz? 👇\n\nFuentes: Wikipedia, Quartz, Big Think. Animaciones: G24.\n#sentineldelnorte #india #geografia #curiosidades #g24",
+ "cover_text": [
+  "SENTINEL DEL NORTE",
+  "PROHIBIDO ENTRAR",
+  "LA ISLA DE LAS FLECHAS"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

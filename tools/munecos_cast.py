@@ -1127,3 +1127,10 @@ CAST.update({
         pelo=P("M326,640 Q296,520 304,380 Q316,212 450,206 Q584,212 596,380 Q604,520 574,640 Q560,600 566,500 Q572,400 556,330 Q524,280 450,278 Q376,280 344,330 Q328,400 334,500 Q340,600 326,640Z", "#fbf8f0") + P("M300,420 Q290,196 450,186 Q610,196 600,420 Q640,300 604,206 Q540,120 450,116 Q360,120 296,206 Q260,300 300,420Z", "#2c2834"),
         torso=lambda c: suit(c, "#6a4a34", None, "#fbf8f0") + P("M330,624 Q450,740 570,624 L584,700 Q450,800 316,700Z", "#fbf8f0"), manga="#6a4a34", puno="#6a4a34"),
 })
+
+CAST.update({
+    "pablo_picasso": dict(      # Picasso, hacia 1968: casi calvo, pelo blanco a los lados, ojos grandes y negros, camiseta de rayas
+        piel="#e0a878", cara=(120, 128, 116, 54, 582), ojos=(58, 370, 34, 26, 0.34), iris="#2a1c18", cejas=(12, -2, "#8a8078"), nariz=(42, 482, 112), boca=(552, 62), arrugas=lines(84, 470, 560),
+        pelo=P(smooth([(318, 440), (296, 390), (300, 310), (330, 290), (342, 350), (338, 430)]), "#ece8e2") + P(smooth([(582, 440), (604, 390), (600, 310), (570, 290), (558, 350), (562, 430)]), "#ece8e2"),
+        torso=lambda c: suit(c, "#f4f2ec", None, "#f4f2ec") + "".join(P(f"M{300 - i * 7},{742 + i * 46} L{600 + i * 7},{742 + i * 46}", None, "#2c4a86", 17) for i in range(5)), manga="#f4f2ec", puno="#2c4a86"),
+})

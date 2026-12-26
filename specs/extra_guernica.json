@@ -1,0 +1,379 @@
+{
+ "name": "extra_guernica",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -38,
+    44,
+    560
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Trescientas personas volaron a Madrid con el Guernica. Y nadie se lo dijo.",
+     "keys": [
+      "300",
+      "Madrid",
+      "Guernica.",
+      "nadie"
+     ],
+     "caption": "300 personas volaron a Madrid con el Guernica. Y nadie se lo dijo."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -74.0,
+      "lat": 40.71,
+      "label": "NUEVA YORK",
+      "at": 0.3
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.6
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "bodega",
+     "label": "Vuelo Nueva York – Madrid",
+     "src": "ANIMACIÓN G24",
+     "rotulo": "¿?"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fra",
+   "cam": [
+    -3.7,
+    39.4,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "fra1",
+     "text": "El cuadro llevaba años en Nueva York. Y en mil novecientos sesenta y ocho, Franco lo pidió.",
+     "keys": [
+      "cuadro",
+      "Nueva",
+      "York.",
+      "1968,",
+      "Franco"
+     ],
+     "caption": "El cuadro llevaba años en Nueva York. Y en 1968, Franco lo pidió."
+    },
+    {
+     "id": "fra2",
+     "text": "Picasso dijo que no. Que volvería cuando hubiera democracia.",
+     "keys": [
+      "Picasso",
+      "no.",
+      "volvería",
+      "democracia."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1968",
+      "headline": "Franco quería el Guernica",
+      "note5": "Fuente: History.com",
+      "at": {
+       "line": "fra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Franco lo pide, 1968",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_mayor",
+     "b": "pablo_picasso",
+     "na": "Franco",
+     "nb": "Picasso"
+    },
+    {
+     "scene": "atril",
+     "label": "Pablo Picasso",
+     "src": "ANIMACIÓN G24",
+     "who": "pablo_picasso",
+     "fondo": "liso",
+     "at": {
+      "line": "fra2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "vue",
+   "cam": [
+    -38,
+    44,
+    560
+   ],
+   "lines": [
+    {
+     "id": "vue1",
+     "text": "En mil novecientos ochenta y uno lo descolgaron en secreto, y lo metieron en un avión normal.",
+     "keys": [
+      "1981",
+      "descolgaron",
+      "secreto,",
+      "avión"
+     ],
+     "caption": "En 1981 lo descolgaron en secreto, y lo metieron en un avión normal."
+    },
+    {
+     "id": "vue2",
+     "text": "Los pasajeros se enteraron al llegar. Habían cruzado el mar con el cuadro debajo.",
+     "keys": [
+      "pasajeros",
+      "llegar.",
+      "mar",
+      "cuadro",
+      "debajo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "NUEVA YORK",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -74.0,
+      "lat": 40.71,
+      "label": "NUEVA YORK",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SEPTIEMBRE DE 1981",
+      "headline": "En un vuelo normal",
+      "note5": "Fuente: Iberia",
+      "at": {
+       "line": "vue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "bodega",
+     "label": "Septiembre de 1981",
+     "src": "ANIMACIÓN G24",
+     "rotulo": "¿?",
+     "text": "319 pasajeros"
+    },
+    {
+     "scene": "bodega",
+     "label": "Aterriza en Barajas",
+     "src": "ANIMACIÓN G24",
+     "rotulo": "GUERNICA",
+     "text": "10 de septiembre de 1981",
+     "at": {
+      "line": "vue2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    39.4,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Lo has visto en persona? Te leo en comentarios.",
+     "keys": [
+      "visto",
+      "persona?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo has visto?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "¿Lo has visto?",
+     "src": "ANIMACIÓN G24",
+     "who": "pablo_picasso",
+     "titulo": "EL GUERNICA",
+     "filas": [
+      [
+       "Hoy, en Madrid",
+       0.5
+      ],
+      [
+       "Museo Reina Sofía",
+       1.3
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "✈️ Más de 300 personas volaron a Madrid con el Guernica. Y nadie se lo dijo.\n\n• En 1968 el Gobierno de Franco intentó llevarse el cuadro a España. Picasso se negó: solo volvería cuando hubiera democracia\n• El 9 de septiembre de 1981 lo descolgaron del MoMA de Nueva York en secreto\n• Viajó en un vuelo regular de Iberia con 319 pasajeros, y aterrizó en Barajas el 10 de septiembre\n\n¿Lo has visto en persona? 👇\n\nFuentes: Iberia, History.com, Madrid Secreto. Caricaturas y animaciones: G24.\n#guernica #picasso #historiadeespaña #madrid #g24",
+ "cover_text": [
+  "NUEVA YORK – MADRID, 1981",
+  "EL GUERNICA VOLÓ",
+  "Y NADIE LO SABÍA"
+ ],
+ "cover_cast": [
+  {
+   "who": "pablo_picasso",
+   "x": 540,
+   "gest": "ambas"
+  }
+ ]
+}
