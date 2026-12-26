@@ -317,7 +317,7 @@
      "scene": "lista",
      "label": "Lo contó un investigador",
      "src": "ANIMACIÓN G24",
-     "who": "joven_50",
+     "who": "archivero",
      "titulo": "LAS CUENTAS",
      "filas": [
       [
@@ -421,5 +421,6 @@
    "x": 540,
    "gest": "senala"
   }
- ]
+ ],
+ "voz": "lucia"
 }

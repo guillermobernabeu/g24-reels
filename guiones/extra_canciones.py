@@ -6,7 +6,7 @@ sys.path.insert(0, os.getcwd())
 from g24historia import L, at, pin, sc, story, title, who
 
 MAD = [-3.7, 40.4]
-C, J = "censor", "joven_50"
+C, J = "censor", "archivero"
 GUION = {
     "name": "extra_canciones",
     "cover_text": ["LA ESPAÑA DE FRANCO", "4.343 CANCIONES", "PROHIBIDAS EN LA RADIO"],

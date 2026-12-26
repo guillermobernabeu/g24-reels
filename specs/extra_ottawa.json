@@ -1,0 +1,394 @@
+{
+ "name": "extra_ottawa",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -80,
+    45,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Canadá dejó de mandar en una habitación de hospital, para que naciera una princesa.",
+     "keys": [
+      "Canadá",
+      "habitación",
+      "hospital,",
+      "naciera",
+      "princesa."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -75.72,
+      "lat": 45.39,
+      "label": "OTTAWA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "cuna77",
+     "label": "Ottawa, 1943",
+     "src": "ANIMACIÓN G24",
+     "raya": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -80,
+    45,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Los nazis habían invadido Holanda. La heredera, Juliana, se refugió en Canadá, y se quedó embarazada.",
+     "keys": [
+      "nazis",
+      "Holanda.",
+      "Juliana,",
+      "Canadá,",
+      "embarazada."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CANADÁ",
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -75.72,
+      "lat": 45.39,
+      "label": "OTTAWA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 1940",
+      "headline": "Refugiada en Canadá",
+      "note5": "Fuente: The Ottawa Hospital",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Juliana, la heredera",
+     "src": "ANIMACIÓN G24",
+     "who": "juliana",
+     "fondo": "nl"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pro",
+   "cam": [
+    -80,
+    45,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "pro1",
+     "text": "Si el bebé nacía allí, sería canadiense. La querían solo holandesa.",
+     "keys": [
+      "bebé",
+      "canadiense.",
+      "holandesa."
+     ]
+    },
+    {
+     "id": "pro2",
+     "text": "Así que Canadá decretó que la maternidad, por un tiempo, no era suya.",
+     "keys": [
+      "Canadá",
+      "maternidad,",
+      "tiempo,",
+      "no",
+      "suya."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CANADÁ",
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -75.72,
+      "lat": 45.39,
+      "label": "OTTAWA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ENERO DE 1943",
+      "headline": "Un problema de papeles",
+      "note5": "Fuente: CTV News",
+      "at": {
+       "line": "pro1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cuna77",
+     "label": "¿Canadiense u holandesa?",
+     "src": "ANIMACIÓN G24"
+    },
+    {
+     "scene": "cuna77",
+     "label": "La solución",
+     "src": "ANIMACIÓN G24",
+     "raya": 1,
+     "text": "Aquí no manda Canadá",
+     "at": {
+      "line": "pro2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "tul",
+   "cam": [
+    -80,
+    45,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "tul1",
+     "text": "Nació Margriet. Y al acabar la guerra, Holanda dio las gracias con cien mil bulbos de tulipán. Sigue mandando flores cada año.",
+     "keys": [
+      "Margriet.",
+      "gracias",
+      "100.000",
+      "tulipán.",
+      "año."
+     ],
+     "caption": "Nació Margriet. Y al acabar la guerra, Holanda dio las gracias con 100.000 bulbos de tulipán. Sigue mandando flores cada año."
+    }
+   ],
+   "elements": {
+    "pill": "CANADÁ",
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -75.72,
+      "lat": 45.39,
+      "label": "OTTAWA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CADA AÑO",
+      "headline": "Gracias, con flores",
+      "note5": "Fuente: The Ottawa Hospital",
+      "at": {
+       "line": "tul1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cuna77",
+     "label": "La princesa Margriet",
+     "src": "ANIMACIÓN G24",
+     "tulipanes": 1,
+     "text": "100.000 tulipanes"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -80,
+    45,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías esta historia? Te leo en comentarios.",
+     "keys": [
+      "historia?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CANADÁ",
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -75.72,
+      "lat": 45.39,
+      "label": "OTTAWA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cuna77",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24",
+     "tulipanes": 1
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🌷 Canadá dejó de mandar en una habitación de hospital para que naciera una princesa.\n\n• La familia real neerlandesa se refugió en Ottawa durante la ocupación nazi\n• Si la niña nacía en suelo canadiense, tendría también esa nacionalidad\n• Canadá declaró temporalmente la maternidad fuera de su jurisdicción\n• La princesa Margriet nació el 19 de enero de 1943\n• Países Bajos lo agradeció con 100.000 bulbos, y todavía envía tulipanes cada año\n\n¿Conocías esta historia? 👇\n\nFuentes: The Ottawa Hospital, CTV News, National Post. Caricaturas y animaciones: G24.\n#canada #holanda #tulipanes #curiosidades #g24",
+ "cover_text": [
+  "OTTAWA, 1943",
+  "UNA HABITACIÓN",
+  "DEJÓ DE SER CANADÁ"
+ ],
+ "cover_cast": [
+  {
+   "who": "juliana",
+   "x": 540,
+   "gest": "saluda"
+  }
+ ]
+}

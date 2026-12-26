@@ -1,0 +1,392 @@
+{
+ "name": "extra_estatua",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.5,
+    38.5,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "La última estatua de Franco en la calle aguantó hasta dos mil veintiuno.",
+     "keys": [
+      "última",
+      "estatua",
+      "Franco",
+      "2021."
+     ],
+     "caption": "La última estatua de Franco en la calle aguantó hasta 2021."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.94,
+      "lat": 35.29,
+      "label": "MELILLA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "estatua77",
+     "label": "Melilla",
+     "src": "ANIMACIÓN G24",
+     "quita": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.5,
+    38.5,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Estaba en Melilla. Y lo más raro: la pusieron en mil novecientos setenta y ocho, cuando él ya llevaba tres años muerto.",
+     "keys": [
+      "Melilla.",
+      "1978,",
+      "tres",
+      "años",
+      "muerto."
+     ],
+     "caption": "Estaba en Melilla. Y lo más raro: la pusieron en 1978, cuando él ya llevaba tres años muerto."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.94,
+      "lat": 35.29,
+      "label": "MELILLA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MELILLA, 1978",
+      "headline": "La pusieron después",
+      "note5": "Fuente: 3Cat",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "estatua77",
+     "label": "Junto a la muralla",
+     "src": "ANIMACIÓN G24",
+     "text": "Puesta en 1978"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "vot",
+   "cam": [
+    -3.5,
+    38.5,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "vot1",
+     "text": "Un lunes votaron quitarla. Catorce a favor, diez abstenciones, y uno en contra.",
+     "keys": [
+      "votaron",
+      "14",
+      "diez",
+      "uno"
+     ],
+     "caption": "Un lunes votaron quitarla. 14 a favor, diez abstenciones, y uno en contra."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.94,
+      "lat": 35.29,
+      "label": "MELILLA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "22 DE FEBRERO DE 2021",
+      "headline": "Catorce a favor",
+      "note5": "Fuente: 3Cat",
+      "at": {
+       "line": "vot1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "La votación",
+     "src": "ANIMACIÓN G24",
+     "who": "archivero",
+     "titulo": "EL PLENO",
+     "filas": [
+      [
+       "14 a favor",
+       0.3
+      ],
+      [
+       "10 abstenciones",
+       1.1
+      ],
+      [
+       "1 en contra",
+       1.9
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "gru",
+   "cam": [
+    -3.5,
+    38.5,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "gru1",
+     "text": "Al día siguiente llegó la grúa, sin avisar. Era veintitrés de febrero, el aniversario del golpe de Tejero.",
+     "keys": [
+      "grúa,",
+      "avisar.",
+      "23",
+      "febrero,",
+      "golpe",
+      "Tejero."
+     ],
+     "caption": "Al día siguiente llegó la grúa, sin avisar. Era 23 de febrero, el aniversario del golpe de Tejero."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.94,
+      "lat": 35.29,
+      "label": "MELILLA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "23 DE FEBRERO DE 2021",
+      "headline": "Llega la grúa",
+      "note5": "Fuente: Reuters",
+      "at": {
+       "line": "gru1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "estatua77",
+     "label": "23 de febrero de 2021",
+     "src": "ANIMACIÓN G24",
+     "quita": 1,
+     "text": "Al almacén"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.5,
+    38.5,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú la llevarías a un museo, o la dejarías en el almacén? Te leo en comentarios.",
+     "keys": [
+      "museo,",
+      "almacén?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.94,
+      "lat": 35.29,
+      "label": "MELILLA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Museo o almacén?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "estatua77",
+     "label": "¿Museo o almacén?",
+     "src": "ANIMACIÓN G24",
+     "quita": 1
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🗿 La última estatua de Franco en la calle aguantó hasta 2021.\n\n• Estaba en Melilla, junto a la muralla\n• Se puso en 1978, tres años después de su muerte\n• Lo mostraba como comandante de la Legión en la guerra del Rif\n• El 22 de febrero de 2021 el pleno votó quitarla: 14 a favor, 10 abstenciones y 1 en contra\n• La grúa llegó al día siguiente, aniversario del 23F\n• Se guardó en un almacén municipal\n\n¿Museo o almacén? 👇\n\nFuentes: 3Cat, Reuters. Caricaturas y animaciones: G24.\n#melilla #franco #memoria #historiadeespaña #g24",
+ "cover_text": [
+  "MELILLA, 2021",
+  "LA ÚLTIMA ESTATUA",
+  "DE FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

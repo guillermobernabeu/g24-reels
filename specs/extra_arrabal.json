@@ -1,0 +1,409 @@
+{
+ "name": "extra_arrabal",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3,
+    39.5,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "A este escritor lo metieron en la cárcel por lo que puso al firmar un libro.",
+     "keys": [
+      "escritor",
+      "cárcel",
+      "firmar",
+      "libro."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.73,
+      "lat": 37.65,
+      "label": "LA MANGA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "firma77",
+     "label": "Verano de 1967",
+     "src": "ANIMACIÓN G24",
+     "tacha": 2.4
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3,
+    39.5,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Era Fernando Arrabal. Vivía en París y volvió de visita a España.",
+     "keys": [
+      "Fernando",
+      "Arrabal.",
+      "París",
+      "España."
+     ]
+    },
+    {
+     "id": "que2",
+     "text": "Un lector le pidió una firma, y él escribió una burrada contra Dios y la patria.",
+     "keys": [
+      "firma,",
+      "burrada",
+      "Dios",
+      "patria."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.73,
+      "lat": 37.65,
+      "label": "LA MANGA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "FERNANDO ARRABAL",
+      "headline": "De visita en España",
+      "note5": "Fuente: Out of the Wings",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Fernando Arrabal",
+     "src": "ANIMACIÓN G24",
+     "who": "fernando_arrabal",
+     "fondo": "liso"
+    },
+    {
+     "scene": "firma77",
+     "label": "La dedicatoria",
+     "src": "ANIMACIÓN G24",
+     "tacha": 2.2,
+     "text": "Blasfemia, dijeron",
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "det",
+   "cam": [
+    -3,
+    39.5,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "det1",
+     "text": "Media docena de policías lo sacó de su hotel, a la una de la madrugada.",
+     "keys": [
+      "policías",
+      "hotel,",
+      "una",
+      "madrugada."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.73,
+      "lat": 37.65,
+      "label": "LA MANGA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "21 DE JULIO DE 1967",
+      "headline": "De madrugada",
+      "note5": "Fuente: Lecturalia",
+      "at": {
+       "line": "det1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "La una de la madrugada",
+     "src": "ANIMACIÓN G24",
+     "a": "guardia_civil",
+     "b": "fernando_arrabal",
+     "na": "Policía",
+     "nb": "Arrabal"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "apo",
+   "cam": [
+    -3,
+    39.5,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "apo1",
+     "text": "El lío dio la vuelta al mundo. Escritores famosos pidieron que lo soltaran, y al final salió libre.",
+     "keys": [
+      "mundo.",
+      "Escritores",
+      "famosos",
+      "soltaran,",
+      "libre."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.74,
+      "lat": 40.38,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL JUICIO",
+      "headline": "El mundo escribe",
+      "note5": "Fuente: Lecturalia",
+      "at": {
+       "line": "apo1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Cartas desde fuera",
+     "src": "ANIMACIÓN G24",
+     "who": "fernando_arrabal",
+     "titulo": "LE APOYAN",
+     "filas": [
+      [
+       "Samuel Beckett",
+       0.4
+      ],
+      [
+       "Arthur Miller",
+       1.2
+      ],
+      [
+       "Octavio Paz",
+       2.0
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3,
+    39.5,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías esta historia? Te leo en comentarios.",
+     "keys": [
+      "historia?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.74,
+      "lat": 40.38,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "firma77",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24",
+     "tacha": 1.6
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🖊️ A este escritor lo metieron en la cárcel por lo que puso al firmar un libro.\n\n• Fernando Arrabal, dramaturgo, vivía en París y visitó España en el verano de 1967\n• Una dedicatoria se consideró blasfema e insultante para la patria\n• Lo detuvieron el 21 de julio, de madrugada, en un hotel de La Manga\n• Beckett, Arthur Miller, Octavio Paz o Cela salieron en su defensa\n• Acabó en libertad\n\n¿Conocías esta historia? 👇\n\nFuentes: Lecturalia, Out of the Wings, Artcena. Caricaturas y animaciones: G24.\n#arrabal #censura #franco #historiadeespaña #g24",
+ "cover_text": [
+  "ESPAÑA, 1967",
+  "A LA CÁRCEL",
+  "POR UNA DEDICATORIA"
+ ],
+ "cover_cast": [
+  {
+   "who": "fernando_arrabal",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}
