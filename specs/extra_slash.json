@@ -1,0 +1,429 @@
+{
+ "name": "extra_slash",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -100,
+    47,
+    760
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Esta raya en el bosque no es una carretera. Es una frontera.",
+     "keys": [
+      "raya",
+      "bosque",
+      "carretera.",
+      "frontera."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -104.0,
+      "lat": 49.0,
+      "label": "LA RAYA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "slash64",
+     "label": "Desde el aire",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -100,
+    47,
+    800
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Separa Canadá de Estados Unidos. Cortan los árboles, seis metros de ancho, para que se vea.",
+     "keys": [
+      "Canadá",
+      "Estados",
+      "Unidos.",
+      "árboles,",
+      "seis",
+      "metros"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "NORTEAMÉRICA",
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -104.0,
+      "lat": 49.0,
+      "label": "LA RAYA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LLAMADA «EL TAJO»",
+      "headline": "Una raya de seis metros",
+      "note5": "Fuente: Atlas Obscura",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "slash64",
+     "label": "Seis metros de ancho",
+     "src": "ANIMACIÓN G24",
+     "text": "Seis metros sin un árbol"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "lar",
+   "cam": [
+    -100,
+    47,
+    800
+   ],
+   "lines": [
+    {
+     "id": "lar1",
+     "text": "Mide más de dos mil kilómetros. Y hay ocho mil mojones puestos a mano.",
+     "keys": [
+      "2.000",
+      "kilómetros.",
+      "8.000",
+      "mojones"
+     ],
+     "caption": "Mide más de 2.000 kilómetros. Y hay 8.000 mojones puestos a mano."
+    }
+   ],
+   "elements": {
+    "pill": "NORTEAMÉRICA",
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -104.0,
+      "lat": 49.0,
+      "label": "LA RAYA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HAY QUE PODARLA",
+      "headline": "Más de 2.000 km",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "lar1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "El tajo",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "LA RAYA",
+     "filas": [
+      [
+       "Más de 2.000 km",
+       0.5
+      ],
+      [
+       "8.000 mojones",
+       2.6
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "zig",
+   "cam": [
+    -100,
+    47,
+    800
+   ],
+   "lines": [
+    {
+     "id": "zig1",
+     "text": "Tenía que ser una línea recta. Pero la midieron en el siglo diecinueve, sin satélites.",
+     "keys": [
+      "recta.",
+      "siglo",
+      "XIX,",
+      "satélites."
+     ],
+     "caption": "Tenía que ser una línea recta. Pero la midieron en el siglo XIX, sin satélites."
+    },
+    {
+     "id": "zig2",
+     "text": "Así que va en zigzag. Se desvía unos noventa metros de media.",
+     "keys": [
+      "zigzag.",
+      "90",
+      "metros"
+     ],
+     "caption": "Así que va en zigzag. Se desvía unos 90 metros de media."
+    }
+   ],
+   "elements": {
+    "pill": "NORTEAMÉRICA",
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -104.0,
+      "lat": 49.0,
+      "label": "LA RAYA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL PARALELO 49",
+      "headline": "Recta, pero torcida",
+      "note5": "Fuente: Atlas Obscura",
+      "at": {
+       "line": "zig1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "slash64",
+     "label": "¿Recta? No del todo",
+     "src": "ANIMACIÓN G24",
+     "zig": 1,
+     "text": "Unos 90 metros de error"
+    },
+    {
+     "scene": "slash64",
+     "label": "Vista de cerca",
+     "src": "ANIMACIÓN G24",
+     "zig": 1,
+     "at": {
+      "line": "zig2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -100,
+    47,
+    760
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te harías la foto con un pie en cada país? Te leo en comentarios.",
+     "keys": [
+      "foto",
+      "pie",
+      "país?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "NORTEAMÉRICA",
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -104.0,
+      "lat": 49.0,
+      "label": "LA RAYA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Un pie en cada lado?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "slash64",
+     "label": "¿Un pie en cada país?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🌲 Esta raya en el bosque no es una carretera. Es una frontera.\n\n• Canadá y Estados Unidos talan una franja de unos seis metros de ancho para que se vea la frontera\n• En total, la franja suma más de 2.000 kilómetros, y hay más de 8.000 mojones\n• Debía seguir en línea recta el paralelo 49, pero se midió en el siglo XIX. Se desvía unos 90 metros de media\n\n¿Te harías la foto? 👇\n\nFuentes: Atlas Obscura, Xataka, Wikipedia. Animaciones: G24.\n#canada #estadosunidos #fronteras #mapas #g24",
+ "cover_text": [
+  "CANADÁ – ESTADOS UNIDOS",
+  "CORTAN ÁRBOLES",
+  "PARA MARCAR LA FRONTERA"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

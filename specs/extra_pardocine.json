@@ -1,0 +1,348 @@
+{
+ "name": "extra_pardocine",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Franco censuraba el cine. Pero en casa tenía el suyo, y vio dos mil películas.",
+     "keys": [
+      "censuraba",
+      "cine.",
+      "casa",
+      "2.000",
+      "películas."
+     ],
+     "caption": "Franco censuraba el cine. Pero en casa tenía el suyo, y vio 2.000 películas."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.78,
+      "lat": 40.52,
+      "label": "EL PARDO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "sala64",
+     "label": "El Pardo",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Era en el palacio de El Pardo, dos tardes por semana, durante casi treinta años.",
+     "keys": [
+      "Pardo,",
+      "dos",
+      "tardes",
+      "treinta",
+      "años."
+     ]
+    },
+    {
+     "id": "que2",
+     "text": "Hasta imprimían un programa para cada sesión. Aún se guardan más de dos mil.",
+     "keys": [
+      "programa",
+      "sesión.",
+      "2.000."
+     ],
+     "caption": "Hasta imprimían un programa para cada sesión. Aún se guardan más de 2.000."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.78,
+      "lat": 40.52,
+      "label": "EL PARDO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DE 1946 A 1975",
+      "headline": "El cine de El Pardo",
+      "note5": "Fuente: Filmhistoria (UB)",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "sala64",
+     "label": "Dos tardes por semana",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "text": "De 1946 a 1975"
+    },
+    {
+     "scene": "pergamino",
+     "label": "El programa de mano",
+     "src": "ANIMACIÓN G24",
+     "titulo": "PROGRAMA DE HOY",
+     "sub": "Palacio de El Pardo",
+     "flags": [
+      "es"
+     ],
+     "sello": "N.º 2.037",
+     "sello_t": 1.2,
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cua",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "cua1",
+     "text": "Le gustaba el cine americano. Vio casi todas las de James Bond de entonces.",
+     "keys": [
+      "americano.",
+      "James",
+      "Bond"
+     ]
+    },
+    {
+     "id": "cua2",
+     "text": "Y vio películas que el resto de españoles no podía ver.",
+     "keys": [
+      "películas",
+      "resto",
+      "españoles",
+      "no"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.78,
+      "lat": 40.52,
+      "label": "EL PARDO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SUS GUSTOS",
+      "headline": "Franco veía a James Bond",
+      "note5": "Fuente: decine21",
+      "at": {
+       "line": "cua1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "Sus favoritas",
+     "src": "ANIMACIÓN G24",
+     "titulo": "JAMES BOND",
+     "sub": "Y mucho Hollywood"
+    },
+    {
+     "scene": "duo",
+     "label": "Una para cada uno",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_mayor",
+     "b": "censor",
+     "na": "Franco",
+     "nb": "Censor",
+     "at": {
+      "line": "cua2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Qué película le habrías puesto tú? Te leo en comentarios.",
+     "keys": [
+      "película",
+      "tú?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.78,
+      "lat": 40.52,
+      "label": "EL PARDO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Cuál le pondrías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "sala64",
+     "label": "Fin de la sesión",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🍿 Franco censuraba el cine. Pero en casa tenía el suyo, y vio 2.000 películas.\n\n• Entre 1946 y 1975 hubo sesiones privadas en el palacio de El Pardo, dos tardes por semana\n• Se imprimía un programa de mano para cada una. Se conservan 2.037\n• Le gustaba el cine de Hollywood, y vio la mayoría de las de James Bond\n• Entre ellas hubo títulos que el público español no pudo ver\n\n¿Cuál le habrías puesto? 👇\n\nFuentes: Filmhistoria (Universidad de Barcelona), eldiario.es, y el libro «Las películas que vio Franco», de Caparrós y Crusells. Caricaturas y animaciones: G24.\n#franco #cine #jamesbond #historiadeespaña #g24",
+ "cover_text": [
+  "PALACIO DE EL PARDO",
+  "2.000 PELÍCULAS",
+  "SOLO PARA FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_mayor",
+   "x": 540,
+   "gest": "saluda"
+  }
+ ]
+}

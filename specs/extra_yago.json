@@ -1,0 +1,437 @@
+{
+ "name": "extra_yago",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -4.5,
+    41,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En plena dictadura, un cine puso una película sin censurar. Por error.",
+     "keys": [
+      "dictadura,",
+      "cine",
+      "censurar.",
+      "error."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.54,
+      "lat": 42.88,
+      "label": "SANTIAGO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "Cine Yago, Santiago",
+     "src": "ANIMACIÓN G24",
+     "titulo": "SIN CENSURA",
+     "sub": "Enero de 1973"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -4.5,
+    41,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Pasó en Santiago de Compostela, en mil novecientos setenta y tres. La película era Las melancólicas.",
+     "keys": [
+      "Santiago",
+      "1973.",
+      "melancólicas."
+     ],
+     "caption": "Pasó en Santiago de Compostela, en 1973. La película era Las melancólicas."
+    },
+    {
+     "id": "que2",
+     "text": "Había dos versiones: una para España, y otra más atrevida para el extranjero.",
+     "keys": [
+      "dos",
+      "España,",
+      "atrevida",
+      "extranjero."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.54,
+      "lat": 42.88,
+      "label": "SANTIAGO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ENERO DE 1973",
+      "headline": "Un error en el cine Yago",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "«Las melancólicas»",
+     "src": "ANIMACIÓN G24",
+     "titulo": "LAS MELANCÓLICAS",
+     "sub": "Versión para el extranjero"
+    },
+    {
+     "scene": "lista",
+     "label": "Dos versiones",
+     "src": "ANIMACIÓN G24",
+     "who": "censor",
+     "titulo": "LA PELÍCULA",
+     "filas": [
+      [
+       "España: con ropa",
+       0.5
+      ],
+      [
+       "Fuera: sin ropa",
+       2.0
+      ]
+     ],
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "err",
+   "cam": [
+    -38,
+    4,
+    760
+   ],
+   "lines": [
+    {
+     "id": "err1",
+     "text": "Se cree que el rollo iba a Santiago de Chile. Y acabó en Santiago de Galicia.",
+     "keys": [
+      "rollo",
+      "Santiago",
+      "Chile.",
+      "Galicia."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA Y CHILE",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "CL",
+      "flag": "cl",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.54,
+      "lat": 42.88,
+      "label": "SANTIAGO",
+      "at": 0.1
+     },
+     {
+      "lon": -70.65,
+      "lat": -33.45,
+      "label": "SANTIAGO DE CHILE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "¿ERROR DE ENVÍO?",
+      "headline": "Santiago equivocado",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "err1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "rollo64",
+     "label": "El rollo equivocado",
+     "src": "ANIMACIÓN G24",
+     "para": "SANTIAGO DE CHILE",
+     "malo": "SANTIAGO (GALICIA)",
+     "cambia": 2.6
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -4.5,
+    41,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "El público se quedó mudo. Pero se corrió la voz, y el cine se llenó.",
+     "keys": [
+      "mudo.",
+      "voz,",
+      "llenó."
+     ]
+    },
+    {
+     "id": "fin2",
+     "text": "Al final la retiraron, y hubo multas. No volvió a los cines hasta morir Franco.",
+     "keys": [
+      "retiraron,",
+      "multas.",
+      "Franco."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.54,
+      "lat": 42.88,
+      "label": "SANTIAGO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "COLAS EN EL CINE",
+      "headline": "Se corrió la voz",
+      "note5": "Fuente: Hispanic Studies Review",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "Silencio en la sala",
+     "src": "ANIMACIÓN G24",
+     "titulo": "...",
+     "sub": "Nadie dijo nada",
+     "text": "Pero se corrió la voz"
+    },
+    {
+     "scene": "atril",
+     "label": "Llega la censura",
+     "src": "ANIMACIÓN G24",
+     "who": "censor",
+     "fondo": "liso",
+     "at": {
+      "line": "fin2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú te habrías ido de la sala, o te quedas? Te leo en comentarios.",
+     "keys": [
+      "ido",
+      "quedas?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.54,
+      "lat": 42.88,
+      "label": "SANTIAGO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te vas o te quedas?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "¿Tú qué harías?",
+     "src": "ANIMACIÓN G24",
+     "titulo": "CONTINUARÁ",
+     "sub": "Cine Yago"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎞️ En plena dictadura, un cine puso una película sin censurar. Por error.\n\n• En enero de 1973, el cine Yago de Santiago de Compostela proyectó «Las melancólicas» en la versión preparada para el extranjero\n• Se cree que aquel rollo debía ir a Santiago de Chile\n• Se corrió la voz y fue mucha más gente de la habitual\n• Las autoridades la retiraron y hubo sanciones. Se reestrenó en 1979\n\n¿Tú te habrías quedado? 👇\n\nFuentes: Público, Hispanic Studies Review (J. E. Villalobos Graillet). Caricaturas y animaciones: G24.\n#cine #censura #santiagodecompostela #historiadeespaña #g24",
+ "cover_text": [
+  "SANTIAGO, 1973",
+  "LA PELÍCULA PROHIBIDA",
+  "QUE SE COLÓ EN EL CINE"
+ ],
+ "cover_cast": [
+  {
+   "who": "censor",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}
