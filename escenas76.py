@@ -30,7 +30,7 @@ def _catedral(w, h):
 def palio76(it, t, w, h):
     im = _catedral(w, h).copy(); d = ImageDraw.Draw(im); b = int(5 * abs(math.sin(t * 3))); x0, x1, y = w // 2 - 172, w // 2 + 172, 118 + b
     for x in (x0 + 34, x1 - 34): d.rectangle((x - 5, y + 20, x + 5, 420), fill=(214, 172, 84), outline=INK, width=3)
-    mu.draw(im, it.get("who", "franco_1940"), w // 2, h + 34 - b, h * .74, t, gest="saluda", talk=False, seed=1); d = ImageDraw.Draw(im)
+    mu.draw(im, it.get("who", "franco_1940"), w // 2, h + 34 - b, h * .74, t, gest="quieto", talk=False, seed=1); d = ImageDraw.Draw(im)
     for x in (x0, x1): d.rectangle((x - 6, y + 20, x + 6, h), fill=(232, 192, 100), outline=INK, width=3)
     d.polygon([(x0 - 14, y), (x0 + 30, y - 38), (x1 - 30, y - 38), (x1 + 14, y)], fill=(250, 240, 214), outline=INK); d.rectangle((x0 - 16, y, x1 + 16, y + 40), fill=(248, 232, 190), outline=INK, width=6)
     for i in range(13): a = x0 - 12 + i * 29; d.pieslice((a, y + 24, a + 26, y + 56), 0, 180, fill=(226, 184, 92), outline=INK, width=3)
