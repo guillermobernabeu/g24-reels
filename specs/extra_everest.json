@@ -1,0 +1,415 @@
+{
+ "name": "extra_everest",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    87,
+    28,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Durante años, el Everest medía una cosa en Nepal, y otra en China.",
+     "keys": [
+      "Everest",
+      "Nepal,",
+      "China."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "NP",
+      "flag": "np",
+      "at": 0.5
+     },
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 86.92,
+      "lat": 27.99,
+      "label": "EVEREST",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "everest83",
+     "label": "La montaña más alta",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    87,
+    28,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "La montaña está justo en la frontera. Nepal contaba la nieve de arriba. China decía que no, que solo la roca.",
+     "keys": [
+      "frontera.",
+      "Nepal",
+      "nieve",
+      "China",
+      "roca."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "NEPAL",
+    "countries": [
+     {
+      "code": "NP",
+      "flag": "np",
+      "at": 0.5
+     },
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 86.92,
+      "lat": 27.99,
+      "label": "EVEREST",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EN LA FRONTERA",
+      "headline": "¿Se cuenta la nieve?",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "everest83",
+     "label": "¿Hasta dónde se mide?",
+     "src": "ANIMACIÓN G24",
+     "nieve": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pel",
+   "cam": [
+    87,
+    28,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "pel1",
+     "text": "Para China, ocho mil ochocientos cuarenta y cuatro metros.",
+     "keys": [
+      "China,",
+      "8.844",
+      "metros."
+     ],
+     "caption": "Para China, 8.844 metros."
+    },
+    {
+     "id": "pel2",
+     "text": "Para Nepal, cuatro metros más.",
+     "keys": [
+      "Nepal,",
+      "cuatro",
+      "más."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CHINA",
+    "countries": [
+     {
+      "code": "NP",
+      "flag": "np",
+      "at": 0.5
+     },
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 86.92,
+      "lat": 27.99,
+      "label": "EVEREST",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DOS MEDIDAS",
+      "headline": "Cuatro metros de pelea",
+      "note5": "Fuente: La Nación",
+      "at": {
+       "line": "pel1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "everest83",
+     "label": "Según China",
+     "src": "ANIMACIÓN G24",
+     "cifra": "8.844 m"
+    },
+    {
+     "scene": "everest83",
+     "label": "Según Nepal",
+     "src": "ANIMACIÓN G24",
+     "cifra": "8.848 m",
+     "at": {
+      "line": "pel2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    87,
+    28,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "En dos mil veinte dieron los dos la misma cifra. Con la nieve, y ochenta y seis centímetros más.",
+     "keys": [
+      "2020",
+      "misma",
+      "cifra.",
+      "nieve,",
+      "86"
+     ],
+     "caption": "En 2020 dieron los dos la misma cifra. Con la nieve, y 86 centímetros más."
+    }
+   ],
+   "elements": {
+    "pill": "NEPAL",
+    "countries": [
+     {
+      "code": "NP",
+      "flag": "np",
+      "at": 0.5
+     },
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 86.92,
+      "lat": 27.99,
+      "label": "EVEREST",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DICIEMBRE DE 2020",
+      "headline": "Por fin, la misma cifra",
+      "note5": "Fuentes: Público · Lonely Planet",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "everest83",
+     "label": "8 de diciembre de 2020",
+     "src": "ANIMACIÓN G24",
+     "cifra": "8.848,86 m",
+     "text": "Con la nieve"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    87,
+    28,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú contarías la nieve? Te leo en comentarios.",
+     "keys": [
+      "contarías",
+      "nieve?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "NEPAL",
+    "countries": [
+     {
+      "code": "NP",
+      "flag": "np",
+      "at": 0.5
+     },
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 86.92,
+      "lat": 27.99,
+      "label": "EVEREST",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La contarías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "everest83",
+     "label": "¿Tú contarías la nieve?",
+     "src": "ANIMACIÓN G24",
+     "nieve": 1
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏔️ Durante años, el Everest medía una cosa en Nepal, y otra en China.\n\n• La montaña está en la frontera entre los dos países\n• China contaba solo la roca: 8.844 metros\n• Nepal contaba también la nieve: 8.848\n• En diciembre de 2020 anunciaron juntos la misma cifra: 8.848,86 metros, con la nieve\n\n¿Tú contarías la nieve? 👇\n\nFuentes: Público, La Nación, Lonely Planet. Caricaturas y animaciones: G24.\n#everest #nepal #china #curiosidades #g24",
+ "cover_text": [
+  "CHINA Y NEPAL",
+  "¿CUÁNTO MIDE",
+  "EL EVEREST?"
+ ],
+ "cover_cast": [
+  {
+   "who": "oceanografo_mx",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

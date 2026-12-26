@@ -1,0 +1,395 @@
+{
+ "name": "extra_doblaje",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "¿Por qué en España vemos las películas dobladas? Franco lo hizo obligatorio.",
+     "keys": [
+      "España",
+      "dobladas?",
+      "Franco",
+      "obligatorio."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "pantalla83",
+     "label": "En inglés, no",
+     "src": "ANIMACIÓN G24",
+     "who": "ava_gardner",
+     "es": 2.4
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ley",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "ley1",
+     "text": "Fue en mil novecientos cuarenta y uno. Si una película venía de fuera, tenía que hablar en español. Hasta los carteles.",
+     "keys": [
+      "1941.",
+      "película",
+      "español.",
+      "carteles."
+     ],
+     "caption": "Fue en 1941. Si una película venía de fuera, tenía que hablar en español. Hasta los carteles."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ABRIL DE 1941",
+      "headline": "Todo en español",
+      "note5": "Fuente: Univ. de Valladolid",
+      "at": {
+       "line": "ley1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "23 de abril de 1941",
+     "src": "ANIMACIÓN G24",
+     "titulo": "TODO EN ESPAÑOL",
+     "sub": "Orden sobre el cine",
+     "flags": [
+      "es"
+     ],
+     "sello": "OBLIGATORIO",
+     "sello_t": 2.2
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "por",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "por1",
+     "text": "El doblaje ya existía. Pero así protegían el idioma, cobraban, y podían cambiar lo que decía el actor.",
+     "keys": [
+      "existía.",
+      "idioma,",
+      "cobraban,",
+      "cambiar",
+      "actor."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "¿POR QUÉ?",
+      "headline": "Ventajas para el censor",
+      "note5": "Fuentes: Hispania, CSIC · Espinof",
+      "at": {
+       "line": "por1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Para qué les servía",
+     "src": "ANIMACIÓN G24",
+     "who": "censor",
+     "titulo": "VENTAJAS",
+     "filas": [
+      [
+       "Proteger el idioma",
+       0.3
+      ],
+      [
+       "Cobrar licencias",
+       1.1
+      ],
+      [
+       "Cambiar diálogos",
+       1.9
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "La obligación duró pocos años. Pero el público ya se había acostumbrado, y ahí seguimos.",
+     "keys": [
+      "pocos",
+      "años.",
+      "acostumbrado,",
+      "seguimos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HASTA HOY",
+      "headline": "Y nos acostumbramos",
+      "note5": "Fuente: Hispania, CSIC",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pantalla83",
+     "label": "La costumbre se quedó",
+     "src": "ANIMACIÓN G24",
+     "who": "ava_gardner",
+     "es": 0.6,
+     "text": "Y nos acostumbramos"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú las ves dobladas, o en versión original? Te leo en comentarios.",
+     "keys": [
+      "dobladas,",
+      "original?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Doblada o en versión original?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "pantalla83",
+     "label": "¿Doblada o en versión original?",
+     "src": "ANIMACIÓN G24",
+     "who": "ava_gardner"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎬 ¿Por qué en España vemos las películas dobladas? Franco lo hizo obligatorio.\n\n• Una orden del 23 de abril de 1941 obligó a doblar al castellano todo el cine extranjero\n• El doblaje ya existía antes de la guerra\n• Servía para proteger el idioma, para recaudar y para la censura\n• La obligación duró pocos años, pero la costumbre se quedó\n\n¿Doblada o en versión original? 👇\n\nFuentes: Universidad de Valladolid, Hispania (CSIC), Espinof. Caricaturas y animaciones: G24.\n#cine #doblaje #historiadeespaña #franco #g24",
+ "cover_text": [
+  "ESPAÑA, 1941",
+  "PROHIBIDO",
+  "OÍR CINE EN INGLÉS"
+ ],
+ "cover_cast": [
+  {
+   "who": "censor",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

@@ -28,7 +28,8 @@ _flags = {}
 
 def flag(code):
     if code not in _flags:
-        _flags[code] = Image.open(A(f"flag_{code}.png")).convert("RGB")
+        f = Image.open(A(f"flag_{code}.png")).convert("RGBA")          # Nepal no es rectangular: el hueco va en blanco
+        _flags[code] = Image.alpha_composite(Image.new("RGBA", f.size, "white"), f).convert("RGB")
     return _flags[code]
 
 

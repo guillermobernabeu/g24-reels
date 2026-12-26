@@ -1,0 +1,409 @@
+{
+ "name": "extra_hyder",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -122,
+    52,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este pueblo es de Estados Unidos. Pero para llegar en coche tienes que pasar por Canadá.",
+     "keys": [
+      "Estados",
+      "Unidos.",
+      "coche",
+      "Canadá."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -130.03,
+      "lat": 55.92,
+      "label": "HYDER",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "hyder83",
+     "label": "Una calle, dos países",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -122,
+    52,
+    1200
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Se llama Hyder, y está en la punta de Alaska. Son cuarenta y ocho vecinos.",
+     "keys": [
+      "Hyder,",
+      "Alaska.",
+      "48",
+      "vecinos."
+     ],
+     "caption": "Se llama Hyder, y está en la punta de Alaska. Son 48 vecinos."
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -130.03,
+      "lat": 55.92,
+      "label": "HYDER",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CENSO DE 2020",
+      "headline": "Cuarenta y ocho vecinos",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "hyder83",
+     "label": "Hyder",
+     "src": "ANIMACIÓN G24",
+     "text": "48 vecinos"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rar",
+   "cam": [
+    -122,
+    52,
+    1200
+   ],
+   "lines": [
+    {
+     "id": "rar1",
+     "text": "La única carretera va a Canadá. Usan el teléfono de Canadá, y hasta la hora de Canadá.",
+     "keys": [
+      "carretera",
+      "teléfono",
+      "hora",
+      "Canadá."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CANADÁ",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -130.03,
+      "lat": 55.92,
+      "label": "HYDER",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DÍA A DÍA",
+      "headline": "Casi canadienses",
+      "note5": "Fuentes: Wikipedia · Atlas Obscura",
+      "at": {
+       "line": "rar1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Más canadienses que nadie",
+     "src": "ANIMACIÓN G24",
+     "who": "granjero_au",
+     "titulo": "DE CANADÁ",
+     "filas": [
+      [
+       "El teléfono",
+       0.3
+      ],
+      [
+       "La hora",
+       1.0
+      ],
+      [
+       "La única carretera",
+       1.7
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "adu",
+   "cam": [
+    -122,
+    52,
+    1200
+   ],
+   "lines": [
+    {
+     "id": "adu1",
+     "text": "Y lo mejor: al entrar no hay ni un policía. Pero para salir, sí te piden los papeles. Los canadienses.",
+     "keys": [
+      "entrar",
+      "policía.",
+      "salir,",
+      "papeles.",
+      "canadienses."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CANADÁ",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -130.03,
+      "lat": 55.92,
+      "label": "HYDER",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA ADUANA",
+      "headline": "Entras gratis, sales con papeles",
+      "note5": "Fuente: Atlas Obscura",
+      "at": {
+       "line": "adu1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "hyder83",
+     "label": "Entrar, sin control",
+     "src": "ANIMACIÓN G24",
+     "text": "La aduana, solo al salir"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -122,
+    52,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Vivirías en un sitio así? Te leo en comentarios.",
+     "keys": [
+      "Vivirías",
+      "así?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -130.03,
+      "lat": 55.92,
+      "label": "HYDER",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Vivirías allí?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "hyder83",
+     "label": "¿Te irías a vivir?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏔️ Este pueblo es de Estados Unidos. Pero para llegar en coche tienes que pasar por Canadá.\n\n• Se llama Hyder, está en Alaska y tenía 48 vecinos en el censo de 2020\n• Su única carretera lleva a Stewart, en Canadá\n• Usan prefijo de teléfono canadiense y la hora del lado canadiense\n• Al entrar no hay control de fronteras, pero al volver pasas la aduana de Canadá\n\n¿Vivirías en un sitio así? 👇\n\nFuentes: Atlas Obscura, Yahoo News, Wikipedia. Caricaturas y animaciones: G24.\n#alaska #canada #fronteras #curiosidades #g24",
+ "cover_text": [
+  "HYDER, ALASKA",
+  "EL PUEBLO AMERICANO",
+  "QUE VIVE EN CANADÁ"
+ ],
+ "cover_cast": [
+  {
+   "who": "granjero_au",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}
