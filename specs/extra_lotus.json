@@ -1,0 +1,404 @@
+{
+ "name": "extra_lotus",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    111,
+    25,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Entras en este puente conduciendo por la izquierda. Y sales por la derecha.",
+     "keys": [
+      "puente",
+      "izquierda.",
+      "derecha."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 113.55,
+      "lat": 22.14,
+      "label": "MACAO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "nudo84",
+     "label": "El puente del Loto",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    111,
+    25,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Une Macao con el resto de China. Es el mismo país, pero no conducen por el mismo lado.",
+     "keys": [
+      "Macao",
+      "China.",
+      "mismo",
+      "lado."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CHINA",
+    "countries": [
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 113.55,
+      "lat": 22.14,
+      "label": "MACAO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MACAO",
+      "headline": "Un país, dos lados",
+      "note5": "Fuente: Now I Know",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "nudo84",
+     "label": "Entre Macao y China",
+     "src": "ANIMACIÓN G24",
+     "text": "Los carriles se cruzan"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "por",
+   "cam": [
+    111,
+    25,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "por1",
+     "text": "Macao fue de Portugal hasta mil novecientos noventa y nueve, y se quedó con la izquierda.",
+     "keys": [
+      "Portugal",
+      "1999,",
+      "izquierda."
+     ],
+     "caption": "Macao fue de Portugal hasta 1999, y se quedó con la izquierda."
+    },
+    {
+     "id": "por2",
+     "text": "El resto de China va por la derecha desde mil novecientos cuarenta y seis.",
+     "keys": [
+      "China",
+      "derecha",
+      "1946."
+     ],
+     "caption": "El resto de China va por la derecha desde 1946."
+    }
+   ],
+   "elements": {
+    "pill": "CHINA",
+    "countries": [
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 113.55,
+      "lat": 22.14,
+      "label": "MACAO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HASTA 1999",
+      "headline": "Culpa de los portugueses",
+      "note5": "Fuente: Now I Know",
+      "at": {
+       "line": "por1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Macao vuelve a China",
+     "src": "ANIMACIÓN G24",
+     "titulo": "AÑO 1999",
+     "sub": "De Portugal a China",
+     "flags": [
+      "pt",
+      "cn"
+     ],
+     "sello": "DEVUELTA",
+     "sello_t": 2.2
+    },
+    {
+     "scene": "lista",
+     "label": "Cada uno por su lado",
+     "src": "ANIMACIÓN G24",
+     "who": "burgues",
+     "titulo": "CONDUCEN",
+     "filas": [
+      [
+       "Macao: izquierda",
+       0.2
+      ],
+      [
+       "China: derecha",
+       0.9
+      ]
+     ],
+     "at": {
+      "line": "por2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "sol",
+   "cam": [
+    111,
+    25,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "sol1",
+     "text": "La solución es un lazo de carretera. Un carril pasa por debajo del otro, y cambias de lado casi sin enterarte.",
+     "keys": [
+      "lazo",
+      "debajo",
+      "cambias",
+      "lado"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CHINA",
+    "countries": [
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 113.55,
+      "lat": 22.14,
+      "label": "MACAO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "PUENTE DEL LOTO",
+      "headline": "Un lazo de asfalto",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "sol1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "nudo84",
+     "label": "Uno pasa por debajo",
+     "src": "ANIMACIÓN G24",
+     "text": "Sin semáforos"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    111,
+    25,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Has conducido alguna vez por la izquierda? Te leo en comentarios.",
+     "keys": [
+      "conducido",
+      "izquierda?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CHINA",
+    "countries": [
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 113.55,
+      "lat": 22.14,
+      "label": "MACAO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te has atrevido?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "nudo84",
+     "label": "¿Te atreverías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🌉 Entras en este puente conduciendo por la izquierda. Y sales por la derecha.\n\n• Es el puente del Loto, entre Macao y el resto de China\n• En Macao se conduce por la izquierda, herencia de los portugueses, que estuvieron hasta 1999\n• En el resto de China, por la derecha desde 1946\n• Unas rampas en forma de lazo cruzan los carriles sin semáforos\n\n¿Has conducido alguna vez por la izquierda? 👇\n\nFuentes: Now I Know, New Atlas, Wikipedia. Caricaturas y animaciones: G24.\n#macao #china #curiosidades #fronteras #g24",
+ "cover_text": [
+  "MACAO Y CHINA",
+  "EL PUENTE",
+  "QUE TE CAMBIA DE CARRIL"
+ ],
+ "cover_cast": [
+  {
+   "who": "chofer",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

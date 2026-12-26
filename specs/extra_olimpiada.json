@@ -14,15 +14,16 @@
    "lines": [
     {
      "id": "intro1",
-     "text": "Barcelona iba a tener su Olimpiada en mil novecientos treinta y seis. La guerra empezó justo ese día.",
+     "text": "Barcelona iba a tener su Olimpiada en mil novecientos treinta y seis. Y la guerra llegó a la ciudad justo ese día.",
      "keys": [
       "Barcelona",
       "Olimpiada",
       "1936.",
       "guerra",
+      "ciudad",
       "día."
      ],
-     "caption": "Barcelona iba a tener su Olimpiada en 1936. La guerra empezó justo ese día."
+     "caption": "Barcelona iba a tener su Olimpiada en 1936. Y la guerra llegó a la ciudad justo ese día."
     }
    ],
    "elements": {
@@ -387,7 +388,7 @@
    "cast": []
   }
  ],
- "post": "🏃 Barcelona iba a tener su Olimpiada en 1936. La guerra empezó justo ese día.\n\n• Se llamaba Olimpiada Popular, y era una protesta contra los Juegos de Berlín\n• Estaba prevista del 19 al 26 de julio\n• A los atletas los despertaron los disparos la madrugada del 19\n• Se suspendió, y algunos acabaron luchando contra Franco\n\n¿Conocías esta otra Olimpiada? 👇\n\nFuentes: Enciclopèdia Catalana, Ara, El Salto. Caricaturas y animaciones: G24.\n#barcelona #olimpiadas #guerracivil #historiadeespaña #g24",
+ "post": "🏃 Barcelona iba a tener su Olimpiada en 1936. Y la guerra llegó a la ciudad justo ese día.\n\n• Se llamaba Olimpiada Popular, y era una protesta contra los Juegos de Berlín\n• Estaba prevista del 19 al 26 de julio\n• A los atletas los despertaron los disparos la madrugada del 19\n• Se suspendió, y algunos acabaron luchando contra Franco\n\n¿Conocías esta otra Olimpiada? 👇\n\nFuentes: Enciclopèdia Catalana, Ara, El Salto. Caricaturas y animaciones: G24.\n#barcelona #olimpiadas #guerracivil #historiadeespaña #g24",
  "cover_text": [
   "BARCELONA, 1936",
   "LA OLIMPIADA",
@@ -399,5 +400,6 @@
    "x": 540,
    "gest": "brazos"
   }
- ]
+ ],
+ "voz": "lucia"
 }

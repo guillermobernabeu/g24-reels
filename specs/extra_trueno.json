@@ -1,0 +1,404 @@
+{
+ "name": "extra_trueno",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -1,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "La censura de Franco le borró la espada al Capitán Trueno. Y el resultado fue ridículo.",
+     "keys": [
+      "censura",
+      "Franco",
+      "espada",
+      "Trueno.",
+      "ridículo."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "tebeo84",
+     "label": "Adiós a las espadas",
+     "src": "ANIMACIÓN G24",
+     "borra": 2.6
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -1,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Era el tebeo más famoso de España. Se vendían más de ciento setenta mil cada semana.",
+     "keys": [
+      "tebeo",
+      "España.",
+      "170.000",
+      "semana."
+     ],
+     "caption": "Era el tebeo más famoso de España. Se vendían más de 170.000 cada semana."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1956",
+      "headline": "El tebeo del momento",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tebeo84",
+     "label": "Desde 1956",
+     "src": "ANIMACIÓN G24",
+     "text": "170.000 ejemplares por semana"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "esp",
+   "cam": [
+    -1,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "esp1",
+     "text": "En las reediciones les borraban las espadas. Y se quedaban peleando con el puño en alto, como en un mitin.",
+     "keys": [
+      "borraban",
+      "espadas.",
+      "puño",
+      "alto,",
+      "mitin."
+     ]
+    },
+    {
+     "id": "esp2",
+     "text": "Hasta un cáliz lo cambiaron por una corona.",
+     "keys": [
+      "cáliz",
+      "corona."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LAS REEDICIONES",
+      "headline": "Con el puño en alto",
+      "note5": "Fuente: Noudiari",
+      "at": {
+       "line": "esp1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tebeo84",
+     "label": "Demasiada violencia",
+     "src": "ANIMACIÓN G24",
+     "borra": 0.9
+    },
+    {
+     "scene": "lista",
+     "label": "Las tijeras del censor",
+     "src": "ANIMACIÓN G24",
+     "who": "censor",
+     "titulo": "FUERA",
+     "filas": [
+      [
+       "Las espadas",
+       0.2
+      ],
+      [
+       "Un cáliz",
+       0.9
+      ]
+     ],
+     "at": {
+      "line": "esp2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mor",
+   "cam": [
+    -1,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "mor1",
+     "text": "Lo que no sabían los niños es que su autor, Víctor Mora, era comunista. En mil novecientos cincuenta y siete acabó en la cárcel.",
+     "keys": [
+      "autor,",
+      "Víctor",
+      "Mora,",
+      "comunista.",
+      "1957",
+      "cárcel."
+     ],
+     "caption": "Lo que no sabían los niños es que su autor, Víctor Mora, era comunista. En 1957 acabó en la cárcel."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "VÍCTOR MORA, 1957",
+      "headline": "El autor, en la cárcel",
+      "note5": "Fuente: Nació Digital",
+      "at": {
+       "line": "mor1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Quien mandaba",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "fondo": "liso"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -1,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Lo leías de pequeño? Te leo en comentarios.",
+     "keys": [
+      "leías",
+      "pequeño?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo leías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "tebeo84",
+     "label": "¿Lo leías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "⚔️ La censura de Franco le borró la espada al Capitán Trueno. Y el resultado fue ridículo.\n\n• El tebeo salió en 1956 y llegó a vender más de 170.000 ejemplares por semana\n• En las reediciones se borraron las espadas, y los personajes se quedaban con el puño en alto\n• Un cáliz se cambió por una corona\n• Su guionista, Víctor Mora, militaba en el PSUC y fue encarcelado en 1957\n\n¿Lo leías de pequeño? 👇\n\nFuentes: Público, Nació Digital, Noudiari, Wikipedia. Dibujos y animaciones propios: G24.\n#capitantrueno #tebeos #censura #historiadeespaña #g24",
+ "cover_text": [
+  "TEBEOS Y CENSURA",
+  "AL CAPITÁN TRUENO",
+  "LE BORRARON LA ESPADA"
+ ],
+ "cover_cast": [
+  {
+   "who": "censor",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

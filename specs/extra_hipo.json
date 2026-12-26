@@ -1,0 +1,424 @@
+{
+ "name": "extra_hipo",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    39,
+    29,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "¿Ves ese pico en la frontera? Dicen que Churchill la dibujó con hipo.",
+     "keys": [
+      "pico",
+      "frontera?",
+      "Churchill",
+      "hipo."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "JO",
+      "flag": "jo",
+      "at": 0.5
+     },
+     {
+      "code": "SA",
+      "flag": "sa",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 37.0,
+      "lat": 31.5,
+      "label": "EL PICO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "raya84",
+     "label": "Un pico muy raro",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ley",
+   "cam": [
+    39,
+    29,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "ley1",
+     "text": "La leyenda es que había comido bien, y bebido mejor. Le dio el hipo con la pluma en la mano, y así se quedó.",
+     "keys": [
+      "leyenda",
+      "comido",
+      "bebido",
+      "hipo",
+      "pluma"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "JORDANIA",
+    "countries": [
+     {
+      "code": "JO",
+      "flag": "jo",
+      "at": 0.5
+     },
+     {
+      "code": "SA",
+      "flag": "sa",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 37.0,
+      "lat": 31.5,
+      "label": "EL PICO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL HIPO DE WINSTON",
+      "headline": "Eso cuenta la leyenda",
+      "note5": "Fuente: VinePair",
+      "at": {
+       "line": "ley1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Winston Churchill",
+     "src": "ANIMACIÓN G24",
+     "who": "winston_churchill",
+     "fondo": "gb"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ver",
+   "cam": [
+    39,
+    29,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "ver1",
+     "text": "Pero es mentira. Esa raya se firmó en mil novecientos veinticinco, y Churchill ni estaba.",
+     "keys": [
+      "mentira.",
+      "1925,",
+      "Churchill"
+     ],
+     "caption": "Pero es mentira. Esa raya se firmó en 1925, y Churchill ni estaba."
+    },
+    {
+     "id": "ver2",
+     "text": "Los ingleses negociaron con el rey de los saudíes, y el pico salió de repartirse un oasis.",
+     "keys": [
+      "ingleses",
+      "rey",
+      "saudíes,",
+      "oasis."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ARABIA SAUDÍ",
+    "countries": [
+     {
+      "code": "JO",
+      "flag": "jo",
+      "at": 0.5
+     },
+     {
+      "code": "SA",
+      "flag": "sa",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 37.0,
+      "lat": 31.5,
+      "label": "EL PICO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "TRATADO DE HADDA",
+      "headline": "La verdad",
+      "note5": "Fuente: History News Network",
+      "at": {
+       "line": "ver1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Tratado de Hadda",
+     "src": "ANIMACIÓN G24",
+     "titulo": "AÑO 1925",
+     "sub": "Seis líneas rectas",
+     "flags": [
+      "gb",
+      "sa"
+     ],
+     "sello": "FIRMADO",
+     "sello_t": 2.2
+    },
+    {
+     "scene": "duo",
+     "label": "Los que negociaron",
+     "src": "ANIMACIÓN G24",
+     "a": "embajador_dk",
+     "b": "ibn_saud",
+     "na": "Londres",
+     "nb": "Ibn Saud",
+     "at": {
+      "line": "ver2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    39,
+    29,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "La retocaron en mil novecientos sesenta y cinco. Pero el pico sigue en todos los mapas.",
+     "keys": [
+      "1965.",
+      "pico",
+      "mapas."
+     ],
+     "caption": "La retocaron en 1965. Pero el pico sigue en todos los mapas."
+    }
+   ],
+   "elements": {
+    "pill": "ARABIA SAUDÍ",
+    "countries": [
+     {
+      "code": "JO",
+      "flag": "jo",
+      "at": 0.5
+     },
+     {
+      "code": "SA",
+      "flag": "sa",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 37.0,
+      "lat": 31.5,
+      "label": "EL PICO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Sigue en los mapas",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "raya84",
+     "label": "Cien años después",
+     "src": "ANIMACIÓN G24",
+     "text": "Ahí sigue"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    39,
+    29,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Con cuál te quedas, con el hipo o con la verdad? Te leo en comentarios.",
+     "keys": [
+      "hipo",
+      "verdad?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "JORDANIA",
+    "countries": [
+     {
+      "code": "JO",
+      "flag": "jo",
+      "at": 0.5
+     },
+     {
+      "code": "SA",
+      "flag": "sa",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 37.0,
+      "lat": 31.5,
+      "label": "EL PICO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿El hipo o la verdad?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "raya84",
+     "label": "¿Tú qué historia prefieres?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🗺️ ¿Ves ese pico en la frontera? Dicen que Churchill la dibujó con hipo.\n\n• Es la frontera entre Jordania y Arabia Saudí\n• La leyenda habla de una comida con mucho alcohol y un hipo con la pluma en la mano\n• Pero en la conferencia de El Cairo de 1921 no se trató esa frontera\n• La línea viene del tratado de Hadda, de 1925, entre los británicos e Ibn Saud\n• En 1965 los dos países la retocaron\n\n¿El hipo o la verdad? 👇\n\nFuentes: History News Network, VinePair, Wikipedia. Caricaturas y animaciones: G24.\n#churchill #jordania #arabiasaudi #fronteras #g24",
+ "cover_text": [
+  "JORDANIA Y ARABIA SAUDÍ",
+  "LA FRONTERA",
+  "Y EL HIPO DE CHURCHILL"
+ ],
+ "cover_cast": [
+  {
+   "who": "winston_churchill",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

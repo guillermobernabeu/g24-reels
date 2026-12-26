@@ -13,7 +13,7 @@ GUION = {
     "cover_cast": [{"who": A, "x": 540, "gest": "brazos"}],
     "hook": {"cam": [0, 41, 2000], "drift": [0, 0, 1.12], "countries": ["es"], "pins": [pin(BCN, "BARCELONA", 0.3)],
              "media": [sc("pista80", "Barcelona, 1936", para=3.2)],
-             "lines": [L("Barcelona iba a tener su Olimpiada en mil novecientos treinta y seis. La guerra empezó justo ese día.", ["Barcelona", "Olimpiada", "1936.", "guerra", "día."], "Barcelona iba a tener su Olimpiada en 1936. La guerra empezó justo ese día.")]},
+             "lines": [L("Barcelona iba a tener su Olimpiada en mil novecientos treinta y seis. Y la guerra llegó a la ciudad justo ese día.", ["Barcelona", "Olimpiada", "1936.", "guerra", "ciudad", "día."], "Barcelona iba a tener su Olimpiada en 1936. Y la guerra llegó a la ciudad justo ese día.")]},
     "stories": [
         story("que", "España", [0, 41, 2900], ["es"], [pin(BCN, "BARCELONA")],
               [sc("pista80", "La Olimpiada Popular", text="Del 19 al 26 de julio")],
@@ -29,5 +29,5 @@ GUION = {
               [sc("pista80", "¿Lo sabías?")],
               [L("¿Conocías esta otra Olimpiada? Te leo en comentarios.", ["otra", "Olimpiada?", "comentarios."], card=title("¿La conocías?", "G24"))], drift=(0, 0, .92)),
     ],
-    "post": "🏃 Barcelona iba a tener su Olimpiada en 1936. La guerra empezó justo ese día.\n\n• Se llamaba Olimpiada Popular, y era una protesta contra los Juegos de Berlín\n• Estaba prevista del 19 al 26 de julio\n• A los atletas los despertaron los disparos la madrugada del 19\n• Se suspendió, y algunos acabaron luchando contra Franco\n\n¿Conocías esta otra Olimpiada? 👇\n\nFuentes: Enciclopèdia Catalana, Ara, El Salto. Caricaturas y animaciones: G24.\n#barcelona #olimpiadas #guerracivil #historiadeespaña #g24",
+    "post": "🏃 Barcelona iba a tener su Olimpiada en 1936. Y la guerra llegó a la ciudad justo ese día.\n\n• Se llamaba Olimpiada Popular, y era una protesta contra los Juegos de Berlín\n• Estaba prevista del 19 al 26 de julio\n• A los atletas los despertaron los disparos la madrugada del 19\n• Se suspendió, y algunos acabaron luchando contra Franco\n\n¿Conocías esta otra Olimpiada? 👇\n\nFuentes: Enciclopèdia Catalana, Ara, El Salto. Caricaturas y animaciones: G24.\n#barcelona #olimpiadas #guerracivil #historiadeespaña #g24",
 }
