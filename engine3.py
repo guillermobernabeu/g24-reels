@@ -137,6 +137,8 @@ def draw_country(img, code, cam, fl=None, tint=None, alpha=1.0, outline=True):
     if fl:
         f0 = flag(fl)
         main = max(polys, key=area)
+        if code == "FR" and cam[0] < -30:                  # mapa centrado en América: la bandera va sobre la Guayana
+            main = [project(lo, la, cam) for lo, la in max((r for r in rings(code) if -56 < r[0][0] < -50), key=len)]
         xs, ys = [p[0] for p in main], [p[1] for p in main]
         bx0, by0, bw, bh = min(xs), min(ys), max(xs) - min(xs), max(ys) - min(ys)
         s = max(bw / f0.size[0], bh / f0.size[1])

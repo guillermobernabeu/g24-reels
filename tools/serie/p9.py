@@ -20,4 +20,15 @@ import munecos as mu
 for n in sys.argv[1:]:
     for c in json.load(open(f"/home/user/g24-reels/specs/extra_{n}.json")).get("cover_cast") or []:
         if c.get("gest","quieto") not in mu.GEST: bad+=1; print(n,"portada",c)
+
+import engine3
+for n in sys.argv[1:]:
+    def g(o):
+        if isinstance(o,dict):
+            c=o.get("code")
+            if isinstance(c,str) and len(c)==2 and c.upper() not in engine3.COUNTRIES: M.add(c)
+            [g(v) for v in o.values()]
+        elif isinstance(o,list): [g(v) for v in o]
+    M=set(); g(json.load(open(f"/home/user/g24-reels/specs/extra_{n}.json")))
+    if M: print(n,"países sin mapa",M)
 print("fallos",bad)

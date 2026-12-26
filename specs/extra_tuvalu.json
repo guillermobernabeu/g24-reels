@@ -34,11 +34,6 @@
       "code": "NZ",
       "flag": "nz",
       "at": 0.75
-     },
-     {
-      "code": "TV",
-      "flag": "tv",
-      "at": 1.0
      }
     ],
     "pins": [
@@ -110,11 +105,6 @@
       "code": "NZ",
       "flag": "nz",
       "at": 0.75
-     },
-     {
-      "code": "TV",
-      "flag": "tv",
-      "at": 1.0
      }
     ],
     "pins": [
@@ -221,11 +211,6 @@
       "code": "NZ",
       "flag": "nz",
       "at": 0.75
-     },
-     {
-      "code": "TV",
-      "flag": "tv",
-      "at": 1.0
      }
     ],
     "pins": [
@@ -279,7 +264,7 @@
    "id": "mar",
    "cam": [
     160,
-    -22,
+    -15,
     1450
    ],
    "lines": [
@@ -317,11 +302,6 @@
       "code": "NZ",
       "flag": "nz",
       "at": 0.75
-     },
-     {
-      "code": "TV",
-      "flag": "tv",
-      "at": 1.0
      }
     ],
     "pins": [
@@ -406,11 +386,6 @@
       "code": "NZ",
       "flag": "nz",
       "at": 0.75
-     },
-     {
-      "code": "TV",
-      "flag": "tv",
-      "at": 1.0
      }
     ],
     "pins": [
