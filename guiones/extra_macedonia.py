@@ -22,7 +22,7 @@ GUION = {
               [sc("sol92", "La bandera también", cambia=5.2)],
               [L("Grecia le cerró la frontera. Decía que le habían copiado hasta el sol de la bandera. Y en mil novecientos noventa y cinco la cambiaron.", ["Grecia", "frontera.", "sol", "bandera.", "1995"], "Grecia le cerró la frontera. Decía que le habían copiado hasta el sol de la bandera. Y en 1995 la cambiaron.", card=title("Primero, la bandera", "Fuente: Wikipedia", "1994 – 1995"))]),
         story("fin", "Los Balcanes", [22, 40.6, 2300], ["mk", "gr"], [pin(SK, "SKOPIE"), pin(AT, "ATENAS")],
-              [sc("duo", "El acuerdo de 2018", a=Z, b=T, na="Zaev", nb="Tsipras"), at("fin2", sc("cartel92", "Desde 2019", nuevo=.6, text="Desde 2019"))],
+              [sc("duo", "El acuerdo de 2018", a=Z, b=T, na="Zaev", nb="Tsipras"), sc("cartel92", "Desde 2019", at("fin2"), nuevo=.6, text="Desde 2019")],
               [L("La pelea por el nombre duró más de veinticinco años.", ["pelea", "nombre", "25", "años."], "La pelea por el nombre duró más de 25 años.", card=title("Veintisiete años después", "Fuentes: Emol · N1", "ACUERDO DE PRESPA")),
                L("La arreglaron con dos palabras: del Norte.", ["dos", "palabras:", "Norte."])]),
         story("q", "Los Balcanes", [22, 41, 2000], ["mk", "gr"], [pin(SK, "SKOPIE")],

@@ -145,14 +145,14 @@
      "sub": "Luis García Berlanga, 1963"
     },
     {
-     "line": "que2",
-     "off": 0.0,
-     "word": {
-      "scene": "atril",
-      "label": "Berlanga",
-      "src": "ANIMACIÓN G24",
-      "who": "luis_berlanga",
-      "fondo": "liso"
+     "scene": "atril",
+     "label": "Berlanga",
+     "src": "ANIMACIÓN G24",
+     "who": "luis_berlanga",
+     "fondo": "liso",
+     "at": {
+      "line": "que2",
+      "off": 0.0
      }
     }
    ],

@@ -305,13 +305,13 @@
      "fondo": "liso"
     },
     {
-     "line": "fot2",
-     "off": 0.0,
-     "word": {
-      "scene": "paseo96",
-      "label": "Las fotos",
-      "src": "ANIMACIÓN G24",
-      "text": "Foto: César Lucas, 18 años"
+     "scene": "paseo96",
+     "label": "Las fotos",
+     "src": "ANIMACIÓN G24",
+     "text": "Foto: César Lucas, 18 años",
+     "at": {
+      "line": "fot2",
+      "off": 0.0
      }
     }
    ],

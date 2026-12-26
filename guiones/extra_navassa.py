@@ -16,11 +16,11 @@ GUION = {
              "lines": [L("Estados Unidos se quedó con esta isla por la caca de los pájaros.", ["Estados", "Unidos", "isla", "caca", "pájaros."])]},
     "stories": [
         story("que", "Navassa", [-75, 20, 1700], ["ht"], [pin(NV, "NAVASSA"), pin([-72.33, 18.54], "HAITÍ", 1.4)],
-              [sc("guano94", "Oro blanco", text="Guano"), at("que2", sc("lista", "La ley de 1856", who=B, titulo="LA LEY", filas=[["Isla vacía", .7], ["Con guano", 1.5], ["Es nuestra", 2.4]]))],
+              [sc("guano94", "Oro blanco", text="Guano"), sc("lista", "La ley de 1856", at("que2"), who=B, titulo="LA LEY", filas=[["Isla vacía", .7], ["Con guano", 1.5], ["Es nuestra", 2.4]])],
               [L("Se llama Navassa, y está al lado de Haití. Los excrementos se vendían como abono y valían un dineral.", ["Navassa,", "Haití.", "abono", "dineral."], card=title("El guano era oro", "Fuente: WorldAtlas", "SIGLO XIX")),
                L("Hasta hicieron una ley. Si un americano encontraba una isla vacía con guano, podía ser para su país.", ["ley.", "americano", "isla", "vacía", "guano,"])]),
         story("hai", "Navassa", [-75, 20, 1700], ["ht"], [pin(NV, "NAVASSA")],
-              [sc("guano94", "Una isla, dos dueños", flags=["us", "ht"]), at("hai2", sc("atril", "El presidente Buchanan", who=B, fondo="us"))],
+              [sc("guano94", "Una isla, dos dueños", flags=["us", "ht"]), sc("atril", "El presidente Buchanan", at("hai2"), who=B, fondo="us")],
               [L("En mil ochocientos cincuenta y siete la reclamó un capitán. Haití protestó.", ["1857", "capitán.", "Haití", "protestó."], "En 1857 la reclamó un capitán. Haití protestó.", card=title("Haití dijo que no", "Fuente: Wikipedia", "1857 – 1858")),
                L("Y el presidente de Estados Unidos mandó defenderla por la fuerza.", ["presidente", "defenderla", "fuerza."])]),
         story("hoy", "Navassa", [-75, 20, 1700], ["ht"], [pin(NV, "NAVASSA")],

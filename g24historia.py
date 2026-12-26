@@ -15,6 +15,7 @@ def L(text, keys=(), caption=None, card=None):
 
 
 def at(line, word=None, off=0.0):
+    assert word is None or isinstance(word, str), "at() va dentro de sc(...): sc(escena, rótulo, at(línea), ...)"
     r = {"line": line, "off": off}
     if word:
         r["word"] = word

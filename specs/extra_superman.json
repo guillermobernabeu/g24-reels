@@ -139,28 +139,28 @@
      "quita": 1.6
     },
     {
-     "line": "que2",
-     "off": 0.0,
-     "word": {
-      "scene": "lista",
-      "label": "Los motivos",
-      "src": "ANIMACIÓN G24",
-      "who": "censor",
-      "titulo": "EL CENSOR",
-      "filas": [
-       [
-        "Vuela",
-        0.4
-       ],
-       [
-        "Lo puede todo",
-        1.1
-       ],
-       [
-        "Parece un dios",
-        2.2
-       ]
+     "scene": "lista",
+     "label": "Los motivos",
+     "src": "ANIMACIÓN G24",
+     "who": "censor",
+     "titulo": "EL CENSOR",
+     "filas": [
+      [
+       "Vuela",
+       0.4
+      ],
+      [
+       "Lo puede todo",
+       1.1
+      ],
+      [
+       "Parece un dios",
+       2.2
       ]
+     ],
+     "at": {
+      "line": "que2",
+      "off": 0.0
      }
     }
    ],

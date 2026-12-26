@@ -16,7 +16,7 @@ GUION = {
              "lines": [L("Uno de los grandes del cine está enterrado en un pozo. En Ronda, Málaga.", ["grandes", "cine", "pozo.", "Ronda,", "Málaga."])]},
     "stories": [
         story("que", "Ronda", [-4.7, 38, 2600], ["es"], [pin(RO, "RONDA")],
-              [sc("rodaje97", "Orson Welles", titulo="KANE", sub="1941"), at("que2", sc("atril", "Enamorado de España", who=O, fondo="liso"))],
+              [sc("rodaje97", "Orson Welles", titulo="KANE", sub="1941"), sc("atril", "Enamorado de España", at("que2"), who=O, fondo="liso")],
               [L("Es Orson Welles, el de Ciudadano Kane.", ["Orson", "Welles,", "Ciudadano", "Kane."], card=title("El director de «Ciudadano Kane»", "Fuente: The Olive Press", "ORSON WELLES")),
                L("Le volvían loco España y los toros.", ["España", "toros."])]),
         story("poz", "Ronda", [-4.7, 38, 2600], ["es"], [pin(RO, "RONDA")],

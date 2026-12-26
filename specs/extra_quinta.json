@@ -141,14 +141,14 @@
      "fondo": "liso"
     },
     {
-     "line": "que2",
-     "off": 0.0,
-     "word": {
-      "scene": "columnas92",
-      "label": "La que no se ve",
-      "src": "ANIMACIÓN G24",
-      "quinta": 0.9,
-      "text": "Dentro de la ciudad"
+     "scene": "columnas92",
+     "label": "La que no se ve",
+     "src": "ANIMACIÓN G24",
+     "quinta": 0.9,
+     "text": "Dentro de la ciudad",
+     "at": {
+      "line": "que2",
+      "off": 0.0
      }
     }
    ],

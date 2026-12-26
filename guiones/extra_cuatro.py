@@ -17,7 +17,7 @@ GUION = {
     "stories": [
         story("que", "Estados Unidos", [-107, 40, 1500], ["us"], [pin(FC, "CUATRO ESQUINAS")],
               [sc("cuatro90", "Cuatro Esquinas", text="Una mano o un pie en cada uno")],
-              [L("Es el único sitio de Estados Unidos donde se tocan cuatro estados. La gente hace cola para ponerse a cuatro patas.", ["único", "Estados", "Unidos", "cuatro", "cola", "patas."], card=title("Las Cuatro Esquinas", "Fuente: NPR", "UTAH, COLORADO, ARIZONA Y NUEVO MÉXICO"))]),
+              [L("Es el único sitio de Estados Unidos donde se tocan cuatro estados. La gente hace cola para ponerse a cuatro patas.", ["único", "Estados", "Unidos", "cuatro", "cola", "patas."], card=title("Las Cuatro Esquinas", "Fuente: NPR", "SUROESTE DE EE. UU."))]),
         story("err", "Estados Unidos", [-107, 40, 1500], ["us"], [pin(FC, "CUATRO ESQUINAS")],
               [sc("cuatro90", "Donde tenía que estar", real=.8)],
               [L("Lo midieron en mil ochocientos setenta y cinco, y se fueron medio kilómetro. No tenían GPS.", ["1875,", "medio", "kilómetro.", "GPS."], "Lo midieron en 1875, y se fueron medio kilómetro. No tenían GPS.", card=title("Medio kilómetro", "Fuente: NOAA", "AÑO 1875"))]),

@@ -227,16 +227,16 @@
      "text": "Año 1943"
     },
     {
-     "line": "sub2",
-     "off": 0.0,
-     "word": {
-      "scene": "periodico",
-      "label": "La fiebre",
-      "src": "ANIMACIÓN G24",
-      "titulo": "SUBE EL WOLFRAMIO",
-      "tachar": 0,
-      "sello": "OTRA VEZ",
-      "sello_t": 1.0
+     "scene": "periodico",
+     "label": "La fiebre",
+     "src": "ANIMACIÓN G24",
+     "titulo": "SUBE EL WOLFRAMIO",
+     "tachar": 0,
+     "sello": "OTRA VEZ",
+     "sello_t": 1.0,
+     "at": {
+      "line": "sub2",
+      "off": 0.0
      }
     }
    ],
@@ -325,14 +325,14 @@
      "corta": 2.6
     },
     {
-     "line": "pet2",
-     "off": 0.0,
-     "word": {
-      "scene": "atril",
-      "label": "Franco cede",
-      "src": "ANIMACIÓN G24",
-      "who": "franco_1940",
-      "fondo": "liso"
+     "scene": "atril",
+     "label": "Franco cede",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "fondo": "liso",
+     "at": {
+      "line": "pet2",
+      "off": 0.0
      }
     }
    ],

@@ -16,7 +16,7 @@ GUION = {
              "lines": [L("El Gobierno de Franco intentó parar una película española en Venecia. Y le salió mal.", ["Franco", "parar", "española", "Venecia.", "mal."])]},
     "stories": [
         story("que", "España", [-3.7, 40, 2200], ["es"], [pin(MA, "MADRID")],
-              [sc("cine", "La película", titulo="EL VERDUGO", sub="Luis García Berlanga, 1963"), at("que2", sc("atril", "Berlanga", who=B, fondo="liso"))],
+              [sc("cine", "La película", titulo="EL VERDUGO", sub="Luis García Berlanga, 1963"), sc("atril", "Berlanga", at("que2"), who=B, fondo="liso")],
               [L("Era El verdugo, de Berlanga. Un hombre acepta el oficio de su suegro para que le den un piso.", ["verdugo,", "Berlanga.", "suegro", "piso."], card=title("Por un piso", "Fuente: Instituto Cervantes", "AÑO 1963")),
                L("Pero el suegro era verdugo. Te reías, y luego se te helaba la risa.", ["suegro", "verdugo.", "reías,", "helaba"])]),
         story("ven", "Venecia", [10, 44, 2100], ["it"], [pin(VE, "VENECIA")],

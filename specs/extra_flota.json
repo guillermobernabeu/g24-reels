@@ -138,13 +138,13 @@
      "text": "Junio de 1967"
     },
     {
-     "line": "que2",
-     "off": 0.0,
-     "word": {
-      "scene": "lago96",
-      "label": "La Flota Amarilla",
-      "src": "ANIMACIÓN G24",
-      "arena": true
+     "scene": "lago96",
+     "label": "La Flota Amarilla",
+     "src": "ANIMACIÓN G24",
+     "arena": true,
+     "at": {
+      "line": "que2",
+      "off": 0.0
      }
     }
    ],
@@ -231,12 +231,12 @@
      "text": "Octubre de 1968"
     },
     {
-     "line": "jue2",
-     "off": 0.0,
-     "word": {
-      "scene": "sello96",
-      "label": "Y sus propios sellos",
-      "src": "ANIMACIÓN G24"
+     "scene": "sello96",
+     "label": "Y sus propios sellos",
+     "src": "ANIMACIÓN G24",
+     "at": {
+      "line": "jue2",
+      "off": 0.0
      }
     }
    ],

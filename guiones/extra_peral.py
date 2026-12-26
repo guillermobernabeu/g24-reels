@@ -19,7 +19,7 @@ GUION = {
               [sc("atril", "Isaac Peral", who=P, fondo="liso")],
               [L("Lo inventó un marino de Cartagena, Isaac Peral. Se botó en mil ochocientos ochenta y ocho.", ["marino", "Isaac", "Peral.", "1888."], "Lo inventó un marino de Cartagena, Isaac Peral. Se botó en 1888.", card=title("El invento de Isaac Peral", "Fuente: FECYT", "8 DE SEPTIEMBRE DE 1888"))]),
         story("pru", "Cádiz", [-4, 38.5, 2400], ["es"], [pin(CZ, "CÁDIZ")],
-              [sc("sub98", "Las pruebas", torpedo=True, text="Junio de 1890"), at("pru2", sc("periodico", "La respuesta", titulo="PROYECTO PARADO", tachar=0, sello="NO", sello_t=1.0))],
+              [sc("sub98", "Las pruebas", torpedo=True, text="Junio de 1890"), sc("periodico", "La respuesta", at("pru2"), titulo="PROYECTO PARADO", tachar=0, sello="NO", sello_t=1.0)],
               [L("Las pruebas salieron bien, y el país lo celebró.", ["pruebas", "bien,", "celebró."], card=title("Pruebas completas", "Fuente: Congreso de los Diputados", "JUNIO DE 1890")),
                L("Pero un informe de la Marina lo tumbó. Y Peral se marchó.", ["informe", "Marina", "tumbó.", "marchó."])]),
         story("fin", "Cartagena", [-3, 38.5, 2400], ["es"], [pin(CZ, "CÁDIZ"), pin(CT, "CARTAGENA", 2.0)],

@@ -314,14 +314,14 @@
      ]
     },
     {
-     "line": "din2",
-     "off": 0.0,
-     "word": {
-      "scene": "prole91",
-      "label": "Y siguió",
-      "src": "ANIMACIÓN G24",
-      "n": 16,
-      "premio": "PREMIO|DE NATALIDAD"
+     "scene": "prole91",
+     "label": "Y siguió",
+     "src": "ANIMACIÓN G24",
+     "n": 16,
+     "premio": "PREMIO|DE NATALIDAD",
+     "at": {
+      "line": "din2",
+      "off": 0.0
      }
     }
    ],

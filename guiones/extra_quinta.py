@@ -16,7 +16,7 @@ GUION = {
              "lines": [L("Quinta columna se dice en medio mundo. Y la frase nació en Madrid.", ["Quinta", "columna", "mundo.", "Madrid."])]},
     "stories": [
         story("que", "Madrid", [-3.7, 40, 2400], ["es"], [pin(MA, "MADRID")],
-              [sc("atril", "El general Mola", who=M, fondo="liso"), at("que2", sc("columnas92", "La que no se ve", quinta=.9, text="Dentro de la ciudad"))],
+              [sc("atril", "El general Mola", who=M, fondo="liso"), sc("columnas92", "La que no se ve", at("que2"), quinta=.9, text="Dentro de la ciudad")],
               [L("Otoño de mil novecientos treinta y seis. Cuatro columnas de tropas van hacia Madrid.", ["1936.", "Cuatro", "columnas", "Madrid."], "Otoño de 1936. Cuatro columnas de tropas van hacia Madrid.", card=title("Cuatro, más una", "Fuente: Merriam-Webster", "GUERRA CIVIL")),
                L("Y el general Mola presume de tener una quinta: los partidarios escondidos dentro.", ["Mola", "quinta:", "escondidos", "dentro."])]),
         story("mie", "Madrid", [-3.7, 40, 2400], ["es"], [pin(MA, "MADRID")],

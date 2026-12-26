@@ -19,7 +19,7 @@ GUION = {
               [sc("mastiles93", "La de Nepal", text="Dos picos")],
               [L("Es la de Nepal. Son dos banderines triangulares, uno encima de otro, como los que usaban sus reyes. Mucha gente ve ahí el Himalaya.", ["Nepal.", "dos", "triangulares,", "reyes.", "Himalaya."], card=title("Dos triángulos", "Fuente: Billiken", "NEPAL"))]),
         story("mat", "Nepal", [84.5, 28.3, 2400], ["np"], [pin(KA, "KATMANDÚ")],
-              [sc("atril", "El rey Mahendra", who=R, fondo="liso"), at("mat2", sc("regla93", "Con regla y compás", text="Paso a paso"))],
+              [sc("atril", "El rey Mahendra", who=R, fondo="liso"), sc("regla93", "Con regla y compás", at("mat2"), text="Paso a paso")],
               [L("En mil novecientos sesenta y dos, el rey le pidió a un matemático que fijara las medidas.", ["1962,", "rey", "matemático", "medidas."], "En 1962, el rey le pidió a un matemático que fijara las medidas.", card=title("Llamaron a un matemático", "Fuente: Il Post", "DICIEMBRE DE 1962")),
                L("Y las instrucciones para dibujarla están en la Constitución, paso a paso: traza esta línea, marca este punto.", ["instrucciones", "Constitución,", "paso", "línea,", "punto."])]),
         story("car", "Nepal", [84.5, 28.3, 2400], ["np"], [pin(KA, "KATMANDÚ")],

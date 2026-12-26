@@ -341,14 +341,14 @@
      "nb": "Tsipras"
     },
     {
-     "line": "fin2",
-     "off": 0.0,
-     "word": {
-      "scene": "cartel92",
-      "label": "Desde 2019",
-      "src": "ANIMACIÓN G24",
-      "nuevo": 0.6,
-      "text": "Desde 2019"
+     "scene": "cartel92",
+     "label": "Desde 2019",
+     "src": "ANIMACIÓN G24",
+     "nuevo": 0.6,
+     "text": "Desde 2019",
+     "at": {
+      "line": "fin2",
+      "off": 0.0
      }
     }
    ],

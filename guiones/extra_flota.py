@@ -16,11 +16,11 @@ GUION = {
              "lines": [L("Catorce barcos entraron en el canal de Suez. Tardaron ocho años en salir.", ["14", "Suez.", "ocho", "años"], "14 barcos entraron en el canal de Suez. Tardaron ocho años en salir.")]},
     "stories": [
         story("que", "Egipto", [32, 31, 2200], ["eg"], [pin(LA, "GRAN LAGO AMARGO")],
-              [sc("lago96", "Bloqueados", text="Junio de 1967"), at("que2", sc("lago96", "La Flota Amarilla", arena=True))],
+              [sc("lago96", "Bloqueados", text="Junio de 1967"), sc("lago96", "La Flota Amarilla", at("que2"), arena=True)],
               [L("En mil novecientos sesenta y siete les pilló una guerra a mitad de camino, y el canal quedó cortado.", ["1967", "guerra", "cortado."], "En 1967 les pilló una guerra a mitad de camino, y el canal quedó cortado.", card=title("La Flota Amarilla", "Fuente: Al Jazeera", "GUERRA DE LOS SEIS DÍAS")),
                L("La arena del desierto los volvió amarillos.", ["arena", "desierto", "amarillos."])]),
         story("jue", "Egipto", [32, 31, 2200], ["eg"], [pin(LA, "GRAN LAGO AMARGO")],
-              [sc("juegos96", "Sus propias olimpiadas", text="Octubre de 1968"), at("jue2", sc("sello96", "Y sus propios sellos"))],
+              [sc("juegos96", "Sus propias olimpiadas", text="Octubre de 1968"), sc("sello96", "Y sus propios sellos", at("jue2"))],
               [L("Las tripulaciones se hicieron amigas. Montaron un club, y hasta unos juegos olímpicos.", ["amigas.", "club,", "juegos", "olímpicos."], card=title("Un país flotante", "Fuentes: Al Jazeera · Mental Floss", "OCTUBRE DE 1968")),
                L("Y dibujaron sus propios sellos de correos.", ["dibujaron", "sellos", "correos."])]),
         story("fin", "Egipto", [32, 31, 2200], ["eg"], [pin(LA, "GRAN LAGO AMARGO")],

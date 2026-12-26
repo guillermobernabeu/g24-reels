@@ -223,24 +223,24 @@
      "nb": "ANCHA"
     },
     {
-     "line": "por2",
-     "off": 0.0,
-     "word": {
-      "scene": "lista",
-      "label": "La idea",
-      "src": "ANIMACIÓN G24",
-      "who": "burgues",
-      "titulo": "VÍA ANCHA",
-      "filas": [
-       [
-        "Caldera más gorda",
-        1.2
-       ],
-       [
-        "Más fuerza",
-        2.4
-       ]
+     "scene": "lista",
+     "label": "La idea",
+     "src": "ANIMACIÓN G24",
+     "who": "burgues",
+     "titulo": "VÍA ANCHA",
+     "filas": [
+      [
+       "Caldera más gorda",
+       1.2
+      ],
+      [
+       "Más fuerza",
+       2.4
       ]
+     ],
+     "at": {
+      "line": "por2",
+      "off": 0.0
      }
     }
    ],

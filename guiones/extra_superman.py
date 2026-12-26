@@ -16,7 +16,7 @@ GUION = {
              "lines": [L("Franco prohibió a Superman. Tenía demasiados poderes.", ["Franco", "Superman.", "demasiados", "poderes."])]},
     "stories": [
         story("que", "España", [-3.7, 40, 2300], ["es"], [pin(MA, "MADRID")],
-              [sc("kiosco93", "Los quioscos de 1964", quita=1.6), at("que2", sc("lista", "Los motivos", who=C, titulo="EL CENSOR", filas=[["Vuela", .4], ["Lo puede todo", 1.1], ["Parece un dios", 2.2]]))],
+              [sc("kiosco93", "Los quioscos de 1964", quita=1.6), sc("lista", "Los motivos", at("que2"), who=C, titulo="EL CENSOR", filas=[["Vuela", .4], ["Lo puede todo", 1.1], ["Parece un dios", 2.2]])],
               [L("En mil novecientos sesenta y cuatro desapareció de los quioscos.", ["1964", "desapareció", "quioscos."], "En 1964 desapareció de los quioscos.", card=title("Fuera de los quioscos", "Fuente: CuCo, Cuadernos de Cómic", "AÑO 1964")),
                L("A los censores les parecía casi un dios. Y eso, para la educación religiosa de los niños, era un problema.", ["censores", "dios.", "religiosa", "niños,"])]),
         story("nom", "España", [-3.7, 40, 2300], ["es"], [pin(MA, "MADRID")],

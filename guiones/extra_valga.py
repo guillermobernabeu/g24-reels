@@ -19,7 +19,7 @@ GUION = {
               [sc("lista", "Una ciudad, dos nombres", who=C, titulo="UNA CIUDAD", filas=[["Valga: Estonia", 1.4], ["Valka: Letonia", 2.6]])],
               [L("Está en una ciudad partida en dos. Un lado es Valga, Estonia. El otro es Valka, Letonia.", ["partida", "Valga,", "Estonia.", "Valka,", "Letonia."], card=title("Una letra de diferencia", "Fuente: Visit Estonia", "FRONTERA BÁLTICA"))]),
         story("uk", "Valga y Valka", [25, 57.7, 2500], ["ee", "lv"], [pin(VG, "VALGA Y VALKA")],
-              [sc("atril", "El coronel británico", who=C, fondo="liso"), at("uk2", sc("columpio91", "La frontera es el arroyo", a="ee", b="lv", na="Estonia", nb="Letonia", text="Un arroyo"))],
+              [sc("atril", "El coronel británico", who=C, fondo="liso"), sc("columpio91", "La frontera es el arroyo", at("uk2"), a="ee", b="lv", na="Estonia", nb="Letonia", text="Un arroyo")],
               [L("En mil novecientos veinte la querían los dos países, y no había manera. Así que llamaron a un coronel británico.", ["1920", "dos", "países,", "coronel", "británico."], "En 1920 la querían los dos países, y no había manera. Así que llamaron a un coronel británico.", card=title("Lo decidió un inglés", "Fuente: ERR News", "JULIO DE 1920")),
                L("Y él la partió por un arroyo.", ["partió", "arroyo."])]),
         story("hoy", "Valga y Valka", [25, 57.7, 2500], ["ee", "lv"], [pin(VG, "VALGA Y VALKA")],

@@ -227,28 +227,28 @@
      "text": "Cuatro días"
     },
     {
-     "line": "car2",
-     "off": 0.0,
-     "word": {
-      "scene": "lista",
-      "label": "Su ruta",
-      "src": "ANIMACIÓN G24",
-      "who": "leon_trotsky",
-      "titulo": "LA RUTA",
-      "filas": [
-       [
-        "Madrid",
-        0.4
-       ],
-       [
-        "Cádiz",
-        1.0
-       ],
-       [
-        "Barcelona",
-        2.6
-       ]
+     "scene": "lista",
+     "label": "Su ruta",
+     "src": "ANIMACIÓN G24",
+     "who": "leon_trotsky",
+     "titulo": "LA RUTA",
+     "filas": [
+      [
+       "Madrid",
+       0.4
+      ],
+      [
+       "Cádiz",
+       1.0
+      ],
+      [
+       "Barcelona",
+       2.6
       ]
+     ],
+     "at": {
+      "line": "car2",
+      "off": 0.0
      }
     }
    ],

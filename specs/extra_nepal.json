@@ -217,13 +217,13 @@
      "fondo": "liso"
     },
     {
-     "line": "mat2",
-     "off": 0.0,
-     "word": {
-      "scene": "regla93",
-      "label": "Con regla y compás",
-      "src": "ANIMACIÓN G24",
-      "text": "Paso a paso"
+     "scene": "regla93",
+     "label": "Con regla y compás",
+     "src": "ANIMACIÓN G24",
+     "text": "Paso a paso",
+     "at": {
+      "line": "mat2",
+      "off": 0.0
      }
     }
    ],

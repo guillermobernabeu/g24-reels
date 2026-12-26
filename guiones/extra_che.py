@@ -22,7 +22,7 @@ GUION = {
               [sc("lista", "Su ruta", who=C, titulo="MADRID", filas=[["La universidad", 1.2], ["Plaza de toros", 2.2], ["De tiendas", 3.6]])],
               [L("Vio la universidad y una plaza de toros. Y acabó en Galerías Preciados, vestido de guerrillero.", ["universidad", "toros.", "Galerías", "Preciados,", "guerrillero."], card=title("De turismo", "Fuente: SPAIN arts & culture", "LA RUTA"))]),
         story("fot", "Madrid", [-3.7, 40, 2400], ["es"], [pin(MA, "MADRID")],
-              [sc("atril", "El régimen", who="franco_mayor", fondo="liso"), at("fot2", sc("paseo96", "Las fotos", text="Foto: César Lucas, 18 años"))],
+              [sc("atril", "El régimen", who="franco_mayor", fondo="liso"), sc("paseo96", "Las fotos", at("fot2"), text="Foto: César Lucas, 18 años")],
               [L("El régimen no quería ni que se notara.", ["régimen", "no", "notara."], card=title("Sin hacer ruido", "Fuente: Cubanet", "VISITA DISCRETA")),
                L("Pero lo seguía un fotógrafo de dieciocho años. Por eso hoy tenemos las fotos.", ["fotógrafo", "18", "fotos."], "Pero lo seguía un fotógrafo de 18 años. Por eso hoy tenemos las fotos.")]),
         story("q", "Madrid", [-3.7, 40, 2100], ["es"], [pin(MA, "MADRID")],

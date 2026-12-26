@@ -144,14 +144,14 @@
      "text": "Año 1936"
     },
     {
-     "line": "sale2",
-     "off": 0.0,
-     "word": {
-      "scene": "camion91",
-      "label": "En Benicarló",
-      "src": "ANIMACIÓN G24",
-      "balcon": 1.4,
-      "text": "Un Goya, roto"
+     "scene": "camion91",
+     "label": "En Benicarló",
+     "src": "ANIMACIÓN G24",
+     "balcon": 1.4,
+     "text": "Un Goya, roto",
+     "at": {
+      "line": "sale2",
+      "off": 0.0
      }
     }
    ],
@@ -323,30 +323,30 @@
      "fecha": "31 de agosto|de 1939"
     },
     {
-     "line": "cie2",
-     "off": 0.0,
-     "word": {
-      "scene": "linea78",
-      "label": "Por los pelos",
-      "src": "ANIMACIÓN G24",
-      "hitos": [
-       [
-        "31",
-        "Cierra la|exposición",
-        0.2
-       ],
-       [
-        "1",
-        "Empieza la|guerra mundial",
-        0.9
-       ],
-       [
-        "9",
-        "Llegan|a Madrid",
-        2.6
-       ]
+     "scene": "linea78",
+     "label": "Por los pelos",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       "31",
+       "Cierra la|exposición",
+       0.2
       ],
-      "marca": 1
+      [
+       "1",
+       "Empieza la|guerra mundial",
+       0.9
+      ],
+      [
+       "9",
+       "Llegan|a Madrid",
+       2.6
+      ]
+     ],
+     "marca": 1,
+     "at": {
+      "line": "cie2",
+      "off": 0.0
      }
     }
    ],

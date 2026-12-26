@@ -244,17 +244,17 @@
      "fondo": "liso"
     },
     {
-     "line": "uk2",
-     "off": 0.0,
-     "word": {
-      "scene": "columpio91",
-      "label": "La frontera es el arroyo",
-      "src": "ANIMACIÓN G24",
-      "a": "ee",
-      "b": "lv",
-      "na": "Estonia",
-      "nb": "Letonia",
-      "text": "Un arroyo"
+     "scene": "columpio91",
+     "label": "La frontera es el arroyo",
+     "src": "ANIMACIÓN G24",
+     "a": "ee",
+     "b": "lv",
+     "na": "Estonia",
+     "nb": "Letonia",
+     "text": "Un arroyo",
+     "at": {
+      "line": "uk2",
+      "off": 0.0
      }
     }
    ],

@@ -215,16 +215,16 @@
      "text": "Junio de 1890"
     },
     {
-     "line": "pru2",
-     "off": 0.0,
-     "word": {
-      "scene": "periodico",
-      "label": "La respuesta",
-      "src": "ANIMACIÓN G24",
-      "titulo": "PROYECTO PARADO",
-      "tachar": 0,
-      "sello": "NO",
-      "sello_t": 1.0
+     "scene": "periodico",
+     "label": "La respuesta",
+     "src": "ANIMACIÓN G24",
+     "titulo": "PROYECTO PARADO",
+     "tachar": 0,
+     "sello": "NO",
+     "sello_t": 1.0,
+     "at": {
+      "line": "pru2",
+      "off": 0.0
      }
     }
    ],

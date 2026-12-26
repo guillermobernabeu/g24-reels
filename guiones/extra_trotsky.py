@@ -19,7 +19,7 @@ GUION = {
               [sc("atril", "Lev Trotsky", who=T, fondo="liso")],
               [L("Era mil novecientos dieciséis. Francia lo había echado por escribir contra la guerra.", ["1916.", "Francia", "echado", "guerra."], "Era 1916. Francia lo había echado por escribir contra la guerra.", card=title("Expulsado de Francia", "Fuente: marxists.org", "AÑO 1916"))]),
         story("car", "España", [-4, 39.5, 2300], ["es"], [pin(MA, "MADRID"), pin(CA, "CÁDIZ", 2.4)],
-              [sc("celda97", "Cárcel Modelo de Madrid", who=T, text="Cuatro días"), at("car2", sc("lista", "Su ruta", who=T, titulo="LA RUTA", filas=[["Madrid", .4], ["Cádiz", 1.0], ["Barcelona", 2.6]]))],
+              [sc("celda97", "Cárcel Modelo de Madrid", who=T, text="Cuatro días"), sc("lista", "Su ruta", at("car2"), who=T, titulo="LA RUTA", filas=[["Madrid", .4], ["Cádiz", 1.0], ["Barcelona", 2.6]])],
               [L("En Madrid pasó cuatro días en la cárcel Modelo.", ["cuatro", "cárcel", "Modelo."], card=title("Cuatro días en la Modelo", "Fuente: La Izquierda Diario", "DE CÁRCEL EN CÁRCEL")),
                L("Luego lo mandaron a Cádiz. Querían meterlo en un barco a La Habana, y se negó.", ["Cádiz.", "barco", "Habana,", "negó."])]),
         story("bar", "Barcelona", [-1, 41, 2200], ["es"], [pin(BC, "BARCELONA")],

@@ -21,7 +21,7 @@ GUION = {
               [sc("prole91", "Los de Granada", n=19, text="Año 1953")],
               [L("En mil novecientos cincuenta y tres premiaron a un matrimonio de Granada con diecinueve hijos. Y los recibió Franco en El Pardo.", ["1953", "Granada", "19", "hijos.", "Pardo."], "En 1953 premiaron a un matrimonio de Granada con 19 hijos. Y los recibió Franco en El Pardo.", card=title("Diecinueve hijos", "Fuente: Prensa Histórica", "AÑO 1953"))]),
         story("din", "España", [-3.7, 40, 2300], ["es"], [pin(MA, "MADRID")],
-              [sc("lista", "El primer premio", who="franco_mayor", titulo="EN 1967", filas=[["Primero: 100.000", .8], ["Segundo: 50.000", 1.8]]), at("din2", sc("prole91", "Y siguió", n=16, premio="PREMIO|DE NATALIDAD"))],
+              [sc("lista", "El primer premio", who="franco_mayor", titulo="EN 1967", filas=[["Primero: 100.000", .8], ["Segundo: 50.000", 1.8]]), sc("prole91", "Y siguió", at("din2"), n=16, premio="PREMIO|DE NATALIDAD")],
               [L("En los sesenta, el primer premio era de cien mil pesetas.", ["primer", "100.000", "pesetas."], "En los sesenta, el primer premio era de 100.000 pesetas.", card=title("Cien mil pesetas", "Fuente: BOE", "AÑO 1967")),
                L("Franco murió, y el premio siguió un tiempo. Lo entregaban los Reyes.", ["Franco", "murió,", "siguió", "Reyes."])]),
         story("q", "España", [-3.7, 40, 2100], ["es"], [pin(MA, "MADRID")],

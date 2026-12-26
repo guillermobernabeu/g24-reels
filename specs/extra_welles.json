@@ -138,14 +138,14 @@
      "sub": "1941"
     },
     {
-     "line": "que2",
-     "off": 0.0,
-     "word": {
-      "scene": "atril",
-      "label": "Enamorado de España",
-      "src": "ANIMACIÓN G24",
-      "who": "orson_welles",
-      "fondo": "liso"
+     "scene": "atril",
+     "label": "Enamorado de España",
+     "src": "ANIMACIÓN G24",
+     "who": "orson_welles",
+     "fondo": "liso",
+     "at": {
+      "line": "que2",
+      "off": 0.0
      }
     }
    ],

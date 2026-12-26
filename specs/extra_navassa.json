@@ -146,28 +146,28 @@
      "text": "Guano"
     },
     {
-     "line": "que2",
-     "off": 0.0,
-     "word": {
-      "scene": "lista",
-      "label": "La ley de 1856",
-      "src": "ANIMACIÓN G24",
-      "who": "james_buchanan",
-      "titulo": "LA LEY",
-      "filas": [
-       [
-        "Isla vacía",
-        0.7
-       ],
-       [
-        "Con guano",
-        1.5
-       ],
-       [
-        "Es nuestra",
-        2.4
-       ]
+     "scene": "lista",
+     "label": "La ley de 1856",
+     "src": "ANIMACIÓN G24",
+     "who": "james_buchanan",
+     "titulo": "LA LEY",
+     "filas": [
+      [
+       "Isla vacía",
+       0.7
+      ],
+      [
+       "Con guano",
+       1.5
+      ],
+      [
+       "Es nuestra",
+       2.4
       ]
+     ],
+     "at": {
+      "line": "que2",
+      "off": 0.0
      }
     }
    ],
@@ -258,14 +258,14 @@
      ]
     },
     {
-     "line": "hai2",
-     "off": 0.0,
-     "word": {
-      "scene": "atril",
-      "label": "El presidente Buchanan",
-      "src": "ANIMACIÓN G24",
-      "who": "james_buchanan",
-      "fondo": "us"
+     "scene": "atril",
+     "label": "El presidente Buchanan",
+     "src": "ANIMACIÓN G24",
+     "who": "james_buchanan",
+     "fondo": "us",
+     "at": {
+      "line": "hai2",
+      "off": 0.0
      }
     }
    ],

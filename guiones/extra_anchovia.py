@@ -19,7 +19,7 @@ GUION = {
               [sc("vias94", "La diferencia")],
               [L("Las nuestras son más anchas. Unos veintitrés centímetros más que las europeas.", ["anchas.", "23", "centímetros", "europeas."], "Las nuestras son más anchas. Unos 23 centímetros más que las europeas.", card=title("Un palmo de diferencia", "Fuente: Xataka", "ANCHO DE VÍA"))]),
         story("por", "España", [-3.7, 40, 2300], ["es"], [pin(MA, "MADRID")],
-              [sc("vias94", "El informe de 1844", na="ESTRECHA", nb="ANCHA"), at("por2", sc("lista", "La idea", who=I, titulo="VÍA ANCHA", filas=[["Caldera más gorda", 1.2], ["Más fuerza", 2.4]]))],
+              [sc("vias94", "El informe de 1844", na="ESTRECHA", nb="ANCHA"), sc("lista", "La idea", at("por2"), who=I, titulo="VÍA ANCHA", filas=[["Caldera más gorda", 1.2], ["Más fuerza", 2.4]])],
               [L("Lo decidieron en mil ochocientos cuarenta y cuatro. España tiene muchas cuestas.", ["1844.", "España", "cuestas."], "Lo decidieron en 1844. España tiene muchas cuestas.", card=title("Por las cuestas", "Fuente: Xataka", "INFORME SUBERCASE")),
                L("Y pensaron que en vías anchas cabrían máquinas más potentes.", ["vías", "anchas", "máquinas", "potentes."])]),
         story("res", "España", [-2, 42, 2100], ["es", "fr"], [pin(IR, "LA FRONTERA")],
