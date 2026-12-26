@@ -1282,3 +1282,22 @@ CAST.update({
         pelo=hair([(326, 420), (300, 320), (312, 210), (384, 146), (470, 136), (556, 156), (600, 224), (606, 320), (576, 420), (572, 320), (530, 250), (430, 214), (370, 270), (344, 330)], "#6e4430", "M360,214 Q446,154 544,210"),
         torso=lambda c: suit(c, "#5a86b8", None, "#5a86b8") + P("M372,622 L450,700 L528,622 L560,656 L470,742 L450,722 L430,742 L340,656Z", "#fbf8f0"), manga="#5a86b8"),
 })
+
+CAST.update({
+    "than_shwe": dict(          # Than Shwe, general birmano, 2005: gorra de plato verde, gafas finas, cara ancha
+        piel="#d8a274", cara=(132, 144, 134, 66, 588), ojos=(56, 374, 24, 13, 0.34), iris="#2a201a", cejas=(10, 0, "#4a423e"), nariz=(42, 478, 92), boca=(548, 54), arrugas=lines(94, 462, 552),
+        delante=E(394, 376, 42, 34, "none", "#8a7a4a", 7) + E(506, 376, 42, 34, "none", "#8a7a4a", 7) + P("M436,372 Q450,364 464,372", None, "#8a7a4a", 7),
+        pelo=mirror(P("M322,430 Q304,360 316,304 L338,304 Q334,360 344,424Z", "#4a4440", w=6)) + P("M286,270 Q274,172 450,158 Q626,172 614,270Z", "#5a6a44") + P("M296,252 L604,252 L604,300 L296,300Z", "#a8342e") + P("M330,300 Q450,268 570,300 Q540,344 450,340 Q360,344 330,300Z", "#22222a") + E(450, 214, 20, 20, "#e8c25a", w=6),
+        torso=lambda c: suit(c, "#5a6a44", "#2e3a2a", "#c8c8a4"), manga="#5a6a44", puno="#a8342e"),
+    "martinez_bordiu": dict(    # Cristobal Martinez-Bordiu, 1968: pelo negro engominado, bronceado, bata blanca y corbata
+        piel="#e8b48c", cara=(118, 124, 112, 54, 590), ojos=(56, 368, 28, 18, 0.24), iris="#3a2a20", cejas=(15, -2, "#231c1c"), nariz=(38, 478, 100), boca=(548, 66),
+        pelo=hair([(318, 420), (302, 340), (306, 244), (356, 176), (450, 156), (546, 176), (596, 244), (600, 340), (584, 420), (572, 320), (536, 236), (450, 212), (368, 240), (330, 320)], "#241e22", "M350,212 Q450,164 552,214"),
+        torso=lambda c: suit(c, "#f4f6f8", "#7a2a34", "#dfe8f2"), manga="#f4f6f8", puno="#dfe8f2"),
+})
+
+CAST.update({
+    "cirujana_84": dict(        # cirujana generica, 1984: gorro y bata verdes de quirofano
+        piel="#f0c2a2", cara=(116, 124, 108, 48, 580), ojos=(58, 366, 31, 22, 0.14), iris="#4a6a4a", cejas=(9, -2, "#5a3a28"), nariz=(29, 464, 82), boca=(530, 58), colorete="#f0a090",
+        pelo=mirror(P("M326,420 Q306,350 318,290 L342,290 Q336,350 348,410Z", "#6a4430", w=6)) + P("M298,300 Q284,150 450,140 Q616,150 602,300 Q450,240 298,300Z", "#5aa08c") + P("M300,298 Q450,240 600,298", None, "#3f7a6a", 10),
+        torso=lambda c: suit(c, "#5aa08c", None, "#5aa08c"), manga="#5aa08c"),
+})

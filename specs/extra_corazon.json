@@ -1,0 +1,428 @@
+{
+ "name": "extra_corazon",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El primer trasplante de corazón de España lo hizo el yerno de Franco.",
+     "keys": [
+      "trasplante",
+      "corazón",
+      "España",
+      "yerno",
+      "Franco."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "quirofano",
+     "label": "Hospital La Paz, Madrid",
+     "src": "ANIMACIÓN G24",
+     "who": "martinez_bordiu"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Era el marqués de Villaverde, casado con la única hija de Franco. Y cirujano.",
+     "keys": [
+      "marqués",
+      "Villaverde,",
+      "hija",
+      "cirujano."
+     ]
+    },
+    {
+     "id": "que2",
+     "text": "Lo intentó en mil novecientos sesenta y ocho, menos de un año después del primero del mundo.",
+     "keys": [
+      "1968,",
+      "año",
+      "primero",
+      "mundo."
+     ],
+     "caption": "Lo intentó en 1968, menos de un año después del primero del mundo."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MARTÍNEZ-BORDIÚ",
+      "headline": "El marqués cirujano",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Suegro y yerno",
+     "src": "ANIMACIÓN G24",
+     "a": "martinez_bordiu",
+     "b": "franco_mayor",
+     "na": "El yerno",
+     "nb": "Franco"
+    },
+    {
+     "scene": "quirofano",
+     "label": "18 de septiembre de 1968",
+     "src": "ANIMACIÓN G24",
+     "who": "martinez_bordiu",
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pas",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "pas1",
+     "text": "El paciente murió a las pocas horas. En aquellos años pasaba en casi todas partes.",
+     "keys": [
+      "paciente",
+      "horas.",
+      "años",
+      "partes."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LOS PRIMEROS INTENTOS",
+      "headline": "No salió bien",
+      "note5": "Fuente: Cirugía Cardiovascular",
+      "at": {
+       "line": "pas1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Septiembre de 1968",
+     "src": "ANIMACIÓN G24",
+     "titulo": "PRIMER TRASPLANTE",
+     "tachar": 0,
+     "sello": "LA PAZ",
+     "sello_t": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -1,
+    40.5,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "España esperó dieciséis años más. En mil novecientos ochenta y cuatro, en Barcelona, salió bien.",
+     "keys": [
+      "16",
+      "años",
+      "1984,",
+      "Barcelona,",
+      "bien."
+     ],
+     "caption": "España esperó 16 años más. En 1984, en Barcelona, salió bien."
+    },
+    {
+     "id": "fin2",
+     "text": "Desde entonces se han hecho más de ocho mil.",
+     "keys": [
+      "8.000."
+     ],
+     "caption": "Desde entonces se han hecho más de 8.000."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.39,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "BARCELONA, 1984",
+      "headline": "El primero con éxito",
+      "note5": "Fuente: ThinkSpain",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "quirofano",
+     "label": "Barcelona, 1984",
+     "src": "ANIMACIÓN G24",
+     "who": "cirujana_84",
+     "text": "El primero que salió bien"
+    },
+    {
+     "scene": "lista",
+     "label": "Hoy",
+     "src": "ANIMACIÓN G24",
+     "who": "cirujana_84",
+     "titulo": "EN ESPAÑA",
+     "filas": [
+      [
+       "Más de 8.000",
+       0.5
+      ],
+      [
+       "trasplantes de corazón",
+       1.3
+      ]
+     ],
+     "at": {
+      "line": "fin2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú eres donante de órganos? Te leo en comentarios.",
+     "keys": [
+      "donante",
+      "órganos?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Eres donante?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "quirofano",
+     "label": "¿Eres donante?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🫀 El primer trasplante de corazón de España lo hizo el yerno de Franco.\n\n• Cristóbal Martínez-Bordiú, marqués de Villaverde, era cirujano y estaba casado con Carmen Franco\n• Operó el 18 de septiembre de 1968 en el hospital La Paz de Madrid. El paciente murió a las pocas horas, algo frecuente en los primeros trasplantes de todo el mundo\n• El primero que salió bien en España fue en Barcelona, en mayo de 1984\n• Desde entonces se han hecho más de 8.000\n\n¿Eres donante? 👇\n\nFuentes: revista Cirugía Cardiovascular, Ministerio de Sanidad, ThinkSpain, Wikipedia. Caricaturas y animaciones: G24.\n#trasplante #medicina #franco #historiadeespaña #g24",
+ "cover_text": [
+  "MADRID, 1968",
+  "EL YERNO DE FRANCO",
+  "CAMBIA UN CORAZÓN"
+ ],
+ "cover_cast": [
+  {
+   "who": "martinez_bordiu",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

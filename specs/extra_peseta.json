@@ -1,0 +1,410 @@
+{
+ "name": "extra_peseta",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Franco murió en mil novecientos setenta y cinco. Pero siguió en tu bolsillo veintiún años más.",
+     "keys": [
+      "Franco",
+      "1975.",
+      "bolsillo",
+      "21",
+      "años"
+     ],
+     "caption": "Franco murió en 1975. Pero siguió en tu bolsillo 21 años más."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "ESPAÑA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "peseta65",
+     "label": "Una peseta",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Su cara estaba en las monedas. Y alrededor ponía: Caudillo de España, por la gracia de Dios.",
+     "keys": [
+      "cara",
+      "monedas.",
+      "Caudillo",
+      "gracia",
+      "Dios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "PESETA DE 1947",
+      "headline": "Por la «G.» de Dios",
+      "note5": "Fuente: Numista",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "peseta65",
+     "label": "Lo que ponía alrededor",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "text": "«Por la G. de Dios»"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "abr",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "abr1",
+     "text": "Lo de la gracia de Dios lo ponían con una sola letra: la ge.",
+     "keys": [
+      "gracia",
+      "Dios",
+      "letra:",
+      "ge."
+     ]
+    },
+    {
+     "id": "abr2",
+     "text": "Con el rey Juan Carlos salieron monedas nuevas. Pero las viejas seguían valiendo.",
+     "keys": [
+      "rey",
+      "nuevas.",
+      "viejas",
+      "valiendo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA ABREVIATURA",
+      "headline": "Una letra sola",
+      "note5": "Fuente: Numista",
+      "at": {
+       "line": "abr1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "No cabía todo",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "titulo": "«G.»",
+     "filas": [
+      [
+       "De «gracia»",
+       0.6
+      ],
+      [
+       "Solo una letra",
+       2.0
+      ]
+     ]
+    },
+    {
+     "scene": "duo",
+     "label": "Y cambia la cara",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_mayor",
+     "b": "juan_carlos",
+     "na": "Franco",
+     "nb": "Juan Carlos",
+     "at": {
+      "line": "abr2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Hasta el uno de enero de mil novecientos noventa y siete. Ese día dejaron de valer.",
+     "keys": [
+      "1",
+      "enero",
+      "1997.",
+      "valer."
+     ],
+     "caption": "Hasta el 1 de enero de 1997. Ese día dejaron de valer."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1997",
+      "headline": "Adiós a esas pesetas",
+      "note5": "Fuente: BOE, enero de 1995",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "peseta65",
+     "label": "1 de enero de 1997",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "retira": 2.2,
+     "sello": "SIN VALOR"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Queda alguna en algún cajón de tu casa? Te leo en comentarios.",
+     "keys": [
+      "alguna",
+      "cajón",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Guardas alguna?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "peseta65",
+     "label": "¿Guardas alguna?",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🪙 Franco murió en 1975. Pero siguió en tu bolsillo 21 años más.\n\n• Las pesetas llevaban su cara y la frase «Francisco Franco Caudillo de España por la G. de Dios». La G. era de «gracia»\n• Con Juan Carlos I se acuñaron monedas nuevas, pero las viejas siguieron valiendo\n• Una orden de 1995 las dejó sin valor desde el 1 de enero de 1997\n\n¿Guardas alguna? 👇\n\nFuentes: BOE, Numista, Wikipedia. Caricaturas y animaciones: G24.\n#pesetas #monedas #franco #historiadeespaña #g24",
+ "cover_text": [
+  "LAS PESETAS",
+  "CON LA CARA DE FRANCO",
+  "¿HASTA CUÁNDO VALIERON?"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_mayor",
+   "x": 540,
+   "gest": "quieto"
+  }
+ ]
+}

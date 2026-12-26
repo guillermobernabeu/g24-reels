@@ -1,0 +1,417 @@
+{
+ "name": "extra_birmania",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    97,
+    21,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Esta avenida tiene veinte carriles. Y casi ningún coche.",
+     "keys": [
+      "20",
+      "carriles.",
+      "ningún",
+      "coche."
+     ],
+     "caption": "Esta avenida tiene 20 carriles. Y casi ningún coche."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "MM",
+      "flag": "mm",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 96.1,
+      "lat": 19.75,
+      "label": "NAYPYIDAW",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "avenida65",
+     "label": "Naypyidaw, Birmania",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    97,
+    21,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es la capital de Birmania. La mandaron construir unos generales, en mitad del campo.",
+     "keys": [
+      "capital",
+      "Birmania.",
+      "generales,",
+      "campo."
+     ]
+    },
+    {
+     "id": "que2",
+     "text": "En dos mil cinco se mudaron de golpe, con más de mil camiones.",
+     "keys": [
+      "2005",
+      "golpe,",
+      "1.000",
+      "camiones."
+     ],
+     "caption": "En 2005 se mudaron de golpe, con más de 1.000 camiones."
+    }
+   ],
+   "elements": {
+    "pill": "BIRMANIA",
+    "countries": [
+     {
+      "code": "MM",
+      "flag": "mm",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 96.1,
+      "lat": 19.75,
+      "label": "NAYPYIDAW",
+      "at": 0.1
+     },
+     {
+      "lon": 96.15,
+      "lat": 16.85,
+      "label": "RANGÚN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "NAYPYIDAW",
+      "headline": "Una capital nueva",
+      "note5": "Fuente: NPR",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Than Shwe, el que mandaba",
+     "src": "ANIMACIÓN G24",
+     "who": "than_shwe",
+     "fondo": "liso"
+    },
+    {
+     "scene": "avenida65",
+     "label": "La mudanza",
+     "src": "ANIMACIÓN G24",
+     "noche": 1,
+     "camiones": 1,
+     "text": "1.100 camiones",
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "por",
+   "cam": [
+    97,
+    21,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "por1",
+     "text": "Dijeron que la otra ciudad estaba llena. Pero la gente cuenta que se lo aconsejó un astrólogo.",
+     "keys": [
+      "llena.",
+      "gente",
+      "aconsejó",
+      "astrólogo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BIRMANIA",
+    "countries": [
+     {
+      "code": "MM",
+      "flag": "mm",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 96.1,
+      "lat": 19.75,
+      "label": "NAYPYIDAW",
+      "at": 0.1
+     },
+     {
+      "lon": 96.15,
+      "lat": 16.85,
+      "label": "RANGÚN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LO QUE SE CUENTA",
+      "headline": "¿Un astrólogo?",
+      "note5": "Fuente: NPR",
+      "at": {
+       "line": "por1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "¿Por qué?",
+     "src": "ANIMACIÓN G24",
+     "who": "than_shwe",
+     "titulo": "LA RAZÓN",
+     "filas": [
+      [
+       "Oficial: atascos",
+       0.8
+      ],
+      [
+       "Rumor: un astrólogo",
+       3.6
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    97,
+    21,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Hicieron hoteles, un parlamento y avenidas gigantes. Lo que faltaba era la gente.",
+     "keys": [
+      "hoteles,",
+      "parlamento",
+      "avenidas",
+      "faltaba",
+      "gente."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BIRMANIA",
+    "countries": [
+     {
+      "code": "MM",
+      "flag": "mm",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 96.1,
+      "lat": 19.75,
+      "label": "NAYPYIDAW",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CIUDAD CASI VACÍA",
+      "headline": "Falta la gente",
+      "note5": "Fuente: Atlas Obscura",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "avenida65",
+     "label": "Casi vacía",
+     "src": "ANIMACIÓN G24",
+     "text": "Hoteles y avenidas sin gente"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    97,
+    21,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Vivirías en una ciudad sin atascos, pero sin nadie? Te leo en comentarios.",
+     "keys": [
+      "ciudad",
+      "atascos,",
+      "nadie?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BIRMANIA",
+    "countries": [
+     {
+      "code": "MM",
+      "flag": "mm",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 96.1,
+      "lat": 19.75,
+      "label": "NAYPYIDAW",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te mudarías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "avenida65",
+     "label": "¿Te mudarías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🛣️ Esta avenida tiene 20 carriles. Y casi ningún coche.\n\n• Naypyidaw es la capital de Birmania desde que los militares se mudaron allí en noviembre de 2005\n• Un solo convoy llevó 1.100 camiones con ministerios y soldados\n• El motivo oficial: Rangún estaba saturada y lejos del centro del país. Mucha gente cuenta otra cosa: que lo aconsejó un astrólogo. No está demostrado\n• Periodistas que la visitaron la describen como una ciudad casi vacía\n\n¿Vivirías allí? 👇\n\nFuentes: NPR, Atlas Obscura, Time. Caricaturas y animaciones: G24.\n#birmania #myanmar #ciudadfantasma #geografia #g24",
+ "cover_text": [
+  "BIRMANIA, 2005",
+  "LA CAPITAL FANTASMA",
+  "CON 20 CARRILES VACÍOS"
+ ],
+ "cover_cast": [
+  {
+   "who": "than_shwe",
+   "x": 540,
+   "gest": "senala"
+  }
+ ]
+}
