@@ -1,0 +1,427 @@
+{
+ "name": "extra_palio",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Franco entraba en las catedrales bajo palio, como los reyes. Y encima, elegía a los obispos.",
+     "keys": [
+      "Franco",
+      "palio,",
+      "reyes.",
+      "elegía",
+      "obispos."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "palio76",
+     "label": "En la catedral",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "El palio es ese techo de tela con varas. En la iglesia se usa para lo más sagrado.",
+     "keys": [
+      "palio",
+      "techo",
+      "tela",
+      "sagrado."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EN LA CATEDRAL",
+      "headline": "¿Qué es el palio?",
+      "note5": "Fuente: Estudios Eclesiásticos",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "palio76",
+     "label": "Un honor muy especial",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "text": "El palio"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "obi",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "obi1",
+     "text": "Cuando faltaba un obispo, Roma le daba tres nombres. Y él elegía uno.",
+     "keys": [
+      "obispo,",
+      "Roma",
+      "tres",
+      "nombres.",
+      "uno."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CONCORDATO DE 1953",
+      "headline": "Tres nombres, un dedo",
+      "note5": "Fuente: Universidad Complutense",
+      "at": {
+       "line": "obi1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Un obispo nuevo",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "titulo": "ELIJA UNO",
+     "filas": [
+      [
+       "Candidato 1",
+       0.4
+      ],
+      [
+       "Candidato 2",
+       1.1
+      ],
+      [
+       "Candidato 3",
+       1.8
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pap",
+   "cam": [
+    3,
+    41,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "pap1",
+     "text": "El papa Pablo Sexto le pidió que renunciara a ese poder. Franco dijo que no.",
+     "keys": [
+      "papa",
+      "Pablo",
+      "VI",
+      "renunciara",
+      "no."
+     ],
+     "caption": "El papa Pablo VI le pidió que renunciara a ese poder. Franco dijo que no."
+    },
+    {
+     "id": "pap2",
+     "text": "Al final renunció Juan Carlos, ya muerto Franco.",
+     "keys": [
+      "renunció",
+      "Juan",
+      "Carlos,"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA Y EL VATICANO",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "VA",
+      "flag": "va",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": 12.45,
+      "lat": 41.9,
+      "label": "ROMA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS SESENTA",
+      "headline": "El papa se lo pide",
+      "note5": "Fuente: Universidad Complutense",
+      "at": {
+       "line": "pap1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Una carta del papa",
+     "src": "ANIMACIÓN G24",
+     "titulo": "RENUNCIE, POR FAVOR",
+     "sub": "Pablo VI",
+     "flags": [
+      "va",
+      "es"
+     ],
+     "sello": "NO",
+     "sello_t": 1.8
+    },
+    {
+     "scene": "atril",
+     "label": "Juan Carlos, 1976",
+     "src": "ANIMACIÓN G24",
+     "who": "juan_carlos",
+     "fondo": "es",
+     "at": {
+      "line": "pap2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Sabías que elegía a los obispos? Te leo en comentarios.",
+     "keys": [
+      "elegía",
+      "obispos?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "palio76",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "⛪ Franco entraba en las catedrales bajo palio, como los reyes. Y encima, elegía a los obispos.\n\n• El palio es un dosel de tela con varas, reservado en la Iglesia para lo más sagrado\n• Un acuerdo de 1941, recogido en el Concordato de 1953, le dejaba elegir obispo entre tres candidatos de Roma\n• Era un viejo privilegio de los reyes de España\n• Pablo VI le pidió que renunciara tras el Concilio Vaticano II, y no quiso sin revisar todo el Concordato\n• Juan Carlos I renunció en 1976\n\n¿Lo sabías? 👇\n\nFuentes: Universidad Complutense, Estudios Eclesiásticos (Comillas). Caricaturas y animaciones: G24.\n#franco #iglesia #historiadeespaña #g24",
+ "cover_text": [
+  "FRANCO Y LA IGLESIA",
+  "ENTRABA BAJO PALIO",
+  "Y ELEGÍA OBISPOS"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 540,
+   "gest": "saluda"
+  }
+ ]
+}

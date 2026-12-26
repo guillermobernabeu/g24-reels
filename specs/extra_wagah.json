@@ -1,0 +1,413 @@
+{
+ "name": "extra_wagah",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    74,
+    28,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Dos países enemigos cierran su frontera cada tarde a patadas. Al aire, eso sí.",
+     "keys": [
+      "enemigos",
+      "frontera",
+      "tarde",
+      "patadas.",
+      "aire,"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "IN",
+      "flag": "in",
+      "at": 0.5
+     },
+     {
+      "code": "PK",
+      "flag": "pk",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 74.57,
+      "lat": 31.6,
+      "label": "WAGAH",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "patada76",
+     "label": "Cada atardecer",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    74,
+    28,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Son la India y Pakistán. Desde mil novecientos cincuenta y nueve, sus guardias compiten a ver quién levanta más la pierna.",
+     "keys": [
+      "India",
+      "Pakistán.",
+      "1959,",
+      "guardias",
+      "pierna."
+     ],
+     "caption": "Son la India y Pakistán. Desde 1959, sus guardias compiten a ver quién levanta más la pierna."
+    }
+   ],
+   "elements": {
+    "pill": "INDIA Y PAKISTÁN",
+    "countries": [
+     {
+      "code": "IN",
+      "flag": "in",
+      "at": 0.5
+     },
+     {
+      "code": "PK",
+      "flag": "pk",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 74.57,
+      "lat": 31.6,
+      "label": "WAGAH",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 1959",
+      "headline": "A ver quién más alto",
+      "note5": "Fuente: Culture Trip",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "patada76",
+     "label": "Wagah",
+     "src": "ANIMACIÓN G24",
+     "text": "Desde 1959"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ban",
+   "cam": [
+    74,
+    28,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "ban1",
+     "text": "El público anima como en un partido. Y las dos banderas bajan a la vez, para que ninguna quede por encima.",
+     "keys": [
+      "público",
+      "partido.",
+      "banderas",
+      "vez,",
+      "encima."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "INDIA Y PAKISTÁN",
+    "countries": [
+     {
+      "code": "IN",
+      "flag": "in",
+      "at": 0.5
+     },
+     {
+      "code": "PK",
+      "flag": "pk",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 74.57,
+      "lat": 31.6,
+      "label": "WAGAH",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AL PONERSE EL SOL",
+      "headline": "Las dos a la vez",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "ban1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Al ponerse el sol",
+     "src": "ANIMACIÓN G24",
+     "who": "periodista_75",
+     "titulo": "CADA TARDE",
+     "filas": [
+      [
+       "Gritos y música",
+       0.3
+      ],
+      [
+       "Patadas al aire",
+       1.1
+      ],
+      [
+       "Banderas abajo",
+       2.2
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ten",
+   "cam": [
+    74,
+    28,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "ten1",
+     "text": "Antes acababa con un apretón de manos. En dos mil veinticinco, tras los últimos combates, volvió sin saludo y con la verja cerrada.",
+     "keys": [
+      "apretón",
+      "manos.",
+      "2025,",
+      "combates,",
+      "cerrada."
+     ],
+     "caption": "Antes acababa con un apretón de manos. En 2025, tras los últimos combates, volvió sin saludo y con la verja cerrada."
+    }
+   ],
+   "elements": {
+    "pill": "INDIA Y PAKISTÁN",
+    "countries": [
+     {
+      "code": "IN",
+      "flag": "in",
+      "at": 0.5
+     },
+     {
+      "code": "PK",
+      "flag": "pk",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 74.57,
+      "lat": 31.6,
+      "label": "WAGAH",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MAYO DE 2025",
+      "headline": "Sin apretón de manos",
+      "note5": "Fuente: Dawn",
+      "at": {
+       "line": "ten1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "patada76",
+     "label": "Mayo de 2025",
+     "src": "ANIMACIÓN G24",
+     "cerrada": 1,
+     "text": "Con la verja cerrada"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    74,
+    28,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Irías a verlo? Te leo en comentarios.",
+     "keys": [
+      "verlo?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "INDIA Y PAKISTÁN",
+    "countries": [
+     {
+      "code": "IN",
+      "flag": "in",
+      "at": 0.5
+     },
+     {
+      "code": "PK",
+      "flag": "pk",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 74.57,
+      "lat": 31.6,
+      "label": "WAGAH",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Irías a verlo?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "patada76",
+     "label": "¿Irías a verlo?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🦵 Dos países enemigos cierran su frontera cada tarde a patadas. Al aire, eso sí.\n\n• Es la ceremonia de Attari-Wagah, entre la India y Pakistán\n• Se celebra desde 1959, con marchas y patadas altísimas\n• Las dos banderas bajan a la vez\n• Tradicionalmente acababa con un apretón de manos\n• En mayo de 2025, tras los combates entre los dos países, volvió sin saludo y con la verja cerrada\n\n¿Irías a verlo? 👇\n\nFuentes: Dawn, Arab News, Culture Trip, Wikipedia. Caricaturas y animaciones: G24.\n#india #pakistan #fronteras #curiosidades #g24",
+ "cover_text": [
+  "INDIA Y PAKISTÁN",
+  "LA FRONTERA",
+  "QUE SE CIERRA A PATADAS"
+ ],
+ "cover_cast": [
+  {
+   "who": "periodista_75",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

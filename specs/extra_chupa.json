@@ -1,0 +1,408 @@
+{
+ "name": "extra_chupa",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -1,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El logotipo del Chupa Chups lo dibujó Dalí. En una hora, y en un bar.",
+     "keys": [
+      "logotipo",
+      "Chupa",
+      "Chups",
+      "Dalí.",
+      "hora,"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.39,
+      "label": "BARCELONA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "caramelo76",
+     "label": "Lo has visto mil veces",
+     "src": "ANIMACIÓN G24",
+     "logo": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -1,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "En mil novecientos cincuenta y ocho, a Enric Bernat se le ocurrió ponerle un palo al caramelo. Así los niños no se manchaban.",
+     "keys": [
+      "1958,",
+      "Enric",
+      "Bernat",
+      "palo",
+      "caramelo."
+     ],
+     "caption": "En 1958, a Enric Bernat se le ocurrió ponerle un palo al caramelo. Así los niños no se manchaban."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.39,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ESPAÑA, 1958",
+      "headline": "Un caramelo con palo",
+      "note5": "Fuente: Artnet",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "caramelo76",
+     "label": "España, 1958",
+     "src": "ANIMACIÓN G24",
+     "mano": 1,
+     "text": "Adiós a las manos pegajosas"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "nom",
+   "cam": [
+    -1,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "nom1",
+     "text": "Primero se llamó Gol, porque era redondo como un balón. Y no vendía nada.",
+     "keys": [
+      "Gol,",
+      "balón.",
+      "vendía"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.39,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL NOMBRE",
+      "headline": "Primero se llamó Gol",
+      "note5": "Fuente: Artnet",
+      "at": {
+       "line": "nom1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Buscando nombre",
+     "src": "ANIMACIÓN G24",
+     "who": "pastelero",
+     "titulo": "EL NOMBRE",
+     "filas": [
+      [
+       "Primero, Gol",
+       0.4
+      ],
+      [
+       "Luego, Chups",
+       1.6
+      ],
+      [
+       "Y Chupa Chups",
+       2.6
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "dal",
+   "cam": [
+    -1,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "dal1",
+     "text": "Once años después, le pidió ayuda a Dalí. Y Dalí hizo una margarita sobre un papel.",
+     "keys": [
+      "Dalí.",
+      "margarita",
+      "papel."
+     ]
+    },
+    {
+     "id": "dal2",
+     "text": "Y dio un consejo: ponedla arriba del todo, que se vea siempre entera.",
+     "keys": [
+      "consejo:",
+      "arriba",
+      "vea",
+      "entera."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.39,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1969",
+      "headline": "La margarita de Dalí",
+      "note5": "Fuente: Creative Bloq",
+      "at": {
+       "line": "dal1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Salvador Dalí, 1969",
+     "src": "ANIMACIÓN G24",
+     "who": "salvador_dali",
+     "fondo": "liso"
+    },
+    {
+     "scene": "caramelo76",
+     "label": "La margarita",
+     "src": "ANIMACIÓN G24",
+     "logo": 1,
+     "text": "Arriba, bien a la vista",
+     "at": {
+      "line": "dal2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -1,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Cuál es tu sabor favorito? Te leo en comentarios.",
+     "keys": [
+      "sabor",
+      "favorito?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.39,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Tu sabor favorito?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "caramelo76",
+     "label": "¿De qué sabor?",
+     "src": "ANIMACIÓN G24",
+     "logo": 1
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🍭 El logotipo del Chupa Chups lo dibujó Dalí. En una hora, y en un bar.\n\n• Enric Bernat lanzó el caramelo con palo en 1958\n• Primero se llamó «Gol», porque era redondo como un balón, y no funcionó\n• En 1969 le pidió el logotipo a Salvador Dalí, que lo dibujó sobre un papel en una cafetería\n• Dalí pidió que fuera en la parte de arriba, para que se viera siempre entero\n\n¿Cuál es tu sabor favorito? 👇\n\nFuentes: Artnet, Creative Bloq, Slate. Caricaturas y animaciones: G24. Vídeo sin relación con la marca.\n#dali #chupachups #curiosidades #historiadeespaña #g24",
+ "cover_text": [
+  "ESPAÑA, 1969",
+  "EL CARAMELO",
+  "QUE DIBUJÓ DALÍ"
+ ],
+ "cover_cast": [
+  {
+   "who": "salvador_dali",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}
