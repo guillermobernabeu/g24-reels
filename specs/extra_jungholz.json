@@ -1,0 +1,497 @@
+{
+ "name": "extra_jungholz",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    11.5,
+    47,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este pueblo es de Austria, pero solo toca Austria en un punto. En uno.",
+     "keys": [
+      "pueblo",
+      "Austria,",
+      "punto.",
+      "uno."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "AT",
+      "flag": "at",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 10.45,
+      "lat": 47.57,
+      "label": "JUNGHOLZ",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.15
+   ],
+   "media": [
+    {
+     "scene": "jungholz",
+     "label": "El mapa más raro",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pun",
+   "cam": [
+    11.5,
+    47,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "pun1",
+     "text": "Se llama Jungholz. Y ese punto es la cima de una montaña, a mil seiscientos metros.",
+     "keys": [
+      "Jungholz.",
+      "cima",
+      "montaña,",
+      "1.600"
+     ],
+     "caption": "Se llama Jungholz. Y ese punto es la cima de una montaña, a 1.600 metros."
+    }
+   ],
+   "elements": {
+    "pill": "AUSTRIA",
+    "countries": [
+     {
+      "code": "AT",
+      "flag": "at",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 10.45,
+      "lat": 47.57,
+      "label": "JUNGHOLZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "TIROL",
+      "headline": "Cero metros de ancho",
+      "note5": "Fuente: Atlas Obscura",
+      "at": {
+       "line": "pun1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "jungholz",
+     "label": "La cima del Sorgschrofen",
+     "src": "ANIMACIÓN G24",
+     "lupa": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "coc",
+   "cam": [
+    11.5,
+    47,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "coc1",
+     "text": "Por ahí no pasa ninguna carretera. Para ir en coche a su propio país, cruzan Alemania.",
+     "keys": [
+      "carretera.",
+      "coche",
+      "propio",
+      "país,",
+      "Alemania."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ALEMANIA",
+    "countries": [
+     {
+      "code": "AT",
+      "flag": "at",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 10.45,
+      "lat": 47.57,
+      "label": "JUNGHOLZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SIN CARRETERA",
+      "headline": "Por Alemania, siempre",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "coc1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "jungholz",
+     "label": "El rodeo",
+     "src": "ANIMACIÓN G24",
+     "coche": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "dos",
+   "cam": [
+    11.5,
+    47,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "dos1",
+     "text": "Tiene dos códigos postales: uno austriaco, y otro alemán.",
+     "keys": [
+      "dos",
+      "códigos",
+      "austriaco,",
+      "alemán."
+     ]
+    },
+    {
+     "id": "dos2",
+     "text": "Y hasta que llegó el euro, allí se pagaba en marcos alemanes.",
+     "keys": [
+      "euro,",
+      "marcos",
+      "alemanes."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "AUSTRIA",
+    "countries": [
+     {
+      "code": "AT",
+      "flag": "at",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 10.45,
+      "lat": 47.57,
+      "label": "JUNGHOLZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "6691 Y 87491",
+      "headline": "Una carta, dos códigos",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "dos1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "buzon",
+     "label": "Dos códigos postales",
+     "src": "ANIMACIÓN G24",
+     "ta": "6691",
+     "tb": "87491"
+    },
+    {
+     "scene": "buzon",
+     "label": "El dinero, hasta 2002",
+     "src": "ANIMACIÓN G24",
+     "a": "de",
+     "b": "eu",
+     "ta": "MARCO",
+     "tb": "EURO",
+     "at": {
+      "line": "dos2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "viv",
+   "cam": [
+    11.5,
+    47,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "viv1",
+     "text": "Viven unas trescientas personas. Y para ver a su Gobierno, tienen que salir del país.",
+     "keys": [
+      "300",
+      "Gobierno,",
+      "salir",
+      "país."
+     ],
+     "caption": "Viven unas 300 personas. Y para ver a su Gobierno, tienen que salir del país."
+    }
+   ],
+   "elements": {
+    "pill": "AUSTRIA",
+    "countries": [
+     {
+      "code": "AT",
+      "flag": "at",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 10.45,
+      "lat": 47.57,
+      "label": "JUNGHOLZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "UN PUEBLO DEL TIROL",
+      "headline": "Salir para volver",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "viv1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "jungholz",
+     "label": "Unos 300 vecinos",
+     "src": "ANIMACIÓN G24",
+     "coche": 1,
+     "text": "Unos 300 vecinos"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    11.5,
+    47,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Vivirías aquí? Te leo en comentarios.",
+     "keys": [
+      "Vivirías",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "AUSTRIA",
+    "countries": [
+     {
+      "code": "AT",
+      "flag": "at",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 10.45,
+      "lat": 47.57,
+      "label": "JUNGHOLZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Vivirías aquí?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "jungholz",
+     "label": "¿Vivirías aquí?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "📍 Este pueblo es de Austria, pero solo toca Austria en un punto. En uno.\n\n• Se llama Jungholz y está en el Tirol\n• Se une al resto del país en la cima de una montaña, el Sorgschrofen, a unos 1.600 metros\n• Por ahí no hay carretera: en coche hay que pasar por Alemania\n• Tiene dos códigos postales, el austriaco y el alemán, y hasta 2002 usó el marco\n\n¿Vivirías aquí? 👇\n\nFuentes: Wikipedia, Atlas Obscura. Animaciones: G24.\n#austria #alemania #fronteras #mapas #g24",
+ "cover_text": [
+  "JUNGHOLZ, AUSTRIA",
+  "UNIDO A SU PAÍS",
+  "POR UN SOLO PUNTO"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

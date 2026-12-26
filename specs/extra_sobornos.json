@@ -1,0 +1,524 @@
+{
+ "name": "extra_sobornos",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3,
+    45,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Churchill pagó a generales de Franco para que España no entrara en la guerra.",
+     "keys": [
+      "Churchill",
+      "generales",
+      "Franco",
+      "guerra."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.13,
+      "lat": 51.5,
+      "label": "LONDRES",
+      "at": 0.3
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.6
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "maletin40",
+     "label": "Madrid, 1940",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "por",
+   "cam": [
+    -3,
+    45,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "por1",
+     "text": "Verano de mil novecientos cuarenta. Hitler iba ganando, y Franco se le acercaba.",
+     "keys": [
+      "1940.",
+      "Hitler",
+      "ganando,",
+      "Franco"
+     ],
+     "caption": "Verano de 1940. Hitler iba ganando, y Franco se le acercaba."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.13,
+      "lat": 51.5,
+      "label": "LONDRES",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "VERANO DE 1940",
+      "headline": "Franco, cerca de Hitler",
+      "note5": "Fuente: Hispania Nova",
+      "at": {
+       "line": "por1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Verano de 1940",
+     "src": "ANIMACIÓN G24",
+     "a": "adolf_hitler",
+     "b": "franco_1940",
+     "na": "Hitler",
+     "nb": "Franco"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mar",
+   "cam": [
+    -3,
+    45,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "mar1",
+     "text": "Los británicos buscaron a Juan March, un banquero muy rico y con muchos amigos.",
+     "keys": [
+      "británicos",
+      "Juan",
+      "March,",
+      "banquero"
+     ]
+    },
+    {
+     "id": "mar2",
+     "text": "Él repartió millones de dólares entre militares, para que le quitaran a Franco la idea.",
+     "keys": [
+      "millones",
+      "dólares",
+      "militares,",
+      "Franco"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "REINO UNIDO",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.13,
+      "lat": 51.5,
+      "label": "LONDRES",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUAN MARCH",
+      "headline": "El hombre del dinero",
+      "note5": "Fuente: UCM",
+      "at": {
+       "line": "mar1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "El intermediario",
+     "src": "ANIMACIÓN G24",
+     "a": "winston_churchill",
+     "b": "juan_march",
+     "na": "Churchill",
+     "nb": "Juan March"
+    },
+    {
+     "scene": "maletin40",
+     "label": "El reparto",
+     "src": "ANIMACIÓN G24",
+     "text": "Millones de dólares",
+     "at": {
+      "line": "mar2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "her",
+   "cam": [
+    -3.7,
+    40,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "her1",
+     "text": "Según el historiador Ángel Viñas, cobró hasta Nicolás. El hermano de Franco.",
+     "keys": [
+      "Ángel",
+      "Viñas,",
+      "Nicolás.",
+      "hermano"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SEGÚN ÁNGEL VIÑAS",
+      "headline": "Hasta su hermano",
+      "note5": "Fuente: Público, Á. Viñas",
+      "at": {
+       "line": "her1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Los hermanos Franco",
+     "src": "ANIMACIÓN G24",
+     "a": "nicolas_franco",
+     "b": "franco_1940",
+     "na": "Nicolás",
+     "nb": "Francisco"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3.7,
+    40,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "España no entró. Si fue por el dinero, por el hambre, o porque Franco pedía demasiado, aún se discute.",
+     "keys": [
+      "España",
+      "dinero,",
+      "hambre,",
+      "demasiado,",
+      "discute."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1940 – 1942",
+      "headline": "Aún se discute",
+      "note5": "Fuente: UCM",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "¿Funcionó?",
+     "src": "ANIMACIÓN G24",
+     "who": "juan_march",
+     "titulo": "¿QUÉ PESÓ MÁS?",
+     "filas": [
+      [
+       "¿Los sobornos?",
+       0.6
+      ],
+      [
+       "¿El hambre?",
+       1.8
+      ],
+      [
+       "¿Lo que pedía?",
+       2.8
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú qué crees? Te leo en comentarios.",
+     "keys": [
+      "crees?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Tú qué crees?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "maletin40",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "💼 Churchill pagó a generales de Franco para que España no entrara en la guerra.\n\n• En el verano de 1940 Hitler iba ganando y Franco se le acercaba\n• Los británicos movieron el dinero a través del banquero Juan March\n• Según el historiador Ángel Viñas, entre 1940 y 1942 se repartieron millones de dólares entre militares y personas próximas a Franco, incluido su hermano Nicolás\n• España no entró en la guerra. Cuánto pesaron los sobornos se sigue discutiendo\n\n¿Tú qué crees? 👇\n\nFuentes: Cuadernos de Historia Contemporánea (UCM), Hispania Nova, Público. Caricaturas y animaciones: G24.\n#franco #churchill #juanmarch #historiadeespaña #g24",
+ "cover_text": [
+  "ESPAÑA, 1940",
+  "CHURCHILL PAGÓ",
+  "A LOS GENERALES DE FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "winston_churchill",
+   "x": 300,
+   "gest": "explica"
+  },
+  {
+   "who": "general_40",
+   "x": 780,
+   "gest": "quieto"
+  }
+ ]
+}

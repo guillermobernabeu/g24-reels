@@ -1,0 +1,501 @@
+{
+ "name": "extra_clipperton",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -103,
+    16,
+    1400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "México y Francia se peleaban por una isla. Y lo decidió el rey de Italia.",
+     "keys": [
+      "México",
+      "Francia",
+      "isla.",
+      "rey",
+      "Italia."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "MX",
+      "flag": "mx",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -109.2,
+      "lat": 10.3,
+      "label": "CLIPPERTON",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "clipper",
+     "label": "Isla Clipperton",
+     "src": "ANIMACIÓN G24",
+     "flags": [
+      "mx",
+      "fr"
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -103,
+    16,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es Clipperton, un anillo de coral a mil kilómetros de México.",
+     "keys": [
+      "Clipperton,",
+      "anillo",
+      "mil",
+      "México."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MÉXICO",
+    "countries": [
+     {
+      "code": "MX",
+      "flag": "mx",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -109.2,
+      "lat": 10.3,
+      "label": "CLIPPERTON",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "OCÉANO PACÍFICO",
+      "headline": "Un anillo de coral",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "clipper",
+     "label": "Un anillo en el Pacífico",
+     "src": "ANIMACIÓN G24",
+     "flags": [
+      "mx"
+     ],
+     "text": "A unos 1.000 km de la costa"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "olv",
+   "cam": [
+    -103,
+    16,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "olv1",
+     "text": "México mandó soldados con sus familias. Pero empezó la Revolución, y dejaron de llegar los barcos.",
+     "keys": [
+      "soldados",
+      "familias.",
+      "Revolución,",
+      "barcos."
+     ]
+    },
+    {
+     "id": "olv2",
+     "text": "Los rescataron en mil novecientos diecisiete. Solo quedaban mujeres y niños.",
+     "keys": [
+      "1917.",
+      "mujeres",
+      "niños."
+     ],
+     "caption": "Los rescataron en 1917. Solo quedaban mujeres y niños."
+    }
+   ],
+   "elements": {
+    "pill": "MÉXICO",
+    "countries": [
+     {
+      "code": "MX",
+      "flag": "mx",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -109.2,
+      "lat": 10.3,
+      "label": "CLIPPERTON",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 1914",
+      "headline": "Olvidados en la isla",
+      "note5": "Fuente: El Universal",
+      "at": {
+       "line": "olv1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "clipper",
+     "label": "La guarnición",
+     "src": "ANIMACIÓN G24",
+     "flags": [
+      "mx"
+     ]
+    },
+    {
+     "scene": "clipper",
+     "label": "El rescate, 1917",
+     "src": "ANIMACIÓN G24",
+     "barco": 1,
+     "at": {
+      "line": "olv2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rey",
+   "cam": [
+    -103,
+    16,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "rey1",
+     "text": "Los dos países le habían pedido al rey de Italia que eligiera. Tardó veintidós años.",
+     "keys": [
+      "rey",
+      "Italia",
+      "eligiera.",
+      "veintidós"
+     ]
+    },
+    {
+     "id": "rey2",
+     "text": "Y en mil novecientos treinta y uno lo dijo. Para Francia.",
+     "keys": [
+      "1931",
+      "Francia."
+     ],
+     "caption": "Y en 1931 lo dijo. Para Francia."
+    }
+   ],
+   "elements": {
+    "pill": "MÉXICO",
+    "countries": [
+     {
+      "code": "MX",
+      "flag": "mx",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -109.2,
+      "lat": 10.3,
+      "label": "CLIPPERTON",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1909 – 1931",
+      "headline": "22 años pensando",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "rey1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Víctor Manuel III",
+     "src": "ANIMACIÓN G24",
+     "who": "victor_manuel",
+     "fondo": "liso"
+    },
+    {
+     "scene": "clipper",
+     "label": "28 de enero de 1931",
+     "src": "ANIMACIÓN G24",
+     "flags": [
+      "mx",
+      "fr"
+     ],
+     "gana": "fr",
+     "at": {
+      "line": "rey2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    -103,
+    16,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Hoy es francesa, y no vive nadie. Pero con ella Francia controla un mar enorme.",
+     "keys": [
+      "francesa,",
+      "nadie.",
+      "mar",
+      "enorme."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MÉXICO",
+    "countries": [
+     {
+      "code": "MX",
+      "flag": "mx",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -109.2,
+      "lat": 10.3,
+      "label": "CLIPPERTON",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Una isla, un mar",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "clipper",
+     "label": "Hoy, sin vecinos",
+     "src": "ANIMACIÓN G24",
+     "flags": [
+      "fr"
+     ],
+     "text": "Hoy no vive nadie"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -103,
+    16,
+    1400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿De quién debería ser? Te leo en comentarios.",
+     "keys": [
+      "quién",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MÉXICO",
+    "countries": [
+     {
+      "code": "MX",
+      "flag": "mx",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -109.2,
+      "lat": 10.3,
+      "label": "CLIPPERTON",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿De quién debería ser?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "clipper",
+     "label": "¿De quién debería ser?",
+     "src": "ANIMACIÓN G24",
+     "flags": [
+      "mx",
+      "fr"
+     ]
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏝️ México y Francia se peleaban por una isla. Y lo decidió el rey de Italia.\n\n• Clipperton es un atolón del Pacífico, a unos 1.000 kilómetros de la costa mexicana\n• México tenía allí soldados con sus familias. Con la Revolución dejaron de llegar los barcos. En 1917 rescataron a los últimos: mujeres y niños\n• En 1909 los dos países pidieron a Víctor Manuel III de Italia que decidiera. Lo hizo en 1931, a favor de Francia\n• Hoy no vive nadie\n\n¿De quién debería ser? 👇\n\nFuentes: Wikipedia, El Universal, TIME. Caricaturas y animaciones: G24.\n#mexico #francia #clipperton #islas #g24",
+ "cover_text": [
+  "MÉXICO CONTRA FRANCIA",
+  "LA ISLA QUE REPARTIÓ",
+  "EL REY DE ITALIA"
+ ],
+ "cover_cast": [
+  {
+   "who": "victor_manuel",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}
