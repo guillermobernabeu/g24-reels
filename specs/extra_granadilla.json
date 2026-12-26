@@ -1,0 +1,472 @@
+{
+ "name": "extra_granadilla",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Echaron a un pueblo entero por un pantano. Y el agua nunca llegó a las casas.",
+     "keys": [
+      "pueblo",
+      "entero",
+      "pantano.",
+      "nunca",
+      "casas."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.11,
+      "lat": 40.27,
+      "label": "GRANADILLA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "villa68",
+     "label": "Granadilla, Cáceres",
+     "src": "ANIMACIÓN G24",
+     "sube": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es Granadilla, en Cáceres. Un pueblo medieval, con su muralla y su castillo.",
+     "keys": [
+      "Granadilla,",
+      "Cáceres.",
+      "muralla",
+      "castillo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.11,
+      "lat": 40.27,
+      "label": "GRANADILLA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CÁCERES",
+      "headline": "Un pueblo con muralla",
+      "note5": "Fuente: Ministerio (MITECO)",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "villa68",
+     "label": "Una villa amurallada",
+     "src": "ANIMACIÓN G24",
+     "seco": 1,
+     "text": "Murallas y castillo"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fue",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "fue1",
+     "text": "Con Franco se hizo un pantano al lado, y el Estado se quedó con las casas y las tierras.",
+     "keys": [
+      "Franco",
+      "pantano",
+      "casas",
+      "tierras."
+     ]
+    },
+    {
+     "id": "fue2",
+     "text": "Los últimos vecinos se fueron en mil novecientos sesenta y cuatro.",
+     "keys": [
+      "últimos",
+      "vecinos",
+      "1964."
+     ],
+     "caption": "Los últimos vecinos se fueron en 1964."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.11,
+      "lat": 40.27,
+      "label": "GRANADILLA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "GABRIEL Y GALÁN",
+      "headline": "El Estado se lo queda",
+      "note5": "Fuente: Ministerio (MITECO)",
+      "at": {
+       "line": "fue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "El pantano",
+     "src": "ANIMACIÓN G24",
+     "titulo": "TODOS FUERA",
+     "tachar": 0,
+     "sello": "EXPROPIADO",
+     "sello_t": 1.2
+    },
+    {
+     "scene": "villa68",
+     "label": "1964",
+     "src": "ANIMACIÓN G24",
+     "vacia": 1,
+     "text": "Se van los últimos vecinos",
+     "at": {
+      "line": "fue2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "agu",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "agu1",
+     "text": "El agua tapó campos y caminos, pero el pueblo quedó por encima. Aun así, no les dejaron volver.",
+     "keys": [
+      "campos",
+      "caminos,",
+      "encima.",
+      "volver."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.11,
+      "lat": 40.27,
+      "label": "GRANADILLA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "UNA PENÍNSULA",
+      "headline": "El agua no llegó",
+      "note5": "Fuente: BBC Mundo",
+      "at": {
+       "line": "agu1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "villa68",
+     "label": "El agua se quedó aquí",
+     "src": "ANIMACIÓN G24",
+     "sube": 1,
+     "vacia": 1,
+     "text": "Hasta aquí llegó"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Hoy se puede visitar. Pero allí ya no vive ningún vecino.",
+     "keys": [
+      "visitar.",
+      "ningún",
+      "vecino."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.11,
+      "lat": 40.27,
+      "label": "GRANADILLA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Un pueblo sin vecinos",
+      "note5": "Fuente: BBC Mundo",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "villa68",
+     "label": "Granadilla, hoy",
+     "src": "ANIMACIÓN G24",
+     "vacia": 1,
+     "text": "Se visita, pero no se vive"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Se lo devolverías a sus familias? Te leo en comentarios.",
+     "keys": [
+      "devolverías",
+      "familias?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.11,
+      "lat": 40.27,
+      "label": "GRANADILLA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Se lo devolverías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "¿Se lo devolverías?",
+     "src": "ANIMACIÓN G24",
+     "who": "pensionista",
+     "fondo": "liso"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏰 Echaron a un pueblo entero por un pantano. Y el agua nunca llegó a las casas.\n\n• Granadilla (Cáceres) es una villa medieval con muralla y castillo\n• Para hacer el embalse de Gabriel y Galán se expropió casi todo el municipio, también el casco urbano\n• Los últimos vecinos salieron en 1964, y el municipio se disolvió en 1965\n• El pueblo queda por encima del nivel máximo del embalse: nunca se inundó\n• Hoy se puede visitar\n\n¿Se lo devolverías a sus familias? 👇\n\nFuentes: Ministerio para la Transición Ecológica, BBC Mundo. Caricaturas y animaciones: G24.\n#granadilla #caceres #extremadura #historiadeespaña #g24",
+ "cover_text": [
+  "GRANADILLA, CÁCERES",
+  "LO VACIARON POR",
+  "UN AGUA QUE NO LLEGÓ"
+ ],
+ "cover_cast": [
+  {
+   "who": "pensionista",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

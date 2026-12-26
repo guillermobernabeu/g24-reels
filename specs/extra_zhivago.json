@@ -1,0 +1,427 @@
+{
+ "name": "extra_zhivago",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Esto no es Moscú. Es un barrio de Madrid, en plena dictadura de Franco.",
+     "keys": [
+      "Moscú.",
+      "barrio",
+      "Madrid,",
+      "Franco."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.64,
+      "lat": 40.46,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "moscu68",
+     "label": "¿Moscú?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Rodaban Doctor Zhivago, la historia de un médico en la Revolución rusa.",
+     "keys": [
+      "Doctor",
+      "Zhivago,",
+      "médico",
+      "rusa."
+     ]
+    },
+    {
+     "id": "que2",
+     "text": "Ochocientas personas levantaron las calles en el barrio de Canillas.",
+     "keys": [
+      "800",
+      "calles",
+      "Canillas."
+     ],
+     "caption": "800 personas levantaron las calles en el barrio de Canillas."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.64,
+      "lat": 40.46,
+      "label": "CANILLAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MADRID, 1965",
+      "headline": "Moscú, en Canillas",
+      "note5": "Fuente: El Debate",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "moscu68",
+     "label": "Doctor Zhivago",
+     "src": "ANIMACIÓN G24",
+     "who": "omar_sharif"
+    },
+    {
+     "scene": "moscu68",
+     "label": "Por detrás",
+     "src": "ANIMACIÓN G24",
+     "detras": 1,
+     "text": "Todo era decorado",
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "int",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "int1",
+     "text": "Una noche, los extras cantaron La Internacional, el himno comunista. Prohibidísimo en España.",
+     "keys": [
+      "noche,",
+      "extras",
+      "Internacional,",
+      "comunista.",
+      "Prohibidísimo"
+     ]
+    },
+    {
+     "id": "int2",
+     "text": "Y apareció la policía. Hubo que explicarles que era una película.",
+     "keys": [
+      "policía.",
+      "explicarles",
+      "película."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.64,
+      "lat": 40.46,
+      "label": "CANILLAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DE MADRUGADA",
+      "headline": "El himno prohibido",
+      "note5": "Fuente: El Debate",
+      "at": {
+       "line": "int1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "moscu68",
+     "label": "De madrugada",
+     "src": "ANIMACIÓN G24",
+     "who": "chulapo",
+     "gest": "brazos",
+     "text": "La Internacional"
+    },
+    {
+     "scene": "duo",
+     "label": "¿Qué pasa aquí?",
+     "src": "ANIMACIÓN G24",
+     "a": "guardia_civil",
+     "b": "omar_sharif",
+     "na": "Policía",
+     "nb": "Es una película",
+     "at": {
+      "line": "int2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "nie",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "nie1",
+     "text": "Siberia era Soria. Y gran parte de la nieve, polvo de mármol.",
+     "keys": [
+      "Siberia",
+      "Soria.",
+      "nieve,",
+      "mármol."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.47,
+      "lat": 41.76,
+      "label": "SORIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "NIEVE DE MENTIRA",
+      "headline": "Siberia, en Soria",
+      "note5": "Fuente: The Olive Press",
+      "at": {
+       "line": "nie1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Nieve de mentira",
+     "src": "ANIMACIÓN G24",
+     "who": "omar_sharif",
+     "titulo": "LA NIEVE",
+     "filas": [
+      [
+       "Polvo de mármol",
+       0.4
+      ],
+      [
+       "Cera",
+       1.4
+      ],
+      [
+       "Y mucho calor",
+       2.2
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Sabías que era Madrid? Te leo en comentarios.",
+     "keys": [
+      "Madrid?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.64,
+      "lat": 40.46,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "moscu68",
+     "label": "¿La has visto?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "❄️ Esto no es Moscú. Es un barrio de Madrid, en plena dictadura de Franco.\n\n• «Doctor Zhivago» se rodó en España entre finales de 1964 y 1965\n• Las calles de Moscú se levantaron en Canillas, con el trabajo de unas 800 personas\n• Los extras cantaron de noche «La Internacional» y, según recuerda Geraldine Chaplin, apareció la policía\n• Muchas escenas de Siberia son de Soria, y buena parte de la nieve era polvo de mármol\n\n¿Lo sabías? 👇\n\nFuentes: El Debate, EFE, The Olive Press. Caricaturas y animaciones: G24.\n#cine #madrid #soria #franco #g24",
+ "cover_text": [
+  "MADRID, 1965",
+  "MOSCÚ ESTABA",
+  "EN UN BARRIO DE MADRID"
+ ],
+ "cover_cast": [
+  {
+   "who": "omar_sharif",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

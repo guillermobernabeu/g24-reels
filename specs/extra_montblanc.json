@@ -1,0 +1,422 @@
+{
+ "name": "extra_montblanc",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    6.8,
+    45.5,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Francia e Italia no se ponen de acuerdo en quién tiene la cima del Mont Blanc.",
+     "keys": [
+      "Francia",
+      "Italia",
+      "cima",
+      "Mont",
+      "Blanc."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     },
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.865,
+      "lat": 45.833,
+      "label": "MONT BLANC",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "cima68",
+     "label": "Mont Blanc",
+     "src": "ANIMACIÓN G24",
+     "quien": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    6.8,
+    45.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es la montaña más alta de los Alpes. Y cada país tiene su propio mapa.",
+     "keys": [
+      "alta",
+      "Alpes.",
+      "mapa."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LOS ALPES",
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     },
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.865,
+      "lat": 45.833,
+      "label": "MONT BLANC",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LOS ALPES",
+      "headline": "Dos mapas distintos",
+      "note5": "Fuente: The Connexion",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cima68",
+     "label": "Más de 4.800 metros",
+     "src": "ANIMACIÓN G24",
+     "raya": "dos",
+     "text": "Dos mapas, dos fronteras"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "map",
+   "cam": [
+    6.8,
+    45.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "map1",
+     "text": "Para Italia, la frontera pasa justo por la cima: mitad para cada uno.",
+     "keys": [
+      "Italia,",
+      "justo",
+      "cima:",
+      "mitad"
+     ]
+    },
+    {
+     "id": "map2",
+     "text": "Para Francia, la raya se desvía, y la cima es toda suya.",
+     "keys": [
+      "Francia,",
+      "desvía,",
+      "toda",
+      "suya."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LOS ALPES",
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     },
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.865,
+      "lat": 45.833,
+      "label": "MONT BLANC",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "TRATADO DE 1860",
+      "headline": "Uno dice mitad…",
+      "note5": "Fuente: The Connexion",
+      "at": {
+       "line": "map1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cima68",
+     "label": "Según Italia",
+     "src": "ANIMACIÓN G24",
+     "raya": "cima",
+     "text": "Mitad y mitad"
+    },
+    {
+     "scene": "cima68",
+     "label": "Según Francia",
+     "src": "ANIMACIÓN G24",
+     "raya": "abajo",
+     "text": "Toda francesa",
+     "at": {
+      "line": "map2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "moj",
+   "cam": [
+    6.8,
+    45.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "moj1",
+     "text": "Llevan así desde el siglo diecinueve. En dos mil quince, Italia se enfadó por un mojón movido ciento cincuenta metros.",
+     "keys": [
+      "XIX.",
+      "2015,",
+      "Italia",
+      "mojón",
+      "150",
+      "metros."
+     ],
+     "caption": "Llevan así desde el siglo XIX. En 2015, Italia se enfadó por un mojón movido 150 metros."
+    }
+   ],
+   "elements": {
+    "pill": "LOS ALPES",
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     },
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.865,
+      "lat": 45.833,
+      "label": "MONT BLANC",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "VERANO DE 2015",
+      "headline": "El mojón que se movió",
+      "note5": "Fuente: The Local",
+      "at": {
+       "line": "moj1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "2015",
+     "src": "ANIMACIÓN G24",
+     "titulo": "EL MOJÓN SE HA MOVIDO",
+     "tachar": 0,
+     "sello": "150 METROS",
+     "sello_t": 1.6
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    6.8,
+    45.5,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú cómo la repartirías? Te leo en comentarios.",
+     "keys": [
+      "repartirías?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LOS ALPES",
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     },
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 6.865,
+      "lat": 45.833,
+      "label": "MONT BLANC",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Cómo la repartirías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cima68",
+     "label": "¿Para quién?",
+     "src": "ANIMACIÓN G24",
+     "quien": 1
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏔️ Francia e Italia no se ponen de acuerdo en quién tiene la cima del Mont Blanc.\n\n• El Tratado de Turín (1860) entregó Saboya a Francia, con un mapa que cada país interpreta a su manera\n• Para Italia, la frontera pasa por la misma cima\n• Para Francia, la cima es entera francesa\n• En 2015 Italia protestó porque se movió un mojón unos 150 metros\n\n¿Tú cómo la repartirías? 👇\n\nFuentes: The Connexion, The Local, Wikipedia. Caricaturas y animaciones: G24.\n#montblanc #francia #italia #fronteras #g24",
+ "cover_text": [
+  "FRANCIA CONTRA ITALIA",
+  "¿DE QUIÉN ES",
+  "LA CIMA DEL MONT BLANC?"
+ ],
+ "cover_cast": [
+  {
+   "who": "garibaldi",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}
