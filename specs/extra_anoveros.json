@@ -1,0 +1,461 @@
+{
+ "name": "extra_anoveros",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "La Iglesia tuvo lista una carta para excomulgar a Franco. Y casi la entrega.",
+     "keys": [
+      "Iglesia",
+      "carta",
+      "excomulgar",
+      "Franco.",
+      "entrega."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "sobre58",
+     "label": "Marzo de 1974",
+     "src": "ANIMACIÓN G24",
+     "titulo": "EXCOMUNIÓN"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "obi",
+   "cam": [
+    -3.7,
+    40,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "obi1",
+     "text": "En mil novecientos setenta y cuatro, el obispo de Bilbao pidió respeto para el pueblo vasco.",
+     "keys": [
+      "1974,",
+      "obispo",
+      "Bilbao",
+      "respeto",
+      "vasco."
+     ],
+     "caption": "En 1974, el obispo de Bilbao pidió respeto para el pueblo vasco."
+    },
+    {
+     "id": "obi2",
+     "text": "El Gobierno lo encerró en su casa. Y mandó un avión para echarlo de España.",
+     "keys": [
+      "encerró",
+      "casa.",
+      "avión",
+      "echarlo",
+      "España."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.93,
+      "lat": 43.26,
+      "label": "BILBAO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "FEBRERO DE 1974",
+      "headline": "Un sermón muy caro",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "obi1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Antonio Añoveros",
+     "src": "ANIMACIÓN G24",
+     "who": "antonio_anoveros",
+     "fondo": "liso"
+    },
+    {
+     "scene": "pista58",
+     "label": "Aeropuerto de Bilbao",
+     "src": "ANIMACIÓN G24",
+     "espera": 1,
+     "text": "Un avión esperándolo",
+     "at": {
+      "line": "obi2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "car",
+   "cam": [
+    -3.7,
+    40,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "car1",
+     "text": "Entonces, el cardenal Tarancón tuvo la carta en sus manos, durante horas.",
+     "keys": [
+      "cardenal",
+      "Tarancón",
+      "carta",
+      "horas."
+     ]
+    },
+    {
+     "id": "car2",
+     "text": "Si echaban al obispo, Franco y sus ministros quedaban fuera de la Iglesia.",
+     "keys": [
+      "obispo,",
+      "Franco",
+      "ministros",
+      "fuera"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CARDENAL TARANCÓN",
+      "headline": "Una carta en la mano",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "car1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "El cardenal Tarancón",
+     "src": "ANIMACIÓN G24",
+     "who": "vicente_tarancon",
+     "fondo": "liso"
+    },
+    {
+     "scene": "lista",
+     "label": "La amenaza",
+     "src": "ANIMACIÓN G24",
+     "who": "vicente_tarancon",
+     "titulo": "EXCOMULGADOS",
+     "filas": [
+      [
+       "Franco",
+       0.4
+      ],
+      [
+       "Arias Navarro",
+       1.1
+      ],
+      [
+       "Sus ministros",
+       1.8
+      ]
+     ],
+     "at": {
+      "line": "car2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3.7,
+    40,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Franco frenó a su propio Gobierno. El obispo se quedó en Bilbao.",
+     "keys": [
+      "Franco",
+      "frenó",
+      "obispo",
+      "Bilbao."
+     ]
+    },
+    {
+     "id": "fin2",
+     "text": "Y la carta nunca se entregó.",
+     "keys": [
+      "carta",
+      "nunca",
+      "entregó."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "EL PARDO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL PARDO",
+      "headline": "Franco dio marcha atrás",
+      "note5": "Fuente: The Objective",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "La marcha atrás",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_mayor",
+     "b": "carlos_arias",
+     "na": "Franco",
+     "nb": "Arias Navarro"
+    },
+    {
+     "scene": "sobre58",
+     "label": "La carta",
+     "src": "ANIMACIÓN G24",
+     "titulo": "EXCOMUNIÓN",
+     "no": 1,
+     "at": {
+      "line": "fin2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías esta historia? Te leo en comentarios.",
+     "keys": [
+      "historia?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24",
+     "a": "vicente_tarancon",
+     "b": "franco_mayor",
+     "na": "Tarancón",
+     "nb": "Franco"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "✉️ La Iglesia tuvo lista una carta para excomulgar a Franco. Y casi la entrega.\n\n• En febrero de 1974, en las iglesias de Vizcaya se leyó un texto del obispo de Bilbao, Antonio Añoveros, que pedía respeto para el pueblo vasco\n• El Gobierno de Arias Navarro lo dejó bajo arresto en su casa y preparó un avión para expulsarlo\n• Según Público, el cardenal Tarancón tuvo durante horas una carta de excomunión contra Franco y sus ministros\n• Franco dio marcha atrás y la carta no se entregó\n\n¿Conocías esta historia? 👇\n\nFuentes: Público, The Objective, Real Academia de la Historia. Caricaturas y animaciones: G24.\n#franco #tarancon #bilbao #historiadeespaña #g24",
+ "cover_text": [
+  "ESPAÑA, 1974",
+  "LA CARTA PARA",
+  "EXCOMULGAR A FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "vicente_tarancon",
+   "x": 300,
+   "gest": "explica"
+  },
+  {
+   "who": "franco_mayor",
+   "x": 780,
+   "gest": "duda"
+  }
+ ]
+}

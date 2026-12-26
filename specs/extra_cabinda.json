@@ -1,0 +1,498 @@
+{
+ "name": "extra_cabinda",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    18,
+    -8,
+    900
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este trozo de África es Angola. Pero no toca Angola.",
+     "keys": [
+      "trozo",
+      "África",
+      "Angola."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "AO",
+      "flag": "ao",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.2,
+      "lat": -5.55,
+      "label": "CABINDA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.15
+   ],
+   "media": [
+    {
+     "scene": "cabinda",
+     "label": "Cabinda",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    18,
+    -8,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Se llama Cabinda. Y lo que hay en medio es otro país, la República Democrática del Congo.",
+     "keys": [
+      "Cabinda.",
+      "medio",
+      "otro",
+      "país,",
+      "Congo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ANGOLA",
+    "countries": [
+     {
+      "code": "AO",
+      "flag": "ao",
+      "at": 0.5
+     },
+     {
+      "code": "CD",
+      "flag": "cd",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.2,
+      "lat": -5.55,
+      "label": "CABINDA",
+      "at": 0.1
+     },
+     {
+      "lon": 13.25,
+      "lat": -8.84,
+      "label": "LUANDA",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CABINDA",
+      "headline": "Otro país en medio",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cabinda",
+     "label": "El Congo, en medio",
+     "src": "ANIMACIÓN G24",
+     "franja": 1.6
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ber",
+   "cam": [
+    18,
+    -8,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "ber1",
+     "text": "En mil ochocientos ochenta y cinco, Europa se repartía África en una mesa de Berlín.",
+     "keys": [
+      "1885,",
+      "Europa",
+      "repartía",
+      "África",
+      "Berlín."
+     ],
+     "caption": "En 1885, Europa se repartía África en una mesa de Berlín."
+    },
+    {
+     "id": "ber2",
+     "text": "Al Congo le dieron una salida al mar. Y Cabinda se quedó al otro lado.",
+     "keys": [
+      "Congo",
+      "salida",
+      "mar.",
+      "Cabinda",
+      "lado."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ANGOLA",
+    "countries": [
+     {
+      "code": "AO",
+      "flag": "ao",
+      "at": 0.5
+     },
+     {
+      "code": "CD",
+      "flag": "cd",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.2,
+      "lat": -5.55,
+      "label": "CABINDA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1885",
+      "headline": "Un reparto en Berlín",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "ber1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El reparto de África",
+     "src": "ANIMACIÓN G24",
+     "titulo": "BERLÍN, 1885",
+     "sub": "Europa se reparte África",
+     "flags": [
+      "be",
+      "pt"
+     ],
+     "sello": "REPARTIDO",
+     "sello_t": 1.8
+    },
+    {
+     "scene": "cabinda",
+     "label": "La salida al mar",
+     "src": "ANIMACIÓN G24",
+     "franja": 0.8,
+     "at": {
+      "line": "ber2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pet",
+   "cam": [
+    18,
+    -8,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "pet1",
+     "text": "Es pequeña, pero frente a su costa hay muchísimo petróleo. Por eso nadie quiere soltarla.",
+     "keys": [
+      "pequeña,",
+      "costa",
+      "muchísimo",
+      "petróleo.",
+      "soltarla."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ANGOLA",
+    "countries": [
+     {
+      "code": "AO",
+      "flag": "ao",
+      "at": 0.5
+     },
+     {
+      "code": "CD",
+      "flag": "cd",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.2,
+      "lat": -5.55,
+      "label": "CABINDA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "FRENTE A LA COSTA",
+      "headline": "Pequeña y con petróleo",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "pet1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cabinda",
+     "label": "Petróleo en el mar",
+     "src": "ANIMACIÓN G24",
+     "petroleo": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "sep",
+   "cam": [
+    18,
+    -8,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "sep1",
+     "text": "Allí hay grupos que piden ser un país aparte. Es un conflicto que sigue abierto.",
+     "keys": [
+      "país",
+      "aparte.",
+      "conflicto",
+      "abierto."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ANGOLA",
+    "countries": [
+     {
+      "code": "AO",
+      "flag": "ao",
+      "at": 0.5
+     },
+     {
+      "code": "CD",
+      "flag": "cd",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.2,
+      "lat": -5.55,
+      "label": "CABINDA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE HACE DÉCADAS",
+      "headline": "Un conflicto abierto",
+      "note5": "Fuente: Conciliation Resources",
+      "at": {
+       "line": "sep1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cabinda",
+     "label": "¿Un país aparte?",
+     "src": "ANIMACIÓN G24",
+     "sola": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    18,
+    -8,
+    900
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te habías fijado en el mapa? Te leo en comentarios.",
+     "keys": [
+      "fijado",
+      "mapa?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ANGOLA",
+    "countries": [
+     {
+      "code": "AO",
+      "flag": "ao",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.2,
+      "lat": -5.55,
+      "label": "CABINDA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te habías fijado?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cabinda",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🗺️ Este trozo de África es Angola. Pero no toca Angola.\n\n• Se llama Cabinda, y en medio está la República Democrática del Congo\n• Viene del reparto de África de 1885: al Congo le dieron una salida al mar por la desembocadura del río\n• Frente a su costa hay grandes campos de petróleo\n• Hay grupos que piden la independencia, y el conflicto sigue abierto\n\n¿Te habías fijado? 👇\n\nFuentes: Wikipedia, Conciliation Resources. Animaciones: G24.\n#angola #africa #fronteras #mapas #g24",
+ "cover_text": [
+  "ÁFRICA",
+  "ANGOLA TIENE",
+  "UN TROZO SUELTO"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

@@ -1,0 +1,461 @@
+{
+ "name": "extra_sark",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    0,
+    48.5,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En mil novecientos noventa, un hombre intentó invadir una isla. Él solo.",
+     "keys": [
+      "1990,",
+      "hombre",
+      "invadir",
+      "isla.",
+      "solo."
+     ],
+     "caption": "En 1990, un hombre intentó invadir una isla. Él solo."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.36,
+      "lat": 49.43,
+      "label": "SARK",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.15
+   ],
+   "media": [
+    {
+     "scene": "isla58",
+     "label": "Agosto de 1990",
+     "src": "ANIMACIÓN G24",
+     "who": "andre_gardes",
+     "gest": "senala"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "isl",
+   "cam": [
+    0,
+    48.8,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "isl1",
+     "text": "La isla es Sark, entre Inglaterra y Francia. No hay coches, y mandaba un señor, como en la Edad Media.",
+     "keys": [
+      "Sark,",
+      "coches,",
+      "señor,",
+      "Edad",
+      "Media."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CANAL DE LA MANCHA",
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.36,
+      "lat": 49.43,
+      "label": "SARK",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CANAL DE LA MANCHA",
+      "headline": "Una isla con señor",
+      "note5": "Fuente: Wikishire",
+      "at": {
+       "line": "isl1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "isla58",
+     "label": "Sark, una isla sin coches",
+     "src": "ANIMACIÓN G24",
+     "text": "Sin coches"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hom",
+   "cam": [
+    0,
+    48.8,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "hom1",
+     "text": "Él era André Gardes, un físico francés en paro. Llegó con un fusil.",
+     "keys": [
+      "André",
+      "Gardes,",
+      "físico",
+      "francés",
+      "fusil."
+     ]
+    },
+    {
+     "id": "hom2",
+     "text": "Y esa noche colgó carteles: mañana, a mediodía, tomo la isla.",
+     "keys": [
+      "colgó",
+      "carteles:",
+      "mediodía,",
+      "isla."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CANAL DE LA MANCHA",
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.36,
+      "lat": 49.43,
+      "label": "SARK",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ANDRÉ GARDES",
+      "headline": "Un físico en paro",
+      "note5": "Fuente: Commonplace Facts",
+      "at": {
+       "line": "hom1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "André Gardes",
+     "src": "ANIMACIÓN G24",
+     "who": "andre_gardes",
+     "fondo": "fr"
+    },
+    {
+     "scene": "isla58",
+     "label": "El cartel",
+     "src": "ANIMACIÓN G24",
+     "who": "andre_gardes",
+     "gest": "senala",
+     "cartel": [
+      "AVISO",
+      "Mañana, a las 12,",
+      "la isla es mía"
+     ],
+     "at": {
+      "line": "hom2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ban",
+   "cam": [
+    0,
+    48.8,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "ban1",
+     "text": "Por la mañana se sentó en un banco, a esperar las doce.",
+     "keys": [
+      "sentó",
+      "banco,",
+      "doce."
+     ]
+    },
+    {
+     "id": "ban2",
+     "text": "Un policía voluntario se acercó a charlar con él. Y lo detuvo.",
+     "keys": [
+      "policía",
+      "voluntario",
+      "charlar",
+      "detuvo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CANAL DE LA MANCHA",
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.36,
+      "lat": 49.43,
+      "label": "SARK",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AL DÍA SIGUIENTE",
+      "headline": "Esperando en un banco",
+      "note5": "Fuente: Guernsey Donkey",
+      "at": {
+       "line": "ban1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "isla58",
+     "label": "Esperando la hora",
+     "src": "ANIMACIÓN G24",
+     "who": "andre_gardes",
+     "banco": 1
+    },
+    {
+     "scene": "lista",
+     "label": "La invasión",
+     "src": "ANIMACIÓN G24",
+     "who": "andre_gardes",
+     "titulo": "RESULTADO",
+     "filas": [
+      [
+       "Invasores: 1",
+       0.3
+      ],
+      [
+       "Tomó: un banco",
+       1.1
+      ],
+      [
+       "Detenido",
+       1.9
+      ]
+     ],
+     "at": {
+      "line": "ban2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    0,
+    48.5,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Es la peor invasión de la historia? Te leo en comentarios.",
+     "keys": [
+      "peor",
+      "invasión",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CANAL DE LA MANCHA",
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -2.36,
+      "lat": 49.43,
+      "label": "SARK",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La peor invasión?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "isla58",
+     "label": "¿La peor invasión?",
+     "src": "ANIMACIÓN G24",
+     "who": "andre_gardes"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏝️ En 1990, un hombre intentó invadir una isla. Él solo.\n\n• Sark es una isla del canal de la Mancha sin coches, donde entonces aún mandaba un señor, como en la Edad Media\n• André Gardes, un físico francés en paro, llegó armado y colgó carteles: al día siguiente, a mediodía, tomaría la isla\n• Por la mañana se sentó en un banco a esperar la hora\n• Un policía voluntario se acercó a hablar con él y lo detuvo\n\n¿La peor invasión de la historia? 👇\n\nFuentes: Commonplace Facts, Guernsey Donkey, ZME Science. Caricaturas y animaciones: G24.\n#sark #islas #historia #curiosidades #g24",
+ "cover_text": [
+  "ISLA DE SARK, 1990",
+  "INVADIÓ UNA ISLA",
+  "ÉL SOLO"
+ ],
+ "cover_cast": [
+  {
+   "who": "andre_gardes",
+   "x": 540,
+   "gest": "saluda"
+  }
+ ]
+}

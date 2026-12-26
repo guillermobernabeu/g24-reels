@@ -1222,3 +1222,24 @@ CAST.update({
         pelo=mirror(P("M326,430 Q312,360 324,304 L346,304 Q342,360 350,424Z", "#e0dcd4", w=6)) + P("M316,290 L322,168 Q450,130 578,168 L584,290Z", "#6e7a68") + P("M314,254 L586,254 L586,298 L314,298Z", "#4a5446") + P("M334,298 Q450,268 566,298 Q536,340 450,338 Q364,340 334,298Z", "#22222a") + E(450, 214, 24, 24, "#e2b84a"),
         torso=lambda c: suit(c, "#6e7a68", None, "#e8e2d0"), manga="#6e7a68", puno="#c8a24a"),
 })
+
+CAST.update({
+    "vicente_tarancon": dict(   # cardenal Vicente Enrique y Tarancon, 1974: cara redonda, calva, solideo rojo y muceta
+        piel="#ecba98", cara=(128, 142, 134, 64, 592), ojos=(56, 374, 26, 17, 0.3), iris="#4a3a2a", cejas=(13, 2, "#8a8078"), nariz=(42, 484, 104), boca=(554, 58), arrugas=lines(92, 468, 562),
+        pelo=P(smooth([(312, 430), (290, 380), (296, 306), (324, 284), (336, 350), (332, 424)]), "#cfc8c0") + P(smooth([(588, 430), (610, 380), (604, 306), (576, 284), (564, 350), (568, 424)]), "#cfc8c0") + P("M360,206 Q450,140 540,206 Q450,232 360,206Z", "#c0262e"),
+        torso=lambda c: suit(c, "#26242c", None, "#c0262e") + P("M450,660 L450,760", None, "#e2b84a", 8), manga="#26242c", puno="#c0262e"),
+    "antonio_anoveros": dict(   # Antonio Anoveros, obispo de Bilbao, 1974: canoso, gafas de pasta, traje negro y alzacuellos
+        piel="#ecba98", cara=(118, 126, 112, 52, 592), ojos=(56, 372, 25, 17, 0.28), iris="#4a3a2a", cejas=(13, 0, "#a09890"), nariz=(40, 484, 106), boca=(552, 58), arrugas=lines(90, 468, 562),
+        pelo=hair([(316, 430), (298, 360), (300, 274), (346, 210), (420, 180), (500, 182), (566, 214), (602, 274), (602, 360), (584, 430), (572, 330), (540, 262), (450, 240), (360, 262), (330, 330)], "#c4beb8"),
+        delante=P("M346,344 L442,344 L434,404 L356,404Z M458,344 L554,344 L544,404 L466,404Z", None, "#2a2226", 10) + P("M442,358 L458,358", None, "#2a2226", 9),
+        torso=lambda c: suit(c, "#24222a", None, "#f6f4ee"), manga="#24222a", puno="#24222a"),
+    "carlos_arias": dict(       # Carlos Arias Navarro, 1974: pelo negro peinado atras, orejas grandes, bigote fino, traje
+        piel="#e6b28c", cara=(118, 124, 112, 52, 594), ojos=(56, 374, 25, 16, 0.34), iris="#3a2a20", cejas=(16, 4, "#2a2424"), nariz=(42, 484, 106), boca=(560, 58), arrugas=lines(92, 468, 566),
+        delante=P("M392,532 Q450,514 508,532 Q450,540 392,532Z", "#3a3230", w=5),
+        pelo=hair([(316, 430), (300, 350), (306, 264), (354, 202), (430, 174), (506, 178), (564, 212), (598, 268), (600, 350), (584, 430), (572, 330), (540, 250), (450, 226), (366, 250), (330, 330)], "#4a4444"),
+        torso=lambda c: suit(c, "#3a4252", "#22242e", "#f6f4ee"), manga="#3a4252", puno="#f6f4ee"),
+    "andre_gardes": dict(       # Andre Gardes, 1990: fisico frances; pelo revuelto, barba corta y chaqueta de campana
+        piel="#eebe9a", cara=(112, 118, 106, 48, 592), ojos=(56, 372, 29, 22, 0.16), iris="#5a7a5a", cejas=(13, 6, "#4a3426"), nariz=(38, 482, 106), boca=(554, 60),
+        pelo=hair([(314, 470), (292, 380), (286, 270), (326, 190), (380, 168), (400, 140), (452, 158), (508, 136), (532, 172), (586, 200), (614, 276), (608, 380), (586, 470), (574, 350), (548, 266), (490, 240), (430, 264), (370, 246), (334, 320)], "#5a4030"),
+        torso=lambda c: suit(c, "#5e6a4a", None, "#d8d2b8"), manga="#5e6a4a", puno="#d8d2b8"),
+})
