@@ -1,0 +1,425 @@
+{
+ "name": "extra_winnipeg",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -64,
+    -22,
+    6000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Un poeta metió a más de dos mil españoles en un barco, y se los llevó a Chile.",
+     "keys": [
+      "poeta",
+      "dos",
+      "mil",
+      "españoles",
+      "barco,",
+      "Chile."
+     ],
+     "caption": "Un poeta metió a más de 2.000 españoles en un barco, y se los llevó a Chile."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "CL",
+      "flag": "cl",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -71.6,
+      "lat": -33.05,
+      "label": "CHILE",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "winnipeg72",
+     "label": "El Winnipeg",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -1,
+    43.5,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Habían perdido la guerra contra Franco, y malvivían en campos en Francia.",
+     "keys": [
+      "perdido",
+      "Franco,",
+      "campos",
+      "Francia."
+     ]
+    },
+    {
+     "id": "que2",
+     "text": "Pablo Neruda convenció a su Gobierno, el de Chile, para acogerlos.",
+     "keys": [
+      "Pablo",
+      "Neruda",
+      "Chile,",
+      "acogerlos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA Y FRANCIA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.75,
+      "lat": 45.2,
+      "label": "PAUILLAC",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1939",
+      "headline": "Huir de Franco",
+      "note5": "Fuente: Memoria Chilena",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "maletas",
+     "label": "1939",
+     "src": "ANIMACIÓN G24",
+     "destino": "FRANCIA"
+    },
+    {
+     "scene": "atril",
+     "label": "Pablo Neruda",
+     "src": "ANIMACIÓN G24",
+     "who": "pablo_neruda",
+     "fondo": "cl",
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "via",
+   "cam": [
+    -64,
+    -22,
+    6000
+   ],
+   "lines": [
+    {
+     "id": "via1",
+     "text": "El barco era un viejo carguero, el Winnipeg. Tardó un mes.",
+     "keys": [
+      "carguero,",
+      "Winnipeg.",
+      "mes."
+     ]
+    },
+    {
+     "id": "via2",
+     "text": "Llegaron a Valparaíso justo cuando en Europa empezaba la guerra mundial.",
+     "keys": [
+      "Valparaíso",
+      "Europa",
+      "guerra",
+      "mundial."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "RUMBO A CHILE",
+    "countries": [
+     {
+      "code": "CL",
+      "flag": "cl",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -71.6,
+      "lat": -33.05,
+      "label": "VALPARAÍSO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL WINNIPEG",
+      "headline": "Un mes en el mar",
+      "note5": "Fuente: Memoria Chilena",
+      "at": {
+       "line": "via1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "winnipeg72",
+     "label": "Agosto de 1939",
+     "src": "ANIMACIÓN G24",
+     "text": "Un viejo carguero"
+    },
+    {
+     "scene": "winnipeg72",
+     "label": "Septiembre de 1939",
+     "src": "ANIMACIÓN G24",
+     "llega": 1,
+     "text": "Valparaíso",
+     "at": {
+      "line": "via2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "poe",
+   "cam": [
+    -66,
+    -28,
+    5200
+   ],
+   "lines": [
+    {
+     "id": "poe1",
+     "text": "Neruda decía que podían borrar toda su poesía. Pero que ese poema, el del barco, no lo borraba nadie.",
+     "keys": [
+      "Neruda",
+      "borrar",
+      "poesía.",
+      "barco,",
+      "nadie."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CHILE",
+    "countries": [
+     {
+      "code": "CL",
+      "flag": "cl",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -71.6,
+      "lat": -33.05,
+      "label": "VALPARAÍSO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "PABLO NERUDA",
+      "headline": "Un poema imborrable",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "poe1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Lo dijo él",
+     "src": "ANIMACIÓN G24",
+     "titulo": "EL WINNIPEG",
+     "sub": "Un poema que nadie borra",
+     "flags": [
+      "es",
+      "cl"
+     ],
+     "sello": "NERUDA",
+     "sello_t": 1.4
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -66,
+    -28,
+    5200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Alguien de tu familia tuvo que irse? Te leo en comentarios.",
+     "keys": [
+      "familia",
+      "irse?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CHILE",
+    "countries": [
+     {
+      "code": "CL",
+      "flag": "cl",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -71.6,
+      "lat": -33.05,
+      "label": "VALPARAÍSO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Y en tu familia?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "winnipeg72",
+     "label": "¿Y tu familia?",
+     "src": "ANIMACIÓN G24",
+     "llega": 1
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚢 Un poeta metió a más de 2.000 españoles en un barco y se los llevó a Chile.\n\n• Eran refugiados de la Guerra Civil que estaban en Francia\n• Pablo Neruda, enviado por el Gobierno chileno, organizó el viaje\n• El Winnipeg salió el 4 de agosto de 1939 y llegó a Valparaíso a primeros de septiembre\n• Las fuentes no se ponen de acuerdo en la cifra: entre 2.078 y 2.500 pasajeros\n\n¿Alguien de tu familia tuvo que irse? 👇\n\nFuentes: Memoria Chilena, La Tercera, Público. Caricaturas y animaciones: G24.\n#winnipeg #neruda #exilio #chile #g24",
+ "cover_text": [
+  "DE FRANCIA A CHILE, 1939",
+  "EL BARCO",
+  "QUE LLENÓ UN POETA"
+ ],
+ "cover_cast": [
+  {
+   "who": "pablo_neruda",
+   "x": 540,
+   "gest": "saluda"
+  }
+ ]
+}

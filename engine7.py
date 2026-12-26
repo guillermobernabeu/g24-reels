@@ -25,7 +25,7 @@ import escenas7  # noqa: F401
 import escenas8  # noqa: F401
 import escenas9  # noqa: F401
 import escenas10  # noqa: F401
-import escenas11, escenas12, escenas13, escenas14, escenas15, escenas16, escenas17, escenas18, escenas19, escenas20, escenas21, escenas22, escenas23, escenas24, escenas25, escenas26, escenas27, escenas28, escenas29, escenas30, escenas31, escenas32, escenas33, escenas34, escenas35, escenas36, escenas37, escenas38, escenas39, escenas40, escenas41, escenas42, escenas43, escenas44, escenas45, escenas46, escenas47, escenas48, escenas49, escenas50, escenas51, escenas52, escenas53, escenas54, escenas55, escenas56, escenas57, escenas58, escenas59, escenas60, escenas61, escenas62, escenas63, escenas64, escenas65, escenas66, escenas67, escenas68, escenas69, escenas70, escenas71  # noqa: F401
+import escenas11, escenas12, escenas13, escenas14, escenas15, escenas16, escenas17, escenas18, escenas19, escenas20, escenas21, escenas22, escenas23, escenas24, escenas25, escenas26, escenas27, escenas28, escenas29, escenas30, escenas31, escenas32, escenas33, escenas34, escenas35, escenas36, escenas37, escenas38, escenas39, escenas40, escenas41, escenas42, escenas43, escenas44, escenas45, escenas46, escenas47, escenas48, escenas49, escenas50, escenas51, escenas52, escenas53, escenas54, escenas55, escenas56, escenas57, escenas58, escenas59, escenas60, escenas61, escenas62, escenas63, escenas64, escenas65, escenas66, escenas67, escenas68, escenas69, escenas70, escenas71, escenas72  # noqa: F401
 import munecos as mu
 import voz_corte
 from engine3 import W, H, FPS, F, RED, tw, ease, wrap

@@ -1,0 +1,427 @@
+{
+ "name": "extra_chamizal",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -104,
+    32,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Un río se movió, y un trozo de México apareció en Estados Unidos.",
+     "keys": [
+      "río",
+      "movió,",
+      "México",
+      "Estados",
+      "Unidos."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "MX",
+      "flag": "mx",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -106.47,
+      "lat": 31.75,
+      "label": "EL CHAMIZAL",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.1
+   ],
+   "media": [
+    {
+     "scene": "cauce72",
+     "label": "Río Bravo, 1864",
+     "src": "ANIMACIÓN G24",
+     "mueve": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -104,
+    30,
+    4000
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "La frontera es el río Bravo. En mil ochocientos sesenta y cuatro hubo una riada, y el agua cambió de camino.",
+     "keys": [
+      "río",
+      "Bravo.",
+      "1864",
+      "riada,",
+      "camino."
+     ],
+     "caption": "La frontera es el río Bravo. En 1864 hubo una riada, y el agua cambió de camino."
+    }
+   ],
+   "elements": {
+    "pill": "MÉXICO Y ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "MX",
+      "flag": "mx",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -106.47,
+      "lat": 31.75,
+      "label": "EL CHAMIZAL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL RÍO BRAVO",
+      "headline": "La riada de 1864",
+      "note5": "Fuente: National Park Service",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cauce72",
+     "label": "La frontera es el río",
+     "src": "ANIMACIÓN G24",
+     "mueve": 1,
+     "text": "El Chamizal"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pel",
+   "cam": [
+    -104,
+    30,
+    4000
+   ],
+   "lines": [
+    {
+     "id": "pel1",
+     "text": "México lo reclamó cien años. Unos jueces le dieron parte de razón, y Estados Unidos dijo que no.",
+     "keys": [
+      "cien",
+      "años.",
+      "jueces",
+      "razón,",
+      "no."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MÉXICO Y ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "MX",
+      "flag": "mx",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -106.47,
+      "lat": 31.75,
+      "label": "EL CHAMIZAL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ARBITRAJE DE 1911",
+      "headline": "Cien años de pelea",
+      "note5": "Fuente: National Park Service",
+      "at": {
+       "line": "pel1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Los jueces, 1911",
+     "src": "ANIMACIÓN G24",
+     "titulo": "SENTENCIA",
+     "sub": "Una parte para cada uno",
+     "flags": [
+      "mx",
+      "us"
+     ],
+     "sello": "RECHAZADA",
+     "sello_t": 2.2
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -104,
+    30,
+    4000
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "En los años sesenta, Estados Unidos lo devolvió.",
+     "keys": [
+      "sesenta,",
+      "devolvió."
+     ]
+    },
+    {
+     "id": "fin2",
+     "text": "Y metieron el río en un canal de hormigón, para que no se moviera nunca más.",
+     "keys": [
+      "río",
+      "canal",
+      "hormigón,",
+      "nunca",
+      "más."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MÉXICO Y ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "MX",
+      "flag": "mx",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -106.47,
+      "lat": 31.75,
+      "label": "EL CHAMIZAL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1964",
+      "headline": "Se lo devuelven",
+      "note5": "Fuente: National Park Service",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Lyndon Johnson",
+     "src": "ANIMACIÓN G24",
+     "who": "lyndon_johnson",
+     "fondo": "us"
+    },
+    {
+     "scene": "cauce72",
+     "label": "Para que no se mueva más",
+     "src": "ANIMACIÓN G24",
+     "canal": 1,
+     "text": "Un canal de hormigón",
+     "at": {
+      "line": "fin2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -104,
+    30,
+    3600
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "Si el río se mueve, ¿se mueve el país? Te leo en comentarios.",
+     "keys": [
+      "mueve,",
+      "país?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MÉXICO Y ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     },
+     {
+      "code": "MX",
+      "flag": "mx",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -106.47,
+      "lat": 31.75,
+      "label": "EL CHAMIZAL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Se mueve el país?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cauce72",
+     "label": "¿De quién era?",
+     "src": "ANIMACIÓN G24",
+     "mueve": 1
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🌊 Un río se movió, y un trozo de México apareció en Estados Unidos.\n\n• Se llama El Chamizal y está entre Ciudad Juárez y El Paso\n• En 1864 una riada empujó el río Bravo hacia el sur\n• Un arbitraje lo repartió en 1911, y Estados Unidos lo rechazó\n• Kennedy aceptó devolver la mayor parte en 1963, y Johnson y López Mateos lo celebraron en la frontera en 1964\n• El río quedó encerrado en un canal de hormigón de unos 7 kilómetros\n\nSi el río se mueve, ¿se mueve el país? 👇\n\nFuentes: National Park Service, México Desconocido. Caricaturas y animaciones: G24.\n#mexico #estadosunidos #fronteras #curiosidades #g24",
+ "cover_text": [
+  "MÉXICO Y ESTADOS UNIDOS",
+  "UN RÍO MOVIÓ",
+  "LA FRONTERA"
+ ],
+ "cover_cast": [
+  {
+   "who": "lyndon_johnson",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

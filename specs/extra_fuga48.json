@@ -1,0 +1,417 @@
+{
+ "name": "extra_fuga48",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3,
+    40.5,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Dos presos de Franco se fugaron del Valle de los Caídos. Con dos turistas americanas.",
+     "keys": [
+      "presos",
+      "Franco",
+      "fugaron",
+      "Caídos.",
+      "americanas."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.15,
+      "lat": 40.64,
+      "label": "CUELGAMUROS",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "fuga72",
+     "label": "Agosto de 1948",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3,
+    40.5,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Nicolás y Manuel eran estudiantes. Los condenaron por montar un sindicato prohibido.",
+     "keys": [
+      "Nicolás",
+      "Manuel",
+      "estudiantes.",
+      "sindicato",
+      "prohibido."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.15,
+      "lat": 40.64,
+      "label": "CUELGAMUROS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS CUARENTA",
+      "headline": "Dos estudiantes presos",
+      "note5": "Fuente: UAB",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Dos estudiantes",
+     "src": "ANIMACIÓN G24",
+     "who": "preso_48",
+     "titulo": "LOS PRESOS",
+     "filas": [
+      [
+       "Nicolás",
+       0.3
+      ],
+      [
+       "Manuel",
+       0.9
+      ],
+      [
+       "Estudiantes",
+       1.7
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "plan",
+   "cam": [
+    -3,
+    40.5,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "plan1",
+     "text": "Un amigo ideó el plan en París. Y dos jóvenes americanas, las dos llamadas Bárbara, vinieron en coche.",
+     "keys": [
+      "plan",
+      "París.",
+      "americanas,",
+      "Bárbara,",
+      "coche."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.15,
+      "lat": 40.64,
+      "label": "CUELGAMUROS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL PLAN",
+      "headline": "Dos Bárbaras y un coche",
+      "note5": "Fuente: ALBA",
+      "at": {
+       "line": "plan1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Las dos Bárbaras",
+     "src": "ANIMACIÓN G24",
+     "a": "conductora",
+     "b": "joven_50",
+     "na": "Barbara",
+     "nb": "Barbara"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fug",
+   "cam": [
+    -3,
+    40.8,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "fug1",
+     "text": "Salieron de las obras, subieron al coche y cruzaron media España.",
+     "keys": [
+      "obras,",
+      "coche",
+      "media",
+      "España."
+     ]
+    },
+    {
+     "id": "fug2",
+     "text": "Pasaron a Francia por los Pirineos. Nicolás acabó siendo un gran historiador.",
+     "keys": [
+      "Francia",
+      "Pirineos.",
+      "historiador."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.15,
+      "lat": 40.64,
+      "label": "CUELGAMUROS",
+      "at": 0.1
+     },
+     {
+      "lon": 2.85,
+      "lat": 42.46,
+      "label": "FRANCIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA FUGA",
+      "headline": "Rumbo a Francia",
+      "note5": "Fuente: UAB",
+      "at": {
+       "line": "fug1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "fuga72",
+     "label": "Hacia la frontera",
+     "src": "ANIMACIÓN G24",
+     "text": "Como turistas de viaje"
+    },
+    {
+     "scene": "maletas",
+     "label": "Exilio",
+     "src": "ANIMACIÓN G24",
+     "destino": "PARÍS",
+     "at": {
+      "line": "fug2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3,
+    40.5,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías esta fuga? Te leo en comentarios.",
+     "keys": [
+      "fuga?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.15,
+      "lat": 40.64,
+      "label": "CUELGAMUROS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "fuga72",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚗 Dos presos de Franco se fugaron de las obras del Valle de los Caídos, con ayuda de dos turistas americanas.\n\n• Agosto de 1948: Nicolás Sánchez-Albornoz y Manuel Lamana, estudiantes condenados por reorganizar un sindicato prohibido, la FUE\n• El plan lo montó Paco Benet desde París\n• Ayudaron Barbara Probst Solomon y Barbara Mailer, hermana del escritor Norman Mailer\n• Cruzaron España en coche y pasaron a Francia\n• Fernando Colomo lo llevó al cine en «Los años bárbaros» (1998)\n\n¿Conocías esta fuga? 👇\n\nFuentes: UAB, ALBA, Público. Caricaturas y animaciones: G24.\n#cuelgamuros #franco #historiadeespaña #g24",
+ "cover_text": [
+  "CUELGAMUROS, 1948",
+  "SE FUGARON",
+  "DEL VALLE DE LOS CAÍDOS"
+ ],
+ "cover_cast": [
+  {
+   "who": "preso_48",
+   "x": 300,
+   "gest": "saluda"
+  },
+  {
+   "who": "conductora",
+   "x": 780,
+   "gest": "explica"
+  }
+ ]
+}
