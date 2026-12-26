@@ -1251,3 +1251,18 @@ CAST.update({
         pelo=hair([(312, 480), (296, 380), (298, 262), (344, 192), (424, 160), (450, 184), (480, 158), (560, 192), (604, 262), (604, 380), (588, 480), (572, 350), (552, 262), (450, 226), (350, 262), (330, 350)], "#3a2a22"),
         torso=lambda c: suit(c, "#6a4a34", "#2a5a4a", "#f6f0e0"), manga="#f6f0e0", puno="#f6f0e0"),
 })
+
+CAST.update({
+    "samuel_bronston": dict(    # Samuel Bronston, productor de cine, 1962: pelo oscuro hacia atras con canas, cejas gruesas, traje claro
+        piel="#e8b48e", cara=(122, 130, 118, 56, 590), ojos=(56, 374, 26, 17, 0.28), iris="#4a3426", cejas=(17, 0, "#2e2624"), nariz=(44, 486, 104), boca=(556, 62), arrugas=lines(92, 470, 562),
+        pelo=hair([(314, 430), (298, 350), (304, 262), (354, 198), (430, 168), (508, 172), (568, 208), (600, 268), (602, 350), (586, 430), (572, 330), (544, 252), (450, 222), (362, 250), (328, 330)], "#5a504c"),
+        torso=lambda c: suit(c, "#b8a888", "#7a2a2a", "#f8f4ea"), manga="#b8a888", puno="#f8f4ea"),
+    "marcelino_64": dict(CAST["telmo_zarra"], pelo=hair([(320, 430), (302, 350), (302, 262), (346, 190), (424, 156), (508, 160), (570, 200), (600, 268), (598, 350), (580, 430), (570, 330), (548, 262), (470, 236), (380, 250), (332, 320)], "#2a2020"), cejas=(12, 0, "#2a2020")),   # Marcelino, delantero, 1964
+})
+
+CAST.update({
+    "ladislao_kubala": dict(    # Ladislao Kubala, 1950: rubio ondulado, cara ancha, camiseta azulgrana
+        piel="#f0c49e", cara=(124, 130, 120, 58, 590), ojos=(56, 370, 28, 20, 0.22), iris="#6a9ac0", cejas=(13, 0, "#b8904c"), nariz=(42, 484, 104), boca=(554, 64),
+        pelo=hair([(312, 430), (294, 350), (296, 262), (336, 190), (396, 156), (440, 170), (490, 146), (556, 168), (602, 226), (610, 300), (604, 360), (588, 430), (576, 330), (552, 256), (490, 240), (430, 256), (380, 226), (330, 320)], "#d8b468"),
+        torso=lambda c: jersey(c, "#a02a4a", "#2a4a9a"), manga="#2a4a9a", puno="#a02a4a"),
+})

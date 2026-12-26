@@ -1,0 +1,461 @@
+{
+ "name": "extra_kubala",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    8,
+    44,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este futbolista huyó del comunismo. Y la España de Franco le hizo una película.",
+     "keys": [
+      "futbolista",
+      "comunismo.",
+      "Franco",
+      "película."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "HU",
+      "flag": "hu",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 19.05,
+      "lat": 47.5,
+      "label": "BUDAPEST",
+      "at": 0.3
+     },
+     {
+      "lon": 2.17,
+      "lat": 41.39,
+      "label": "BARCELONA",
+      "at": 0.6
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Ladislao Kubala",
+     "src": "ANIMACIÓN G24",
+     "who": "ladislao_kubala",
+     "fondo": "liso"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hui",
+   "cam": [
+    8,
+    44,
+    1600
+   ],
+   "lines": [
+    {
+     "id": "hui1",
+     "text": "Era Kubala, una estrella de Hungría. En mil novecientos cuarenta y nueve se escapó de allí.",
+     "keys": [
+      "Kubala,",
+      "Hungría.",
+      "1949",
+      "escapó"
+     ],
+     "caption": "Era Kubala, una estrella de Hungría. En 1949 se escapó de allí."
+    },
+    {
+     "id": "hui2",
+     "text": "Lo castigaron un año sin jugar. Así que montó un equipo de refugiados, y llegaron a España.",
+     "keys": [
+      "castigaron",
+      "equipo",
+      "refugiados,",
+      "España."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "HUNGRÍA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "HU",
+      "flag": "hu",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 19.05,
+      "lat": 47.5,
+      "label": "BUDAPEST",
+      "at": 0.1
+     },
+     {
+      "lon": 2.17,
+      "lat": 41.39,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1949",
+      "headline": "La fuga de Kubala",
+      "note5": "Fuente: FC Barcelona",
+      "at": {
+       "line": "hui1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Una estrella húngara",
+     "src": "ANIMACIÓN G24",
+     "who": "ladislao_kubala",
+     "fondo": "hu"
+    },
+    {
+     "scene": "lista",
+     "label": "El castigo",
+     "src": "ANIMACIÓN G24",
+     "who": "ladislao_kubala",
+     "titulo": "KUBALA",
+     "filas": [
+      [
+       "Un año sin jugar",
+       0.4
+      ],
+      [
+       "Monta un equipo",
+       1.8
+      ],
+      [
+       "Todos, huidos",
+       2.9
+      ]
+     ],
+     "at": {
+      "line": "hui2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "bar",
+   "cam": [
+    -1,
+    40.5,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "bar1",
+     "text": "Lo querían el Madrid y el Barça. Ganó el Barça, y el Gobierno ayudó con los papeles.",
+     "keys": [
+      "Madrid",
+      "Barça.",
+      "Gobierno",
+      "papeles."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.39,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUNIO DE 1950",
+      "headline": "Lo querían los dos",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "bar1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "palco",
+     "label": "El Barça lo ficha",
+     "src": "ANIMACIÓN G24",
+     "who": "ladislao_kubala",
+     "text": "15 de junio de 1950"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pel",
+   "cam": [
+    -1,
+    40.5,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "pel1",
+     "text": "En mil novecientos cincuenta y cinco se estrenó la película de su fuga. Y Kubala hacía de Kubala.",
+     "keys": [
+      "1955",
+      "película",
+      "fuga.",
+      "Kubala."
+     ],
+     "caption": "En 1955 se estrenó la película de su fuga. Y Kubala hacía de Kubala."
+    },
+    {
+     "id": "pel2",
+     "text": "Para Franco era perfecta: el bueno escapaba de los comunistas.",
+     "keys": [
+      "Franco",
+      "perfecta:",
+      "bueno",
+      "comunistas."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.39,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CINE, 1955",
+      "headline": "Kubala hace de Kubala",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "pel1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "La película, 1955",
+     "src": "ANIMACIÓN G24",
+     "titulo": "LOS ASES BUSCAN LA PAZ",
+     "sub": "Kubala hace de Kubala"
+    },
+    {
+     "scene": "duo",
+     "label": "Una historia perfecta",
+     "src": "ANIMACIÓN G24",
+     "a": "ladislao_kubala",
+     "b": "franco_mayor",
+     "na": "Kubala",
+     "nb": "Franco",
+     "at": {
+      "line": "pel2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Alguien de tu casa lo vio jugar? Te leo en comentarios.",
+     "keys": [
+      "casa",
+      "jugar?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.39,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo vieron en tu casa?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "¿Lo viste jugar?",
+     "src": "ANIMACIÓN G24",
+     "who": "ladislao_kubala",
+     "fondo": "liso"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "⚽ Este futbolista huyó del comunismo. Y la España de Franco le hizo una película.\n\n• Ladislao Kubala se escapó de Hungría en 1949. Le castigaron un año sin jugar\n• Montó un equipo de refugiados, el Hungaria, que jugó partidos en España\n• En junio de 1950 lo fichó el Barça, con ayuda de contactos en el Gobierno\n• En 1955 se estrenó «Los ases buscan la paz», sobre su fuga. Hacía de sí mismo, y el mensaje contra el comunismo encajaba con el régimen\n\n¿Alguien de tu casa lo vio jugar? 👇\n\nFuentes: FC Barcelona, Wikipedia. Caricaturas y animaciones: G24.\n#kubala #barça #futbol #historiadeespaña #g24",
+ "cover_text": [
+  "BARCELONA, AÑOS 50",
+  "HUYÓ DEL COMUNISMO",
+  "Y LO HICIERON PELÍCULA"
+ ],
+ "cover_cast": [
+  {
+   "who": "ladislao_kubala",
+   "x": 300,
+   "gest": "saluda"
+  },
+  {
+   "who": "franco_mayor",
+   "x": 780,
+   "gest": "quieto"
+  }
+ ]
+}

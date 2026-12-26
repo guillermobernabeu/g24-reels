@@ -1,0 +1,432 @@
+{
+ "name": "extra_pekin",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Hollywood construyó Pekín en un pueblo de Madrid.",
+     "keys": [
+      "Hollywood",
+      "Pekín",
+      "pueblo",
+      "Madrid."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.9,
+      "lat": 40.55,
+      "label": "LAS MATAS",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "pekin",
+     "label": "Las Matas, Madrid",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Fue en Las Matas, en mil novecientos sesenta y dos. Rodaban Cincuenta y cinco días en Pekín, con Ava Gardner.",
+     "keys": [
+      "Matas,",
+      "1962.",
+      "Pekín,",
+      "Ava",
+      "Gardner."
+     ],
+     "caption": "Fue en Las Matas, en 1962. Rodaban 55 días en Pekín, con Ava Gardner."
+    },
+    {
+     "id": "que2",
+     "text": "Diseñaron más de cien edificios, con puertas y murallas. Todo decorado.",
+     "keys": [
+      "cien",
+      "edificios,",
+      "murallas.",
+      "decorado."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.9,
+      "lat": 40.55,
+      "label": "LAS MATAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "VERANO DE 1962",
+      "headline": "55 días en Pekín",
+      "note5": "Fuente: Secuencias (UAM)",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pekin",
+     "label": "55 días en Pekín",
+     "src": "ANIMACIÓN G24",
+     "who": "ava_gardner"
+    },
+    {
+     "scene": "pekin",
+     "label": "Por detrás",
+     "src": "ANIMACIÓN G24",
+     "detras": 1,
+     "text": "Más de 100 edificios",
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ext",
+   "cam": [
+    -3.7,
+    40,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "ext1",
+     "text": "Muchos chinos de la película eran vecinos de los pueblos de al lado. Y los focos los puso el Ejército.",
+     "keys": [
+      "chinos",
+      "vecinos",
+      "pueblos",
+      "focos",
+      "Ejército."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.9,
+      "lat": 40.55,
+      "label": "LAS MATAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LOS EXTRAS",
+      "headline": "Vecinos disfrazados",
+      "note5": "Fuente: Secuencias (UAM)",
+      "at": {
+       "line": "ext1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pekin",
+     "label": "Los extras",
+     "src": "ANIMACIÓN G24",
+     "text": "Vecinos de los pueblos"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fra",
+   "cam": [
+    -3.7,
+    40,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "fra1",
+     "text": "El productor, Samuel Bronston, se llevaba bien con Franco. Rodó hasta en el Palacio Real.",
+     "keys": [
+      "Bronston,",
+      "Franco.",
+      "Palacio",
+      "Real."
+     ]
+    },
+    {
+     "id": "fra2",
+     "text": "A Franco le venía bien: dólares, y buena imagen.",
+     "keys": [
+      "Franco",
+      "dólares,",
+      "imagen."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SAMUEL BRONSTON",
+      "headline": "Le abrieron el Palacio Real",
+      "note5": "Fuente: Universidad de Sevilla",
+      "at": {
+       "line": "fra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "El productor y Franco",
+     "src": "ANIMACIÓN G24",
+     "a": "samuel_bronston",
+     "b": "franco_mayor",
+     "na": "Bronston",
+     "nb": "Franco"
+    },
+    {
+     "scene": "lista",
+     "label": "¿Qué ganaba?",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "titulo": "PARA FRANCO",
+     "filas": [
+      [
+       "Dólares",
+       0.3
+      ],
+      [
+       "Buena imagen",
+       1.0
+      ],
+      [
+       "Trabajo",
+       1.7
+      ]
+     ],
+     "at": {
+      "line": "fra2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Has visto la película? Te leo en comentarios.",
+     "keys": [
+      "película?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.9,
+      "lat": 40.55,
+      "label": "LAS MATAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La has visto?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "pekin",
+     "label": "¿La has visto?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎬 Hollywood construyó Pekín en un pueblo de Madrid.\n\n• En el verano de 1962 se rodó en Las Matas «55 días en Pekín», con Ava Gardner, Charlton Heston y David Niven\n• El decorado se diseñó con más de 100 edificios\n• Muchos extras eran vecinos de los pueblos cercanos, y las luces las puso el Ejército español\n• El productor, Samuel Bronston, tenía buena relación con el régimen: para otra película le dejaron rodar en el Palacio Real\n\n¿La has visto? 👇\n\nFuentes: revista Secuencias (UAM), Filmoteca de Catalunya, Universidad de Sevilla. Caricaturas y animaciones: G24.\n#cine #lasmatas #madrid #historiadeespaña #g24",
+ "cover_text": [
+  "LAS MATAS, MADRID, 1962",
+  "PEKÍN",
+  "ESTABA EN MADRID"
+ ],
+ "cover_cast": [
+  {
+   "who": "samuel_bronston",
+   "x": 300,
+   "gest": "explica"
+  },
+  {
+   "who": "ava_gardner",
+   "x": 780,
+   "gest": "saluda"
+  }
+ ]
+}

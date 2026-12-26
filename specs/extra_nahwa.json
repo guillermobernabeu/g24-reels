@@ -1,0 +1,427 @@
+{
+ "name": "extra_nahwa",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    54,
+    24,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Aquí hay un país, dentro de otro país, que está dentro del primero.",
+     "keys": [
+      "país,",
+      "dentro",
+      "otro",
+      "primero."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "AE",
+      "flag": "ae",
+      "at": 0.5
+     },
+     {
+      "code": "OM",
+      "flag": "om",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 56.3,
+      "lat": 25.28,
+      "label": "MADHA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.15
+   ],
+   "media": [
+    {
+     "scene": "rosco",
+     "label": "Un país dentro de otro",
+     "src": "ANIMACIÓN G24",
+     "pasos": 1.0
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    54,
+    24,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Vas en coche por Emiratos. Entras en un trozo de Omán. Y dentro, hay otro trozo de Emiratos.",
+     "keys": [
+      "Emiratos.",
+      "Omán.",
+      "dentro,",
+      "otro",
+      "Emiratos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "EMIRATOS ÁRABES",
+    "countries": [
+     {
+      "code": "AE",
+      "flag": "ae",
+      "at": 0.5
+     },
+     {
+      "code": "OM",
+      "flag": "om",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 56.3,
+      "lat": 25.28,
+      "label": "MADHA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MADHA Y NAHWA",
+      "headline": "Tres capas",
+      "note5": "Fuente: The National",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "rosco",
+     "label": "De viaje en coche",
+     "src": "ANIMACIÓN G24",
+     "coche": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pre",
+   "cam": [
+    54,
+    24,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "pre1",
+     "text": "Cuentan que hacia mil novecientos cuarenta preguntaron a los ancianos de Madha a quién querían obedecer.",
+     "keys": [
+      "1940",
+      "ancianos",
+      "Madha",
+      "obedecer."
+     ],
+     "caption": "Cuentan que hacia 1940 preguntaron a los ancianos de Madha a quién querían obedecer."
+    },
+    {
+     "id": "pre2",
+     "text": "Dijeron que a Omán. Pero el pueblo de dentro, Nahwa, dijo que no.",
+     "keys": [
+      "Omán.",
+      "pueblo",
+      "dentro,",
+      "Nahwa,",
+      "no."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "OMÁN",
+    "countries": [
+     {
+      "code": "AE",
+      "flag": "ae",
+      "at": 0.5
+     },
+     {
+      "code": "OM",
+      "flag": "om",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 56.3,
+      "lat": 25.28,
+      "label": "MADHA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HACIA 1940",
+      "headline": "Decidieron los ancianos",
+      "note5": "Fuente: The National",
+      "at": {
+       "line": "pre1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "La pregunta",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "¿CON QUIÉN VAIS?",
+     "filas": [
+      [
+       "Madha: con Omán",
+       0.6
+      ],
+      [
+       "Nahwa: con Sharjah",
+       3.2
+      ]
+     ]
+    },
+    {
+     "scene": "rosco",
+     "label": "El resultado",
+     "src": "ANIMACIÓN G24",
+     "pasos": 0.7,
+     "at": {
+      "line": "pre2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "asi",
+   "cam": [
+    54,
+    24,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "asi1",
+     "text": "En mil novecientos sesenta y nueve lo dejaron así en el mapa. Con forma de rosco.",
+     "keys": [
+      "1969",
+      "mapa.",
+      "rosco."
+     ],
+     "caption": "En 1969 lo dejaron así en el mapa. Con forma de rosco."
+    }
+   ],
+   "elements": {
+    "pill": "EMIRATOS ÁRABES",
+    "countries": [
+     {
+      "code": "AE",
+      "flag": "ae",
+      "at": 0.5
+     },
+     {
+      "code": "OM",
+      "flag": "om",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 56.3,
+      "lat": 25.28,
+      "label": "MADHA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1969",
+      "headline": "Un rosco en el mapa",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "asi1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "rosco",
+     "label": "Y así se quedó",
+     "src": "ANIMACIÓN G24",
+     "text": "Fijado en 1969"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    54,
+    24,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías otro sitio así? Te leo en comentarios.",
+     "keys": [
+      "otro",
+      "sitio",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "EMIRATOS ÁRABES",
+    "countries": [
+     {
+      "code": "AE",
+      "flag": "ae",
+      "at": 0.5
+     },
+     {
+      "code": "OM",
+      "flag": "om",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 56.3,
+      "lat": 25.28,
+      "label": "MADHA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Conoces otro?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "rosco",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🍩 Aquí hay un país, dentro de otro país, que está dentro del primero.\n\n• Madha es un trozo de Omán rodeado por Emiratos Árabes Unidos\n• Dentro de Madha está Nahwa, que vuelve a ser de Emiratos (del emirato de Sharjah)\n• Se cuenta que, hacia 1940, preguntaron a los ancianos a quién querían ser leales. Madha eligió Omán. Nahwa, no\n• Los límites quedaron fijados en 1969\n\n¿Conocías otro sitio así? 👇\n\nFuentes: The National, Wikipedia. Animaciones: G24.\n#emiratos #oman #fronteras #mapas #g24",
+ "cover_text": [
+  "EMIRATOS Y OMÁN",
+  "LA FRONTERA",
+  "CON FORMA DE ROSCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}
