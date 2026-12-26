@@ -180,14 +180,15 @@
     },
     {
      "id": "dos2",
-     "text": "Países sin mar hay más de cuarenta. Pero con doble encierro, solo estos dos.",
+     "text": "Más de cuarenta países no tienen mar. Pero con doble encierro, solo estos dos.",
      "keys": [
-      "cuarenta.",
+      "cuarenta",
+      "mar.",
       "doble",
       "encierro,",
       "dos."
      ],
-     "caption": "Países sin mar hay más de 40. Pero con doble encierro, solo estos dos."
+     "caption": "Más de 40 países no tienen mar. Pero con doble encierro, solo estos dos."
     }
    ],
    "elements": {
@@ -478,5 +479,6 @@
    "x": 540,
    "gest": "duda"
   }
- ]
+ ],
+ "voz": "lucia"
 }

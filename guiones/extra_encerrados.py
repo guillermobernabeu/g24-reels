@@ -21,7 +21,7 @@ GUION = {
         story("dos", "Liechtenstein", [10, 47, 2600], ["li", "ch", "at"], [pin(LIE, "LIECHTENSTEIN")],
               [sc("muros62", "Liechtenstein", flag="li", nombre="LIECHTENSTEIN", vecinos=["at", "ch"], text="Solo dos vecinos"), sc("lista", "Los sin mar", at("dos2"), who=C, titulo="PAÍSES SIN MAR", filas=[["Hay más de 40", .4], ["Doble encierro: 2", 1.6]])],
               [L("Solo hay otro igual en el mundo: Liechtenstein, metido entre Suiza y Austria.", ["otro", "igual", "Liechtenstein,", "Suiza", "Austria."], card=title("Entre Suiza y Austria", "Fuente: Guinness", "LIECHTENSTEIN")),
-               L("Países sin mar hay más de cuarenta. Pero con doble encierro, solo estos dos.", ["cuarenta.", "doble", "encierro,", "dos."], "Países sin mar hay más de 40. Pero con doble encierro, solo estos dos.")]),
+               L("Más de cuarenta países no tienen mar. Pero con doble encierro, solo estos dos.", ["cuarenta", "mar.", "doble", "encierro,", "dos."], "Más de 40 países no tienen mar. Pero con doble encierro, solo estos dos.")]),
         story("cur", "Uzbekistán", [42, 45, 1000], ["li", "uz"], [pin(LIE, "LIECHTENSTEIN"), pin(UZB, "UZBEKISTÁN")],
               [sc("muros62", "La diferencia", flag="li", nombre="LIECHTENSTEIN", vecinos=["at", "ch"], text="160 km²")],
               [L("Uno es más grande que Alemania. El otro lo cruzas andando en un día.", ["grande", "Alemania.", "andando", "día."], card=title("El grande y el enano", "Fuente: WorldAtlas", "MISMO PROBLEMA"))]),
