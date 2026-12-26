@@ -1,0 +1,472 @@
+{
+ "name": "extra_zanzibar",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    38,
+    -3,
+    1250
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "La guerra más corta de la historia duró treinta y ocho minutos.",
+     "keys": [
+      "guerra",
+      "corta",
+      "38",
+      "minutos."
+     ],
+     "caption": "La guerra más corta de la historia duró 38 minutos."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "TZ",
+      "flag": "tz",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 39.2,
+      "lat": -6.16,
+      "label": "ZANZÍBAR",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "palacio107",
+     "label": "27 de agosto de 1896",
+     "src": "ANIMACIÓN G24",
+     "min": 38
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    38,
+    -3,
+    1400
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Fue en Zanzíbar, una isla de África. Murió el sultán, y su primo ocupó el palacio sin pedir permiso.",
+     "keys": [
+      "Zanzíbar,",
+      "sultán,",
+      "primo",
+      "permiso."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ZANZÍBAR",
+    "countries": [
+     {
+      "code": "TZ",
+      "flag": "tz",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 39.2,
+      "lat": -6.16,
+      "label": "ZANZÍBAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AGOSTO DE 1896",
+      "headline": "Un sultán sin permiso",
+      "note5": "Fuente: WorldAtlas",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Khalid, el nuevo sultán",
+     "src": "ANIMACIÓN G24",
+     "who": "sultan_khalid",
+     "fondo": "liso"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "uk",
+   "cam": [
+    24,
+    20,
+    480
+   ],
+   "lines": [
+    {
+     "id": "uk1",
+     "text": "¿Permiso de quién? De los británicos, que mandaban allí. Le dieron hasta las nueve de la mañana.",
+     "keys": [
+      "quién?",
+      "británicos,",
+      "nueve"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "REINO UNIDO",
+    "countries": [
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.5
+     },
+     {
+      "code": "TZ",
+      "flag": "tz",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.12,
+      "lat": 51.5,
+      "label": "LONDRES",
+      "at": 0.1
+     },
+     {
+      "lon": 39.2,
+      "lat": -6.16,
+      "label": "ZANZÍBAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL ULTIMÁTUM",
+      "headline": "Hasta las nueve",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "uk1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "El pulso",
+     "src": "ANIMACIÓN G24",
+     "a": "sultan_khalid",
+     "b": "marino_uk",
+     "na": "Khalid",
+     "nb": "Reino Unido"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "gue",
+   "cam": [
+    38,
+    -3,
+    1400
+   ],
+   "lines": [
+    {
+     "id": "gue1",
+     "text": "No se fue. A las nueve y dos, los barcos empezaron a disparar. Y antes de las diez, todo había acabado.",
+     "keys": [
+      "fue.",
+      "barcos",
+      "disparar.",
+      "diez,"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ZANZÍBAR",
+    "countries": [
+     {
+      "code": "TZ",
+      "flag": "tz",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 39.2,
+      "lat": -6.16,
+      "label": "ZANZÍBAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "27 DE AGOSTO DE 1896",
+      "headline": "Una guerra antes del café",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "gue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "palacio107",
+     "label": "A las nueve en punto",
+     "src": "ANIMACIÓN G24",
+     "text": "Contra el palacio"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    38,
+    -3,
+    1400
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Khalid se refugió en el consulado alemán. Le había durado dos días el trono.",
+     "keys": [
+      "Khalid",
+      "consulado",
+      "alemán.",
+      "dos"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ZANZÍBAR",
+    "countries": [
+     {
+      "code": "TZ",
+      "flag": "tz",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 39.2,
+      "lat": -6.16,
+      "label": "ZANZÍBAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL FINAL",
+      "headline": "Dos días de sultán",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "¿Y el sultán?",
+     "src": "ANIMACIÓN G24",
+     "who": "sultan_khalid",
+     "titulo": "KHALID",
+     "filas": [
+      [
+       "Huye del palacio",
+       0.3
+      ],
+      [
+       "Con los alemanes",
+       1.2
+      ],
+      [
+       "Y al exilio",
+       2.4
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    38,
+    -3,
+    1250
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Lo sabías? Te leo en comentarios.",
+     "keys": [
+      "sabías?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ZANZÍBAR",
+    "countries": [
+     {
+      "code": "TZ",
+      "flag": "tz",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 39.2,
+      "lat": -6.16,
+      "label": "ZANZÍBAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "palacio107",
+     "label": "La más corta",
+     "src": "ANIMACIÓN G24",
+     "min": 38
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "⏱️ La guerra más corta de la historia duró 38 minutos.\n\n• Fue en Zanzíbar, el 27 de agosto de 1896. Las fuentes calculan entre 38 y 45 minutos\n• El sultán murió dos días antes y su primo Khalid ocupó el palacio sin la aprobación británica\n• Le dieron de plazo hasta las 9:00. Después, los barcos británicos bombardearon el palacio\n• Fue corta, pero no inofensiva: hubo unas 500 bajas en el bando del sultán\n\n¿Lo sabías? 👇\n\nFuentes: Wikipedia, WorldAtlas. Caricaturas y animaciones: G24.\n#zanzibar #historia #africa #guerra #curiosidades #g24",
+ "cover_text": [
+  "ZANZÍBAR, 1896",
+  "UNA GUERRA DE",
+  "38 MINUTOS"
+ ],
+ "cover_cast": [
+  {
+   "who": "sultan_khalid",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

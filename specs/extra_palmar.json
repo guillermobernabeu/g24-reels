@@ -1,0 +1,486 @@
+{
+ "name": "extra_palmar",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Hay una iglesia en Sevilla donde Franco es santo.",
+     "keys": [
+      "iglesia",
+      "Sevilla",
+      "Franco",
+      "santo."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.8,
+      "lat": 37.07,
+      "label": "EL PALMAR",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "santo107",
+     "label": "El Palmar de Troya",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Está en El Palmar de Troya. En mil novecientos sesenta y ocho, cuatro niñas dijeron que habían visto a la Virgen.",
+     "keys": [
+      "Palmar",
+      "Troya.",
+      "1968,",
+      "niñas",
+      "Virgen."
+     ],
+     "caption": "Está en El Palmar de Troya. En 1968, cuatro niñas dijeron que habían visto a la Virgen."
+    }
+   ],
+   "elements": {
+    "pill": "SEVILLA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.8,
+      "lat": 37.07,
+      "label": "EL PALMAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL PALMAR DE TROYA",
+      "headline": "Todo empezó en 1968",
+      "note5": "Fuente: Atlas Obscura",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "basilica107",
+     "label": "El Palmar de Troya",
+     "src": "ANIMACIÓN G24",
+     "text": "Provincia de Sevilla"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pap",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "pap1",
+     "text": "Diez años después murió el papa de Roma. Y un vecino de Sevilla, Clemente Domínguez, dijo que el nuevo papa era él.",
+     "keys": [
+      "papa",
+      "Clemente",
+      "Domínguez,",
+      "él."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SEVILLA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.8,
+      "lat": 37.07,
+      "label": "EL PALMAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AGOSTO DE 1978",
+      "headline": "«Gregorio XVII»",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "pap1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Clemente Domínguez",
+     "src": "ANIMACIÓN G24",
+     "who": "papa_palmar",
+     "fondo": "liso"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "san",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "san1",
+     "text": "Y empezó a hacer santos. A Franco, a Colón y hasta a don Pelayo.",
+     "keys": [
+      "santos.",
+      "Franco,",
+      "Colón",
+      "Pelayo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SEVILLA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.8,
+      "lat": 37.07,
+      "label": "EL PALMAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA IGLESIA PALMARIANA",
+      "headline": "Santos por su cuenta",
+      "note5": "Fuente: WRSP",
+      "at": {
+       "line": "san1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Sus santos",
+     "src": "ANIMACIÓN G24",
+     "who": "papa_palmar",
+     "titulo": "SANTOS NUEVOS",
+     "filas": [
+      [
+       "Franco",
+       0.7
+      ],
+      [
+       "Colón",
+       1.6
+      ],
+      [
+       "Don Pelayo",
+       2.4
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rom",
+   "cam": [
+    4,
+    41,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "rom1",
+     "text": "Para la Iglesia católica, nada de esto vale.",
+     "keys": [
+      "católica,",
+      "nada",
+      "vale."
+     ]
+    },
+    {
+     "id": "rom2",
+     "text": "Pero en su basílica hay un Franco de piedra con corona de santo.",
+     "keys": [
+      "basílica",
+      "Franco",
+      "piedra",
+      "corona"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ROMA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "VA",
+      "flag": "va",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.8,
+      "lat": 37.07,
+      "label": "EL PALMAR",
+      "at": 0.1
+     },
+     {
+      "lon": 12.45,
+      "lat": 41.9,
+      "label": "ROMA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA IGLESIA CATÓLICA",
+      "headline": "Roma no lo reconoce",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "rom1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Roma dice que no",
+     "src": "ANIMACIÓN G24",
+     "titulo": "NO ES SANTO",
+     "sello": "ROMA",
+     "sello_t": 1.0,
+     "tachar": 0
+    },
+    {
+     "scene": "santo107",
+     "label": "En su fachada",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "at": {
+      "line": "rom2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías este sitio? Te leo en comentarios.",
+     "keys": [
+      "Conocías",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SEVILLA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.8,
+      "lat": 37.07,
+      "label": "EL PALMAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Conocías este sitio?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "basilica107",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "⛪ Hay una iglesia en Sevilla donde Franco es santo.\n\n• En 1968, cuatro niñas dijeron haber visto a la Virgen en El Palmar de Troya\n• En agosto de 1978, al morir Pablo VI, Clemente Domínguez se proclamó papa con el nombre de Gregorio XVII\n• Declaró santos a Franco, José Antonio Primo de Rivera, Cristóbal Colón y don Pelayo, entre otros\n• La Iglesia católica no reconoce nada de esto. La basílica tiene una escultura de Franco con corona de santo\n\n¿Conocías este sitio? 👇\n\nFuentes: Público, Atlas Obscura, World Religions and Spirituality Project, Wikipedia. Caricaturas y animaciones: G24.\n#palmardetroya #franco #sevilla #historiadeespaña #curiosidades #g24",
+ "cover_text": [
+  "SEVILLA, 1978",
+  "LA IGLESIA QUE HIZO",
+  "SANTO A FRANCO"
+ ],
+ "cover_cast": []
+}

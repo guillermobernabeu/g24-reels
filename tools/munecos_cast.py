@@ -1592,3 +1592,15 @@ CAST.update({
         pelo=hair([(338, 392), (322, 312), (326, 222), (372, 156), (450, 134), (530, 152), (576, 222), (580, 312), (564, 392), (554, 300), (526, 232), (486, 206), (450, 202), (412, 208), (370, 234), (348, 300)], "#241e20", "M376,196 Q414,160 446,186 Q482,158 526,198"),
         torso=lambda c: tunica(c, "#e8c64a", None, "#e8c64a"), manga="#e8c64a", puno="#e8c64a"),
 })
+
+CAST.update({
+    "papa_palmar": dict(        # Clemente Domínguez («Gregorio XVII»), El Palmar de Troya, 1978: cara redonda, pelo oscuro, mitra y sotana blanca con cruz
+        piel="#e6b492", cara=(138, 146, 140, 78, 588), ojos=(60, 372, 26, 16, 0.26), iris="#3c2c24", cejas=(15, 2, "#2c2426"), nariz=(40, 474, 88), boca=(546, 56), arrugas=lines(98, 470, 544),
+        pelo=mirror(hair([(308, 392), (296, 326), (308, 262), (344, 250), (342, 300), (330, 386)], "#2c2426")) + P("M318,262 L330,150 Q380,70 450,34 Q520,70 570,150 L582,262 Q450,222 318,262Z", "#fbf6e6") + P("M318,262 Q450,222 582,262 L578,228 Q450,190 322,228Z", "#d8a840") + P("M450,60 L450,204", None, "#d8a840", 14) + P("M412,128 L488,128", None, "#d8a840", 12),
+        torso=lambda c: suit(c, "#faf6ea", None, "#faf6ea") + P("M250,680 Q450,600 650,680 L640,860 Q450,760 260,860Z", "#fffdf6") + P("M340,650 Q450,900 560,650", None, "#d8b04a", 8) + P("M450,800 L450,892 M420,826 L480,826", None, "#d8a840", 16), manga="#faf6ea", puno="#ffffff"),
+    "sultan_khalid": dict(      # Khalid bin Barghash, Zanzíbar, 1896: turbante, barba negra corta y túnica oscura con ribete dorado
+        piel="#a8714c", cara=(120, 128, 114, 52, 596), ojos=(56, 372, 28, 17, 0.24), iris="#2c1e18", cejas=(14, -2, "#1c1614"), nariz=(38, 474, 96), boca=(544, 50),
+        pelo=P("M318,286 Q292,190 340,130 Q400,80 450,84 Q500,80 560,130 Q608,190 582,286 Q450,214 318,286Z", "#f4ead0") + P("M322,262 Q420,150 566,150 M334,214 Q440,120 540,112 M578,262 Q520,196 440,190", None, "#c2934a", 9),
+        delante=mirror(P("M452,512 Q496,498 530,522 Q500,532 452,526Z", "#1c1614", w=5)) + P("M330,440 Q344,520 398,560 Q424,580 450,580 Q476,580 502,560 Q556,520 570,440 Q584,560 530,618 Q490,650 450,652 Q410,650 370,618 Q316,560 330,440Z", "#1c1614"),
+        torso=lambda c: suit(c, "#2e3a4e", None, "#f4ead0"), manga="#2e3a4e"),
+})

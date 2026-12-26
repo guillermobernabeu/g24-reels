@@ -1,0 +1,483 @@
+{
+ "name": "extra_antartida",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -59,
+    -56,
+    1150
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Argentina mandó a una mujer embarazada a dar a luz a la Antártida.",
+     "keys": [
+      "Argentina",
+      "embarazada",
+      "luz",
+      "Antártida."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "AR",
+      "flag": "ar",
+      "at": 0.5
+     },
+     {
+      "code": "CL",
+      "flag": "cl",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -57.0,
+      "lat": -63.4,
+      "label": "BASE ESPERANZA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "polo107",
+     "label": "7 de enero de 1978",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -59,
+    -57,
+    1250
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Allí nació Emilio Palma, en mil novecientos setenta y ocho. Es el primer bebé de la Antártida.",
+     "keys": [
+      "Emilio",
+      "Palma,",
+      "1978.",
+      "primer"
+     ],
+     "caption": "Allí nació Emilio Palma, en 1978. Es el primer bebé de la Antártida."
+    }
+   ],
+   "elements": {
+    "pill": "ANTÁRTIDA",
+    "countries": [
+     {
+      "code": "AR",
+      "flag": "ar",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -57.0,
+      "lat": -63.4,
+      "label": "BASE ESPERANZA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "BASE ESPERANZA, 1978",
+      "headline": "Emilio Palma",
+      "note5": "Fuente: Guinness World Records",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "polo107",
+     "label": "Base Esperanza",
+     "src": "ANIMACIÓN G24",
+     "text": "Emilio Palma"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "por",
+   "cam": [
+    -62,
+    -50,
+    950
+   ],
+   "lines": [
+    {
+     "id": "por1",
+     "text": "¿Y por qué tan lejos? Porque Argentina y Chile reclaman el mismo trozo de hielo.",
+     "keys": [
+      "lejos?",
+      "Argentina",
+      "Chile",
+      "hielo."
+     ]
+    },
+    {
+     "id": "por2",
+     "text": "Un niño nacido allí servía para decir: esto es nuestro.",
+     "keys": [
+      "niño",
+      "esto",
+      "nuestro."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ARGENTINA Y CHILE",
+    "countries": [
+     {
+      "code": "AR",
+      "flag": "ar",
+      "at": 0.5
+     },
+     {
+      "code": "CL",
+      "flag": "cl",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -57.0,
+      "lat": -63.4,
+      "label": "BASE ESPERANZA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DOS DICTADURAS",
+      "headline": "Dos países, un mismo hielo",
+      "note5": "Fuente: New Internationalist",
+      "at": {
+       "line": "por1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "La misma zona",
+     "src": "ANIMACIÓN G24",
+     "a": "jorge_videla",
+     "b": "augusto_pinochet",
+     "na": "Videla",
+     "nb": "Pinochet"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "chi",
+   "cam": [
+    -62,
+    -52,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "chi1",
+     "text": "Chile respondió con otro bebé, en mil novecientos ochenta y cuatro.",
+     "keys": [
+      "Chile",
+      "otro",
+      "bebé,",
+      "1984."
+     ],
+     "caption": "Chile respondió con otro bebé, en 1984."
+    }
+   ],
+   "elements": {
+    "pill": "CHILE",
+    "countries": [
+     {
+      "code": "CL",
+      "flag": "cl",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -58.96,
+      "lat": -62.2,
+      "label": "BASE FREI",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "BASE FREI, 1984",
+      "headline": "Chile hizo lo mismo",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "chi1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "polo107",
+     "label": "La respuesta",
+     "src": "ANIMACIÓN G24",
+     "flag": "cl",
+     "text": "Chile, 1984"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -59,
+    -56,
+    1150
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "No sirvió de nada: un tratado tiene congeladas todas las reclamaciones.",
+     "keys": [
+      "nada:",
+      "tratado",
+      "congeladas"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ANTÁRTIDA",
+    "countries": [
+     {
+      "code": "AR",
+      "flag": "ar",
+      "at": 0.5
+     },
+     {
+      "code": "CL",
+      "flag": "cl",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -57.0,
+      "lat": -63.4,
+      "label": "BASE ESPERANZA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "TRATADO ANTÁRTICO, 1959",
+      "headline": "Nadie ganó territorio",
+      "note5": "Fuente: Tratado Antártico",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "¿Y quién ganó?",
+     "src": "ANIMACIÓN G24",
+     "who": "militar_dk",
+     "titulo": "LA ANTÁRTIDA",
+     "filas": [
+      [
+       "Tratado de 1959",
+       0.3
+      ],
+      [
+       "Nadie gana nada",
+       1.3
+      ],
+      [
+       "Todo congelado",
+       2.3
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -59,
+    -56,
+    1100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú habrías ido? Te leo en comentarios.",
+     "keys": [
+      "ido?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ANTÁRTIDA",
+    "countries": [
+     {
+      "code": "AR",
+      "flag": "ar",
+      "at": 0.5
+     },
+     {
+      "code": "CL",
+      "flag": "cl",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -57.0,
+      "lat": -63.4,
+      "label": "BASE ESPERANZA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Tú habrías ido?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "polo107",
+     "label": "¿Nacer aquí?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🐧 Argentina mandó a una mujer embarazada a dar a luz a la Antártida.\n\n• Emilio Palma nació el 7 de enero de 1978 en la base argentina Esperanza. Es la primera persona nacida en la Antártida de la que hay constancia\n• Su madre, Silvia Morella, viajó allí embarazada de siete meses. Su padre mandaba el destacamento militar\n• Argentina y Chile reclaman zonas que se solapan. Chile respondió en 1984 con Juan Pablo Camacho, nacido en la base Frei\n• El Tratado Antártico, firmado en 1959, mantiene congeladas las reclamaciones\n\n¿Tú habrías ido? 👇\n\nFuentes: Guinness World Records, Cancillería argentina, New Internationalist, Wikipedia. Caricaturas y animaciones: G24.\n#antartida #argentina #chile #fronteras #curiosidades #g24",
+ "cover_text": [
+  "ANTÁRTIDA, 1978",
+  "UN BEBÉ PARA",
+  "GANAR TERRITORIO"
+ ],
+ "cover_cast": []
+}
