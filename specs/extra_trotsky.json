@@ -1,0 +1,508 @@
+{
+ "name": "extra_trotsky",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3,
+    40.5,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Trotsky estuvo preso en Madrid. Un año antes de la Revolución rusa.",
+     "keys": [
+      "Trotsky",
+      "preso",
+      "Madrid.",
+      "Revolución",
+      "rusa."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "celda97",
+     "label": "Un preso inesperado",
+     "src": "ANIMACIÓN G24",
+     "who": "leon_trotsky"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3,
+    40.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Era mil novecientos dieciséis. Francia lo había echado por escribir contra la guerra.",
+     "keys": [
+      "1916.",
+      "Francia",
+      "echado",
+      "guerra."
+     ],
+     "caption": "Era 1916. Francia lo había echado por escribir contra la guerra."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑO 1916",
+      "headline": "Expulsado de Francia",
+      "note5": "Fuente: marxists.org",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Lev Trotsky",
+     "src": "ANIMACIÓN G24",
+     "who": "leon_trotsky",
+     "fondo": "liso"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "car",
+   "cam": [
+    -4,
+    39.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "car1",
+     "text": "En Madrid pasó cuatro días en la cárcel Modelo.",
+     "keys": [
+      "cuatro",
+      "cárcel",
+      "Modelo."
+     ]
+    },
+    {
+     "id": "car2",
+     "text": "Luego lo mandaron a Cádiz. Querían meterlo en un barco a La Habana, y se negó.",
+     "keys": [
+      "Cádiz.",
+      "barco",
+      "Habana,",
+      "negó."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": -6.29,
+      "lat": 36.53,
+      "label": "CÁDIZ",
+      "at": 2.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DE CÁRCEL EN CÁRCEL",
+      "headline": "Cuatro días en la Modelo",
+      "note5": "Fuente: La Izquierda Diario",
+      "at": {
+       "line": "car1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "celda97",
+     "label": "Cárcel Modelo de Madrid",
+     "src": "ANIMACIÓN G24",
+     "who": "leon_trotsky",
+     "text": "Cuatro días"
+    },
+    {
+     "line": "car2",
+     "off": 0.0,
+     "word": {
+      "scene": "lista",
+      "label": "Su ruta",
+      "src": "ANIMACIÓN G24",
+      "who": "leon_trotsky",
+      "titulo": "LA RUTA",
+      "filas": [
+       [
+        "Madrid",
+        0.4
+       ],
+       [
+        "Cádiz",
+        1.0
+       ],
+       [
+        "Barcelona",
+        2.6
+       ]
+      ]
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "bar",
+   "cam": [
+    -1,
+    41,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "bar1",
+     "text": "Al final salió de Barcelona el día de Navidad, rumbo a Nueva York.",
+     "keys": [
+      "Barcelona",
+      "Navidad,",
+      "Nueva",
+      "York."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BARCELONA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "25 DE DICIEMBRE DE 1916",
+      "headline": "Navidad en el barco",
+      "note5": "Fuente: marxists.org",
+      "at": {
+       "line": "bar1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "vapor97",
+     "label": "Rumbo a Nueva York",
+     "src": "ANIMACIÓN G24",
+     "text": "25 de diciembre de 1916"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rev",
+   "cam": [
+    50,
+    57,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "rev1",
+     "text": "Menos de un año después dirigía la Revolución rusa junto a Lenin. Y escribió un libro sobre España.",
+     "keys": [
+      "Revolución",
+      "Lenin.",
+      "libro",
+      "España."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "RUSIA",
+    "countries": [
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 30.3,
+      "lat": 59.94,
+      "label": "PETROGRADO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "OCTUBRE DE 1917",
+      "headline": "«Mis peripecias en España»",
+      "note5": "Fuente: La Izquierda Diario",
+      "at": {
+       "line": "rev1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "linea78",
+     "label": "Y un año después",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       "1916",
+       "Preso|en Madrid",
+       0.3
+      ],
+      [
+       "1917",
+       "Revolución|rusa",
+       1.4
+      ],
+      [
+       "1929",
+       "Su libro|en español",
+       3.4
+      ]
+     ],
+     "marca": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3,
+    40.5,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Lo sabías? Te leo en comentarios.",
+     "keys": [
+      "sabías?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "celda97",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24",
+     "who": "leon_trotsky"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🔒 Trotsky estuvo preso en Madrid. Un año antes de la Revolución rusa.\n\n• En 1916 Francia lo expulsó por sus escritos contra la guerra y acabó en España\n• Pasó cuatro días en la cárcel Modelo de Madrid y después lo llevaron a Cádiz\n• Quisieron embarcarlo hacia La Habana, pero se negó\n• El 25 de diciembre de 1916 zarpó de Barcelona hacia Nueva York\n• Lo contó en un libro: «Mis peripecias en España»\n\n¿Lo sabías? 👇\n\nFuentes: marxists.org, La Izquierda Diario, Cambridge University Press. Caricaturas y animaciones: G24.\n#trotsky #madrid #historiadeespaña #curiosidades #g24",
+ "cover_text": [
+  "MADRID, 1916",
+  "TROTSKY, PRESO",
+  "EN ESPAÑA"
+ ],
+ "cover_cast": [
+  {
+   "who": "leon_trotsky",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

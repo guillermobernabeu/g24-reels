@@ -1,0 +1,389 @@
+{
+ "name": "extra_welles",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -4.5,
+    38.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Uno de los grandes del cine está enterrado en un pozo. En Ronda, Málaga.",
+     "keys": [
+      "grandes",
+      "cine",
+      "pozo.",
+      "Ronda,",
+      "Málaga."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.17,
+      "lat": 36.74,
+      "label": "RONDA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "pozo97",
+     "label": "Un pozo en Ronda",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -4.7,
+    38,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es Orson Welles, el de Ciudadano Kane.",
+     "keys": [
+      "Orson",
+      "Welles,",
+      "Ciudadano",
+      "Kane."
+     ]
+    },
+    {
+     "id": "que2",
+     "text": "Le volvían loco España y los toros.",
+     "keys": [
+      "España",
+      "toros."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "RONDA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.17,
+      "lat": 36.74,
+      "label": "RONDA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ORSON WELLES",
+      "headline": "El director de «Ciudadano Kane»",
+      "note5": "Fuente: The Olive Press",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "rodaje97",
+     "label": "Orson Welles",
+     "src": "ANIMACIÓN G24",
+     "titulo": "KANE",
+     "sub": "1941"
+    },
+    {
+     "line": "que2",
+     "off": 0.0,
+     "word": {
+      "scene": "atril",
+      "label": "Enamorado de España",
+      "src": "ANIMACIÓN G24",
+      "who": "orson_welles",
+      "fondo": "liso"
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "poz",
+   "cam": [
+    -4.7,
+    38,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "poz1",
+     "text": "Murió en Hollywood. Pero su hija llevó las cenizas a la finca de un amigo torero, Antonio Ordóñez.",
+     "keys": [
+      "Hollywood.",
+      "cenizas",
+      "torero,",
+      "Antonio",
+      "Ordóñez."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "RONDA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.17,
+      "lat": 36.74,
+      "label": "RONDA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MAYO DE 1987",
+      "headline": "La finca de un amigo",
+      "note5": "Fuente: UPI",
+      "at": {
+       "line": "poz1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pozo97",
+     "label": "La finca de Ordóñez",
+     "src": "ANIMACIÓN G24",
+     "text": "Mayo de 1987"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fra",
+   "cam": [
+    -4.7,
+    38,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "fra1",
+     "text": "Las metieron en el pozo, y lo taparon con arena de una plaza de toros.",
+     "keys": [
+      "pozo,",
+      "arena",
+      "plaza",
+      "toros."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "RONDA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.17,
+      "lat": 36.74,
+      "label": "RONDA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EN RONDA",
+      "headline": "Un pozo como tumba",
+      "note5": "Fuente: UPI",
+      "at": {
+       "line": "fra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pozo97",
+     "label": "Con arena de una plaza de toros",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -4.5,
+    38.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Has estado en Ronda? Te leo en comentarios.",
+     "keys": [
+      "Ronda?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "RONDA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.17,
+      "lat": 36.74,
+      "label": "RONDA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Has estado en Ronda?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "rodaje97",
+     "label": "¿Has estado en Ronda?",
+     "src": "ANIMACIÓN G24",
+     "titulo": "RONDA",
+     "sub": "FIN"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎬 Uno de los grandes del cine está enterrado en un pozo. En Ronda, Málaga.\n\n• Orson Welles, director de «Ciudadano Kane», murió en 1985\n• En mayo de 1987 sus cenizas se depositaron en el pozo de una finca de Ronda\n• La finca era de su amigo, el torero Antonio Ordóñez\n• Su hija Beatrice colocó el cofre, que se cubrió con tierra y arena de una plaza de toros\n\n¿Has estado en Ronda? 👇\n\nFuentes: UPI, The Olive Press, Vozpópuli. Caricaturas y animaciones: G24.\n#orsonwelles #ronda #malaga #cine #g24",
+ "cover_text": [
+  "RONDA, MÁLAGA",
+  "ORSON WELLES",
+  "ESTÁ EN ESTE POZO"
+ ],
+ "cover_cast": [
+  {
+   "who": "orson_welles",
+   "x": 540,
+   "gest": "quieto"
+  }
+ ]
+}

@@ -1,0 +1,392 @@
+{
+ "name": "extra_santalucia",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -63,
+    11.5,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Dos imperios se pelearon por esta isla, y cambió de dueño catorce veces.",
+     "keys": [
+      "Dos",
+      "imperios",
+      "14",
+      "veces."
+     ],
+     "caption": "Dos imperios se pelearon por esta isla, y cambió de dueño 14 veces."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "LC",
+      "flag": "lc",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -60.98,
+      "lat": 13.9,
+      "label": "SANTA LUCÍA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "cambio97",
+     "label": "Santa Lucía, Caribe",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "nom",
+   "cam": [
+    -62.5,
+    11.8,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "nom1",
+     "text": "Es Santa Lucía. Dicen que es el único país del mundo con el nombre de una mujer real.",
+     "keys": [
+      "Santa",
+      "Lucía.",
+      "único",
+      "mujer",
+      "real."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SANTA LUCÍA",
+    "countries": [
+     {
+      "code": "LC",
+      "flag": "lc",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -60.98,
+      "lat": 13.9,
+      "label": "SANTA LUCÍA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SANTA LUCÍA",
+      "headline": "Con nombre de mujer",
+      "note5": "Fuente: inkl",
+      "at": {
+       "line": "nom1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cambio97",
+     "label": "Un nombre distinto",
+     "src": "ANIMACIÓN G24",
+     "a": "lc",
+     "b": "lc",
+     "n": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "due",
+   "cam": [
+    -62.5,
+    11.8,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "due1",
+     "text": "Lucía fue una mártir de Sicilia. Francia y Gran Bretaña se quitaban la isla una y otra vez.",
+     "keys": [
+      "Lucía",
+      "Sicilia.",
+      "Francia",
+      "Bretaña",
+      "isla"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SANTA LUCÍA",
+    "countries": [
+     {
+      "code": "LC",
+      "flag": "lc",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": -60.98,
+      "lat": 13.9,
+      "label": "SANTA LUCÍA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "FRANCIA CONTRA GRAN BRETAÑA",
+      "headline": "Catorce cambios",
+      "note5": "Fuente: CountryReports",
+      "at": {
+       "line": "due1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cambio97",
+     "label": "Francia o Gran Bretaña",
+     "src": "ANIMACIÓN G24",
+     "text": "Hasta 1814"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -62.5,
+    11.8,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Ganaron los británicos en mil ochocientos catorce. Y es independiente desde mil novecientos setenta y nueve.",
+     "keys": [
+      "británicos",
+      "1814.",
+      "independiente",
+      "1979."
+     ],
+     "caption": "Ganaron los británicos en 1814. Y es independiente desde 1979."
+    }
+   ],
+   "elements": {
+    "pill": "SANTA LUCÍA",
+    "countries": [
+     {
+      "code": "LC",
+      "flag": "lc",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -60.98,
+      "lat": 13.9,
+      "label": "SANTA LUCÍA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 1979",
+      "headline": "Independiente al fin",
+      "note5": "Fuente: CountryReports",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "linea78",
+     "label": "Quién mandó",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       "1814",
+       "Británica",
+       0.6
+      ],
+      [
+       "1979",
+       "Indepen-|diente",
+       2.8
+      ]
+     ],
+     "marca": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -63,
+    11.5,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conoces a alguna Lucía? Mándale este vídeo.",
+     "keys": [
+      "Lucía?",
+      "Mándale",
+      "vídeo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SANTA LUCÍA",
+    "countries": [
+     {
+      "code": "LC",
+      "flag": "lc",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -60.98,
+      "lat": 13.9,
+      "label": "SANTA LUCÍA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "Para una Lucía",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cambio97",
+     "label": "Santa Lucía",
+     "src": "ANIMACIÓN G24",
+     "a": "lc",
+     "b": "lc",
+     "n": 1
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏝️ Dos imperios se pelearon por esta isla, y cambió de dueño 14 veces.\n\n• Santa Lucía, en el Caribe, suele citarse como el único país independiente con el nombre de una mujer histórica: Lucía de Siracusa\n• Francia y Gran Bretaña se la disputaron durante siglos\n• En 1814 pasó definitivamente a manos británicas\n• Es independiente desde 1979\n\n¿Conoces a alguna Lucía? Mándale este vídeo 👇\n\nFuentes: CountryReports, inkl, Seasia. Animaciones: G24.\n#santalucia #caribe #geografia #curiosidades #g24",
+ "cover_text": [
+  "SANTA LUCÍA",
+  "EL PAÍS CON NOMBRE",
+  "DE MUJER"
+ ],
+ "cover_cast": []
+}
