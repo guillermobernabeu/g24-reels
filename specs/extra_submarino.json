@@ -1,0 +1,413 @@
+{
+ "name": "extra_submarino",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3,
+    39.5,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Franco le compró a Hitler un submarino roto. Y España lo usó hasta mil novecientos setenta.",
+     "keys": [
+      "Franco",
+      "Hitler",
+      "submarino",
+      "roto.",
+      "1970."
+     ],
+     "caption": "Franco le compró a Hitler un submarino roto. Y España lo usó hasta 1970."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.98,
+      "lat": 37.6,
+      "label": "CARTAGENA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "submarino105",
+     "label": "De alemán a español",
+     "src": "ANIMACIÓN G24",
+     "cambia": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3,
+    39.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "En mayo del cuarenta y dos, un submarino alemán llegó a Cartagena. Lo había reventado un avión inglés.",
+     "keys": [
+      "42,",
+      "alemán",
+      "Cartagena.",
+      "avión"
+     ],
+     "caption": "En mayo del 42, un submarino alemán llegó a Cartagena. Lo había reventado un avión inglés."
+    }
+   ],
+   "elements": {
+    "pill": "CARTAGENA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.98,
+      "lat": 37.6,
+      "label": "CARTAGENA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SEGUNDA GUERRA MUNDIAL",
+      "headline": "Llegó medio hundido",
+      "note5": "Fuente: uboat.net",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "submarino105",
+     "label": "Mayo de 1942",
+     "src": "ANIMACIÓN G24",
+     "text": "Averiado"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "com",
+   "cam": [
+    -3,
+    39.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "com1",
+     "text": "Alemania no podía sacarlo de allí, y España se lo compró por un millón y medio de marcos.",
+     "keys": [
+      "Alemania",
+      "España",
+      "millón",
+      "medio",
+      "marcos."
+     ]
+    },
+    {
+     "id": "com2",
+     "text": "Tardaron cinco años en arreglarlo.",
+     "keys": [
+      "cinco",
+      "años"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CARTAGENA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.98,
+      "lat": 37.6,
+      "label": "CARTAGENA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AGOSTO DE 1942",
+      "headline": "Un millón y medio de marcos",
+      "note5": "Fuente: uboat.net",
+      "at": {
+       "line": "com1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "El trato",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_1940",
+     "b": "adolf_hitler",
+     "na": "Franco",
+     "nb": "Hitler"
+    },
+    {
+     "scene": "submarino105",
+     "label": "El arreglo",
+     "src": "ANIMACIÓN G24",
+     "cambia": true,
+     "text": "Cinco años de obras",
+     "at": {
+      "line": "com2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3,
+    39.5,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Navegó veintitrés años con bandera española. Y en mil novecientos setenta acabó hecho chatarra.",
+     "keys": [
+      "23",
+      "años",
+      "española.",
+      "1970",
+      "chatarra."
+     ],
+     "caption": "Navegó 23 años con bandera española. Y en 1970 acabó hecho chatarra."
+    }
+   ],
+   "elements": {
+    "pill": "CARTAGENA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.98,
+      "lat": 37.6,
+      "label": "CARTAGENA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DE 1947 A 1970",
+      "headline": "Veintitrés años más",
+      "note5": "Fuente: uboat.net",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "linea78",
+     "label": "Su otra vida",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       "1947",
+       "Vuelve|al mar",
+       0.3
+      ],
+      [
+       "1961",
+       "Pasa a ser|el S-01",
+       1.0
+      ],
+      [
+       "1970",
+       "Al|desguace",
+       2.4
+      ]
+     ],
+     "marca": 2
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3,
+    39.5,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú lo habrías puesto en un museo? Te leo en comentarios.",
+     "keys": [
+      "museo?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CARTAGENA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.98,
+      "lat": 37.6,
+      "label": "CARTAGENA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Museo o chatarra?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "submarino105",
+     "label": "¿Museo o chatarra?",
+     "src": "ANIMACIÓN G24",
+     "cambia": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚢 Franco le compró a Hitler un submarino roto. Y España lo usó hasta 1970.\n\n• El U-573 llegó a Cartagena en mayo de 1942, dañado por un avión británico\n• España lo compró en agosto por 1,5 millones de marcos y tardó años en repararlo\n• Entró en servicio en 1947 como G-7 y desde 1961 fue el S-01\n• Se dio de baja en 1970 y se desguazó, aunque hubo intentos de conservarlo\n\n¿Museo o chatarra? 👇\n\nFuentes: uboat.net, Wikipedia. Caricaturas y animaciones: G24.\n#submarino #cartagena #franco #historiadeespaña #g24",
+ "cover_text": [
+  "CARTAGENA, 1942",
+  "EL SUBMARINO NAZI",
+  "QUE COMPRÓ FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 540,
+   "gest": "quieto"
+  }
+ ]
+}

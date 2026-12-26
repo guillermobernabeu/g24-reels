@@ -1,0 +1,402 @@
+{
+ "name": "extra_algeciras",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -4.5,
+    38,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Argentina planeó volar un barco inglés en Gibraltar. Y lo iba a hacer desde España.",
+     "keys": [
+      "Argentina",
+      "barco",
+      "Gibraltar.",
+      "España."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.35,
+      "lat": 36.14,
+      "label": "GIBRALTAR",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "buzos105",
+     "label": "El plan",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -52,
+    -38,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Era mil novecientos ochenta y dos, en plena guerra de las Malvinas. Querían que Londres dejara barcos en Europa.",
+     "keys": [
+      "1982,",
+      "Malvinas.",
+      "Londres",
+      "Europa."
+     ],
+     "caption": "Era 1982, en plena guerra de las Malvinas. Querían que Londres dejara barcos en Europa."
+    }
+   ],
+   "elements": {
+    "pill": "MALVINAS",
+    "countries": [
+     {
+      "code": "AR",
+      "flag": "ar",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -59.5,
+      "lat": -51.7,
+      "label": "MALVINAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "GUERRA DE LAS MALVINAS",
+      "headline": "La guerra, en Europa",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Almirante Anaya",
+     "src": "ANIMACIÓN G24",
+     "who": "jorge_anaya",
+     "fondo": "ar"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pla",
+   "cam": [
+    -4.5,
+    38,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "pla1",
+     "text": "Mandaron un comando a Algeciras. Uno de los buzos había sido guerrillero.",
+     "keys": [
+      "comando",
+      "Algeciras.",
+      "guerrillero."
+     ]
+    },
+    {
+     "id": "pla2",
+     "text": "Iban a cruzar a nado y pegar unas minas al barco.",
+     "keys": [
+      "nado",
+      "minas",
+      "barco."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ALGECIRAS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.45,
+      "lat": 36.13,
+      "label": "ALGECIRAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA BAHÍA DE ALGECIRAS",
+      "headline": "Turistas con minas",
+      "note5": "Fuente: Diario de Cuyo",
+      "at": {
+       "line": "pla1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "La misión",
+     "src": "ANIMACIÓN G24",
+     "who": "jorge_anaya",
+     "titulo": "EL PLAN",
+     "filas": [
+      [
+       "Hacerse turistas",
+       0.5
+      ],
+      [
+       "Cruzar a nado",
+       2.2
+      ],
+      [
+       "Pegar las minas",
+       3.4
+      ]
+     ]
+    },
+    {
+     "scene": "buzos105",
+     "label": "De noche y a nado",
+     "src": "ANIMACIÓN G24",
+     "text": "Bahía de Algeciras",
+     "at": {
+      "line": "pla2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -4.5,
+    38,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Pero la policía española los detuvo unas horas antes. Y todo se llevó en silencio.",
+     "keys": [
+      "policía",
+      "española",
+      "horas",
+      "silencio."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ALGECIRAS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.45,
+      "lat": 36.13,
+      "label": "ALGECIRAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HORAS ANTES DEL ATAQUE",
+      "headline": "Pillados a tiempo",
+      "note5": "Fuente: MercoPress",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "buzos105",
+     "label": "Horas antes",
+     "src": "ANIMACIÓN G24",
+     "alto": true,
+     "text": "Todos detenidos"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -4.5,
+    38,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías este plan? Te leo en comentarios.",
+     "keys": [
+      "plan?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ALGECIRAS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.45,
+      "lat": 36.13,
+      "label": "ALGECIRAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "buzos105",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🤿 Argentina planeó volar un barco inglés en Gibraltar. Y lo iba a hacer desde España.\n\n• Fue la Operación Algeciras, en 1982, durante la guerra de las Malvinas. La ordenó el almirante Jorge Anaya\n• La idea era que el Reino Unido tuviera que dejar barcos en aguas europeas\n• Los buzos debían cruzar la bahía a nado de noche y colocar minas magnéticas\n• La policía española los detuvo horas antes. Anaya lo reconoció años después en un documental\n\n¿Lo conocías? 👇\n\nFuentes: MercoPress, Diario de Cuyo, Wikipedia. Caricaturas y animaciones: G24.\n#malvinas #gibraltar #algeciras #historia #g24",
+ "cover_text": [
+  "ALGECIRAS, 1982",
+  "BUZOS ARGENTINOS",
+  "CONTRA GIBRALTAR"
+ ],
+ "cover_cast": [
+  {
+   "who": "jorge_anaya",
+   "x": 540,
+   "gest": "senala"
+  }
+ ]
+}

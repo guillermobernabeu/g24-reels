@@ -1570,3 +1570,10 @@ CAST.update({
         delante=P("M450,518 Q404,506 372,534 Q398,548 450,540 Q502,548 528,534 Q496,506 450,518Z", "#2c2628", w=5),
         torso=lambda c: suit(c, "#3e4456", "#8a3a3e", "#f8f6f0"), manga="#3e4456", puno="#f8f6f0"),
 })
+
+CAST.update({
+    "jorge_anaya": dict(        # Jorge Anaya, almirante argentino, 1982: cara alargada, cejas espesas, pelo gris oscuro bajo la gorra de marino
+        piel="#e8b898", cara=(120, 124, 112, 56, 592), ojos=(56, 364, 26, 16, 0.3), cejas=(16, 0, "#3a3434"), nariz=(42, 476, 100), boca=(548, 48), iris="#3c2e26", arrugas=lines(84, 464, 550),
+        pelo=mirror(P("M308,390 Q300,330 312,280 L334,280 Q326,340 330,386Z", "#6a6462", w=6)) + cap_navy(),
+        torso=navy_coat, manga="#1f2a4a"),
+})

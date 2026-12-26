@@ -222,6 +222,18 @@
      "label": "La huida",
      "src": "ANIMACIÓN G24",
      "text": "1948 – 1950"
+    },
+    {
+     "scene": "atril",
+     "label": "Otto Skorzeny",
+     "src": "ANIMACIÓN G24",
+     "who": "otto_skorzeny",
+     "fondo": "liso",
+     "at": {
+      "line": "hui1",
+      "off": 0.0,
+      "word": "España,"
+     }
     }
    ],
    "cast": []
@@ -400,5 +412,6 @@
    "x": 540,
    "gest": "quieto"
   }
- ]
+ ],
+ "voz": "lucia"
 }

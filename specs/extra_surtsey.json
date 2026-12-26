@@ -1,0 +1,378 @@
+{
+ "name": "extra_surtsey",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -17,
+    60,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Esta isla salió del mar en mil novecientos sesenta y tres. Y no te dejan pisarla.",
+     "keys": [
+      "isla",
+      "mar",
+      "1963.",
+      "pisarla."
+     ],
+     "caption": "Esta isla salió del mar en 1963. Y no te dejan pisarla."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "IS",
+      "flag": "is",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -20.6,
+      "lat": 63.3,
+      "label": "SURTSEY",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "isla105",
+     "label": "14 de noviembre de 1963",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -17,
+    60,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Se llama Surtsey. Un volcán la levantó al sur de Islandia, y los científicos vieron una oportunidad.",
+     "keys": [
+      "Surtsey.",
+      "volcán",
+      "Islandia,",
+      "científicos"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ISLANDIA",
+    "countries": [
+     {
+      "code": "IS",
+      "flag": "is",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -20.6,
+      "lat": 63.3,
+      "label": "SURTSEY",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SURTSEY, ISLANDIA",
+      "headline": "Nació de un volcán",
+      "note5": "Fuente: EarthSky",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "isla105",
+     "label": "La erupción",
+     "src": "ANIMACIÓN G24",
+     "text": "Una isla recién hecha"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "nor",
+   "cam": [
+    -17,
+    60,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "nor1",
+     "text": "Querían ver cómo llega la vida a un sitio vacío. Por eso nadie puede llevar ni una semilla.",
+     "keys": [
+      "vida",
+      "vacío.",
+      "semilla."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ISLANDIA",
+    "countries": [
+     {
+      "code": "IS",
+      "flag": "is",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -20.6,
+      "lat": 63.3,
+      "label": "SURTSEY",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "PROTEGIDA DESDE 1965",
+      "headline": "Un laboratorio natural",
+      "note5": "Fuente: Agencia de Medio Ambiente",
+      "at": {
+       "line": "nor1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Para entrar",
+     "src": "ANIMACIÓN G24",
+     "who": "militar_dk",
+     "titulo": "LAS NORMAS",
+     "filas": [
+      [
+       "Solo científicos",
+       0.4
+      ],
+      [
+       "Con permiso",
+       1.2
+      ],
+      [
+       "Ni una semilla",
+       2.6
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "tom",
+   "cam": [
+    -17,
+    60,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "tom1",
+     "text": "Y un día apareció una tomatera. El misterio duró poco: alguien había hecho caca en la isla.",
+     "keys": [
+      "tomatera.",
+      "misterio",
+      "caca",
+      "isla."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ISLANDIA",
+    "countries": [
+     {
+      "code": "IS",
+      "flag": "is",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -20.6,
+      "lat": 63.3,
+      "label": "SURTSEY",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑO 1969",
+      "headline": "Una planta sospechosa",
+      "note5": "Fuente: Iceland Review",
+      "at": {
+       "line": "tom1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "isla105",
+     "label": "El misterio de 1969",
+     "src": "ANIMACIÓN G24",
+     "planta": true,
+     "text": "¿Y esto?"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -17,
+    60,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "Hoy sigue cerrada. ¿Tú irías? Te leo en comentarios.",
+     "keys": [
+      "cerrada.",
+      "irías?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ISLANDIA",
+    "countries": [
+     {
+      "code": "IS",
+      "flag": "is",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -20.6,
+      "lat": 63.3,
+      "label": "SURTSEY",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Tú irías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "isla105",
+     "label": "Hoy sigue cerrada",
+     "src": "ANIMACIÓN G24",
+     "planta": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🌋 Esta isla salió del mar en 1963. Y no te dejan pisarla.\n\n• Surtsey nació de una erupción submarina al sur de Islandia, que empezó el 14 de noviembre de 1963\n• Está protegida desde 1965: solo entran científicos con permiso, y no pueden llevar semillas\n• En 1969 apareció una tomatera. Había brotado de los excrementos de alguien que pasó por allí, según contó el botánico Ágúst Bjarnason 45 años después\n\n¿Tú irías? 👇\n\nFuentes: Agencia de Medio Ambiente de Islandia, Iceland Review, EarthSky. Animaciones: G24.\n#islandia #surtsey #volcan #curiosidades #g24",
+ "cover_text": [
+  "ISLANDIA, 1963",
+  "LA ISLA PROHIBIDA",
+  "QUE SALIÓ DEL MAR"
+ ],
+ "cover_cast": []
+}

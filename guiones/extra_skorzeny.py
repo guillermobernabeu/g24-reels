@@ -19,7 +19,7 @@ GUION = {
               [sc("duo", "Italia, 1943", a=O, b="benito_mussolini", na="Skorzeny", nb="Mussolini")],
               [L("Era Otto Skorzeny, oficial nazi. En mil novecientos cuarenta y tres sacó a Mussolini de un hotel de montaña. Llegaron en planeador.", ["Otto", "Skorzeny,", "1943", "hotel", "planeador."], "Era Otto Skorzeny, oficial nazi. En 1943 sacó a Mussolini de un hotel de montaña. Llegaron en planeador.", card=title("El rescate de Mussolini", "Fuente: Time", "SEPTIEMBRE DE 1943"))]),
         story("hui", "Madrid", [1, 44, 1800], ["es", "de"], [pin(MA, "MADRID", 2.0), pin([8.65, 49.87], "DARMSTADT")],
-              [sc("maleta96", "La huida", text="1948 – 1950")],
+              [sc("maleta96", "La huida", text="1948 – 1950"), sc("atril", "Otto Skorzeny", at("hui1", "España,"), who=O, fondo="liso")],
               [L("Lo juzgaron, y salió absuelto. Luego se escapó de un campo de prisioneros. Y acabó en España, protegido por el régimen.", ["absuelto.", "escapó", "prisioneros.", "España,", "protegido"], card=title("Refugio en España", "Fuente: The Diplomat in Spain", "PROTEGIDO POR EL RÉGIMEN"))]),
         story("mad", "Madrid", [-3.7, 40, 2400], ["es"], [pin(MA, "MADRID")],
               [sc("lista", "Su nueva vida", who=O, titulo="EN MADRID", filas=[["Casa en Gran Vía", .8], ["Negocios", 2.0], ["Muere en 1975", 3.4]])],
