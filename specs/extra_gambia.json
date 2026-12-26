@@ -1,0 +1,414 @@
+{
+ "name": "extra_gambia",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -12,
+    14,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Dicen que las fronteras de este país se hicieron a cañonazos.",
+     "keys": [
+      "fronteras",
+      "país",
+      "cañonazos."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "GM",
+      "flag": "gm",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -16.58,
+      "lat": 13.45,
+      "label": "GAMBIA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.15
+   ],
+   "media": [
+    {
+     "scene": "canonero",
+     "label": "El río Gambia",
+     "src": "ANIMACIÓN G24",
+     "balas": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rio",
+   "cam": [
+    -12,
+    14,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "rio1",
+     "text": "Es Gambia. Un río con una franja de tierra a cada lado, metido dentro de Senegal.",
+     "keys": [
+      "Gambia.",
+      "río",
+      "franja",
+      "Senegal."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GAMBIA",
+    "countries": [
+     {
+      "code": "GM",
+      "flag": "gm",
+      "at": 0.5
+     },
+     {
+      "code": "SN",
+      "flag": "sn",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -16.58,
+      "lat": 13.45,
+      "label": "GAMBIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ÁFRICA",
+      "headline": "Un río con bandera",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "rio1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "canonero",
+     "label": "Un país con forma de río",
+     "src": "ANIMACIÓN G24",
+     "text": "Rodeado por Senegal"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ley",
+   "cam": [
+    -12,
+    14,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "ley1",
+     "text": "La leyenda dice que un barco inglés subió por el río disparando. Hasta donde llegaba la bala, era suyo.",
+     "keys": [
+      "leyenda",
+      "barco",
+      "inglés",
+      "disparando.",
+      "bala,",
+      "suyo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GAMBIA",
+    "countries": [
+     {
+      "code": "GM",
+      "flag": "gm",
+      "at": 0.5
+     },
+     {
+      "code": "SN",
+      "flag": "sn",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -16.58,
+      "lat": 13.45,
+      "label": "GAMBIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "¿VERDAD O MENTIRA?",
+      "headline": "La leyenda del barco",
+      "note5": "Fuente: Atlas Obscura",
+      "at": {
+       "line": "ley1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "canonero",
+     "label": "La leyenda",
+     "src": "ANIMACIÓN G24",
+     "balas": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ver",
+   "cam": [
+    -12,
+    14,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "ver1",
+     "text": "Es mentira, aunque la verdad se parece. Lo hicieron Londres y París, en mil ochocientos ochenta y nueve.",
+     "keys": [
+      "mentira,",
+      "Londres",
+      "París,",
+      "1889."
+     ],
+     "caption": "Es mentira, aunque la verdad se parece. Lo hicieron Londres y París, en 1889."
+    },
+    {
+     "id": "ver2",
+     "text": "Midieron diez kilómetros a cada lado del río. Y así sigue hoy.",
+     "keys": [
+      "diez",
+      "kilómetros",
+      "lado",
+      "río.",
+      "hoy."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GAMBIA",
+    "countries": [
+     {
+      "code": "GM",
+      "flag": "gm",
+      "at": 0.5
+     },
+     {
+      "code": "SN",
+      "flag": "sn",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -16.58,
+      "lat": 13.45,
+      "label": "GAMBIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1889",
+      "headline": "Un trato en París",
+      "note5": "Fuente: Atlas Obscura",
+      "at": {
+       "line": "ver1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "París, 1889",
+     "src": "ANIMACIÓN G24",
+     "a": "marino_uk",
+     "b": "marino_fr",
+     "na": "Londres",
+     "nb": "París"
+    },
+    {
+     "scene": "canonero",
+     "label": "Diez kilómetros por lado",
+     "src": "ANIMACIÓN G24",
+     "regla": "10 km",
+     "at": {
+      "line": "ver2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -12,
+    14,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Qué frontera te parece más rara? Te leo en comentarios.",
+     "keys": [
+      "frontera",
+      "rara?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GAMBIA",
+    "countries": [
+     {
+      "code": "GM",
+      "flag": "gm",
+      "at": 0.5
+     },
+     {
+      "code": "SN",
+      "flag": "sn",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -16.58,
+      "lat": 13.45,
+      "label": "GAMBIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Cuál es la más rara?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "canonero",
+     "label": "¿Lo conocías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🗺️ Dicen que las fronteras de este país se hicieron a cañonazos.\n\n• Gambia es una franja de tierra a los dos lados de un río, rodeada por Senegal. No llega a 50 kilómetros de ancho\n• La leyenda cuenta que un barco británico disparaba y marcaba la frontera donde caían las balas. No hay pruebas\n• La realidad: en 1889 Reino Unido y Francia acordaron unos 10 kilómetros a cada lado del río\n\n¿Qué frontera te parece más rara? 👇\n\nFuentes: Atlas Obscura, Wikipedia. Caricaturas y animaciones: G24.\n#gambia #senegal #fronteras #geografia #g24",
+ "cover_text": [
+  "GAMBIA, ÁFRICA",
+  "EL PAÍS QUE ES",
+  "SOLO UN RÍO"
+ ],
+ "cover_cast": [
+  {
+   "who": "marino_uk",
+   "x": 540,
+   "gest": "senala"
+  }
+ ]
+}

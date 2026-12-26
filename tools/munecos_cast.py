@@ -1165,3 +1165,19 @@ CAST.update({
         pelo=hair([(322, 470), (300, 380), (296, 270), (326, 196), (390, 150), (470, 142), (552, 164), (600, 216), (606, 300), (598, 390), (578, 470), (572, 350), (560, 280), (520, 262), (470, 284), (420, 254), (366, 282), (336, 330)], "#1c1618"),
         torso=lambda c: suit(c, "#7a5a3c", None, "#efe6d2"), manga="#7a5a3c", puno="#efe6d2"),
 })
+
+CAST.update({
+    "telmo_zarra": dict(        # Zarra, 1950: pelo negro hacia atras con entradas, cejas pobladas, camiseta de la seleccion
+        piel="#e6b48c", cara=(114, 122, 108, 48, 588), ojos=(56, 370, 28, 20, 0.24), iris="#3a2a20", cejas=(17, 2, "#1e181a"), nariz=(42, 484, 112), boca=(552, 62),
+        pelo=hair([(320, 420), (302, 346), (304, 262), (346, 194), (420, 160), (500, 162), (564, 200), (598, 268), (598, 346), (580, 420), (572, 330), (560, 250), (500, 214), (452, 236), (400, 212), (340, 250), (330, 330)], "#1e181a"),
+        torso=lambda c: jersey(c, "#c8262e", "#f2c230"), manga="#c8262e", puno="#f2c230"),
+    "periodista_75": dict(      # redactor de agencia, 1975, generico: patillas, gafas, camisa y corbata ancha
+        piel="#e8b890", cara=(112, 118, 104, 46, 588), ojos=(56, 370, 27, 19, 0.28), iris="#4a3a2a", cejas=(12, 0, "#4a3426"), nariz=(36, 480, 104), boca=(548, 58),
+        pelo=hair([(316, 480), (296, 380), (298, 262), (344, 188), (420, 154), (500, 154), (568, 190), (604, 262), (604, 380), (584, 480), (574, 350), (556, 270), (480, 250), (400, 276), (344, 300), (328, 350)], "#5a4030"),
+        delante=P("M342,342 L442,342 L434,404 L354,404Z M458,342 L558,342 L546,404 L466,404Z", None, "#2a2226", 9) + P("M442,356 L458,356", None, "#2a2226", 9),
+        torso=lambda c: suit(c, "#8fa6bc", "#8a3a2e", "#f4f2ec"), manga="#8fa6bc", puno="#f4f2ec"),
+})
+
+CAST.update({
+    "jugador_uk50": dict(CAST["jugador_sv"], piel="#f2caa8", torso=lambda c: jersey(c, "#f6f6f4", "#2a3a6a"), manga="#f6f6f4", puno="#2a3a6a"),   # Inglaterra, 1950, generico
+})

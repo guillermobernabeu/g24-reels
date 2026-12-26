@@ -1,0 +1,482 @@
+{
+ "name": "extra_zarra",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -46,
+    -16,
+    1200
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "España le metió un gol a Inglaterra, y Franco lo celebró como si fuera una batalla.",
+     "keys": [
+      "gol",
+      "Inglaterra,",
+      "Franco",
+      "batalla."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "BR",
+      "flag": "br",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -43.23,
+      "lat": -22.91,
+      "label": "RÍO DE JANEIRO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "futbol",
+     "label": "España – Inglaterra, 1950",
+     "src": "ANIMACIÓN G24",
+     "a": "telmo_zarra",
+     "b": "jugador_uk50",
+     "na": "ESPAÑA",
+     "nb": "INGLATERRA",
+     "fa": "es",
+     "fb": "gb-eng",
+     "marcador": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       1.6,
+       1,
+       0
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mun",
+   "cam": [
+    -46,
+    -16,
+    1400
+   ],
+   "lines": [
+    {
+     "id": "mun1",
+     "text": "Fue en el Mundial de mil novecientos cincuenta, en Brasil. Marcó Zarra, y ganó España.",
+     "keys": [
+      "Mundial",
+      "1950,",
+      "Zarra,",
+      "España."
+     ],
+     "caption": "Fue en el Mundial de 1950, en Brasil. Marcó Zarra, y ganó España."
+    }
+   ],
+   "elements": {
+    "pill": "BRASIL",
+    "countries": [
+     {
+      "code": "BR",
+      "flag": "br",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -43.23,
+      "lat": -22.91,
+      "label": "MARACANÁ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2 DE JULIO DE 1950",
+      "headline": "España 1, Inglaterra 0",
+      "note5": "Fuente: RFEF",
+      "at": {
+       "line": "mun1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "futbol",
+     "label": "Mundial de Brasil",
+     "src": "ANIMACIÓN G24",
+     "a": "telmo_zarra",
+     "b": "jugador_uk50",
+     "na": "ESPAÑA",
+     "nb": "INGLATERRA",
+     "fa": "es",
+     "fb": "gb-eng",
+     "marcador": [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       2.4,
+       1,
+       0
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "gib",
+   "cam": [
+    -3.7,
+    40,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "gib1",
+     "text": "Era algo más que fútbol. Inglaterra tenía Gibraltar, y casi nadie quería tratos con Franco.",
+     "keys": [
+      "fútbol.",
+      "Gibraltar,",
+      "nadie",
+      "Franco."
+     ]
+    },
+    {
+     "id": "gib2",
+     "text": "Él mandó un telegrama a los jugadores. Lo llamó una hazaña.",
+     "keys": [
+      "telegrama",
+      "jugadores.",
+      "hazaña."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ESPAÑA, 1950",
+      "headline": "Más que un partido",
+      "note5": "Fuente: RFEF",
+      "at": {
+       "line": "gib1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Algo más que fútbol",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_1940",
+     "b": "jugador_uk50",
+     "na": "Franco",
+     "nb": "Inglaterra"
+    },
+    {
+     "scene": "pergamino",
+     "label": "El telegrama",
+     "src": "ANIMACIÓN G24",
+     "titulo": "TELEGRAMA",
+     "sub": "De Franco, a la selección",
+     "flags": [
+      "es"
+     ],
+     "sello": "HAZAÑA",
+     "sello_t": 1.6,
+     "at": {
+      "line": "gib2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "alb",
+   "cam": [
+    -3.7,
+    40,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "alb1",
+     "text": "A Inglaterra la llamaban la pérfida Albión. O sea, los malos de toda la vida.",
+     "keys": [
+      "pérfida",
+      "Albión.",
+      "malos"
+     ]
+    },
+    {
+     "id": "alb2",
+     "text": "Aquel Mundial España quedó cuarta. Y tardó sesenta años en mejorarlo.",
+     "keys": [
+      "cuarta.",
+      "sesenta",
+      "años",
+      "mejorarlo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ASÍ LA LLAMABAN",
+      "headline": "La pérfida Albión",
+      "note5": "Fuente: RTVE",
+      "at": {
+       "line": "alb1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Julio de 1950",
+     "src": "ANIMACIÓN G24",
+     "titulo": "CAE LA PÉRFIDA ALBIÓN",
+     "sello": "GOL DE ZARRA",
+     "sello_t": 1.6,
+     "tachar": false
+    },
+    {
+     "scene": "atril",
+     "label": "Telmo Zarra",
+     "src": "ANIMACIÓN G24",
+     "who": "telmo_zarra",
+     "fondo": "liso",
+     "at": {
+      "line": "alb2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    39.4,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Zarra o Iniesta? Te leo en comentarios.",
+     "keys": [
+      "Zarra",
+      "Iniesta?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "ESPAÑA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Zarra o Iniesta?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "futbol",
+     "label": "¿Cuál es tu gol?",
+     "src": "ANIMACIÓN G24",
+     "a": "telmo_zarra",
+     "b": "jugador_uk50",
+     "na": "ESPAÑA",
+     "nb": "INGLATERRA",
+     "fa": "es",
+     "fb": "gb-eng",
+     "marcador": [
+      [
+       0,
+       1,
+       0
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "⚽ España le metió un gol a Inglaterra, y Franco lo celebró como si fuera una batalla.\n\n• El 2 de julio de 1950, en Maracaná, Telmo Zarra marcó el 1-0 a Inglaterra en el Mundial de Brasil\n• Franco felicitó al equipo con un telegrama en el que hablaba de «hazaña»\n• Inglaterra era «la pérfida Albión», y tenía Gibraltar\n• España acabó cuarta. No lo mejoró hasta ganar el Mundial de 2010\n\n¿Zarra o Iniesta? 👇\n\nFuentes: RFEF, RTVE, UEFA. Caricaturas y animaciones: G24.\n#zarra #futbol #mundial #historiadeespaña #g24",
+ "cover_text": [
+  "RÍO DE JANEIRO, 1950",
+  "EL GOL DE ZARRA",
+  "Y EL TELEGRAMA DE FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "telmo_zarra",
+   "x": 300,
+   "gest": "brazos"
+  },
+  {
+   "who": "franco_1940",
+   "x": 780,
+   "gest": "saluda"
+  }
+ ]
+}
