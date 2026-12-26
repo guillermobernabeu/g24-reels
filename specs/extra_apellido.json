@@ -1,0 +1,364 @@
+{
+ "name": "extra_apellido",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -4.5,
+    41,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "A la ciudad donde nació Franco le cambiaron el nombre. Le pusieron apellido.",
+     "keys": [
+      "ciudad",
+      "Franco",
+      "nombre.",
+      "apellido."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.24,
+      "lat": 43.48,
+      "label": "FERROL",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "pueblo61",
+     "label": "Ferrol, 1938",
+     "src": "ANIMACIÓN G24",
+     "nombre": "EL FERROL",
+     "apellido": "DEL CAUDILLO",
+     "sale": 1.0
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -4.5,
+    41,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Desde mil novecientos treinta y ocho, Ferrol se llamó El Ferrol del Caudillo. El Caudillo era él.",
+     "keys": [
+      "1938,",
+      "Ferrol",
+      "Caudillo.",
+      "él."
+     ],
+     "caption": "Desde 1938, Ferrol se llamó El Ferrol del Caudillo. El Caudillo era él."
+    },
+    {
+     "id": "que2",
+     "text": "El Ayuntamiento quitó el apellido en mil novecientos ochenta y dos. Franco llevaba siete años muerto.",
+     "keys": [
+      "Ayuntamiento",
+      "1982.",
+      "siete",
+      "muerto."
+     ],
+     "caption": "El Ayuntamiento quitó el apellido en 1982. Franco llevaba siete años muerto."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.24,
+      "lat": 43.48,
+      "label": "FERROL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1938",
+      "headline": "El Ferrol del Caudillo",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Franco, de Ferrol",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "fondo": "es"
+    },
+    {
+     "scene": "pueblo61",
+     "label": "Hasta 1982",
+     "src": "ANIMACIÓN G24",
+     "nombre": "EL FERROL",
+     "apellido": "DEL CAUDILLO",
+     "sale": 0,
+     "tacha": 1.6,
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mas",
+   "cam": [
+    -4.5,
+    40.5,
+    2800
+   ],
+   "lines": [
+    {
+     "id": "mas1",
+     "text": "Y hubo más. A catorce pueblos nuevos les pusieron nombres en honor a Franco.",
+     "keys": [
+      "catorce",
+      "pueblos",
+      "honor",
+      "Franco."
+     ]
+    },
+    {
+     "id": "mas2",
+     "text": "Guadiana lo quitó en dos mil veinte. Pero en otros, muchos vecinos no querían cambiarlo.",
+     "keys": [
+      "Guadiana",
+      "2020.",
+      "vecinos",
+      "cambiarlo."
+     ],
+     "caption": "Guadiana lo quitó en 2020. Pero en otros, muchos vecinos no querían cambiarlo."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -6.69,
+      "lat": 38.94,
+      "label": "GUADIANA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS 50",
+      "headline": "Catorce pueblos",
+      "note5": "Fuente: eldiario.es",
+      "at": {
+       "line": "mas1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Decreto de 1958",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "titulo": "CON SU NOMBRE",
+     "filas": [
+      [
+       "Llanos del Caudillo",
+       0.6
+      ],
+      [
+       "Alberche del Caudillo",
+       1.8
+      ],
+      [
+       "Guadiana del Caudillo",
+       3.0
+      ]
+     ]
+    },
+    {
+     "scene": "pueblo61",
+     "label": "Guadiana, 2020",
+     "src": "ANIMACIÓN G24",
+     "nombre": "GUADIANA",
+     "apellido": "DEL CAUDILLO",
+     "sale": 0,
+     "tacha": 1.2,
+     "at": {
+      "line": "mas2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "Si fuera tu pueblo, ¿lo cambiarías? Te leo en comentarios.",
+     "keys": [
+      "pueblo,",
+      "cambiarías?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.24,
+      "lat": 43.48,
+      "label": "FERROL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo cambiarías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "pueblo61",
+     "label": "¿Tú qué harías?",
+     "src": "ANIMACIÓN G24",
+     "nombre": "TU PUEBLO",
+     "apellido": "¿DEL CAUDILLO?",
+     "sale": 0.4
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🪧 A la ciudad donde nació Franco le cambiaron el nombre. Le pusieron apellido.\n\n• En 1938, Ferrol pasó a llamarse El Ferrol del Caudillo. El Ayuntamiento lo retiró en 1982\n• En los años 50, catorce pueblos nuevos recibieron nombres en honor a Franco\n• Guadiana (Badajoz) quitó el «del Caudillo» en 2020. En Alberche y en Llanos, muchos vecinos preferían dejarlo como estaba\n\nSi fuera tu pueblo, ¿lo cambiarías? 👇\n\nFuentes: eldiario.es, EFE, Wikipedia. Caricaturas y animaciones: G24.\n#ferrol #franco #pueblos #historiadeespaña #g24",
+ "cover_text": [
+  "FERROL, GALICIA",
+  "UNA CIUDAD",
+  "CON EL APELLIDO DE FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 540,
+   "gest": "senala"
+  }
+ ]
+}

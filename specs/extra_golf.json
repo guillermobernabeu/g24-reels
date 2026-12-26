@@ -1,0 +1,423 @@
+{
+ "name": "extra_golf",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    20,
+    62,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Le das a la bola en un país. Y cae en otro, una hora más tarde.",
+     "keys": [
+      "bola",
+      "país.",
+      "otro,",
+      "hora",
+      "tarde."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "SE",
+      "flag": "se",
+      "at": 0.5
+     },
+     {
+      "code": "FI",
+      "flag": "fi",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 24.15,
+      "lat": 65.85,
+      "label": "TORNIO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "golf61",
+     "label": "Un hoyo, dos países",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    20,
+    62,
+    1600
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es un campo de golf entre Suecia y Finlandia. La frontera pasa por medio.",
+     "keys": [
+      "golf",
+      "Suecia",
+      "Finlandia.",
+      "frontera"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "FINLANDIA",
+    "countries": [
+     {
+      "code": "SE",
+      "flag": "se",
+      "at": 0.5
+     },
+     {
+      "code": "FI",
+      "flag": "fi",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 24.15,
+      "lat": 65.85,
+      "label": "TORNIO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "TORNIO Y HAPARANDA",
+      "headline": "Golf con frontera",
+      "note5": "Fuente: haparandatornio.com",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "golf61",
+     "label": "El campo de Tornio",
+     "src": "ANIMACIÓN G24",
+     "text": "La frontera es el río"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    20,
+    62,
+    1600
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Once hoyos están en Suecia, y siete en Finlandia.",
+     "keys": [
+      "Once",
+      "Suecia,",
+      "siete",
+      "Finlandia."
+     ]
+    },
+    {
+     "id": "hoy2",
+     "text": "Como en Finlandia es una hora más, das el golpe a las doce, y la bola cae a la una.",
+     "keys": [
+      "hora",
+      "golpe",
+      "doce,",
+      "una."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SUECIA",
+    "countries": [
+     {
+      "code": "SE",
+      "flag": "se",
+      "at": 0.5
+     },
+     {
+      "code": "FI",
+      "flag": "fi",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 24.15,
+      "lat": 65.85,
+      "label": "TORNIO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "18 HOYOS",
+      "headline": "Once y siete",
+      "note5": "Fuente: haparandatornio.com",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "El recorrido",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "18 HOYOS",
+     "filas": [
+      [
+       "11 en Suecia",
+       0.6
+      ],
+      [
+       "7 en Finlandia",
+       2.0
+      ]
+     ]
+    },
+    {
+     "scene": "golf61",
+     "label": "Una hora de diferencia",
+     "src": "ANIMACIÓN G24",
+     "at": {
+      "line": "hoy2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "sol",
+   "cam": [
+    20,
+    62,
+    1600
+   ],
+   "lines": [
+    {
+     "id": "sol1",
+     "text": "Y en verano allí casi no se hace de noche. Puedes jugar a las tres de la mañana.",
+     "keys": [
+      "verano",
+      "noche.",
+      "tres",
+      "mañana."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "FINLANDIA",
+    "countries": [
+     {
+      "code": "SE",
+      "flag": "se",
+      "at": 0.5
+     },
+     {
+      "code": "FI",
+      "flag": "fi",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 24.15,
+      "lat": 65.85,
+      "label": "TORNIO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SOL DE MEDIANOCHE",
+      "headline": "Golf de madrugada",
+      "note5": "Fuente: GolfPass",
+      "at": {
+       "line": "sol1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "golf61",
+     "label": "En verano",
+     "src": "ANIMACIÓN G24",
+     "text": "De día, también a medianoche"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    20,
+    62,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Con quién irías a jugar? Te leo en comentarios.",
+     "keys": [
+      "quién",
+      "jugar?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "FINLANDIA",
+    "countries": [
+     {
+      "code": "SE",
+      "flag": "se",
+      "at": 0.5
+     },
+     {
+      "code": "FI",
+      "flag": "fi",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 24.15,
+      "lat": 65.85,
+      "label": "TORNIO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Con quién irías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "golf61",
+     "label": "¿Jugarías aquí?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "⛳ Le das a la bola en un país. Y cae en otro, una hora más tarde.\n\n• El campo de golf de Tornio y Haparanda está en Finlandia y en Suecia a la vez\n• De sus 18 hoyos, 11 están en Suecia y 7 en Finlandia, según el propio campo\n• En Finlandia es una hora más que en Suecia, así que la bola «tarda» una hora en caer\n• En verano se puede jugar de madrugada, porque casi no se hace de noche\n\n¿Con quién irías? 👇\n\nFuentes: haparandatornio.com, GolfPass, Visit Finland. Animaciones: G24.\n#golf #fronteras #finlandia #suecia #g24",
+ "cover_text": [
+  "SUECIA Y FINLANDIA",
+  "UN GOLPE DE GOLF",
+  "QUE DURA UNA HORA"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

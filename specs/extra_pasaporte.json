@@ -1,0 +1,477 @@
+{
+ "name": "extra_pasaporte",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    16,
+    48,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El pasaporte español valía para todo el mundo. Menos para Rusia.",
+     "keys": [
+      "pasaporte",
+      "mundo.",
+      "Rusia."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.3
+     },
+     {
+      "lon": 37.6,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "at": 0.6
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "pasaporte",
+     "label": "Un pasaporte español",
+     "src": "ANIMACIÓN G24",
+     "who": "periodista_75",
+     "vetos": [
+      "RUSIA"
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    16,
+    48,
+    1050
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Lo ponía por escrito, en las primeras páginas. Prohibido ir a la Unión Soviética y a los países de su lado.",
+     "keys": [
+      "escrito,",
+      "Prohibido",
+      "Soviética",
+      "lado."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": 37.6,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CON FRANCO",
+      "headline": "Todo el mundo, excepto…",
+      "note5": "Fuente: memorias de J. Rupérez",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pasaporte",
+     "label": "Lo ponía dentro",
+     "src": "ANIMACIÓN G24",
+     "who": "periodista_75",
+     "vetos": [
+      "RUSIA",
+      "SUS SATÉLITES",
+      "CHINA",
+      "MONGOLIA"
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "lis",
+   "cam": [
+    60,
+    46,
+    700
+   ],
+   "lines": [
+    {
+     "id": "lis1",
+     "text": "La lista cambió con los años: Polonia, Hungría, China, Albania… Y hasta Mongolia.",
+     "keys": [
+      "Polonia,",
+      "Hungría,",
+      "China,",
+      "Albania",
+      "Mongolia."
+     ]
+    },
+    {
+     "id": "lis2",
+     "text": "Como si alguien de Cuenca se fuera de puente a Mongolia.",
+     "keys": [
+      "Cuenca",
+      "puente",
+      "Mongolia."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     },
+     {
+      "code": "CN",
+      "flag": "cn",
+      "at": 1.0
+     },
+     {
+      "code": "MN",
+      "flag": "mn",
+      "at": 1.25
+     }
+    ],
+    "pins": [
+     {
+      "lon": 37.6,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LOS PROHIBIDOS",
+      "headline": "Una lista larguísima",
+      "note5": "Fuente: memorias de J. Rupérez",
+      "at": {
+       "line": "lis1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "La lista negra",
+     "src": "ANIMACIÓN G24",
+     "who": "guardia_civil",
+     "titulo": "PROHIBIDO",
+     "filas": [
+      [
+       "Polonia y Hungría",
+       0.4
+      ],
+      [
+       "China y Albania",
+       1.6
+      ],
+      [
+       "Hasta Mongolia",
+       2.8
+      ]
+     ]
+    },
+    {
+     "scene": "duo",
+     "label": "¿Mongolia?",
+     "src": "ANIMACIÓN G24",
+     "a": "periodista_75",
+     "b": "guardia_civil",
+     "na": "Viajero",
+     "nb": "Guardia",
+     "at": {
+      "line": "lis2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    16,
+    48,
+    1050
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Poco a poco abrieron la mano. Primero, con Rumanía, Hungría y Polonia.",
+     "keys": [
+      "abrieron",
+      "Rumanía,",
+      "Hungría",
+      "Polonia."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "RU",
+      "flag": "ru",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": 37.6,
+      "lat": 55.75,
+      "label": "MOSCÚ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA LISTA SE ACORTA",
+      "headline": "Se abre la mano",
+      "note5": "Fuente: Fundación Juan March",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "La lista se acorta",
+     "src": "ANIMACIÓN G24",
+     "titulo": "YA SE PUEDE IR",
+     "tachar": 0,
+     "sello": "POLONIA, HUNGRÍA",
+     "sello_t": 0.8
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Queda algún pasaporte de esos en tu casa? Te leo en comentarios.",
+     "keys": [
+      "pasaporte",
+      "casa?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Tenéis uno en casa?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "pasaporte",
+     "label": "¿Queda alguno en casa?",
+     "src": "ANIMACIÓN G24",
+     "who": "periodista_75",
+     "vetos": [
+      "RUSIA",
+      "SUS SATÉLITES",
+      "CHINA",
+      "MONGOLIA"
+     ]
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🛂 El pasaporte español valía para todo el mundo. Menos para Rusia.\n\n• Durante el franquismo, el propio pasaporte decía en qué países no se podía usar\n• Estaban la Unión Soviética y los países de su órbita, y también China, Albania o Mongolia. La lista cambió con los años\n• Rumanía, Hungría y Polonia fueron de los primeros en salir de ella\n\n¿Queda alguno en tu casa? 👇\n\nFuentes: memorias del diplomático Javier Rupérez, Fundación Juan March. Caricaturas y animaciones: G24.\n#pasaporte #franquismo #historiadeespaña #viajes #g24",
+ "cover_text": [
+  "ESPAÑA DE FRANCO",
+  "EL PASAPORTE",
+  "QUE NO VALÍA PARA RUSIA"
+ ],
+ "cover_cast": [
+  {
+   "who": "periodista_75",
+   "x": 300,
+   "gest": "duda"
+  },
+  {
+   "who": "guardia_civil",
+   "x": 780,
+   "gest": "quieto"
+  }
+ ]
+}
