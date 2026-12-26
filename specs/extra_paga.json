@@ -14,13 +14,12 @@
    "lines": [
     {
      "id": "intro1",
-     "text": "Tu paga extra de julio nació para celebrar el golpe de Franco.",
+     "text": "La paga extra de Navidad nació en plena posguerra. Y era una miseria.",
      "keys": [
       "paga",
-      "extra",
-      "julio",
-      "golpe",
-      "Franco."
+      "Navidad",
+      "posguerra.",
+      "miseria."
      ]
     }
    ],
@@ -51,10 +50,10 @@
    "media": [
     {
      "scene": "sobre78",
-     "label": "El sobre de julio",
+     "label": "El sobre de Navidad",
      "src": "ANIMACIÓN G24",
      "extra": 1,
-     "mes": "JULIO"
+     "mes": "NAVIDAD"
     }
    ],
    "cast": []
@@ -69,15 +68,15 @@
    "lines": [
     {
      "id": "que1",
-     "text": "En mil novecientos cuarenta y siete la llamaron paga del dieciocho de julio. Era la fecha del golpe de mil novecientos treinta y seis.",
+     "text": "Salió el veinticuatro de diciembre de mil novecientos cuarenta y cuatro. El mismo día de Nochebuena, y solo para algunos.",
      "keys": [
-      "1947",
-      "18",
-      "julio.",
-      "golpe",
-      "1936."
+      "24",
+      "diciembre",
+      "1944.",
+      "Nochebuena,",
+      "algunos."
      ],
-     "caption": "En 1947 la llamaron paga del 18 de julio. Era la fecha del golpe de 1936."
+     "caption": "Salió el 24 de diciembre de 1944. El mismo día de Nochebuena, y solo para algunos."
     }
    ],
    "elements": {
@@ -101,9 +100,9 @@
      {
       "type": "news",
       "outlet": "G24 explica",
-      "date": "1947",
-      "headline": "Paga del 18 de julio",
-      "note5": "Fuente: Maldita.es",
+      "date": "1944",
+      "headline": "En Nochebuena",
+      "note5": "Fuentes: BOE · RTVC",
       "at": {
        "line": "que1",
        "off": -0.1
@@ -127,11 +126,16 @@
    ],
    "media": [
     {
-     "scene": "sobre78",
-     "label": "Julio de 1947",
+     "scene": "pergamino",
+     "label": "24 de diciembre de 1944",
      "src": "ANIMACIÓN G24",
-     "extra": 1,
-     "mes": "18 DE JULIO"
+     "titulo": "PAGA DE NAVIDAD",
+     "sub": "Una semana de sueldo",
+     "flags": [
+      "es"
+     ],
+     "sello": "SOLO ALGUNOS",
+     "sello_t": 2.4
     }
    ],
    "cast": []
@@ -146,21 +150,22 @@
    "lines": [
     {
      "id": "cua1",
-     "text": "La firmó el ministro Girón. La de Navidad había llegado un poco antes.",
+     "text": "Los sueldos no daban para comer. Así que les dieron una semana más. No un mes: una semana.",
      "keys": [
-      "ministro",
-      "Girón.",
-      "Navidad",
-      "antes."
+      "sueldos",
+      "comer.",
+      "semana",
+      "más.",
+      "mes:"
      ]
     },
     {
      "id": "cua2",
-     "text": "Pero no era un mes de sueldo. Era solo una semana.",
+     "text": "Al año siguiente ya fue para todos, y para siempre.",
      "keys": [
-      "mes",
-      "sueldo.",
-      "semana."
+      "año",
+      "todos,",
+      "siempre."
      ]
     }
    ],
@@ -185,9 +190,9 @@
      {
       "type": "news",
       "outlet": "G24 explica",
-      "date": "MINISTERIO DE TRABAJO",
-      "headline": "Lo firmó Girón",
-      "note5": "Fuentes: BOE · RAH",
+      "date": "POSGUERRA",
+      "headline": "Una semana de sueldo",
+      "note5": "Fuente: INESEM",
       "at": {
        "line": "cua1",
        "off": -0.1
@@ -211,28 +216,18 @@
    ],
    "media": [
     {
+     "scene": "sobre78",
+     "label": "Una semana de sueldo",
+     "src": "ANIMACIÓN G24",
+     "extra": 1,
+     "mes": "1 SEMANA"
+    },
+    {
      "scene": "atril",
      "label": "Girón, ministro de Trabajo",
      "src": "ANIMACIÓN G24",
      "who": "giron_velasco",
-     "fondo": "es"
-    },
-    {
-     "scene": "lista",
-     "label": "Poca cosa",
-     "src": "ANIMACIÓN G24",
-     "who": "giron_velasco",
-     "titulo": "LAS EXTRAS",
-     "filas": [
-      [
-       "Navidad: 1 semana",
-       0.3
-      ],
-      [
-       "Julio: 1 semana",
-       1.1
-      ]
-     ],
+     "fondo": "es",
      "at": {
       "line": "cua2",
       "off": 0.0
@@ -251,15 +246,15 @@
    "lines": [
     {
      "id": "dem1",
-     "text": "Con la democracia cambió el nombre y se quedó en la ley. Desde mil novecientos ochenta, dos pagas extra al año.",
+     "text": "Las dos pagas al año, por ley, son de mil novecientos ochenta. Ya con la democracia.",
      "keys": [
-      "democracia",
-      "ley.",
-      "1980,",
       "dos",
-      "año."
+      "pagas",
+      "ley,",
+      "1980.",
+      "democracia."
      ],
-     "caption": "Con la democracia cambió el nombre y se quedó en la ley. Desde 1980, dos pagas extra al año."
+     "caption": "Las dos pagas al año, por ley, son de 1980. Ya con la democracia."
     }
    ],
    "elements": {
@@ -314,19 +309,19 @@
      "src": "ANIMACIÓN G24",
      "hitos": [
       [
-       1945,
-       "Extra de|Navidad",
-       0.3
+       1944,
+       "Solo|algunos",
+       0.2
       ],
       [
-       1947,
-       "Extra de|julio",
-       1.0
+       1945,
+       "Para|todos",
+       0.8
       ],
       [
        1980,
        "Dos al año,|por ley",
-       2.0
+       1.6
       ]
      ],
      "marca": 2
@@ -404,23 +399,23 @@
      "label": "¿Juntas o aparte?",
      "src": "ANIMACIÓN G24",
      "extra": 1,
-     "mes": "JULIO"
+     "mes": "NAVIDAD"
     }
    ],
    "cast": []
   }
  ],
- "post": "💶 Tu paga extra de julio nació para celebrar el golpe de Franco.\n\n• Una orden de julio de 1947 creó la «gratificación de 18 de julio», la fecha del golpe de 1936\n• Era el equivalente a una semana de sueldo\n• La de Navidad se generalizó un poco antes, con una orden publicada en diciembre de 1945\n• El ministro de Trabajo era José Antonio Girón de Velasco\n• El Estatuto de los Trabajadores de 1980 fijó dos pagas extra al año\n\n¿Aparte o repartida en doce meses? 👇\n\nFuentes: Maldita.es, BOE, The Local. Caricaturas y animaciones: G24.\n#pagaextra #trabajo #franco #historiadeespaña #g24",
+ "post": "💶 La paga extra de Navidad nació en plena posguerra. Y era una miseria.\n\n• La primera orden salió en el BOE el 24 de diciembre de 1944, y solo valía para algunas industrias\n• En diciembre de 1945 se extendió a todos\n• Era una semana de sueldo, no un mes\n• Las dos pagas al año, por ley, llegaron con el Estatuto de los Trabajadores de 1980\n\n¿La prefieres aparte o repartida en doce meses? 👇\n\nFuentes: BOE, RTVC, INESEM, The Local. Caricaturas y animaciones: G24.\n#pagaextra #navidad #historiadeespaña #trabajo #g24",
  "cover_text": [
   "TU PAGA EXTRA",
-  "DE JULIO",
-  "¿DE DÓNDE VIENE?"
+  "DE NAVIDAD",
+  "NACIÓ EN PLENO HAMBRE"
  ],
  "cover_cast": [
   {
-   "who": "franco_1940",
+   "who": "joven_50",
    "x": 540,
-   "gest": "explica"
+   "gest": "brazos"
   }
  ]
 }
