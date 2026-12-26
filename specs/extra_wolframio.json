@@ -1,0 +1,427 @@
+{
+ "name": "extra_wolframio",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -5,
+    41.5,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Por esta piedra negra, Estados Unidos dejó a España sin gasolina.",
+     "keys": [
+      "piedra",
+      "negra,",
+      "Estados",
+      "Unidos",
+      "gasolina."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.0,
+      "lat": 42.6,
+      "label": "GALICIA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "subasta95",
+     "label": "Todos la querían",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -6,
+    41.8,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es wolframio. Hace durísimo el acero, y Hitler lo necesitaba para sus armas. España tenía montañas llenas.",
+     "keys": [
+      "wolframio.",
+      "acero,",
+      "Hitler",
+      "armas.",
+      "España"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GALICIA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.0,
+      "lat": 42.6,
+      "label": "GALICIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SEGUNDA GUERRA MUNDIAL",
+      "headline": "Se llama wolframio",
+      "note5": "Fuente: Universidad de Santiago",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "¿Para qué servía?",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "titulo": "WOLFRAMIO",
+     "filas": [
+      [
+       "Acero más duro",
+       2.0
+      ],
+      [
+       "Tanques",
+       3.0
+      ],
+      [
+       "Munición",
+       3.8
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "sub",
+   "cam": [
+    -6,
+    41.8,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "sub1",
+     "text": "Los aliados empezaron a comprarlo también. No porque les hiciera falta, sino para que no se lo llevaran los nazis.",
+     "keys": [
+      "aliados",
+      "comprarlo",
+      "falta,",
+      "nazis."
+     ]
+    },
+    {
+     "id": "sub2",
+     "text": "Y el precio se disparó.",
+     "keys": [
+      "precio",
+      "disparó."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GALICIA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.0,
+      "lat": 42.6,
+      "label": "GALICIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA FIEBRE",
+      "headline": "Comprar para fastidiar",
+      "note5": "Fuentes: Univ. Comillas · Univ. de León",
+      "at": {
+       "line": "sub1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "subasta95",
+     "label": "La subasta",
+     "src": "ANIMACIÓN G24",
+     "text": "Año 1943"
+    },
+    {
+     "line": "sub2",
+     "off": 0.0,
+     "word": {
+      "scene": "periodico",
+      "label": "La fiebre",
+      "src": "ANIMACIÓN G24",
+      "titulo": "SUBE EL WOLFRAMIO",
+      "tachar": 0,
+      "sello": "OTRA VEZ",
+      "sello_t": 1.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pet",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "pet1",
+     "text": "Franco seguía vendiéndoselo a los alemanes. Y en mil novecientos cuarenta y cuatro le cortaron el petróleo.",
+     "keys": [
+      "Franco",
+      "alemanes.",
+      "1944",
+      "petróleo."
+     ],
+     "caption": "Franco seguía vendiéndoselo a los alemanes. Y en 1944 le cortaron el petróleo."
+    },
+    {
+     "id": "pet2",
+     "text": "En unos meses cedió, y recortó las ventas casi del todo.",
+     "keys": [
+      "meses",
+      "cedió,",
+      "recortó",
+      "ventas"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ENERO DE 1944",
+      "headline": "Sin una gota",
+      "note5": "Fuente: Univ. Complutense (UNISCI)",
+      "at": {
+       "line": "pet1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "surtidor95",
+     "label": "Enero de 1944",
+     "src": "ANIMACIÓN G24",
+     "corta": 2.6
+    },
+    {
+     "line": "pet2",
+     "off": 0.0,
+     "word": {
+      "scene": "atril",
+      "label": "Franco cede",
+      "src": "ANIMACIÓN G24",
+      "who": "franco_1940",
+      "fondo": "liso"
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    41,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Hubo mina en tu pueblo? Te leo en comentarios.",
+     "keys": [
+      "mina",
+      "pueblo?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.0,
+      "lat": 42.6,
+      "label": "GALICIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Hubo mina en tu pueblo?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "subasta95",
+     "label": "¿Hubo mina en tu pueblo?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "⛏️ Por esta piedra negra, Estados Unidos dejó a España sin gasolina.\n\n• El wolframio endurece el acero. Alemania lo necesitaba para su industria de guerra\n• Galicia, Castilla y León y Extremadura tenían ricas vetas\n• Los aliados lo compraban para que no llegara a los nazis, y el precio se disparó\n• En enero de 1944 llegó el embargo de petróleo. En mayo, Franco aceptó recortar las ventas a Alemania al mínimo\n\n¿Hubo mina en tu pueblo? 👇\n\nFuentes: Universidad Pontificia Comillas, Universidad de León, Universidad de Santiago, UNISCI. Caricaturas y animaciones: G24.\n#galicia #wolframio #franco #segundaguerramundial #g24",
+ "cover_text": [
+  "GALICIA, 1943",
+  "LA PIEDRA NEGRA",
+  "QUE QUERÍA HITLER"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

@@ -1,0 +1,400 @@
+{
+ "name": "extra_garbo",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -2,
+    46,
+    1800
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Un español engañó a Hitler. Y los dos bandos le dieron una medalla.",
+     "keys": [
+      "español",
+      "Hitler.",
+      "dos",
+      "bandos",
+      "medalla."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 1.86,
+      "lat": 50.95,
+      "label": "CALAIS",
+      "at": 0.5
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "medallas95",
+     "label": "Condecorado por los dos",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -6,
+    42,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Joan Pujol les dijo a los nazis que espiaba en Londres. Estaba en Lisboa, con una guía de viajes, inventándoselo todo.",
+     "keys": [
+      "Joan",
+      "Pujol",
+      "Londres.",
+      "Lisboa,",
+      "inventándoselo"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LISBOA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "PT",
+      "flag": "pt",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -9.14,
+      "lat": 38.72,
+      "label": "LISBOA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SEGUNDA GUERRA MUNDIAL",
+      "headline": "Espía de sofá",
+      "note5": "Fuente: El Debate",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Joan Pujol, «Garbo»",
+     "src": "ANIMACIÓN G24",
+     "who": "joan_pujol",
+     "titulo": "SUS FUENTES",
+     "filas": [
+      [
+       "Horarios de tren",
+       2.8
+      ],
+      [
+       "Guía de viajes",
+       3.8
+      ],
+      [
+       "El cine",
+       4.8
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "red",
+   "cam": [
+    -1,
+    48,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "red1",
+     "text": "Los británicos lo ficharon con el nombre de Garbo. Y montó una red de veintisiete agentes. Ninguno existía.",
+     "keys": [
+      "británicos",
+      "Garbo.",
+      "27",
+      "Ninguno",
+      "existía."
+     ],
+     "caption": "Los británicos lo ficharon con el nombre de Garbo. Y montó una red de 27 agentes. Ninguno existía."
+    }
+   ],
+   "elements": {
+    "pill": "LONDRES",
+    "countries": [
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.12,
+      "lat": 51.5,
+      "label": "LONDRES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL AGENTE GARBO",
+      "headline": "Veintisiete fantasmas",
+      "note5": "Fuente: Vozpópuli",
+      "at": {
+       "line": "red1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "red95",
+     "label": "Su red de agentes",
+     "src": "ANIMACIÓN G24",
+     "n": 12,
+     "falsos": 4.4,
+     "text": "27 agentes"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "nor",
+   "cam": [
+    0.5,
+    49.5,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "nor1",
+     "text": "En mil novecientos cuarenta y cuatro convenció a los alemanes de que lo de Normandía era un cebo. Esperaron en Calais. Y nadie llegó.",
+     "keys": [
+      "1944",
+      "Normandía",
+      "cebo.",
+      "Calais.",
+      "nadie"
+     ],
+     "caption": "En 1944 convenció a los alemanes de que lo de Normandía era un cebo. Esperaron en Calais. Y nadie llegó."
+    }
+   ],
+   "elements": {
+    "pill": "NORMANDÍA",
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.6,
+      "lat": 49.35,
+      "label": "NORMANDÍA",
+      "at": 0.1
+     },
+     {
+      "lon": 1.86,
+      "lat": 50.95,
+      "label": "CALAIS",
+      "at": 1.8
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUNIO DE 1944",
+      "headline": "Mirando a otro lado",
+      "note5": "Fuentes: Vozpópuli · Xataka",
+      "at": {
+       "line": "nor1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "medallas95",
+     "label": "Verano de 1944",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    42,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías a Garbo? Te leo en comentarios.",
+     "keys": [
+      "Garbo?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.39,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "red95",
+     "label": "¿Lo conocías?",
+     "src": "ANIMACIÓN G24",
+     "n": 12
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🕵️ Un español engañó a Hitler. Y los dos bandos le dieron una medalla.\n\n• El barcelonés Joan Pujol dijo a los nazis que espiaba desde Inglaterra. Estaba en Lisboa, con una guía de viajes y horarios de tren\n• Los británicos lo ficharon como «Garbo» y creó una red de 27 agentes imaginarios\n• En 1944 ayudó a convencerlos de que el desembarco de verdad sería en Calais\n• Recibió la Cruz de Hierro alemana y la Orden del Imperio Británico\n\n¿Lo conocías? 👇\n\nFuentes: El Debate, Vozpópuli, Xataka, BBC Mundo. Caricaturas y animaciones: G24.\n#garbo #normandia #segundaguerramundial #historia #g24",
+ "cover_text": [
+  "AÑO 1944",
+  "EL ESPAÑOL QUE",
+  "ENGAÑÓ A HITLER"
+ ],
+ "cover_cast": [
+  {
+   "who": "joan_pujol",
+   "x": 540,
+   "gest": "saluda"
+  }
+ ]
+}

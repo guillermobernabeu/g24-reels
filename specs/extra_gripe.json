@@ -1,0 +1,408 @@
+{
+ "name": "extra_gripe",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    41,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "La gripe española no era española. España solo fue la que lo contó.",
+     "keys": [
+      "gripe",
+      "española",
+      "no",
+      "contó."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "prensa95",
+     "label": "Marzo a mayo de 1918",
+     "src": "ANIMACIÓN G24",
+     "dice": 1.6
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -45,
+    40,
+    1000
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Uno de los primeros casos conocidos salió de un cuartel de Estados Unidos, en marzo de mil novecientos dieciocho.",
+     "keys": [
+      "primeros",
+      "cuartel",
+      "Estados",
+      "Unidos,",
+      "1918."
+     ],
+     "caption": "Uno de los primeros casos conocidos salió de un cuartel de Estados Unidos, en marzo de 1918."
+    }
+   ],
+   "elements": {
+    "pill": "EL MUNDO EN 1918",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -96.8,
+      "lat": 39.1,
+      "label": "KANSAS",
+      "at": 0.1
+     },
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 1.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MARZO DE 1918",
+      "headline": "Empezó en un cuartel",
+      "note5": "Fuente: Org. Panamericana de la Salud",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "linea78",
+     "label": "Los primeros casos",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       "Marzo",
+       "Un cuartel|de Kansas",
+       0.5
+      ],
+      [
+       "Mayo",
+       "España|lo publica",
+       3.0
+      ]
+     ],
+     "marca": 0
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cen",
+   "cam": [
+    0,
+    46,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "cen1",
+     "text": "Pero estaban en plena guerra mundial, y la censura no dejaba publicarlo. España era neutral. Y aquí sí salió en los periódicos.",
+     "keys": [
+      "guerra",
+      "censura",
+      "España",
+      "neutral.",
+      "periódicos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "EUROPA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     },
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "PRIMERA GUERRA MUNDIAL",
+      "headline": "Los demás, callados",
+      "note5": "Fuente: Univ. Oberta de Catalunya",
+      "at": {
+       "line": "cen1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "prensa95",
+     "label": "La prensa de aquellos días",
+     "src": "ANIMACIÓN G24",
+     "dice": 4.4,
+     "text": "Censura de guerra"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rey",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "rey1",
+     "text": "Encima enfermó hasta el rey, Alfonso Trece. Y el mundo entero pensó que venía de aquí.",
+     "keys": [
+      "enfermó",
+      "rey,",
+      "Alfonso",
+      "XIII.",
+      "aquí."
+     ],
+     "caption": "Encima enfermó hasta el rey, Alfonso XIII. Y el mundo entero pensó que venía de aquí."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "PRIMAVERA DE 1918",
+      "headline": "Hasta el rey cayó",
+      "note5": "Fuente: El Español",
+      "at": {
+       "line": "rey1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Alfonso XIII",
+     "src": "ANIMACIÓN G24",
+     "who": "alfonso_xiii",
+     "fondo": "liso"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Habías oído lo contrario? Te leo en comentarios.",
+     "keys": [
+      "contrario?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "prensa95",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24",
+     "dice": 0.3
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🤧 La gripe española no era española. España solo fue la que lo contó.\n\n• Uno de los primeros casos conocidos se registró en marzo de 1918 en un cuartel de Kansas. El origen exacto sigue en discusión\n• Los países en guerra censuraban la noticia para no dar pistas al enemigo\n• España era neutral y sus periódicos sí lo publicaron. Enfermó hasta Alfonso XIII\n• Y así se quedó con el nombre\n\n¿Habías oído lo contrario? 👇\n\nFuentes: Organización Panamericana de la Salud, UOC, El Español. Caricaturas y animaciones: G24.\n#historia #1918 #gripeespañola #curiosidades #g24",
+ "cover_text": [
+  "AÑO 1918",
+  "LA GRIPE ESPAÑOLA",
+  "NO ERA ESPAÑOLA"
+ ],
+ "cover_cast": [
+  {
+   "who": "alfonso_xiii",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

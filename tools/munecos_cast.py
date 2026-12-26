@@ -1445,3 +1445,15 @@ CAST.update({
         delante=P("M352,600 L372,560 Q450,604 528,560 L548,600 Q450,650 352,600Z", "#fbfaf6", w=7) + P("M450,622 L396,600 L396,650Z M450,622 L504,600 L504,650Z", "#fbfaf6", w=6),
         torso=lambda c: suit(c, "#26262e", "#fbfaf6", "#fbfaf6"), manga="#26262e", puno="#fbfaf6"),
 })
+
+CAST.update({
+    "alfonso_xiii": dict(       # Alfonso XIII, 1918: cara muy larga y delgada, bigote fino con puntas arriba, pelo oscuro liso, uniforme azul
+        piel="#efc7a6", cara=(108, 118, 100, 44, 606), ojos=(52, 372, 25, 15, 0.32), iris="#4a3a2c", cejas=(10, 3, "#3a2c28"), nariz=(42, 492, 112), boca=(572, 48),
+        pelo=hair([(338, 398), (322, 318), (330, 232), (376, 156), (450, 138), (524, 156), (570, 232), (580, 318), (562, 398), (552, 302), (530, 226), (480, 206), (400, 216), (362, 232), (348, 302)], "#33282a", "M376,200 Q440,160 520,196"),
+        delante=P("M450,526 Q414,514 388,528 Q366,530 356,506 Q362,546 392,546 Q424,546 450,538 Q476,546 508,546 Q538,546 544,506 Q534,530 512,528 Q486,514 450,526Z", "#33282a", w=5),
+        torso=lambda c: tunica(c, "#2c3c66", None, "#2c3c66"), manga="#2c3c66", puno="#b8323a"),
+    "joan_pujol": dict(         # Joan Pujol, «Garbo», 1944: cara delgada, frente ancha con entradas, pelo negro hacia atras, ojos vivos, traje gris
+        piel="#e8b892", cara=(118, 126, 108, 50, 586), ojos=(56, 372, 29, 20, 0.2), iris="#33241c", cejas=(12, 2, "#2a2224"), nariz=(37, 482, 98), boca=(550, 58),
+        pelo=hair([(328, 398), (312, 318), (322, 228), (374, 154), (450, 136), (528, 154), (580, 228), (590, 318), (574, 398), (562, 300), (552, 232), (512, 194), (450, 210), (388, 194), (350, 232), (340, 300)], "#2a2224", "M372,186 Q450,146 530,184"),
+        torso=lambda c: suit(c, "#6a6e7c", "#7a2c3a", "#f2f0ea"), manga="#6a6e7c", puno="#f2f0ea"),
+})
