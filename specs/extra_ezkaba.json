@@ -1,0 +1,493 @@
+{
+ "name": "extra_ezkaba",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -2,
+    42,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Una noche se escaparon setecientos noventa y cinco presos de Franco. A Francia llegaron tres.",
+     "keys": [
+      "795",
+      "presos",
+      "Franco.",
+      "Francia",
+      "tres."
+     ],
+     "caption": "Una noche se escaparon 795 presos de Franco. A Francia llegaron tres."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.65,
+      "lat": 42.85,
+      "label": "PAMPLONA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "fuerte59",
+     "label": "Fuerte de San Cristóbal",
+     "src": "ANIMACIÓN G24",
+     "luces": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -2,
+    41.5,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Fue en mayo de mil novecientos treinta y ocho, en un fuerte encima de Pamplona. Dentro vivían amontonados.",
+     "keys": [
+      "mayo",
+      "1938,",
+      "fuerte",
+      "Pamplona.",
+      "amontonados."
+     ],
+     "caption": "Fue en mayo de 1938, en un fuerte encima de Pamplona. Dentro vivían amontonados."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.65,
+      "lat": 42.85,
+      "label": "PAMPLONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "22 DE MAYO DE 1938",
+      "headline": "Un fuerte hecho cárcel",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "fuerte59",
+     "label": "Mayo de 1938",
+     "src": "ANIMACIÓN G24",
+     "text": "Una cárcel en un monte"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pla",
+   "cam": [
+    -2,
+    41.5,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "pla1",
+     "text": "Unos treinta lo prepararon en secreto. A la hora de la cena, desarmaron a los guardias.",
+     "keys": [
+      "treinta",
+      "secreto.",
+      "cena,",
+      "guardias."
+     ]
+    },
+    {
+     "id": "pla2",
+     "text": "Y casi ochocientos hombres salieron corriendo monte abajo, de noche.",
+     "keys": [
+      "ochocientos",
+      "hombres",
+      "monte",
+      "noche."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.65,
+      "lat": 42.85,
+      "label": "PAMPLONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL PLAN",
+      "headline": "A la hora de la cena",
+      "note5": "Fuente: Noticias de Navarra",
+      "at": {
+       "line": "pla1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "El plan",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "LA FUGA",
+     "filas": [
+      [
+       "30 lo preparan",
+       0.5
+      ],
+      [
+       "A la hora de cenar",
+       1.8
+      ],
+      [
+       "Desarman a los guardias",
+       3.0
+      ]
+     ]
+    },
+    {
+     "scene": "fuerte59",
+     "label": "Monte abajo",
+     "src": "ANIMACIÓN G24",
+     "luces": 1,
+     "at": {
+      "line": "pla2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fra",
+   "cam": [
+    -1.5,
+    42.5,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "fra1",
+     "text": "Francia estaba a unos cincuenta kilómetros. Tenían que cruzar los montes a pie, con los soldados detrás.",
+     "keys": [
+      "Francia",
+      "cincuenta",
+      "montes",
+      "pie,",
+      "soldados"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.65,
+      "lat": 42.85,
+      "label": "PAMPLONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CAMINO DE FRANCIA",
+      "headline": "A pie por los montes",
+      "note5": "Fuente: Escapada Rural",
+      "at": {
+       "line": "fra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "fuerte59",
+     "label": "Hacia la frontera",
+     "src": "ANIMACIÓN G24",
+     "francia": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -1.5,
+    42.5,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "A más de doscientos los mataron. A casi todos los demás los volvieron a encerrar.",
+     "keys": [
+      "doscientos",
+      "mataron.",
+      "demás",
+      "encerrar."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.65,
+      "lat": 42.85,
+      "label": "PAMPLONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA PERSECUCIÓN",
+      "headline": "Más de 200 muertos",
+      "note5": "Fuente: Noticias de Navarra",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "fuerte59",
+     "label": "Los tres que llegaron",
+     "src": "ANIMACIÓN G24",
+     "francia": 1,
+     "text": "Solo tres cruzaron",
+     "bajo": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -2,
+    42,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías esta fuga? Te leo en comentarios.",
+     "keys": [
+      "fuga?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.65,
+      "lat": 42.85,
+      "label": "PAMPLONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "fuerte59",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🌙 Una noche se escaparon 795 presos de Franco. A Francia llegaron tres.\n\n• Fue el 22 de mayo de 1938, en el fuerte de San Cristóbal (Ezkaba), una cárcel en un monte junto a Pamplona\n• Unos treinta presos la prepararon en secreto. A la hora de la cena desarmaron a los guardias\n• Los persiguieron por los montes. Más de 200 fugados murieron y a la mayoría de los demás los volvieron a encerrar\n• Según el registro de la prisión, solo tres llegaron a Francia: Jovino Fernández, Valentín Lorenzo y José Marinero\n\n¿Conocías esta fuga? 👇\n\nFuentes: Público, Noticias de Navarra, Universidad Pública de Navarra. Animaciones: G24.\n#ezkaba #navarra #memoria #historiadeespaña #g24",
+ "cover_text": [
+  "NAVARRA, 1938",
+  "SE ESCAPARON 795",
+  "A FRANCIA LLEGARON 3"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

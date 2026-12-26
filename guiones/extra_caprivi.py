@@ -13,7 +13,7 @@ GUION = {
     "cover_cast": [{"who": P, "x": 540, "gest": "brazos"}],
     "hook": {"cam": [19, -20, 1300], "drift": [0, 0, 1.15], "countries": ["na"], "pins": [pin(CAP, "ESTE BRAZO", 0.3)],
              "media": [sc("atril", "Leo von Caprivi, 1890", who=P, fondo="liso")],
-             "lines": [L("¿Ves ese brazo que le sale a Namibia? Es la metedura de pata de un alemán.", ["brazo", "Namibia?", "metedura", "pata", "alemán."])]},
+             "lines": [L("Namibia tiene un brazo rarísimo. Y es la metedura de pata de un alemán.", ["Namibia", "brazo", "rarísimo.", "metedura", "pata", "alemán."])]},
     "stories": [
         story("tra", "Namibia", [21, -20, 1500], ["na"], [pin(CAP, "FRANJA DE CAPRIVI")],
               [sc("duo", "El trato, 1890", a=P, b="percy_cox", na="Alemania", nb="Reino Unido"), sc("pergamino", "Julio de 1890", at("tra2"), titulo="TRATADO DE 1890", sub="Alemania y Reino Unido", flags=["de", "gb"], sello="FIRMADO", sello_t=1.4)],
@@ -30,5 +30,5 @@ GUION = {
               [sc("cascada", "¿Lo sabías?")],
               [L("¿Qué otro país tiene una forma rara? Te leo en comentarios.", ["país", "forma", "rara?", "comentarios."], card=title("¿Qué otro país es raro?", "G24"))], drift=(0, 0, .92)),
     ],
-    "post": "🗺️ ¿Ves ese brazo que le sale a Namibia? Es la metedura de pata de un alemán.\n\n• En julio de 1890, Alemania consiguió del Reino Unido esa franja de tierra en el tratado de Heligoland-Zanzíbar\n• El canciller Leo von Caprivi quería llegar al río Zambeze y, por él, al océano Índico\n• El problema: río abajo están las cataratas Victoria, y no se puede navegar\n• La franja lleva su nombre\n\n¿Qué otro país tiene una forma rara? 👇\n\nFuentes: Wikipedia, Modern Ghana, Siyabona. Caricaturas y animaciones: G24.\n#namibia #mapas #geografia #curiosidades #g24",
+    "post": "🗺️ Namibia tiene un brazo rarísimo. Y es la metedura de pata de un alemán.\n\n• En julio de 1890, Alemania consiguió del Reino Unido esa franja de tierra en el tratado de Heligoland-Zanzíbar\n• El canciller Leo von Caprivi quería llegar al río Zambeze y, por él, al océano Índico\n• El problema: río abajo están las cataratas Victoria, y no se puede navegar\n• La franja lleva su nombre\n\n¿Qué otro país tiene una forma rara? 👇\n\nFuentes: Wikipedia, Modern Ghana, Siyabona. Caricaturas y animaciones: G24.\n#namibia #mapas #geografia #curiosidades #g24",
 }

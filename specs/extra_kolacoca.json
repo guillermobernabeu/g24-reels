@@ -1,0 +1,500 @@
+{
+ "name": "extra_kolacoca",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -2,
+    39.5,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Un pueblo de Valencia dice que la Coca-Cola la inventaron ellos.",
+     "keys": [
+      "pueblo",
+      "Valencia",
+      "Coca-Cola",
+      "ellos."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.59,
+      "lat": 38.88,
+      "label": "AIELO DE MALFERIT",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "frasco",
+     "label": "Aielo de Malferit",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -2,
+    39.5,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Se llama Aielo de Malferit. Desde mil ochocientos ochenta tenía una destilería, con un jarabe llamado Kola-Coca.",
+     "keys": [
+      "Aielo",
+      "1880",
+      "destilería,",
+      "Kola-Coca."
+     ],
+     "caption": "Se llama Aielo de Malferit. Desde 1880 tenía una destilería, con un jarabe llamado Kola-Coca."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.59,
+      "lat": 38.88,
+      "label": "AIELO DE MALFERIT",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "VALENCIA, 1880",
+      "headline": "Un jarabe con ese nombre",
+      "note5": "Fuente: Ara",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "frasco",
+     "label": "Nuez de Kola-Coca",
+     "src": "ANIMACIÓN G24",
+     "text": "Una destilería de 1880"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fil",
+   "cam": [
+    -40,
+    38,
+    760
+   ],
+   "lines": [
+    {
+     "id": "fil1",
+     "text": "En mil ochocientos ochenta y cinco lo llevaron a una feria de Filadelfia, en Estados Unidos.",
+     "keys": [
+      "1885",
+      "feria",
+      "Filadelfia,",
+      "Estados",
+      "Unidos."
+     ],
+     "caption": "En 1885 lo llevaron a una feria de Filadelfia, en Estados Unidos."
+    },
+    {
+     "id": "fil2",
+     "text": "Y al año siguiente, en Atlanta, nació la Coca-Cola.",
+     "keys": [
+      "año",
+      "siguiente,",
+      "Atlanta,",
+      "Coca-Cola."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.59,
+      "lat": 38.88,
+      "label": "AIELO",
+      "at": 0.1
+     },
+     {
+      "lon": -75.2,
+      "lat": 39.95,
+      "label": "FILADELFIA",
+      "at": 0.5
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1885",
+      "headline": "De viaje a Filadelfia",
+      "note5": "Fuente: Ara",
+      "at": {
+       "line": "fil1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Las fechas",
+     "src": "ANIMACIÓN G24",
+     "who": "botiquin_1880",
+     "titulo": "LAS FECHAS",
+     "filas": [
+      [
+       "1885: Filadelfia",
+       0.6
+      ],
+      [
+       "1886: Coca-Cola",
+       3.0
+      ]
+     ]
+    },
+    {
+     "scene": "frasco",
+     "label": "¿Casualidad?",
+     "src": "ANIMACIÓN G24",
+     "otra": 1,
+     "duda": 1,
+     "at": {
+      "line": "fil2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "com",
+   "cam": [
+    -2,
+    39.5,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "com1",
+     "text": "En mil novecientos cincuenta y tres, cuando la Coca-Cola llegó a España, la empresa fue al pueblo a por el nombre.",
+     "keys": [
+      "1953,",
+      "llegó",
+      "España,",
+      "pueblo",
+      "nombre."
+     ],
+     "caption": "En 1953, cuando la Coca-Cola llegó a España, la empresa fue al pueblo a por el nombre."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.59,
+      "lat": 38.88,
+      "label": "AIELO DE MALFERIT",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1953",
+      "headline": "Una visita al pueblo",
+      "note5": "Fuente: El Debate",
+      "at": {
+       "line": "com1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "La marca",
+     "src": "ANIMACIÓN G24",
+     "titulo": "KOLA-COCA",
+     "sub": "Marca registrada",
+     "flags": [
+      "es",
+      "us"
+     ],
+     "sello": "1953",
+     "sello_t": 2.2
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pru",
+   "cam": [
+    -2,
+    39.5,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "pru1",
+     "text": "¿Les copiaron la receta? Nadie lo ha podido probar.",
+     "keys": [
+      "copiaron",
+      "receta?",
+      "Nadie",
+      "probar."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.59,
+      "lat": 38.88,
+      "label": "AIELO DE MALFERIT",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA RECETA",
+      "headline": "Nadie lo ha probado",
+      "note5": "Fuente: El Debate",
+      "at": {
+       "line": "pru1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "frasco",
+     "label": "Sin pruebas",
+     "src": "ANIMACIÓN G24",
+     "otra": 1,
+     "duda": 1,
+     "text": "Sin pruebas"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -2,
+    39.5,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Casualidad, o copia? Te leo en comentarios.",
+     "keys": [
+      "Casualidad,",
+      "copia?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.59,
+      "lat": 38.88,
+      "label": "AIELO DE MALFERIT",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Casualidad o copia?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "frasco",
+     "label": "¿Tú qué crees?",
+     "src": "ANIMACIÓN G24",
+     "otra": 1,
+     "duda": 1
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🥤 Un pueblo de Valencia dice que la Coca-Cola la inventaron ellos.\n\n• En Aielo de Malferit hay una destilería de 1880 que hacía un jarabe llamado «Nuez de Kola-Coca»\n• En 1885 lo presentaron en Filadelfia. La Coca-Cola nació en Atlanta en 1886\n• Según la prensa, en 1953 la empresa americana visitó el pueblo para hacerse con el nombre\n• No hay ningún documento que pruebe que se copió la receta\n\n¿Casualidad o copia? 👇\n\nFuentes: Ara, El Debate, Aquí Medios de Comunicación. Caricaturas y animaciones: G24.\n#valencia #cocacola #aielodemalferit #curiosidades #g24",
+ "cover_text": [
+  "UN PUEBLO DE VALENCIA",
+  "¿INVENTÓ LA COCA-COLA?",
+  "ELLOS DICEN QUE SÍ"
+ ],
+ "cover_cast": [
+  {
+   "who": "botiquin_1880",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

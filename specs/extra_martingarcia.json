@@ -1,0 +1,437 @@
+{
+ "name": "extra_martingarcia",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -60,
+    -34,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Argentina y Uruguay no se tocaban por tierra. Hasta que creció una isla.",
+     "keys": [
+      "Argentina",
+      "Uruguay",
+      "tierra.",
+      "creció",
+      "isla."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "AR",
+      "flag": "ar",
+      "at": 0.5
+     },
+     {
+      "code": "UY",
+      "flag": "uy",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -58.25,
+      "lat": -34.18,
+      "label": "MARTÍN GARCÍA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.15
+   ],
+   "media": [
+    {
+     "scene": "martin",
+     "label": "Río de la Plata",
+     "src": "ANIMACIÓN G24",
+     "junta": 0.8
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mar",
+   "cam": [
+    -60,
+    -34,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "mar1",
+     "text": "La isla Martín García es de Argentina. Pero está pegada a la costa de Uruguay.",
+     "keys": [
+      "Martín",
+      "García",
+      "Argentina.",
+      "pegada",
+      "Uruguay."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ARGENTINA",
+    "countries": [
+     {
+      "code": "AR",
+      "flag": "ar",
+      "at": 0.5
+     },
+     {
+      "code": "UY",
+      "flag": "uy",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -58.25,
+      "lat": -34.18,
+      "label": "MARTÍN GARCÍA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "RÍO DE LA PLATA",
+      "headline": "Lejos de su país",
+      "note5": "Fuente: Diario UNO",
+      "at": {
+       "line": "mar1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Isla Martín García",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "LA DISTANCIA",
+     "filas": [
+      [
+       "A Argentina: 37 km",
+       0.6
+      ],
+      [
+       "A Uruguay: 3,5 km",
+       2.0
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "acu",
+   "cam": [
+    -60,
+    -34,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "acu1",
+     "text": "Discutieron por ella muchos años. En mil novecientos setenta y tres la dejaron para Argentina, pero solo como parque natural.",
+     "keys": [
+      "Discutieron",
+      "1973",
+      "Argentina,",
+      "parque",
+      "natural."
+     ],
+     "caption": "Discutieron por ella muchos años. En 1973 la dejaron para Argentina, pero solo como parque natural."
+    }
+   ],
+   "elements": {
+    "pill": "ARGENTINA",
+    "countries": [
+     {
+      "code": "AR",
+      "flag": "ar",
+      "at": 0.5
+     },
+     {
+      "code": "UY",
+      "flag": "uy",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -58.25,
+      "lat": -34.18,
+      "label": "MARTÍN GARCÍA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1973",
+      "headline": "Argentina, con condición",
+      "note5": "Fuente: Diario UNO",
+      "at": {
+       "line": "acu1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "El acuerdo",
+     "src": "ANIMACIÓN G24",
+     "titulo": "TRATADO DE 1973",
+     "sub": "Argentina y Uruguay",
+     "flags": [
+      "ar",
+      "uy"
+     ],
+     "sello": "PARQUE NATURAL",
+     "sello_t": 2.4
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "tim",
+   "cam": [
+    -60,
+    -34,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "tim1",
+     "text": "Y entonces, el barro del río formó otra isla al lado. Esa era de Uruguay. Y creció tanto que se juntaron.",
+     "keys": [
+      "barro",
+      "río",
+      "otra",
+      "Uruguay.",
+      "juntaron."
+     ]
+    },
+    {
+     "id": "tim2",
+     "text": "Ahí está ahora la única frontera de tierra entre los dos países.",
+     "keys": [
+      "única",
+      "frontera",
+      "tierra",
+      "países."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "URUGUAY",
+    "countries": [
+     {
+      "code": "AR",
+      "flag": "ar",
+      "at": 0.5
+     },
+     {
+      "code": "UY",
+      "flag": "uy",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -58.25,
+      "lat": -34.18,
+      "label": "MARTÍN GARCÍA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS 60 – 80",
+      "headline": "Una isla de barro",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "tim1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "martin",
+     "label": "La isla nueva",
+     "src": "ANIMACIÓN G24",
+     "junta": 1.8
+    },
+    {
+     "scene": "martin",
+     "label": "La frontera",
+     "src": "ANIMACIÓN G24",
+     "raya": 1,
+     "text": "Unos metros de frontera",
+     "at": {
+      "line": "tim2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -60,
+    -34,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías esta frontera? Te leo en comentarios.",
+     "keys": [
+      "frontera?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ARGENTINA",
+    "countries": [
+     {
+      "code": "AR",
+      "flag": "ar",
+      "at": 0.5
+     },
+     {
+      "code": "UY",
+      "flag": "uy",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -58.25,
+      "lat": -34.18,
+      "label": "MARTÍN GARCÍA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "martin",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24",
+     "raya": 1
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏝️ Argentina y Uruguay no se tocaban por tierra. Hasta que creció una isla.\n\n• Martín García es una isla argentina en el Río de la Plata, a unos 3,5 kilómetros de Uruguay y a más de 37 de la costa argentina\n• En 1973 los dos países acordaron que era argentina, solo como reserva natural\n• Los sedimentos del río formaron al lado otra isla, Timoteo Domínguez, que es uruguaya\n• En los años ochenta se unieron. Es la única frontera de tierra entre los dos países\n\n¿La conocías? 👇\n\nFuentes: Diario UNO, Presidencia de Uruguay, Wikipedia. Animaciones: G24.\n#argentina #uruguay #fronteras #mapas #g24",
+ "cover_text": [
+  "ARGENTINA Y URUGUAY",
+  "UNA FRONTERA",
+  "QUE NACIÓ SOLA"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}
