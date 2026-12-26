@@ -1,0 +1,489 @@
+{
+ "name": "extra_begona",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -4.2,
+    39,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En la España de Franco hubo una calle donde se podía ser gay sin esconderse. Hasta una noche.",
+     "keys": [
+      "Franco",
+      "calle",
+      "gay",
+      "esconderse.",
+      "noche."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.5,
+      "lat": 36.62,
+      "label": "TORREMOLINOS",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.15
+   ],
+   "media": [
+    {
+     "scene": "neones",
+     "label": "Pasaje Begoña",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -4.2,
+    39,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Era el pasaje Begoña, en Torremolinos. Bares, música y gente de media Europa.",
+     "keys": [
+      "pasaje",
+      "Begoña,",
+      "Torremolinos.",
+      "música",
+      "Europa."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.5,
+      "lat": 36.62,
+      "label": "TORREMOLINOS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "TORREMOLINOS",
+      "headline": "El pasaje Begoña",
+      "note5": "Fuente: Junta de Andalucía",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "neones",
+     "label": "Los años 60",
+     "src": "ANIMACIÓN G24",
+     "who": "camarera",
+     "text": "Música y turistas"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "red",
+   "cam": [
+    -4.2,
+    39,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "red1",
+     "text": "En junio de mil novecientos setenta y uno llegó la policía. Detuvieron a más de cien personas.",
+     "keys": [
+      "junio",
+      "1971",
+      "policía.",
+      "cien",
+      "personas."
+     ],
+     "caption": "En junio de 1971 llegó la policía. Detuvieron a más de cien personas."
+    },
+    {
+     "id": "red2",
+     "text": "Y cerraron veintitrés locales.",
+     "keys": [
+      "cerraron",
+      "23",
+      "locales."
+     ],
+     "caption": "Y cerraron 23 locales."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.5,
+      "lat": 36.62,
+      "label": "TORREMOLINOS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUNIO DE 1971",
+      "headline": "La gran redada",
+      "note5": "Fuente: Junta de Andalucía",
+      "at": {
+       "line": "red1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "neones",
+     "label": "Junio de 1971",
+     "src": "ANIMACIÓN G24",
+     "luces": 1
+    },
+    {
+     "scene": "neones",
+     "label": "Después de la redada",
+     "src": "ANIMACIÓN G24",
+     "apaga": 1,
+     "text": "23 locales cerrados",
+     "at": {
+      "line": "red2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ext",
+   "cam": [
+    -4.2,
+    39,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "ext1",
+     "text": "A muchos extranjeros los echaron del país. Y la noticia salió en la prensa europea.",
+     "keys": [
+      "extranjeros",
+      "echaron",
+      "prensa",
+      "europea."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.5,
+      "lat": 36.62,
+      "label": "TORREMOLINOS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "VERANO DE 1971",
+      "headline": "Expulsados de España",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "ext1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "La noticia salió fuera",
+     "src": "ANIMACIÓN G24",
+     "titulo": "REDADA EN LA COSTA",
+     "sello": "EUROPA",
+     "sello_t": 1.6,
+     "tachar": false
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "nom",
+   "cam": [
+    -4.2,
+    39,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "nom1",
+     "text": "Años después, a la calle le quitaron hasta el nombre.",
+     "keys": [
+      "calle",
+      "quitaron",
+      "nombre."
+     ]
+    },
+    {
+     "id": "nom2",
+     "text": "Lo recuperó en dos mil diecinueve.",
+     "keys": [
+      "recuperó",
+      "2019."
+     ],
+     "caption": "Lo recuperó en 2019."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.5,
+      "lat": 36.62,
+      "label": "TORREMOLINOS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS 80",
+      "headline": "Una calle borrada",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "nom1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "rotulo",
+     "label": "Otro nombre",
+     "src": "ANIMACIÓN G24",
+     "who": "camarera",
+     "antes": "PASAJE BEGOÑA",
+     "ahora": "PASAJE GIL VICENTE"
+    },
+    {
+     "scene": "neones",
+     "label": "Hoy",
+     "src": "ANIMACIÓN G24",
+     "placa": "PASAJE BEGOÑA",
+     "at": {
+      "line": "nom2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    39,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías esta historia? Te leo en comentarios.",
+     "keys": [
+      "historia?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -4.5,
+      "lat": 36.62,
+      "label": "TORREMOLINOS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "neones",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏳️‍🌈 En la España de Franco hubo una calle donde se podía ser gay sin esconderse. Hasta una noche.\n\n• El pasaje Begoña, en Torremolinos, reunía bares, música y turistas de media Europa\n• En junio de 1971 hubo una gran redada: más de 300 personas identificadas y más de 100 detenidas\n• 23 locales cerrados y muchos extranjeros expulsados. La prensa europea lo contó\n• La calle cambió de nombre en los años ochenta y lo recuperó en 2019\n\n¿Conocías esta historia? 👇\n\nFuentes: Junta de Andalucía, Wikipedia. Animaciones: G24.\n#torremolinos #pasajebegoña #memoria #historiadeespaña #g24",
+ "cover_text": [
+  "TORREMOLINOS, 1971",
+  "LA CALLE MÁS LIBRE",
+  "DE LA ESPAÑA DE FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "camarera",
+   "x": 540,
+   "gest": "saluda"
+  }
+ ]
+}

@@ -1,0 +1,509 @@
+{
+ "name": "extra_helgoland",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    8.5,
+    51.5,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Los británicos llenaron una isla de explosivos y la hicieron estallar. Y la isla sigue ahí.",
+     "keys": [
+      "británicos",
+      "isla",
+      "explosivos",
+      "estallar.",
+      "ahí."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.89,
+      "lat": 54.18,
+      "label": "HELGOLAND",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.15
+   ],
+   "media": [
+    {
+     "scene": "helgoland",
+     "label": "Helgoland, 1947",
+     "src": "ANIMACIÓN G24",
+     "boom": 1,
+     "bunker": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    8.5,
+    51.8,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es Helgoland, una roca alemana en el mar del Norte. Hitler la había llenado de búnkeres.",
+     "keys": [
+      "Helgoland,",
+      "alemana",
+      "Norte.",
+      "búnkeres."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ALEMANIA",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.89,
+      "lat": 54.18,
+      "label": "HELGOLAND",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MAR DEL NORTE",
+      "headline": "Una fortaleza en el mar",
+      "note5": "Fuente: National Geographic",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "helgoland",
+     "label": "Una roca alemana",
+     "src": "ANIMACIÓN G24",
+     "bunker": 1,
+     "text": "Llena de búnkeres"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "bum",
+   "cam": [
+    8.5,
+    51.8,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "bum1",
+     "text": "Tras la guerra, los británicos metieron dentro seis mil setecientas toneladas de munición.",
+     "keys": [
+      "guerra,",
+      "6.700",
+      "toneladas",
+      "munición."
+     ],
+     "caption": "Tras la guerra, los británicos metieron dentro 6.700 toneladas de munición."
+    },
+    {
+     "id": "bum2",
+     "text": "Y le dieron al botón. Se hundió la punta sur. Pero la isla aguantó.",
+     "keys": [
+      "botón.",
+      "punta",
+      "sur.",
+      "aguantó."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ALEMANIA",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.89,
+      "lat": 54.18,
+      "label": "HELGOLAND",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ABRIL DE 1947",
+      "headline": "6.700 toneladas",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "bum1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Abril de 1947",
+     "src": "ANIMACIÓN G24",
+     "who": "marino_uk",
+     "titulo": "EL PLAN",
+     "filas": [
+      [
+       "Isla ya vacía",
+       0.4
+      ],
+      [
+       "6.700 toneladas",
+       1.6
+      ],
+      [
+       "Un solo botón",
+       2.8
+      ]
+     ]
+    },
+    {
+     "scene": "helgoland",
+     "label": "18 de abril de 1947",
+     "src": "ANIMACIÓN G24",
+     "boom": 1,
+     "bunker": 1,
+     "at": {
+      "line": "bum2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "est",
+   "cam": [
+    8.5,
+    51.8,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "est1",
+     "text": "Luego la usaron para practicar bombardeos. Hasta que en mil novecientos cincuenta, dos estudiantes se colaron.",
+     "keys": [
+      "bombardeos.",
+      "1950,",
+      "dos",
+      "estudiantes",
+      "colaron."
+     ],
+     "caption": "Luego la usaron para practicar bombardeos. Hasta que en 1950, dos estudiantes se colaron."
+    },
+    {
+     "id": "est2",
+     "text": "Plantaron banderas, y pidieron que la devolvieran.",
+     "keys": [
+      "banderas,",
+      "devolvieran."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ALEMANIA",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.89,
+      "lat": 54.18,
+      "label": "HELGOLAND",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DICIEMBRE DE 1950",
+      "headline": "Dos chicos y unas banderas",
+      "note5": "Fuente: Deutschlandmuseum",
+      "at": {
+       "line": "est1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "helgoland",
+     "label": "Diciembre de 1950",
+     "src": "ANIMACIÓN G24",
+     "corte": 1,
+     "banderas": 1
+    },
+    {
+     "scene": "atril",
+     "label": "Los estudiantes",
+     "src": "ANIMACIÓN G24",
+     "who": "estudiante_de",
+     "fondo": "liso",
+     "at": {
+      "line": "est2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    8.5,
+    51.8,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "En mil novecientos cincuenta y dos la devolvieron, y sus vecinos volvieron a casa. Hoy es una isla de turistas.",
+     "keys": [
+      "1952",
+      "devolvieron,",
+      "vecinos",
+      "casa.",
+      "turistas."
+     ],
+     "caption": "En 1952 la devolvieron, y sus vecinos volvieron a casa. Hoy es una isla de turistas."
+    }
+   ],
+   "elements": {
+    "pill": "ALEMANIA",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.89,
+      "lat": 54.18,
+      "label": "HELGOLAND",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1 DE MARZO DE 1952",
+      "headline": "De vuelta a casa",
+      "note5": "Fuente: The Local",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "helgoland",
+     "label": "La isla, hoy",
+     "src": "ANIMACIÓN G24",
+     "corte": 1,
+     "pueblo": 1,
+     "text": "Devuelta en 1952"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    8.5,
+    51.5,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías esta isla? Te leo en comentarios.",
+     "keys": [
+      "isla?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ALEMANIA",
+    "countries": [
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.89,
+      "lat": 54.18,
+      "label": "HELGOLAND",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "helgoland",
+     "label": "¿Irías?",
+     "src": "ANIMACIÓN G24",
+     "corte": 1,
+     "pueblo": 1
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "💥 Los británicos llenaron una isla de explosivos y la hicieron estallar. Y la isla sigue ahí.\n\n• Es Helgoland, una isla alemana del mar del Norte que los nazis convirtieron en fortaleza\n• El 18 de abril de 1947, ya sin vecinos, la Marina británica hizo estallar unas 6.700 toneladas de munición. Desapareció la punta sur, pero la isla resistió\n• Después fue campo de prácticas de bombardeo. En diciembre de 1950 la ocuparon dos estudiantes para pedir su devolución\n• Volvió a Alemania el 1 de marzo de 1952\n\n¿La conocías? 👇\n\nFuentes: National Geographic, Wikipedia, Deutschlandmuseum. Caricaturas y animaciones: G24.\n#helgoland #alemania #historia #islas #g24",
+ "cover_text": [
+  "MAR DEL NORTE, 1947",
+  "LA ISLA QUE QUISIERON",
+  "HACER ESTALLAR"
+ ],
+ "cover_cast": [
+  {
+   "who": "marino_uk",
+   "x": 540,
+   "gest": "senala"
+  }
+ ]
+}

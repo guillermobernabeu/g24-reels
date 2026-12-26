@@ -1,0 +1,509 @@
+{
+ "name": "extra_codorniz",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El chiste más famoso contra Franco no se publicó nunca. Y todos juraban haberlo leído.",
+     "keys": [
+      "chiste",
+      "Franco",
+      "nunca.",
+      "todos",
+      "leído."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.2,
+      "lat": 43.0,
+      "label": "GALICIA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "parte",
+     "label": "El parte del tiempo",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rev",
+   "cam": [
+    -3.7,
+    40,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "rev1",
+     "text": "En España había una revista de humor, La Codorniz.",
+     "keys": [
+      "revista",
+      "humor,",
+      "Codorniz."
+     ]
+    },
+    {
+     "id": "rev2",
+     "text": "Contaban que un día sacó este parte del tiempo: reina un fresco general, procedente de Galicia.",
+     "keys": [
+      "parte",
+      "tiempo:",
+      "fresco",
+      "general,",
+      "Galicia."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1941 – 1978",
+      "headline": "La Codorniz",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "rev1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "libro",
+     "label": "Una revista de humor",
+     "src": "ANIMACIÓN G24",
+     "titulo": "LA CODORNIZ",
+     "sub": "Humor, desde 1941"
+    },
+    {
+     "scene": "parte",
+     "label": "Lo que contaba la gente",
+     "src": "ANIMACIÓN G24",
+     "text": "«Un fresco general»",
+     "at": {
+      "line": "rev2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "exp",
+   "cam": [
+    -3.7,
+    40,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "exp1",
+     "text": "El fresco era él. General, y gallego.",
+     "keys": [
+      "fresco",
+      "General,",
+      "gallego."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -8.2,
+      "lat": 43.0,
+      "label": "GALICIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL DOBLE SENTIDO",
+      "headline": "Un parte con trampa",
+      "note5": "Fuente: Libertad Digital",
+      "at": {
+       "line": "exp1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "General y gallego",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "fondo": "liso"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "neg",
+   "cam": [
+    -3.7,
+    40,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "neg1",
+     "text": "Pero su director lo negó siempre. Dijo que, de publicarlo, habría acabado en la cárcel.",
+     "keys": [
+      "director",
+      "negó",
+      "publicarlo,",
+      "cárcel."
+     ]
+    },
+    {
+     "id": "neg2",
+     "text": "El chiste se lo inventó la gente.",
+     "keys": [
+      "inventó",
+      "gente."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ÁLVARO DE LAIGLESIA",
+      "headline": "El director lo negó",
+      "note5": "Fuente: Libertad Digital",
+      "at": {
+       "line": "neg1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Álvaro de Laiglesia",
+     "src": "ANIMACIÓN G24",
+     "who": "alvaro_laiglesia",
+     "fondo": "liso"
+    },
+    {
+     "scene": "periodico",
+     "label": "El desmentido",
+     "src": "ANIMACIÓN G24",
+     "titulo": "EL FRESCO GENERAL",
+     "sello": "NO SALIÓ",
+     "sello_t": 0.8,
+     "tachar": true,
+     "at": {
+      "line": "neg2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cen",
+   "cam": [
+    -3.7,
+    40,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "cen1",
+     "text": "Lo que sí es verdad son los castigos. Una crítica le costó cuatro meses de cierre.",
+     "keys": [
+      "verdad",
+      "castigos.",
+      "cuatro",
+      "meses",
+      "cierre."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA CENSURA",
+      "headline": "Cuatro meses cerrada",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "cen1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Lo que sí pasó",
+     "src": "ANIMACIÓN G24",
+     "who": "censor",
+     "titulo": "LA CENSURA",
+     "filas": [
+      [
+       "Multas",
+       0.5
+      ],
+      [
+       "Suspensiones",
+       1.4
+      ],
+      [
+       "4 meses cerrada",
+       2.4
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿A ti también te lo contaron? Te leo en comentarios.",
+     "keys": [
+      "contaron?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te lo contaron?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "¿Te lo contaron?",
+     "src": "ANIMACIÓN G24",
+     "a": "alvaro_laiglesia",
+     "b": "franco_mayor",
+     "na": "El director",
+     "nb": "El fresco"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🌬️ El chiste más famoso contra Franco no se publicó nunca. Y todos juraban haberlo leído.\n\n• La Codorniz fue la gran revista de humor de la época (1941-1978)\n• Se contaba que publicó este parte del tiempo: «Reina un fresco general procedente de Galicia»\n• Su director, Álvaro de Laiglesia, lo negó: de haberlo publicado, habría acabado en la cárcel\n• Lo que sí tuvo fueron multas y suspensiones. Una crítica le costó cuatro meses de cierre\n\n¿A ti te lo contaron? 👇\n\nFuentes: Libertad Digital, Público, Wikipedia. Caricaturas y animaciones: G24.\n#franco #lacodorniz #humor #historiadeespaña #g24",
+ "cover_text": [
+  "EL CHISTE DE FRANCO",
+  "QUE TODOS LEYERON",
+  "Y NADIE PUBLICÓ"
+ ],
+ "cover_cast": [
+  {
+   "who": "alvaro_laiglesia",
+   "x": 300,
+   "gest": "explica"
+  },
+  {
+   "who": "franco_mayor",
+   "x": 780,
+   "gest": "duda"
+  }
+ ]
+}

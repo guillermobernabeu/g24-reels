@@ -1193,3 +1193,14 @@ CAST.update({
         pelo=mirror(P("M322,430 Q310,360 322,300 L344,300 Q340,360 348,424Z", "#3a2a22", w=6)) + P("M298,286 Q288,170 450,160 Q612,170 602,286Z", "#4a4a58") + P("M296,262 L604,262 L604,300 L296,300Z", "#2e2e3a") + P("M330,300 Q450,268 570,300 Q540,340 450,338 Q360,340 330,300Z", "#22222a"),
         torso=lambda c: suit(c, "#4a4a58", None, "#f6f4ee"), manga="#4a4a58", puno="#f6f4ee"),
 })
+
+CAST.update({
+    "alvaro_laiglesia": dict(   # Alvaro de Laiglesia, director de La Codorniz, anos 60: pelo negro repeinado, frente ancha, traje y pajarita
+        piel="#ecbc96", cara=(116, 118, 104, 46, 590), ojos=(56, 370, 28, 20, 0.26), iris="#3a2a20", cejas=(14, 4, "#221c1c"), nariz=(38, 484, 108), boca=(552, 64),
+        pelo=hair([(318, 440), (300, 360), (300, 262), (344, 188), (420, 154), (506, 156), (572, 198), (602, 270), (602, 360), (582, 440), (572, 340), (554, 250), (490, 214), (420, 220), (356, 256), (332, 340)], "#221c1c"),
+        torso=lambda c: suit(c, "#5a4a62", "#c03a3a", "#f6f4ee"), manga="#5a4a62", puno="#f6f4ee"),
+    "estudiante_de": dict(      # estudiante aleman, 1950, generico: pelo rubio con raya, gafas redondas y jersey
+        piel="#f4cca8", cara=(110, 114, 100, 44, 588), ojos=(56, 370, 28, 20, 0.2), iris="#5a86a8", cejas=(11, 0, "#b08a4a"), nariz=(34, 480, 104), boca=(550, 60),
+        pelo=hair([(322, 440), (302, 360), (300, 258), (346, 184), (430, 148), (512, 156), (574, 196), (602, 268), (600, 360), (580, 440), (570, 330), (548, 262), (470, 246), (400, 200), (372, 262), (336, 330)], "#d8b060"),
+        torso=lambda c: suit(c, "#3f6a5a", None, "#f0ead8"), manga="#3f6a5a", puno="#f0ead8"),
+})
