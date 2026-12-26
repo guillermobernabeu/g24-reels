@@ -1,0 +1,419 @@
+{
+ "name": "extra_laboral",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3,
+    42,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El edificio más grande de España no está en Madrid. Y se pensó para niños huérfanos.",
+     "keys": [
+      "edificio",
+      "grande",
+      "España",
+      "Madrid.",
+      "huérfanos."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.61,
+      "lat": 43.52,
+      "label": "GIJÓN",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "laboral87",
+     "label": "La Laboral de Gijón",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3,
+    41,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es la Laboral de Gijón. Solo la torre mide ciento treinta metros.",
+     "keys": [
+      "Laboral",
+      "Gijón.",
+      "torre",
+      "130",
+      "metros."
+     ],
+     "caption": "Es la Laboral de Gijón. Solo la torre mide 130 metros."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.61,
+      "lat": 43.52,
+      "label": "GIJÓN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL MÁS GRANDE",
+      "headline": "La Laboral de Gijón",
+      "note5": "Fuentes: idealista · Barceló",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "laboral87",
+     "label": "La torre",
+     "src": "ANIMACIÓN G24",
+     "mide": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fra",
+   "cam": [
+    -3,
+    41,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "fra1",
+     "text": "La levantó el régimen de Franco. Tardaron diez años.",
+     "keys": [
+      "Franco.",
+      "diez",
+      "años."
+     ]
+    },
+    {
+     "id": "fra2",
+     "text": "Era para que los hijos de mineros muertos en el trabajo aprendieran un oficio.",
+     "keys": [
+      "hijos",
+      "mineros",
+      "trabajo",
+      "oficio."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.61,
+      "lat": 43.52,
+      "label": "GIJÓN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1946 – 1956",
+      "headline": "Para los hijos de los mineros",
+      "note5": "Fuente: idealista",
+      "at": {
+       "line": "fra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Franco",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "fondo": "liso"
+    },
+    {
+     "scene": "lista",
+     "label": "El ministro Girón",
+     "src": "ANIMACIÓN G24",
+     "who": "giron_velasco",
+     "titulo": "LA IDEA",
+     "filas": [
+      [
+       "Huérfanos de mina",
+       0.3
+      ],
+      [
+       "Aprender un oficio",
+       1.0
+      ]
+     ],
+     "at": {
+      "line": "fra2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    -3,
+    41,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "En los ochenta quedó medio abandonada. Luego la arreglaron, y hoy tiene hasta una facultad dentro.",
+     "keys": [
+      "ochenta",
+      "abandonada.",
+      "arreglaron,",
+      "facultad"
+     ],
+     "caption": "En los 80 quedó medio abandonada. Luego la arreglaron, y hoy tiene hasta una facultad dentro."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.61,
+      "lat": 43.52,
+      "label": "GIJÓN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "De ruina a facultad",
+      "note5": "Fuente: Guías Viajar",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "linea78",
+     "label": "Qué fue de ella",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       1956,
+       "Se|termina",
+       0.3
+      ],
+      [
+       1980,
+       "Medio|abandonada",
+       1.3
+      ],
+      [
+       2007,
+       "Como|nueva",
+       2.3
+      ]
+     ],
+     "marca": 2
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3,
+    42,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿La has visto en persona? Te leo en comentarios.",
+     "keys": [
+      "visto",
+      "persona?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.61,
+      "lat": 43.52,
+      "label": "GIJÓN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La has visto?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "laboral87",
+     "label": "¿La conocías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏛️ El edificio más grande de España no está en Madrid. Y se pensó para niños huérfanos.\n\n• Es la Universidad Laboral de Gijón, obra de Luis Moya, construida entre 1946 y 1956\n• Nació para formar a hijos de mineros muertos en accidentes de trabajo\n• Su torre mide 130 metros\n• Quedó medio abandonada en los 80 y se rehabilitó entre 2001 y 2007. Es Bien de Interés Cultural desde 2016\n\n¿La has visto en persona? 👇\n\nFuentes: idealista, elDiario.es, Barceló, Guías Viajar. Caricaturas y animaciones: G24.\n#gijon #asturias #laboral #historiadeespaña #g24",
+ "cover_text": [
+  "GIJÓN, 1946 – 1956",
+  "EL EDIFICIO MÁS GRANDE",
+  "DE ESPAÑA"
+ ],
+ "cover_cast": [
+  {
+   "who": "giron_velasco",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

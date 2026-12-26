@@ -1380,3 +1380,15 @@ CAST.update({
         pelo=hair([(316, 420), (294, 330), (308, 232), (370, 176), (450, 160), (534, 176), (594, 232), (606, 330), (584, 420), (574, 322), (530, 262), (450, 250), (370, 262), (328, 322)], "#4a3428"),
         torso=lambda c: suit(c, "#8d939e", None, "#8d939e") + P("M376,616 Q450,650 524,616 L530,672 Q450,704 370,672Z", "#767c88"), manga="#8d939e"),
 })
+
+CAST.update({
+    "mswati_iii": dict(         # Mswati III, rey de Esuatini, 2018: pelo muy corto, cara redonda, perilla fina, traje oscuro y corbata roja
+        piel="#8a5a3c", cara=(124, 136, 128, 62, 584), ojos=(58, 370, 29, 20, 0.2), iris="#2a1c18", cejas=(11, 0, "#1f1719"), nariz=(42, 474, 88), boca=(542, 60), colorete="#a0603f", labios="#a45c50",
+        delante=P(smooth([(418, 574), (450, 566), (482, 574), (474, 596), (450, 602), (426, 596)]), "#1f1719", w=5),
+        pelo=hair([(320, 396), (302, 326), (318, 246), (376, 194), (450, 182), (526, 194), (582, 246), (598, 326), (580, 396), (568, 320), (528, 268), (450, 252), (372, 268), (332, 320)], "#1f1719"),
+        torso=lambda c: suit(c, "#2c3148", "#b8322e", "#f2f4f6"), manga="#2c3148", puno="#f2f4f6"),
+    "ignacio_pineiro": dict(    # Ignacio Pineiro, musico cubano del Septeto Nacional, 1927: pelo corto, cara alargada, traje claro y corbata oscura
+        piel="#7a4c34", cara=(116, 126, 116, 54, 582), ojos=(58, 370, 29, 20, 0.2), iris="#241815", cejas=(11, 1, "#1f1719"), nariz=(42, 474, 88), boca=(542, 60), colorete="#8f5638", labios="#97554a",
+        pelo=hair([(324, 400), (306, 322), (322, 240), (378, 188), (450, 176), (524, 188), (578, 240), (594, 322), (576, 400), (564, 314), (524, 260), (450, 244), (376, 260), (336, 314)], "#1f1719", "M372,214 Q450,186 528,214"),
+        torso=lambda c: suit(c, "#e6dcc4", "#3a3240", "#fbfaf6"), manga="#e6dcc4", puno="#fbfaf6"),
+})

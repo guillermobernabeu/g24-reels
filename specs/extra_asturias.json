@@ -1,0 +1,405 @@
+{
+ "name": "extra_asturias",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3,
+    42,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El himno de Asturias no lo escribió un asturiano. Lo escribió un cubano.",
+     "keys": [
+      "himno",
+      "Asturias",
+      "asturiano.",
+      "cubano."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.85,
+      "lat": 43.36,
+      "label": "ASTURIAS",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "notas87",
+     "label": "De Cuba a Asturias",
+     "src": "ANIMACIÓN G24",
+     "a": "cu",
+     "b": "es",
+     "na": "CUBA",
+     "nb": "ASTURIAS"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -78,
+    24,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Era Ignacio Piñeiro, un músico de La Habana. Su padre era asturiano, y volvió a su tierra a morir. Le dedicó la canción.",
+     "keys": [
+      "Piñeiro,",
+      "músico",
+      "Habana.",
+      "padre",
+      "asturiano,",
+      "canción."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CUBA",
+    "countries": [
+     {
+      "code": "CU",
+      "flag": "cu",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -82.38,
+      "lat": 23.13,
+      "label": "LA HABANA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA HABANA, AÑOS 20",
+      "headline": "Una canción para su padre",
+      "note5": "Fuente: Arte por Excelencias",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Ignacio Piñeiro",
+     "src": "ANIMACIÓN G24",
+     "who": "ignacio_pineiro",
+     "fondo": "liso"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mus",
+   "cam": [
+    8,
+    47,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "mus1",
+     "text": "¿Y la música? Se cree que la trajeron unos mineros de lo que hoy es Polonia.",
+     "keys": [
+      "música?",
+      "mineros",
+      "Polonia."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "POLONIA",
+    "countries": [
+     {
+      "code": "PL",
+      "flag": "pl",
+      "at": 0.5
+     },
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 17.93,
+      "lat": 50.67,
+      "label": "SILESIA",
+      "at": 0.1
+     },
+     {
+      "lon": -5.85,
+      "lat": 43.36,
+      "label": "ASTURIAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA MÚSICA",
+      "headline": "Una melodía viajera",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "mus1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "notas87",
+     "label": "Mineros con canciones",
+     "src": "ANIMACIÓN G24",
+     "a": "pl",
+     "b": "es",
+     "na": "POLONIA",
+     "nb": "ASTURIAS"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "gue",
+   "cam": [
+    -3,
+    41,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "gue1",
+     "text": "En la guerra civil la cantaban los republicanos, con otra letra. Y desde mil novecientos ochenta y cuatro es el himno oficial.",
+     "keys": [
+      "guerra",
+      "civil",
+      "republicanos,",
+      "1984",
+      "oficial."
+     ],
+     "caption": "En la guerra civil la cantaban los republicanos, con otra letra. Y desde 1984 es el himno oficial."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.85,
+      "lat": 43.36,
+      "label": "ASTURIAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HIMNO DESDE 1984",
+      "headline": "De la mina al Parlamento",
+      "note5": "Fuentes: Wikipedia · BOE",
+      "at": {
+       "line": "gue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "linea78",
+     "label": "De la mina al himno",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       1936,
+       "La cantan|en la guerra",
+       0.4
+      ],
+      [
+       1984,
+       "Himno|oficial",
+       2.4
+      ]
+     ],
+     "marca": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3,
+    42,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te la sabes entera? Te leo en comentarios.",
+     "keys": [
+      "sabes",
+      "entera?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.85,
+      "lat": 43.36,
+      "label": "ASTURIAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te la sabes?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "notas87",
+     "label": "¿Te la sabes?",
+     "src": "ANIMACIÓN G24",
+     "a": "cu",
+     "b": "es",
+     "na": "CUBA",
+     "nb": "ASTURIAS"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎶 El himno de Asturias no lo escribió un asturiano. Lo escribió un cubano.\n\n• La primera letra de «Asturias, patria querida» es de Ignacio Piñeiro, músico de La Habana e hijo de asturiano\n• La dedicó a su padre, que había vuelto a su tierra para morir\n• Se cree que la melodía la trajeron mineros de Silesia, en la actual Polonia, aunque hay otras versiones\n• En la guerra civil hubo versiones republicanas\n• Es himno oficial del Principado desde 1984\n\n¿Te la sabes entera? 👇\n\nFuentes: Arte por Excelencias, Wikipedia, BOE. Caricaturas y animaciones: G24.\n#asturias #himno #cuba #historiadeespaña #g24",
+ "cover_text": [
+  "«ASTURIAS, PATRIA QUERIDA»",
+  "EL HIMNO QUE NACIÓ",
+  "EN CUBA"
+ ],
+ "cover_cast": [
+  {
+   "who": "ignacio_pineiro",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}
