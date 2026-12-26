@@ -1409,3 +1409,19 @@ CAST.update(elena_francis=dict(CAST["joven_50"], torso=lambda c: suit(c, "#c86a8
 
 # Celador del Prado y coronel británico de 1920, genéricos, sin parecido con nadie
 CAST.update(celador_pr=dict(CAST["chofer"], torso=lambda c: suit(c, "#39507a", "#2c2f3a", "#f2f0ea"), manga="#39507a", puno="#f2f0ea"), coronel_uk=dict(CAST["soldado_uk14"]))
+
+CAST.update({
+    "emilio_mola": dict(        # Emilio Mola, general sublevado, 1936: cara larga, entradas, pelo negro hacia atras, gafas redondas, uniforme
+        piel="#e4b48e", cara=(116, 124, 110, 52, 596), ojos=(55, 372, 26, 18, 0.24), iris="#33241c", cejas=(12, 0, "#2a2428"), nariz=(38, 484, 100), boca=(558, 54),
+        pelo=hair([(330, 400), (316, 322), (324, 232), (376, 160), (450, 138), (526, 160), (578, 232), (584, 322), (570, 400), (560, 306), (528, 236), (470, 226), (450, 244), (428, 226), (372, 236), (340, 306)], "#2a2428"),
+        delante=E(395, 374, 42, 40, "none", "#2a2428", 9) + E(505, 374, 42, 40, "none", "#2a2428", 9) + P("M437,370 Q450,362 463,370", None, "#2a2428", 8),
+        torso=lambda c: suit(c, "#8a7a4e", "#3a3a30", "#ded6b8"), manga="#8a7a4e", puno="#a8342e"),
+    "alexis_tsipras": dict(     # Alexis Tsipras, primer ministro griego, 2018: pelo negro abundante peinado de lado, cejas marcadas, camisa sin corbata
+        piel="#e0ab84", cara=(124, 130, 116, 58, 584), ojos=(57, 370, 28, 18, 0.26), iris="#33241c", cejas=(15, -2, "#231e20"), nariz=(38, 476, 94), boca=(544, 58),
+        pelo=hair([(318, 400), (302, 316), (316, 226), (366, 162), (450, 140), (540, 154), (592, 222), (600, 320), (582, 400), (570, 318), (546, 262), (480, 250), (400, 268), (348, 262), (332, 318)], "#2a2628", "M350,226 Q430,166 550,206"),
+        torso=lambda c: suit(c, "#2a3350", None, "#f4f6f8"), manga="#2a3350", puno="#f4f6f8"),
+    "zoran_zaev": dict(         # Zoran Zaev, primer ministro macedonio, 2018: pelo corto castano canoso con entradas, cara ancha, traje azul y corbata
+        piel="#ecc09c", cara=(130, 138, 130, 64, 586), ojos=(58, 372, 27, 18, 0.24), iris="#5a6a74", cejas=(11, 1, "#6a5648"), nariz=(42, 478, 92), boca=(546, 62), colorete="#dc9a7c",
+        pelo=hair([(318, 398), (302, 326), (312, 232), (362, 160), (450, 138), (540, 160), (590, 232), (598, 326), (582, 398), (570, 312), (544, 246), (500, 232), (450, 248), (402, 232), (356, 246), (330, 312)], "#7a6858"),
+        torso=lambda c: suit(c, "#344a74", "#a8343a", "#f2f4f6"), manga="#344a74", puno="#f2f4f6"),
+})

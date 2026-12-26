@@ -1,0 +1,409 @@
+{
+ "name": "extra_quinta",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Quinta columna se dice en medio mundo. Y la frase nació en Madrid.",
+     "keys": [
+      "Quinta",
+      "columna",
+      "mundo.",
+      "Madrid."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "columnas92",
+     "label": "Cuatro columnas… y otra",
+     "src": "ANIMACIÓN G24",
+     "quinta": 1.6
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Otoño de mil novecientos treinta y seis. Cuatro columnas de tropas van hacia Madrid.",
+     "keys": [
+      "1936.",
+      "Cuatro",
+      "columnas",
+      "Madrid."
+     ],
+     "caption": "Otoño de 1936. Cuatro columnas de tropas van hacia Madrid."
+    },
+    {
+     "id": "que2",
+     "text": "Y el general Mola presume de tener una quinta: los partidarios escondidos dentro.",
+     "keys": [
+      "Mola",
+      "quinta:",
+      "escondidos",
+      "dentro."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "GUERRA CIVIL",
+      "headline": "Cuatro, más una",
+      "note5": "Fuente: Merriam-Webster",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "El general Mola",
+     "src": "ANIMACIÓN G24",
+     "who": "emilio_mola",
+     "fondo": "liso"
+    },
+    {
+     "line": "que2",
+     "off": 0.0,
+     "word": {
+      "scene": "columnas92",
+      "label": "La que no se ve",
+      "src": "ANIMACIÓN G24",
+      "quinta": 0.9,
+      "text": "Dentro de la ciudad"
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mie",
+   "cam": [
+    -3.7,
+    40,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "mie1",
+     "text": "La frase se volvió en su contra. En Madrid empezaron a buscar enemigos en cada casa. Y muchos acabaron detenidos.",
+     "keys": [
+      "contra.",
+      "Madrid",
+      "enemigos",
+      "casa.",
+      "detenidos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "OCTUBRE DE 1936",
+      "headline": "Todos sospechosos",
+      "note5": "Fuente: Muy Interesante",
+      "at": {
+       "line": "mie1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Octubre de 1936",
+     "src": "ANIMACIÓN G24",
+     "titulo": "LA QUINTA COLUMNA",
+     "sello": "1936",
+     "sello_t": 1.2
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hem",
+   "cam": [
+    -35,
+    42,
+    1100
+   ],
+   "lines": [
+    {
+     "id": "hem1",
+     "text": "La prensa de Nueva York la contó, y Hemingway la puso de título en mil novecientos treinta y ocho. Y ya no hubo quien la parara.",
+     "keys": [
+      "Nueva",
+      "York",
+      "Hemingway",
+      "título",
+      "1938."
+     ],
+     "caption": "La prensa de Nueva York la contó, y Hemingway la puso de título en 1938. Y ya no hubo quien la parara."
+    }
+   ],
+   "elements": {
+    "pill": "EL MUNDO",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": -74,
+      "lat": 40.7,
+      "label": "NUEVA YORK",
+      "at": 0.8
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑO 1938",
+      "headline": "La hizo famosa Hemingway",
+      "note5": "Fuente: Merriam-Webster",
+      "at": {
+       "line": "hem1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "El título de Hemingway",
+     "src": "ANIMACIÓN G24",
+     "titulo": "LA QUINTA COLUMNA",
+     "sub": "Ernest Hemingway, 1938"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Sabías de dónde venía? Te leo en comentarios.",
+     "keys": [
+      "dónde",
+      "venía?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "columnas92",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24",
+     "quinta": 0.4
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🕵️ «Quinta columna» se dice en medio mundo. Y la frase nació en Madrid.\n\n• En otoño de 1936 cuatro columnas de tropas sublevadas avanzaban hacia la capital\n• El general Mola presumió de contar con una quinta: sus partidarios escondidos dentro\n• En octubre ya hablaba de ella la prensa de Madrid, y desató la caza de sospechosos\n• El New York Times la llevó al inglés, y Hemingway la usó como título en 1938\n\n¿Sabías de dónde venía? 👇\n\nFuentes: Merriam-Webster, Muy Interesante. Caricaturas y animaciones: G24.\n#guerracivil #madrid #hemingway #historiadeespaña #g24",
+ "cover_text": [
+  "MADRID, 1936",
+  "LA QUINTA COLUMNA",
+  "NACIÓ AQUÍ"
+ ],
+ "cover_cast": [
+  {
+   "who": "emilio_mola",
+   "x": 540,
+   "gest": "senala"
+  }
+ ]
+}

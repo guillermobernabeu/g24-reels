@@ -1,0 +1,448 @@
+{
+ "name": "extra_macedonia",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    22,
+    41,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este país tuvo que cambiarse el nombre porque se enfadó el vecino.",
+     "keys": [
+      "país",
+      "nombre",
+      "enfadó",
+      "vecino."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "MK",
+      "flag": "mk",
+      "at": 0.5
+     },
+     {
+      "code": "GR",
+      "flag": "gr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 21.43,
+      "lat": 42.0,
+      "label": "SKOPIE",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "cartel92",
+     "label": "Un apellido nuevo",
+     "src": "ANIMACIÓN G24",
+     "nuevo": 1.5
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    22,
+    40.6,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Se llamaba Macedonia. Y al lado, en Grecia, hay una región que también se llama Macedonia.",
+     "keys": [
+      "Macedonia.",
+      "Grecia,",
+      "región",
+      "Macedonia."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LOS BALCANES",
+    "countries": [
+     {
+      "code": "MK",
+      "flag": "mk",
+      "at": 0.5
+     },
+     {
+      "code": "GR",
+      "flag": "gr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 21.43,
+      "lat": 42.0,
+      "label": "MACEDONIA",
+      "at": 0.1
+     },
+     {
+      "lon": 22.95,
+      "lat": 40.64,
+      "label": "MACEDONIA GRIEGA",
+      "at": 1.2
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 1991",
+      "headline": "Dos Macedonias",
+      "note5": "Fuente: The Objective",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "¿Cuál es la buena?",
+     "src": "ANIMACIÓN G24",
+     "who": "alexis_tsipras",
+     "titulo": "MACEDONIA",
+     "filas": [
+      [
+       "Un país",
+       0.8
+      ],
+      [
+       "Y una región griega",
+       2.2
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ban",
+   "cam": [
+    22,
+    40.6,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "ban1",
+     "text": "Grecia le cerró la frontera. Decía que le habían copiado hasta el sol de la bandera. Y en mil novecientos noventa y cinco la cambiaron.",
+     "keys": [
+      "Grecia",
+      "frontera.",
+      "sol",
+      "bandera.",
+      "1995"
+     ],
+     "caption": "Grecia le cerró la frontera. Decía que le habían copiado hasta el sol de la bandera. Y en 1995 la cambiaron."
+    }
+   ],
+   "elements": {
+    "pill": "LOS BALCANES",
+    "countries": [
+     {
+      "code": "MK",
+      "flag": "mk",
+      "at": 0.5
+     },
+     {
+      "code": "GR",
+      "flag": "gr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 21.43,
+      "lat": 42.0,
+      "label": "SKOPIE",
+      "at": 0.1
+     },
+     {
+      "lon": 23.73,
+      "lat": 37.98,
+      "label": "ATENAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1994 – 1995",
+      "headline": "Primero, la bandera",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "ban1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "sol92",
+     "label": "La bandera también",
+     "src": "ANIMACIÓN G24",
+     "cambia": 5.2
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    22,
+    40.6,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "La pelea por el nombre duró más de veinticinco años.",
+     "keys": [
+      "pelea",
+      "nombre",
+      "25",
+      "años."
+     ],
+     "caption": "La pelea por el nombre duró más de 25 años."
+    },
+    {
+     "id": "fin2",
+     "text": "La arreglaron con dos palabras: del Norte.",
+     "keys": [
+      "dos",
+      "palabras:",
+      "Norte."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LOS BALCANES",
+    "countries": [
+     {
+      "code": "MK",
+      "flag": "mk",
+      "at": 0.5
+     },
+     {
+      "code": "GR",
+      "flag": "gr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 21.43,
+      "lat": 42.0,
+      "label": "SKOPIE",
+      "at": 0.1
+     },
+     {
+      "lon": 23.73,
+      "lat": 37.98,
+      "label": "ATENAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ACUERDO DE PRESPA",
+      "headline": "Veintisiete años después",
+      "note5": "Fuentes: Emol · N1",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "El acuerdo de 2018",
+     "src": "ANIMACIÓN G24",
+     "a": "zoran_zaev",
+     "b": "alexis_tsipras",
+     "na": "Zaev",
+     "nb": "Tsipras"
+    },
+    {
+     "line": "fin2",
+     "off": 0.0,
+     "word": {
+      "scene": "cartel92",
+      "label": "Desde 2019",
+      "src": "ANIMACIÓN G24",
+      "nuevo": 0.6,
+      "text": "Desde 2019"
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    22,
+    41,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú habrías cedido? Te leo en comentarios.",
+     "keys": [
+      "cedido?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "LOS BALCANES",
+    "countries": [
+     {
+      "code": "MK",
+      "flag": "mk",
+      "at": 0.5
+     },
+     {
+      "code": "GR",
+      "flag": "gr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 21.43,
+      "lat": 42.0,
+      "label": "SKOPIE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Habrías cedido?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cartel92",
+     "label": "¿Tú qué harías?",
+     "src": "ANIMACIÓN G24",
+     "nuevo": 0.4
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🇲🇰 Este país tuvo que cambiarse el nombre porque se enfadó el vecino.\n\n• En 1991 se independizó como Macedonia, igual que la región griega de al lado\n• Grecia le impuso un bloqueo en 1994, también por el sol de su bandera\n• En octubre de 1995 cambió la bandera\n• En 2018 Zaev y Tsipras firmaron el acuerdo de Prespa. Desde 2019 es Macedonia del Norte\n\n¿Tú habrías cedido? 👇\n\nFuentes: The Objective, Emol, N1, Wikipedia. Caricaturas y animaciones: G24.\n#macedonia #grecia #banderas #geopolitica #g24",
+ "cover_text": [
+  "MACEDONIA",
+  "CAMBIÓ DE NOMBRE",
+  "POR SU VECINO"
+ ],
+ "cover_cast": [
+  {
+   "who": "zoran_zaev",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

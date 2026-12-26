@@ -1,0 +1,393 @@
+{
+ "name": "extra_platounico",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Con Franco hubo días en los que solo podías comer un plato. Por orden del Gobierno.",
+     "keys": [
+      "Franco",
+      "días",
+      "un",
+      "plato.",
+      "orden"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 42.34,
+      "label": "BURGOS",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "plato92",
+     "label": "Un plato y ya",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Era el Día del Plato Único. Empezó en plena guerra, dos veces al mes. Y luego fue cada viernes.",
+     "keys": [
+      "Plato",
+      "Único.",
+      "guerra,",
+      "dos",
+      "viernes."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 42.34,
+      "label": "BURGOS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ZONA DE FRANCO",
+      "headline": "El Día del Plato Único",
+      "note5": "Fuente: orden de octubre de 1936",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "El plato único",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "titulo": "LA NORMA",
+     "filas": [
+      [
+       "El 1 y el 15",
+       1.6
+      ],
+      [
+       "Luego, los viernes",
+       3.6
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "din",
+   "cam": [
+    -3.7,
+    42,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "din1",
+     "text": "Lo que te ahorrabas era para la beneficencia. La idea la copiaron de la Alemania nazi.",
+     "keys": [
+      "ahorrabas",
+      "beneficencia.",
+      "copiaron",
+      "Alemania"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "DE",
+      "flag": "de",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 42.34,
+      "label": "BURGOS",
+      "at": 0.1
+     },
+     {
+      "lon": 13.4,
+      "lat": 52.5,
+      "label": "BERLÍN",
+      "at": 2.6
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL EINTOPF",
+      "headline": "Una idea alemana",
+      "note5": "Fuente: Colecciones Militares",
+      "at": {
+       "line": "din1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "plato92",
+     "label": "Lo que no te comías",
+     "src": "ANIMACIÓN G24",
+     "text": "Para la beneficencia"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "tra",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "tra1",
+     "text": "Pero en los restaurantes caros había truco. Ponían un solo plato, sí. Hasta arriba, y con marisco.",
+     "keys": [
+      "caros",
+      "truco.",
+      "solo",
+      "arriba,",
+      "marisco."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 42.34,
+      "label": "BURGOS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HECHA LA LEY",
+      "headline": "Un plato… y qué plato",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "tra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "plato92",
+     "label": "La trampa",
+     "src": "ANIMACIÓN G24",
+     "trampa": true,
+     "text": "Un plato, sí"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "Si solo pudieras comer uno, ¿cuál sería? Te leo en comentarios.",
+     "keys": [
+      "uno,",
+      "cuál",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 42.34,
+      "label": "BURGOS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Cuál sería el tuyo?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "plato92",
+     "label": "¿Cuál pedirías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🍽️ Con Franco hubo días en los que solo podías comer un plato. Por orden del Gobierno.\n\n• El Día del Plato Único se creó en la zona sublevada por una orden de octubre de 1936\n• Primero fue los días 1 y 15 de cada mes. Desde agosto de 1937, todos los viernes\n• Lo recaudado iba a un fondo de beneficencia. El modelo era el Eintopf de la Alemania nazi\n• Los restaurantes caros lo esquivaban con raciones enormes y marisco\n\n¿Cuál sería tu plato? 👇\n\nFuentes: Colecciones Militares, Wikipedia. Caricaturas y animaciones: G24.\n#franco #historiadeespaña #guerracivil #comida #g24",
+ "cover_text": [
+  "ESPAÑA, 1936",
+  "UN SOLO PLATO",
+  "POR ORDEN DE FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}
