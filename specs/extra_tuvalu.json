@@ -1,0 +1,475 @@
+{
+ "name": "extra_tuvalu",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    160,
+    -16,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Este país gana millones con dos letras. Y ni siquiera las eligió.",
+     "keys": [
+      "millones",
+      "dos",
+      "letras.",
+      "eligió."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 0.5
+     },
+     {
+      "code": "NZ",
+      "flag": "nz",
+      "at": 0.75
+     },
+     {
+      "code": "TV",
+      "flag": "tv",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 179.2,
+      "lat": -8.52,
+      "label": "TUVALU",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "atolon",
+     "label": "Tuvalu, Pacífico",
+     "src": "ANIMACIÓN G24",
+     "monedas": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "let",
+   "cam": [
+    160,
+    -16,
+    1450
+   ],
+   "lines": [
+    {
+     "id": "let1",
+     "text": "En internet, cada país tiene sus letras. España es punto es.",
+     "keys": [
+      "internet,",
+      "país",
+      "letras.",
+      "España"
+     ],
+     "caption": "En internet, cada país tiene sus letras. España es .es."
+    },
+    {
+     "id": "let2",
+     "text": "A Tuvalu, unas islas con diez mil personas, le tocó te uve. Como la tele.",
+     "keys": [
+      "Tuvalu,",
+      "10.000",
+      "te uve.",
+      "tele."
+     ],
+     "caption": "A Tuvalu, unas islas con 10.000 personas, le tocó .tv. Como la tele."
+    }
+   ],
+   "elements": {
+    "pill": "TUVALU",
+    "countries": [
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 0.5
+     },
+     {
+      "code": "NZ",
+      "flag": "nz",
+      "at": 0.75
+     },
+     {
+      "code": "TV",
+      "flag": "tv",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 179.2,
+      "lat": -8.52,
+      "label": "TUVALU",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DOMINIOS",
+      "headline": "Cada país, sus letras",
+      "note5": "Fuente: Genbeta",
+      "at": {
+       "line": "let1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Cada país, sus letras",
+     "src": "ANIMACIÓN G24",
+     "who": "conductora",
+     "titulo": "EN INTERNET",
+     "filas": [
+      [
+       "España: .es",
+       0.4
+      ],
+      [
+       "Francia: .fr",
+       1.2
+      ],
+      [
+       "Tuvalu: .tv",
+       2.0
+      ]
+     ]
+    },
+    {
+     "scene": "atolon",
+     "label": "Punto te uve",
+     "src": "ANIMACIÓN G24",
+     "text": "Unos 10.000 habitantes",
+     "at": {
+      "line": "let2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "din",
+   "cam": [
+    160,
+    -16,
+    1450
+   ],
+   "lines": [
+    {
+     "id": "din1",
+     "text": "Y todas las webs de vídeos lo querían. Le pagan unos diez millones de dólares al año.",
+     "keys": [
+      "webs",
+      "vídeos",
+      "10",
+      "millones",
+      "dólares"
+     ],
+     "caption": "Y todas las webs de vídeos lo querían. Le pagan unos 10 millones de dólares al año."
+    }
+   ],
+   "elements": {
+    "pill": "TUVALU",
+    "countries": [
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 0.5
+     },
+     {
+      "code": "NZ",
+      "flag": "nz",
+      "at": 0.75
+     },
+     {
+      "code": "TV",
+      "flag": "tv",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 179.2,
+      "lat": -8.52,
+      "label": "TUVALU",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 2021",
+      "headline": "Diez millones al año",
+      "note5": "Fuente: The World",
+      "at": {
+       "line": "din1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atolon",
+     "label": "Llueven los dólares",
+     "src": "ANIMACIÓN G24",
+     "monedas": 1,
+     "text": "Unos 10 millones al año"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mar",
+   "cam": [
+    160,
+    -22,
+    1450
+   ],
+   "lines": [
+    {
+     "id": "mar1",
+     "text": "El problema es que el mar sube, y las islas casi no levantan del agua.",
+     "keys": [
+      "problema",
+      "mar",
+      "sube,",
+      "agua."
+     ]
+    },
+    {
+     "id": "mar2",
+     "text": "Australia ya deja mudarse a doscientas ochenta personas cada año.",
+     "keys": [
+      "Australia",
+      "mudarse",
+      "280",
+      "año."
+     ],
+     "caption": "Australia ya deja mudarse a 280 personas cada año."
+    }
+   ],
+   "elements": {
+    "pill": "TUVALU",
+    "countries": [
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 0.5
+     },
+     {
+      "code": "NZ",
+      "flag": "nz",
+      "at": 0.75
+     },
+     {
+      "code": "TV",
+      "flag": "tv",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 179.2,
+      "lat": -8.52,
+      "label": "TUVALU",
+      "at": 0.1
+     },
+     {
+      "lon": 149.13,
+      "lat": -35.28,
+      "label": "CANBERRA",
+      "at": 0.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "El mar sube",
+      "note5": "Fuente: Smithsonian",
+      "at": {
+       "line": "mar1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atolon",
+     "label": "El mar sube",
+     "src": "ANIMACIÓN G24",
+     "ola": 1,
+     "text": "Punto más alto: 4,6 metros"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    160,
+    -16,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías este país? Te leo en comentarios.",
+     "keys": [
+      "país?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "TUVALU",
+    "countries": [
+     {
+      "code": "AU",
+      "flag": "au",
+      "at": 0.5
+     },
+     {
+      "code": "NZ",
+      "flag": "nz",
+      "at": 0.75
+     },
+     {
+      "code": "TV",
+      "flag": "tv",
+      "at": 1.0
+     }
+    ],
+    "pins": [
+     {
+      "lon": 179.2,
+      "lat": -8.52,
+      "label": "TUVALU",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "atolon",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "📺 Este país gana millones con dos letras. Y ni siquiera las eligió.\n\n• A Tuvalu, unas islas del Pacífico con unos 10.000 habitantes, le tocó el dominio .tv\n• Se calcula que cobra unos 10 millones de dólares al año por alquilarlo\n• Su punto más alto está a unos 4,6 metros, y el mar sube\n• Desde un tratado con Australia, 280 personas pueden mudarse allí cada año\n\n¿Lo conocías? 👇\n\nFuentes: The World, Genbeta, Smithsonian, Gobierno de Australia. Caricaturas y animaciones: G24.\n#tuvalu #internet #geografia #curiosidades #g24",
+ "cover_text": [
+  "TUVALU, PACÍFICO",
+  "RICOS POR 2 LETRAS",
+  "EL PAÍS DEL .TV"
+ ],
+ "cover_cast": [
+  {
+   "who": "conductora",
+   "x": 540,
+   "gest": "ambas"
+  }
+ ]
+}

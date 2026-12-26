@@ -1,0 +1,430 @@
+{
+ "name": "extra_reliquia",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    39.4,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Franco guardaba en su palacio la mano de una santa. Una mano de verdad.",
+     "keys": [
+      "Franco",
+      "mano",
+      "santa.",
+      "verdad."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.77,
+      "lat": 40.52,
+      "label": "EL PARDO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "reliquia",
+     "label": "La mano de santa Teresa",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ron",
+   "cam": [
+    -3.7,
+    38.8,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "ron1",
+     "text": "Era la mano de santa Teresa de Jesús, y la tenían unas monjas de Ronda.",
+     "keys": [
+      "santa",
+      "Teresa",
+      "monjas",
+      "Ronda."
+     ]
+    },
+    {
+     "id": "ron2",
+     "text": "En la guerra se la llevaron unos milicianos. Y luego la encontraron las tropas de Franco, en Málaga.",
+     "keys": [
+      "guerra",
+      "milicianos.",
+      "tropas",
+      "Málaga."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.17,
+      "lat": 36.74,
+      "label": "RONDA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 1924",
+      "headline": "Las monjas de Ronda",
+      "note5": "Fuente: El Independiente",
+      "at": {
+       "line": "ron1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "reliquia",
+     "label": "Las carmelitas de Ronda",
+     "src": "ANIMACIÓN G24",
+     "text": "Siglo XVI"
+    },
+    {
+     "scene": "periodico",
+     "label": "Málaga, 1937",
+     "src": "ANIMACIÓN G24",
+     "titulo": "APARECE LA MANO",
+     "sello": "MÁLAGA",
+     "sello_t": 1.6,
+     "tachar": false,
+     "at": {
+      "line": "ron2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "par",
+   "cam": [
+    -3.7,
+    39.4,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "par1",
+     "text": "Franco pidió quedársela mientras mandara. Y mandó casi cuarenta años.",
+     "keys": [
+      "quedársela",
+      "mandara.",
+      "cuarenta",
+      "años."
+     ]
+    },
+    {
+     "id": "par2",
+     "text": "La tenía en la capilla de El Pardo. Y cuentan que se la llevaba hasta en verano.",
+     "keys": [
+      "capilla",
+      "Pardo.",
+      "llevaba",
+      "verano."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.77,
+      "lat": 40.52,
+      "label": "EL PARDO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1937 – 1975",
+      "headline": "Un préstamo muy largo",
+      "note5": "Fuente: ACI Prensa",
+      "at": {
+       "line": "par1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "La petición",
+     "src": "ANIMACIÓN G24",
+     "a": "franco_1940",
+     "b": "monja",
+     "na": "Franco",
+     "nb": "Las monjas"
+    },
+    {
+     "scene": "reliquia",
+     "label": "También de vacaciones",
+     "src": "ANIMACIÓN G24",
+     "viaja": 1,
+     "at": {
+      "line": "par2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "vue",
+   "cam": [
+    -3.7,
+    38.8,
+    3000
+   ],
+   "lines": [
+    {
+     "id": "vue1",
+     "text": "Cuando murió, su familia la devolvió. Y las monjas la recuperaron.",
+     "keys": [
+      "murió,",
+      "familia",
+      "devolvió.",
+      "monjas"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.17,
+      "lat": 36.74,
+      "label": "RONDA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "TRAS 1975",
+      "headline": "De vuelta a casa",
+      "note5": "Fuente: El Independiente",
+      "at": {
+       "line": "vue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "reliquia",
+     "label": "De vuelta en Ronda",
+     "src": "ANIMACIÓN G24",
+     "text": "De vuelta en Ronda"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    39.4,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Fe o superstición? Te leo en comentarios.",
+     "keys": [
+      "Fe",
+      "superstición?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.77,
+      "lat": 40.52,
+      "label": "EL PARDO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Tú qué crees?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "titulo": "LA MANO",
+     "filas": [
+      [
+       "¿Devoción?",
+       0.4
+      ],
+      [
+       "¿Amuleto?",
+       1.2
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🕯️ Franco guardaba en su palacio la mano de una santa. Una mano de verdad.\n\n• Es la mano izquierda de santa Teresa de Jesús, dentro de un relicario de plata. La custodiaban las carmelitas de Ronda\n• Se la llevaron en 1936, y en 1937 apareció en Málaga\n• Franco pidió quedársela mientras fuera jefe del Estado, y la tuvo en El Pardo hasta su muerte, en 1975\n• Después volvió a las monjas\n\n¿Fe o superstición? 👇\n\nFuentes: El Independiente, ACI Prensa, Hispanopedia. Caricaturas y animaciones: G24.\n#franco #santateresa #ronda #historiadeespaña #g24",
+ "cover_text": [
+  "PALACIO DE EL PARDO",
+  "LA MANO DE UNA SANTA",
+  "SE LA QUEDÓ FRANCO"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 300,
+   "gest": "duda"
+  },
+  {
+   "who": "monja",
+   "x": 780,
+   "gest": "senala"
+  }
+ ]
+}

@@ -1,0 +1,417 @@
+{
+ "name": "extra_copito",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    6,
+    10,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El gorila más famoso del mundo era blanco. Y salió de una colonia española.",
+     "keys": [
+      "gorila",
+      "blanco.",
+      "colonia",
+      "española."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "GQ",
+      "flag": "gq",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 10.1,
+      "lat": 1.6,
+      "label": "RÍO MUNI",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "copito",
+     "label": "Copito de Nieve",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "sel",
+   "cam": [
+    6,
+    10,
+    1450
+   ],
+   "lines": [
+    {
+     "id": "sel1",
+     "text": "En mil novecientos sesenta y seis, un agricultor mató a su grupo. La cría era blanca, y se la llevó.",
+     "keys": [
+      "1966,",
+      "agricultor",
+      "cría",
+      "blanca,"
+     ],
+     "caption": "En 1966, un agricultor mató a su grupo. La cría era blanca, y se la llevó."
+    },
+    {
+     "id": "sel2",
+     "text": "Se la compró un naturalista español, que la tuvo en casa jugando con sus hijos.",
+     "keys": [
+      "naturalista",
+      "casa",
+      "jugando",
+      "hijos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GUINEA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "GQ",
+      "flag": "gq",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 10.1,
+      "lat": 1.6,
+      "label": "RÍO MUNI",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "GUINEA, 1966",
+      "headline": "Una cría blanca",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "sel1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "copito",
+     "label": "Río Muni, octubre de 1966",
+     "src": "ANIMACIÓN G24"
+    },
+    {
+     "scene": "atril",
+     "label": "Jordi Sabater Pi",
+     "src": "ANIMACIÓN G24",
+     "who": "sabater_pi",
+     "fondo": "liso",
+     "at": {
+      "line": "sel2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "zoo",
+   "cam": [
+    2.2,
+    40,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "zoo1",
+     "text": "Acabó en el zoo de Barcelona. Le pusieron Copito de Nieve, y salió en portadas de medio mundo.",
+     "keys": [
+      "zoo",
+      "Barcelona.",
+      "Copito",
+      "Nieve,",
+      "portadas"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.39,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "NATIONAL GEOGRAPHIC",
+      "headline": "Portada en 1967",
+      "note5": "Fuente: IFLScience",
+      "at": {
+       "line": "zoo1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "copito",
+     "label": "Zoo de Barcelona",
+     "src": "ANIMACIÓN G24",
+     "zoo": 1,
+     "flashes": 1,
+     "text": "Copito de Nieve"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    2.2,
+    40,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Tuvo más de veinte hijos, y ninguno salió blanco. Murió en dos mil tres.",
+     "keys": [
+      "veinte",
+      "ninguno",
+      "blanco.",
+      "2003."
+     ],
+     "caption": "Tuvo más de veinte hijos, y ninguno salió blanco. Murió en 2003."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.39,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1966 – 2003",
+      "headline": "No ha habido otro",
+      "note5": "Fuentes: NBC News · Guinness",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "37 años en el zoo",
+     "src": "ANIMACIÓN G24",
+     "who": "sabater_pi",
+     "titulo": "COPITO",
+     "filas": [
+      [
+       "Más de 20 hijos",
+       0.4
+      ],
+      [
+       "Ninguno blanco",
+       1.2
+      ],
+      [
+       "Murió en 2003",
+       2.0
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    2.2,
+    40,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Llegaste a verlo? Te leo en comentarios.",
+     "keys": [
+      "verlo?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.39,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Llegaste a verlo?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "copito",
+     "label": "¿Lo viste?",
+     "src": "ANIMACIÓN G24",
+     "zoo": 1
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🦍 El gorila más famoso del mundo era blanco. Y salió de una colonia española.\n\n• En octubre de 1966, un agricultor de Río Muni (Guinea española) mató a su grupo y se quedó con la cría\n• Se la compró el naturalista Jordi Sabater Pi, que la envió al zoo de Barcelona\n• En marzo de 1967 fue portada de National Geographic\n• Tuvo más de 20 hijos, ninguno albino. Murió en noviembre de 2003\n• Es el único gorila albino que se conoce\n\n¿Llegaste a verlo? 👇\n\nFuentes: IFLScience, NBC News, Guinness World Records, Wikipedia. Caricaturas y animaciones: G24.\n#copitodenieve #barcelona #guineaecuatorial #curiosidades #g24",
+ "cover_text": [
+  "GUINEA ESPAÑOLA, 1966",
+  "EL GORILA BLANCO",
+  "NO HUBO OTRO IGUAL"
+ ],
+ "cover_cast": [
+  {
+   "who": "sabater_pi",
+   "x": 540,
+   "gest": "saluda"
+  }
+ ]
+}
