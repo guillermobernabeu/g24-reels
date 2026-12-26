@@ -1,0 +1,433 @@
+{
+ "name": "extra_newmoore",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    87,
+    21,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Dos países se pelearon treinta años por esta isla. Hasta que el mar se la tragó.",
+     "keys": [
+      "Dos",
+      "30",
+      "isla.",
+      "mar",
+      "tragó."
+     ],
+     "caption": "Dos países se pelearon 30 años por esta isla. Hasta que el mar se la tragó."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "IN",
+      "flag": "in",
+      "at": 0.5
+     },
+     {
+      "code": "BD",
+      "flag": "bd",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 89.14,
+      "lat": 21.62,
+      "label": "LA ISLA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "banco80",
+     "label": "Golfo de Bengala",
+     "src": "ANIMACIÓN G24",
+     "flags": [
+      "in",
+      "bd"
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "sal",
+   "cam": [
+    87,
+    21,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "sal1",
+     "text": "Salió del agua después de un ciclón, en mil novecientos setenta. Era un trozo de arena, justo en la frontera.",
+     "keys": [
+      "ciclón,",
+      "1970.",
+      "arena,",
+      "frontera."
+     ],
+     "caption": "Salió del agua después de un ciclón, en 1970. Era un trozo de arena, justo en la frontera."
+    }
+   ],
+   "elements": {
+    "pill": "INDIA",
+    "countries": [
+     {
+      "code": "IN",
+      "flag": "in",
+      "at": 0.5
+     },
+     {
+      "code": "BD",
+      "flag": "bd",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 89.14,
+      "lat": 21.62,
+      "label": "LA ISLA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "GOLFO DE BENGALA",
+      "headline": "Una isla nueva",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "sal1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "banco80",
+     "label": "Un trozo de arena nuevo",
+     "src": "ANIMACIÓN G24",
+     "text": "Sin una sola casa"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pel",
+   "cam": [
+    87,
+    21,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "pel1",
+     "text": "La India mandó a su marina a plantar la bandera. Bangladés le dijo que se fuera.",
+     "keys": [
+      "India",
+      "marina",
+      "bandera.",
+      "Bangladés"
+     ]
+    },
+    {
+     "id": "pel2",
+     "text": "Creían que debajo podía haber petróleo.",
+     "keys": [
+      "debajo",
+      "petróleo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "INDIA",
+    "countries": [
+     {
+      "code": "IN",
+      "flag": "in",
+      "at": 0.5
+     },
+     {
+      "code": "BD",
+      "flag": "bd",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 89.14,
+      "lat": 21.62,
+      "label": "LA ISLA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1980 – 1981",
+      "headline": "Una bandera en la arena",
+      "note5": "Fuente: The Daily Star",
+      "at": {
+       "line": "pel1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "banco80",
+     "label": "Mayo de 1980",
+     "src": "ANIMACIÓN G24",
+     "flags": [
+      "in"
+     ]
+    },
+    {
+     "scene": "banco80",
+     "label": "Los dos la querían",
+     "src": "ANIMACIÓN G24",
+     "flags": [
+      "in",
+      "bd"
+     ],
+     "text": "¿Petróleo?",
+     "at": {
+      "line": "pel2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    87,
+    21,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "En dos mil diez miraron las fotos del satélite, y ya no estaba. El mar la había tapado entera.",
+     "keys": [
+      "2010",
+      "satélite,",
+      "mar",
+      "entera."
+     ],
+     "caption": "En 2010 miraron las fotos del satélite, y ya no estaba. El mar la había tapado entera."
+    }
+   ],
+   "elements": {
+    "pill": "INDIA",
+    "countries": [
+     {
+      "code": "IN",
+      "flag": "in",
+      "at": 0.5
+     },
+     {
+      "code": "BD",
+      "flag": "bd",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 89.14,
+      "lat": 21.62,
+      "label": "LA ISLA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "2010",
+      "headline": "Ya no estaba",
+      "note5": "Fuente: CBS News",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "banco80",
+     "label": "2010",
+     "src": "ANIMACIÓN G24",
+     "flags": [
+      "in",
+      "bd"
+     ],
+     "hunde": 1,
+     "text": "Se acabó la pelea"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    87,
+    21,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conoces una pelea más tonta por una isla? Te leo en comentarios.",
+     "keys": [
+      "pelea",
+      "isla?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "INDIA",
+    "countries": [
+     {
+      "code": "IN",
+      "flag": "in",
+      "at": 0.5
+     },
+     {
+      "code": "BD",
+      "flag": "bd",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 89.14,
+      "lat": 21.62,
+      "label": "LA ISLA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Una más tonta?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "banco80",
+     "label": "¿Tú de quién dirías que era?",
+     "src": "ANIMACIÓN G24",
+     "flags": [
+      "in",
+      "bd"
+     ]
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏝️ Dos países se pelearon 30 años por esta isla. Hasta que el mar se la tragó.\n\n• Salió del agua tras un ciclón, en 1970, en el golfo de Bengala\n• La India la llamó New Moore, y Bangladés, South Talpatti\n• La marina india plantó su bandera en 1980\n• En 2010 las fotos de satélite mostraron que estaba bajo el agua\n• Un tribunal de La Haya repartió la zona en 2014, cuando ya no había isla\n\n¿Conoces una pelea más tonta por una isla? 👇\n\nFuentes: CBS News, The Daily Star, Wikipedia. Caricaturas y animaciones: G24.\n#india #banglades #islas #curiosidades #g24",
+ "cover_text": [
+  "INDIA Y BANGLADÉS",
+  "PELEARON POR UNA ISLA",
+  "Y SE LA TRAGÓ EL MAR"
+ ],
+ "cover_cast": [
+  {
+   "who": "pescador_bd",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

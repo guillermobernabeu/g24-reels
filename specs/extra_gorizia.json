@@ -1,0 +1,421 @@
+{
+ "name": "extra_gorizia",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    13,
+    45,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Cruzas esta plaza andando, y cambias de país. A un lado Italia, y al otro Eslovenia.",
+     "keys": [
+      "plaza",
+      "país.",
+      "Italia,",
+      "Eslovenia."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "SI",
+      "flag": "si",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 13.63,
+      "lat": 45.95,
+      "label": "GORIZIA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "plaza80",
+     "label": "Una plaza, dos países",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "gue",
+   "cam": [
+    13,
+    45,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "gue1",
+     "text": "Tras la Segunda Guerra Mundial pusieron ahí la frontera. La ciudad vieja se quedó en Italia.",
+     "keys": [
+      "Segunda",
+      "Guerra",
+      "frontera.",
+      "Italia."
+     ]
+    },
+    {
+     "id": "gue2",
+     "text": "Y la estación de tren, en Yugoslavia. Pusieron una valla en la plaza.",
+     "keys": [
+      "estación",
+      "Yugoslavia.",
+      "valla"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ITALIA",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "SI",
+      "flag": "si",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 13.63,
+      "lat": 45.95,
+      "label": "GORIZIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1947",
+      "headline": "La frontera, por en medio",
+      "note5": "Fuente: BBC",
+      "at": {
+       "line": "gue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "París, 1947",
+     "src": "ANIMACIÓN G24",
+     "titulo": "LA NUEVA RAYA",
+     "sub": "Después de la guerra",
+     "flags": [
+      "it",
+      "si"
+     ],
+     "sello": "FIRMADO",
+     "sello_t": 2.4
+    },
+    {
+     "scene": "plaza80",
+     "label": "La estación, al otro lado",
+     "src": "ANIMACIÓN G24",
+     "valla": 1,
+     "at": {
+      "line": "gue2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "nue",
+   "cam": [
+    13,
+    45,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "nue1",
+     "text": "¿Y qué hicieron los que se quedaron sin ciudad? Construirse otra al lado, desde cero.",
+     "keys": [
+      "sin",
+      "ciudad?",
+      "otra",
+      "cero."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ITALIA",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "SI",
+      "flag": "si",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 13.63,
+      "lat": 45.95,
+      "label": "NOVA GORICA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "NOVA GORICA, 1948",
+      "headline": "Otra ciudad, desde cero",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "nue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "bloques80",
+     "label": "Una ciudad nueva",
+     "src": "ANIMACIÓN G24",
+     "text": "Nova Gorica"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    13,
+    45,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "En dos mil cuatro quitaron la valla. Y en dos mil veinticinco fueron juntas capital europea de la cultura.",
+     "keys": [
+      "2004",
+      "valla.",
+      "2025",
+      "juntas",
+      "cultura."
+     ],
+     "caption": "En 2004 quitaron la valla. Y en 2025 fueron juntas capital europea de la cultura."
+    }
+   ],
+   "elements": {
+    "pill": "ITALIA",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "SI",
+      "flag": "si",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 13.63,
+      "lat": 45.95,
+      "label": "GORIZIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HOY",
+      "headline": "Quitaron la valla",
+      "note5": "Fuentes: Wikipedia · The Week",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "plaza80",
+     "label": "Sin valla desde 2004",
+     "src": "ANIMACIÓN G24",
+     "text": "Un pie en cada país"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    13,
+    45,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Te harías la foto con un pie en cada país? Te leo en comentarios.",
+     "keys": [
+      "foto",
+      "pie",
+      "país?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ITALIA",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     },
+     {
+      "code": "SI",
+      "flag": "si",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 13.63,
+      "lat": 45.95,
+      "label": "GORIZIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "Un pie en cada país",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "plaza80",
+     "label": "¿Te harías la foto?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🇮🇹🇸🇮 Cruzas esta plaza andando, y cambias de país. A un lado Italia, y al otro Eslovenia.\n\n• Es la plaza de la Transalpina, entre Gorizia y Nova Gorica\n• La frontera se puso ahí en 1947, tras la Segunda Guerra Mundial\n• La ciudad vieja quedó en Italia, y la estación, en Yugoslavia\n• Al otro lado construyeron una ciudad nueva desde cero\n• La valla se quitó en 2004, y en 2025 fueron juntas capital europea de la cultura\n\n¿Te harías la foto con un pie en cada país? 👇\n\nFuentes: BBC, The Week, Wikipedia. Caricaturas y animaciones: G24.\n#italia #eslovenia #fronteras #curiosidades #g24",
+ "cover_text": [
+  "ITALIA Y ESLOVENIA",
+  "UNA PLAZA",
+  "PARTIDA EN DOS PAÍSES"
+ ],
+ "cover_cast": [
+  {
+   "who": "granjero_it",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

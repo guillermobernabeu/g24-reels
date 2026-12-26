@@ -1,0 +1,403 @@
+{
+ "name": "extra_olimpiada",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    0,
+    41,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Barcelona iba a tener su Olimpiada en mil novecientos treinta y seis. La guerra empezó justo ese día.",
+     "keys": [
+      "Barcelona",
+      "Olimpiada",
+      "1936.",
+      "guerra",
+      "día."
+     ],
+     "caption": "Barcelona iba a tener su Olimpiada en 1936. La guerra empezó justo ese día."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "pista80",
+     "label": "Barcelona, 1936",
+     "src": "ANIMACIÓN G24",
+     "para": 3.2
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    0,
+    41,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Los Juegos de verdad eran en Berlín, con Hitler. Esta era la protesta. La llamaron Olimpiada Popular.",
+     "keys": [
+      "Berlín,",
+      "Hitler.",
+      "protesta.",
+      "Popular."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "OLIMPIADA POPULAR",
+      "headline": "Contra los Juegos de Hitler",
+      "note5": "Fuente: Enciclopèdia Catalana",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pista80",
+     "label": "La Olimpiada Popular",
+     "src": "ANIMACIÓN G24",
+     "text": "Del 19 al 26 de julio"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "dia",
+   "cam": [
+    0,
+    41,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "dia1",
+     "text": "Se inauguraba el diecinueve de julio. De madrugada, a los atletas los despertaron los disparos.",
+     "keys": [
+      "19",
+      "julio.",
+      "atletas",
+      "disparos."
+     ],
+     "caption": "Se inauguraba el 19 de julio. De madrugada, a los atletas los despertaron los disparos."
+    },
+    {
+     "id": "dia2",
+     "text": "El golpe había llegado a Barcelona. No se corrió ni una carrera.",
+     "keys": [
+      "golpe",
+      "Barcelona.",
+      "carrera."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "19 DE JULIO DE 1936",
+      "headline": "Los despertaron los tiros",
+      "note5": "Fuente: El Salto",
+      "at": {
+       "line": "dia1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "linea78",
+     "label": "Julio de 1936",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       "18",
+       "Golpe en|España",
+       0.3
+      ],
+      [
+       "19",
+       "Llega a|Barcelona",
+       1.2
+      ]
+     ],
+     "marca": 1,
+     "text": "Julio de 1936"
+    },
+    {
+     "scene": "pista80",
+     "label": "El día de la inauguración",
+     "src": "ANIMACIÓN G24",
+     "para": 0.9,
+     "at": {
+      "line": "dia2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "des",
+   "cam": [
+    0,
+    41,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "des1",
+     "text": "Muchos se volvieron a su país. Pero otros se quedaron, a luchar contra Franco.",
+     "keys": [
+      "país.",
+      "quedaron,",
+      "luchar",
+      "Franco."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DE ATLETAS A SOLDADOS",
+      "headline": "Algunos se quedaron",
+      "note5": "Fuente: Ara",
+      "at": {
+       "line": "des1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "maletas",
+     "label": "Vuelta a casa",
+     "src": "ANIMACIÓN G24",
+     "destino": "FRANCIA"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    0,
+    41,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías esta otra Olimpiada? Te leo en comentarios.",
+     "keys": [
+      "otra",
+      "Olimpiada?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "pista80",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏃 Barcelona iba a tener su Olimpiada en 1936. La guerra empezó justo ese día.\n\n• Se llamaba Olimpiada Popular, y era una protesta contra los Juegos de Berlín\n• Estaba prevista del 19 al 26 de julio\n• A los atletas los despertaron los disparos la madrugada del 19\n• Se suspendió, y algunos acabaron luchando contra Franco\n\n¿Conocías esta otra Olimpiada? 👇\n\nFuentes: Enciclopèdia Catalana, Ara, El Salto. Caricaturas y animaciones: G24.\n#barcelona #olimpiadas #guerracivil #historiadeespaña #g24",
+ "cover_text": [
+  "BARCELONA, 1936",
+  "LA OLIMPIADA",
+  "QUE NUNCA EMPEZÓ"
+ ],
+ "cover_cast": [
+  {
+   "who": "jugador_es",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}
