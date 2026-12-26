@@ -1,0 +1,403 @@
+{
+ "name": "extra_superman",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Franco prohibió a Superman. Tenía demasiados poderes.",
+     "keys": [
+      "Franco",
+      "Superman.",
+      "demasiados",
+      "poderes."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "heroe93",
+     "label": "El enemigo más raro del régimen",
+     "src": "ANIMACIÓN G24",
+     "veto": 1.5
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "En mil novecientos sesenta y cuatro desapareció de los quioscos.",
+     "keys": [
+      "1964",
+      "desapareció",
+      "quioscos."
+     ],
+     "caption": "En 1964 desapareció de los quioscos."
+    },
+    {
+     "id": "que2",
+     "text": "A los censores les parecía casi un dios. Y eso, para la educación religiosa de los niños, era un problema.",
+     "keys": [
+      "censores",
+      "dios.",
+      "religiosa",
+      "niños,"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑO 1964",
+      "headline": "Fuera de los quioscos",
+      "note5": "Fuente: CuCo, Cuadernos de Cómic",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "kiosco93",
+     "label": "Los quioscos de 1964",
+     "src": "ANIMACIÓN G24",
+     "quita": 1.6
+    },
+    {
+     "line": "que2",
+     "off": 0.0,
+     "word": {
+      "scene": "lista",
+      "label": "Los motivos",
+      "src": "ANIMACIÓN G24",
+      "who": "censor",
+      "titulo": "EL CENSOR",
+      "filas": [
+       [
+        "Vuela",
+        0.4
+       ],
+       [
+        "Lo puede todo",
+        1.1
+       ],
+       [
+        "Parece un dios",
+        2.2
+       ]
+      ]
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "nom",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "nom1",
+     "text": "Y no era la primera vez que lo tocaban. Años antes le habían cambiado hasta el nombre. Aquí se llamaba Ciclón.",
+     "keys": [
+      "primera",
+      "cambiado",
+      "nombre.",
+      "Ciclón."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EN LOS TEBEOS",
+      "headline": "Se llamaba Ciclón",
+      "note5": "Fuente: CuCo, Cuadernos de Cómic",
+      "at": {
+       "line": "nom1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "Su nombre español",
+     "src": "ANIMACIÓN G24",
+     "titulo": "CICLÓN",
+     "sub": "Antes conocido como Superman"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "vue",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "vue1",
+     "text": "No volvió a volar por España hasta los años setenta.",
+     "keys": [
+      "volar",
+      "España",
+      "setenta."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL REGRESO",
+      "headline": "Volvió en los setenta",
+      "note5": "Fuente: Dodmagazine",
+      "at": {
+       "line": "vue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "heroe93",
+     "label": "La vuelta",
+     "src": "ANIMACIÓN G24",
+     "text": "Años setenta"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Qué tebeo leías tú de pequeño? Te leo en comentarios.",
+     "keys": [
+      "tebeo",
+      "pequeño?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Cuál era el tuyo?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "kiosco93",
+     "label": "¿Y tú?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🦸 Franco prohibió a Superman. Tenía demasiados poderes.\n\n• En 1964 la censura vetó la revista de Superman que llegaba de México\n• El motivo: sus poderes casi divinos podían confundir la educación religiosa de los niños\n• Años antes, en los tebeos españoles, le habían cambiado el nombre: era «Ciclón»\n• No regresó hasta principios de los setenta\n\n¿Qué tebeo leías tú de pequeño? 👇\n\nFuentes: CuCo (Cuadernos de Cómic), eldiario.es, Dodmagazine. Caricaturas y animaciones: G24.\n#franco #censura #tebeos #historiadeespaña #g24",
+ "cover_text": [
+  "ESPAÑA, 1964",
+  "SUPERMAN",
+  "PROHIBIDO"
+ ],
+ "cover_cast": [
+  {
+   "who": "censor",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

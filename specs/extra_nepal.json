@@ -1,0 +1,403 @@
+{
+ "name": "extra_nepal",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    84.5,
+    28,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Es la única bandera de un país que no tiene cuatro esquinas rectas. Y viene con instrucciones.",
+     "keys": [
+      "única",
+      "bandera",
+      "cuatro",
+      "esquinas",
+      "instrucciones."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "NP",
+      "flag": "np",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 85.32,
+      "lat": 27.7,
+      "label": "NEPAL",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "mastiles93",
+     "label": "Una no es como las demás",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    84.5,
+    28.3,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es la de Nepal. Son dos banderines triangulares, uno encima de otro, como los que usaban sus reyes. Mucha gente ve ahí el Himalaya.",
+     "keys": [
+      "Nepal.",
+      "dos",
+      "triangulares,",
+      "reyes.",
+      "Himalaya."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "NEPAL",
+    "countries": [
+     {
+      "code": "NP",
+      "flag": "np",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 85.32,
+      "lat": 27.7,
+      "label": "KATMANDÚ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "NEPAL",
+      "headline": "Dos triángulos",
+      "note5": "Fuente: Billiken",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "mastiles93",
+     "label": "La de Nepal",
+     "src": "ANIMACIÓN G24",
+     "text": "Dos picos"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mat",
+   "cam": [
+    84.5,
+    28.3,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "mat1",
+     "text": "En mil novecientos sesenta y dos, el rey le pidió a un matemático que fijara las medidas.",
+     "keys": [
+      "1962,",
+      "rey",
+      "matemático",
+      "medidas."
+     ],
+     "caption": "En 1962, el rey le pidió a un matemático que fijara las medidas."
+    },
+    {
+     "id": "mat2",
+     "text": "Y las instrucciones para dibujarla están en la Constitución, paso a paso: traza esta línea, marca este punto.",
+     "keys": [
+      "instrucciones",
+      "Constitución,",
+      "paso",
+      "línea,",
+      "punto."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "NEPAL",
+    "countries": [
+     {
+      "code": "NP",
+      "flag": "np",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 85.32,
+      "lat": 27.7,
+      "label": "KATMANDÚ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DICIEMBRE DE 1962",
+      "headline": "Llamaron a un matemático",
+      "note5": "Fuente: Il Post",
+      "at": {
+       "line": "mat1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "El rey Mahendra",
+     "src": "ANIMACIÓN G24",
+     "who": "rey_mahendra",
+     "fondo": "liso"
+    },
+    {
+     "line": "mat2",
+     "off": 0.0,
+     "word": {
+      "scene": "regla93",
+      "label": "Con regla y compás",
+      "src": "ANIMACIÓN G24",
+      "text": "Paso a paso"
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "car",
+   "cam": [
+    84.5,
+    28.3,
+    2400
+   ],
+   "lines": [
+    {
+     "id": "car1",
+     "text": "Antes, el sol y la luna tenían hasta cara. Se la quitaron.",
+     "keys": [
+      "sol",
+      "luna",
+      "cara.",
+      "quitaron."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "NEPAL",
+    "countries": [
+     {
+      "code": "NP",
+      "flag": "np",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 85.32,
+      "lat": 27.7,
+      "label": "KATMANDÚ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL SOL Y LA LUNA",
+      "headline": "Se quedaron sin cara",
+      "note5": "Fuente: Il Post",
+      "at": {
+       "line": "car1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Hasta 1962",
+     "src": "ANIMACIÓN G24",
+     "who": "rey_mahendra",
+     "titulo": "ANTES",
+     "filas": [
+      [
+       "El sol, con cara",
+       1.0
+      ],
+      [
+       "La luna, también",
+       1.9
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    84.5,
+    28,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Sabrías dibujarla de memoria? Te leo en comentarios.",
+     "keys": [
+      "dibujarla",
+      "memoria?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "NEPAL",
+    "countries": [
+     {
+      "code": "NP",
+      "flag": "np",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 85.32,
+      "lat": 27.7,
+      "label": "NEPAL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te saldría?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "regla93",
+     "label": "¿Te saldría?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🇳🇵 Es la única bandera de un país que no es un rectángulo. Y viene con instrucciones.\n\n• La de Nepal son dos banderines triangulares, uno encima de otro\n• Se adoptó en diciembre de 1962. El rey Mahendra encargó las proporciones a un matemático\n• La Constitución explica cómo dibujarla paso a paso\n• Hasta entonces, el sol y la luna tenían rostro\n\n¿Sabrías dibujarla de memoria? 👇\n\nFuentes: Il Post, Billiken. Caricaturas y animaciones: G24.\n#nepal #banderas #vexilologia #curiosidades #g24",
+ "cover_text": [
+  "NEPAL",
+  "LA BANDERA",
+  "CON INSTRUCCIONES"
+ ],
+ "cover_cast": [
+  {
+   "who": "rey_mahendra",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

@@ -1,0 +1,407 @@
+{
+ "name": "extra_sequia",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "España pasaba hambre, y el régimen de Franco le echó la culpa a la lluvia.",
+     "keys": [
+      "hambre,",
+      "Franco",
+      "culpa",
+      "lluvia."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "campo93",
+     "label": "La explicación oficial",
+     "src": "ANIMACIÓN G24",
+     "sello": "PERTINAZ SEQUÍA",
+     "sello_t": 1.4
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Según ellos, la culpa era de la guerra, del extranjero y, sobre todo, de la pertinaz sequía.",
+     "keys": [
+      "guerra,",
+      "extranjero",
+      "pertinaz",
+      "sequía."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS CUARENTA",
+      "headline": "La versión oficial",
+      "note5": "Fuente: Universidad de Granada",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Las excusas",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "titulo": "LA CULPA ES DE",
+     "filas": [
+      [
+       "La guerra",
+       1.2
+      ],
+      [
+       "El aislamiento",
+       2.0
+      ],
+      [
+       "La sequía",
+       3.0
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rea",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "rea1",
+     "text": "La sequía existió, y fue muy dura en mil novecientos cuarenta y cinco. Pero el hambre venía de años antes.",
+     "keys": [
+      "sequía",
+      "1945.",
+      "hambre",
+      "antes."
+     ],
+     "caption": "La sequía existió, y fue muy dura en 1945. Pero el hambre venía de años antes."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1939 – 1946",
+      "headline": "Las fechas no cuadran",
+      "note5": "Fuente: C. Estudios Históricos de Granada",
+      "at": {
+       "line": "rea1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "linea78",
+     "label": "No cuadran las fechas",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       "1939",
+       "Empieza|el hambre",
+       0.6
+      ],
+      [
+       "1945",
+       "La gran|sequía",
+       1.4
+      ],
+      [
+       "1946",
+       "Vuelve|el hambre",
+       3.2
+      ]
+     ],
+     "marca": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "aut",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "aut1",
+     "text": "Los historiadores apuntan a otra causa. El régimen quiso que España viviera sin comprar fuera. Y no había para todos.",
+     "keys": [
+      "historiadores",
+      "causa.",
+      "España",
+      "sin",
+      "comprar",
+      "todos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA AUTARQUÍA",
+      "headline": "Vivir sin comprar fuera",
+      "note5": "Fuente: Universidad de Granada",
+      "at": {
+       "line": "aut1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "El motivo principal",
+     "src": "ANIMACIÓN G24",
+     "titulo": "ESPAÑA SE BASTA SOLA",
+     "tachar": 0,
+     "sello": "AUTARQUÍA",
+     "sello_t": 2.6
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Qué te contaron en casa de aquellos años? Te leo en comentarios.",
+     "keys": [
+      "casa",
+      "años?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Qué te contaron?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "campo93",
+     "label": "La memoria de casa",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🌵 España pasaba hambre, y el régimen de Franco le echó la culpa a la lluvia.\n\n• La versión oficial culpaba a la guerra, al aislamiento y a la «pertinaz sequía»\n• La sequía de 1945 fue real, pero el hambre venía de 1939 y volvió en 1946\n• Los historiadores señalan como causa principal la autarquía: el empeño en no depender del comercio exterior\n\n¿Qué te contaron en casa de aquellos años? 👇\n\nFuentes: Universidad de Granada, Centro de Estudios Históricos de Granada, Miguel Ángel del Arco. Caricaturas y animaciones: G24.\n#franco #posguerra #historiadeespaña #memoria #g24",
+ "cover_text": [
+  "ESPAÑA, AÑOS 40",
+  "LA PERTINAZ SEQUÍA",
+  "¿O FUE OTRA COSA?"
+ ],
+ "cover_cast": [
+  {
+   "who": "franco_1940",
+   "x": 540,
+   "gest": "quieto"
+  }
+ ]
+}

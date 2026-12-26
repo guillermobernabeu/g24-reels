@@ -20,7 +20,7 @@ GUION = {
               [L("Otoño de mil novecientos treinta y seis. Cuatro columnas de tropas van hacia Madrid.", ["1936.", "Cuatro", "columnas", "Madrid."], "Otoño de 1936. Cuatro columnas de tropas van hacia Madrid.", card=title("Cuatro, más una", "Fuente: Merriam-Webster", "GUERRA CIVIL")),
                L("Y el general Mola presume de tener una quinta: los partidarios escondidos dentro.", ["Mola", "quinta:", "escondidos", "dentro."])]),
         story("mie", "Madrid", [-3.7, 40, 2400], ["es"], [pin(MA, "MADRID")],
-              [sc("periodico", "Octubre de 1936", titulo="LA QUINTA COLUMNA", sello="1936", sello_t=1.2)],
+              [sc("periodico", "Octubre de 1936", titulo="LA QUINTA COLUMNA", tachar=0, sello="1936", sello_t=1.2)],
               [L("La frase se volvió en su contra. En Madrid empezaron a buscar enemigos en cada casa. Y muchos acabaron detenidos.", ["contra.", "Madrid", "enemigos", "casa.", "detenidos."], card=title("Todos sospechosos", "Fuente: Muy Interesante", "OCTUBRE DE 1936"))]),
         story("hem", "El mundo", [-35, 42, 1100], ["es", "us"], [pin(MA, "MADRID"), pin([-74, 40.7], "NUEVA YORK", .8)],
               [sc("cine", "El título de Hemingway", titulo="LA QUINTA COLUMNA", sub="Ernest Hemingway, 1938")],
