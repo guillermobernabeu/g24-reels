@@ -1,0 +1,414 @@
+{
+ "name": "extra_plusultra",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    2,
+    41,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Si eras un niño héroe, la radio te subía a un avión y te llevaba a ver al Papa.",
+     "keys": [
+      "niño",
+      "héroe,",
+      "radio",
+      "avión",
+      "Papa."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "avion90",
+     "label": "Todos a bordo",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    2,
+    41,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Era la Operación Plus Ultra. Buscaba niños que hubieran salvado a alguien o cuidaran de su familia.",
+     "keys": [
+      "Plus",
+      "Ultra.",
+      "salvado",
+      "cuidaran",
+      "familia."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DESDE 1963",
+      "headline": "Se buscan héroes",
+      "note5": "Fuente: SciELO",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "radio90",
+     "label": "Cadena SER, 1963",
+     "src": "ANIMACIÓN G24",
+     "dice": "Operación|Plus Ultra"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "num",
+   "cam": [
+    2,
+    41,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "num1",
+     "text": "Un año llegaron siete mil doscientos casos, y solo ganaron dieciséis.",
+     "keys": [
+      "7.200",
+      "casos,",
+      "16."
+     ],
+     "caption": "Un año llegaron 7.200 casos, y solo ganaron 16."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     },
+     {
+      "lon": 12.49,
+      "lat": 41.9,
+      "label": "ROMA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LOS ELEGIDOS",
+      "headline": "16 entre 7.200",
+      "note5": "Fuente: Universidad de Las Palmas",
+      "at": {
+       "line": "num1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "El premio",
+     "src": "ANIMACIÓN G24",
+     "who": "nino_hero",
+     "titulo": "EL PREMIO",
+     "filas": [
+      [
+       "Un mes de viaje",
+       0.4
+      ],
+      [
+       "Ver al Papa",
+       1.4
+      ],
+      [
+       "Una beca",
+       2.4
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pro",
+   "cam": [
+    2,
+    41,
+    2700
+   ],
+   "lines": [
+    {
+     "id": "pro1",
+     "text": "A la dictadura le encantaba. Muchos de esos niños eran pobres, y nadie preguntaba por qué.",
+     "keys": [
+      "dictadura",
+      "encantaba.",
+      "pobres,",
+      "qué."
+     ]
+    },
+    {
+     "id": "pro2",
+     "text": "Hasta hicieron una película.",
+     "keys": [
+      "película."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA OTRA CARA",
+      "headline": "Héroes y propaganda",
+      "note5": "Fuente: SciELO",
+      "at": {
+       "line": "pro1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Franco",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_mayor",
+     "fondo": "liso"
+    },
+    {
+     "scene": "cine",
+     "label": "También en el cine",
+     "src": "ANIMACIÓN G24",
+     "titulo": "PLUS ULTRA",
+     "sub": "La película, 1966",
+     "at": {
+      "line": "pro2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    2,
+    41,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conociste a algún niño Plus Ultra? Te leo en comentarios.",
+     "keys": [
+      "Plus",
+      "Ultra?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Conociste a alguno?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "avion90",
+     "label": "¿Te acuerdas?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🧒 Si eras un niño héroe, la radio te subía a un avión y te llevaba a ver al Papa.\n\n• La Operación Plus Ultra se emitió entre 1963 y 1977, de la mano de la Cadena SER, Iberia y las cajas de ahorros\n• Premiaba a niños por actos heroicos o por cuidar de los suyos\n• En una edición se eligió a 16 entre 7.200 casos\n• El premio era un mes de viaje y una beca\n• Un estudio lo describe como una herramienta para dar buena imagen al régimen: exaltaba a las familias, pero no las ayudaba\n\n¿Conociste a algún niño Plus Ultra? 👇\n\nFuentes: História da Educação (SciELO), Universidad de Las Palmas, FilmAffinity. Caricaturas y animaciones: G24.\n#plusultra #radio #historiadeespaña #años60 #g24",
+ "cover_text": [
+  "RADIO, 1963",
+  "EL PREMIO A LOS",
+  "NIÑOS HÉROES"
+ ],
+ "cover_cast": [
+  {
+   "who": "nino_hero",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

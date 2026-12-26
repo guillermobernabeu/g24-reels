@@ -1,0 +1,381 @@
+{
+ "name": "extra_cuatro",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -107,
+    40,
+    1200
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Aquí puedes estar en cuatro estados a la vez. Pero el punto está mal puesto.",
+     "keys": [
+      "cuatro",
+      "estados",
+      "vez.",
+      "mal"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -109.045,
+      "lat": 37.0,
+      "label": "CUATRO ESQUINAS",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "cuatro90",
+     "label": "Cuatro estados, una postura",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -107,
+    40,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es el único sitio de Estados Unidos donde se tocan cuatro estados. La gente hace cola para ponerse a cuatro patas.",
+     "keys": [
+      "único",
+      "Estados",
+      "Unidos",
+      "cuatro",
+      "cola",
+      "patas."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -109.045,
+      "lat": 37.0,
+      "label": "CUATRO ESQUINAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "UTAH, COLORADO, ARIZONA Y NUEVO MÉXICO",
+      "headline": "Las Cuatro Esquinas",
+      "note5": "Fuente: NPR",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cuatro90",
+     "label": "Cuatro Esquinas",
+     "src": "ANIMACIÓN G24",
+     "text": "Una mano o un pie en cada uno"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "err",
+   "cam": [
+    -107,
+    40,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "err1",
+     "text": "Lo midieron en mil ochocientos setenta y cinco, y se fueron medio kilómetro. No tenían GPS.",
+     "keys": [
+      "1875,",
+      "medio",
+      "kilómetro.",
+      "GPS."
+     ],
+     "caption": "Lo midieron en 1875, y se fueron medio kilómetro. No tenían GPS."
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -109.045,
+      "lat": 37.0,
+      "label": "CUATRO ESQUINAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑO 1875",
+      "headline": "Medio kilómetro",
+      "note5": "Fuente: NOAA",
+      "at": {
+       "line": "err1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cuatro90",
+     "label": "Donde tenía que estar",
+     "src": "ANIMACIÓN G24",
+     "real": 0.8
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ley",
+   "cam": [
+    -107,
+    40,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "ley1",
+     "text": "¿Lo han movido? No hace falta. La ley dice que la frontera está donde pusieron la piedra, aunque se equivocaran.",
+     "keys": [
+      "ley",
+      "frontera",
+      "piedra,",
+      "equivocaran."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -109.045,
+      "lat": 37.0,
+      "label": "CUATRO ESQUINAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LO QUE VALE",
+      "headline": "Manda la piedra",
+      "note5": "Fuentes: NOAA · KSL",
+      "at": {
+       "line": "ley1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "¿Y quién tiene razón?",
+     "src": "ANIMACIÓN G24",
+     "who": "guia_nm",
+     "titulo": "LA FRONTERA",
+     "filas": [
+      [
+       "El mapa: no",
+       0.5
+      ],
+      [
+       "La piedra: sí",
+       1.6
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -107,
+    40,
+    1200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Harías cola para esa foto? Te leo en comentarios.",
+     "keys": [
+      "cola",
+      "foto?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -109.045,
+      "lat": 37.0,
+      "label": "CUATRO ESQUINAS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Harías cola?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cuatro90",
+     "label": "¿Harías cola?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "📍 Aquí puedes estar en cuatro estados a la vez. Pero el punto está mal puesto.\n\n• En Four Corners se tocan Utah, Colorado, Arizona y Nuevo México. Es el único punto así de Estados Unidos\n• Se midió en 1875 y quedó a unos 550 metros de donde se pretendía\n• Da igual: legalmente la frontera es la que marca el monumento, porque los estados la aceptaron\n\n¿Harías cola para esa foto? 👇\n\nFuentes: NOAA, NPR, Deseret News, KSL. Caricaturas y animaciones: G24.\n#fourcorners #estadosunidos #fronteras #curiosidades #g24",
+ "cover_text": [
+  "ESTADOS UNIDOS",
+  "EN CUATRO ESTADOS",
+  "A LA VEZ"
+ ],
+ "cover_cast": [
+  {
+   "who": "guia_nm",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

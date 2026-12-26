@@ -1,0 +1,404 @@
+{
+ "name": "extra_francis",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -1,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Media España le contaba sus secretos a Elena Francis. Y Elena Francis no existía.",
+     "keys": [
+      "secretos",
+      "Elena",
+      "Francis.",
+      "existía."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "radio90",
+     "label": "«Querida señora Francis»",
+     "src": "ANIMACIÓN G24",
+     "dice": "Querida|señora Francis"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -1,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Era un consultorio de radio. Las mujeres escribían sus penas, y una señora muy dulce les contestaba.",
+     "keys": [
+      "consultorio",
+      "radio.",
+      "mujeres",
+      "dulce"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1947 – 1984",
+      "headline": "El consultorio de España",
+      "note5": "Fuente: Diari de Tarragona",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "radio90",
+     "label": "Desde 1947",
+     "src": "ANIMACIÓN G24",
+     "text": "37 años en antena"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "men",
+   "cam": [
+    -1,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "men1",
+     "text": "Era un personaje inventado para vender cremas. Y las respuestas las escribía un equipo, casi todo de hombres.",
+     "keys": [
+      "inventado",
+      "cremas.",
+      "equipo,",
+      "hombres."
+     ]
+    },
+    {
+     "id": "men2",
+     "text": "El consejo era casi siempre el mismo: aguantar y callar.",
+     "keys": [
+      "consejo",
+      "aguantar",
+      "callar."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL TRUCO",
+      "headline": "Se la inventó una marca",
+      "note5": "Fuentes: PuroMarketing · Diari de Tarragona",
+      "at": {
+       "line": "men1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Quién era de verdad",
+     "src": "ANIMACIÓN G24",
+     "who": "elena_francis",
+     "titulo": "LA SEÑORA",
+     "filas": [
+      [
+       "Un anuncio",
+       0.4
+      ],
+      [
+       "Una actriz",
+       1.2
+      ],
+      [
+       "Guionistas",
+       2.0
+      ]
+     ]
+    },
+    {
+     "scene": "radio90",
+     "label": "El consejo de siempre",
+     "src": "ANIMACIÓN G24",
+     "dice": "Aguante,|querida",
+     "at": {
+      "line": "men2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "car",
+   "cam": [
+    -1,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "car1",
+     "text": "En dos mil cinco aparecieron en una masía más de un millón de cartas. La vida secreta de un país entero.",
+     "keys": [
+      "2005",
+      "masía",
+      "millón",
+      "cartas.",
+      "secreta"
+     ],
+     "caption": "En 2005 aparecieron en una masía más de un millón de cartas. La vida secreta de un país entero."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑO 2005",
+      "headline": "Un millón de cartas",
+      "note5": "Fuente: Diari de Tarragona",
+      "at": {
+       "line": "car1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cartas90",
+     "label": "La masía de las cartas",
+     "src": "ANIMACIÓN G24",
+     "text": "Más de un millón"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -1,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿La escuchaban en tu casa? Te leo en comentarios.",
+     "keys": [
+      "escuchaban",
+      "casa?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La escuchabais?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "radio90",
+     "label": "¿La escuchaban en tu casa?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "📻 Media España le contaba sus secretos a Elena Francis. Y Elena Francis no existía.\n\n• El consultorio se emitió entre 1947 y 1984\n• Era un personaje creado para anunciar productos de belleza\n• Su primera guionista fue Ángela Castells, y las respuestas las preparaba un equipo formado sobre todo por hombres\n• En 2005 aparecieron más de un millón de cartas en una masía de Cornellà\n\n¿La escuchaban en tu casa? 👇\n\nFuentes: Diari de Tarragona, PuroMarketing. Caricaturas y animaciones: G24.\n#elenafrancis #radio #historiadeespaña #franquismo #g24",
+ "cover_text": [
+  "RADIO, 1947 – 1984",
+  "ELENA FRANCIS",
+  "NUNCA EXISTIÓ"
+ ],
+ "cover_cast": [
+  {
+   "who": "elena_francis",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

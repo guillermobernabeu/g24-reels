@@ -1402,3 +1402,7 @@ CAST.update({
 })
 # Vecina de Montserrat y vecino de Rivera, sin parecido con nadie
 CAST.update(vecina_ms=dict(CAST["joven_50"], piel="#8a5a3c", colorete="#a0603f"), vecino_uy=dict(CAST["granjero_it"], piel="#e2b08a"))
+
+# «Elena Francis», personaje inventado de la radio: sin parecido con nadie, traje rosa
+CAST.update(elena_francis=dict(CAST["joven_50"], torso=lambda c: suit(c, "#c86a8a", None, "#fbf6ea"), manga="#c86a8a", puno="#fbf6ea"),
+            nino_hero=dict(CAST["escolar_us"]), guia_nm=dict(CAST["chofer"], piel="#c98f63", torso=lambda c: suit(c, "#a8763c", None, "#f2e6cc"), manga="#a8763c"))
