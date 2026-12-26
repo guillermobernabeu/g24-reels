@@ -1,0 +1,446 @@
+{
+ "name": "extra_basilea",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    8,
+    46.5,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En este aeropuerto sales por una puerta y estás en Francia. Sales por la otra, y vas directo a Suiza.",
+     "keys": [
+      "aeropuerto",
+      "puerta",
+      "Francia.",
+      "otra,",
+      "Suiza."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.53,
+      "lat": 47.6,
+      "label": "BASILEA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "aero79",
+     "label": "Dos salidas, dos países",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "don",
+   "cam": [
+    8,
+    46.5,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "don1",
+     "text": "Es el de Basilea. La ciudad es suiza, pero el aeropuerto está entero en Francia.",
+     "keys": [
+      "Basilea.",
+      "suiza,",
+      "entero",
+      "Francia."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "FRANCIA",
+    "countries": [
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.53,
+      "lat": 47.6,
+      "label": "BASILEA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EUROAIRPORT",
+      "headline": "Está entero en Francia",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "don1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "aero79",
+     "label": "Basilea-Mulhouse",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pac",
+   "cam": [
+    8,
+    46.5,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "pac1",
+     "text": "A los suizos les faltaba sitio. Así que Francia puso el suelo, y ellos el dinero.",
+     "keys": [
+      "suizos",
+      "sitio.",
+      "Francia",
+      "suelo,",
+      "dinero."
+     ]
+    },
+    {
+     "id": "pac2",
+     "text": "Y lo montaron en solo dos meses.",
+     "keys": [
+      "dos",
+      "meses."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "FRANCIA",
+    "countries": [
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.53,
+      "lat": 47.6,
+      "label": "BASILEA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1946",
+      "headline": "El suelo y el dinero",
+      "note5": "Fuente: EuroAirport",
+      "at": {
+       "line": "pac1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "1946",
+     "src": "ANIMACIÓN G24",
+     "titulo": "EL TRATO",
+     "sub": "Uno el suelo, otro el dinero",
+     "flags": [
+      "fr",
+      "ch"
+     ],
+     "sello": "HECHO",
+     "sello_t": 2.2
+    },
+    {
+     "scene": "linea78",
+     "label": "Dos meses de obra",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       "Marzo",
+       "Empieza|la obra",
+       0.2
+      ],
+      [
+       "Mayo",
+       "Aterriza|el primero",
+       1.1
+      ]
+     ],
+     "marca": 1,
+     "at": {
+      "line": "pac2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rar",
+   "cam": [
+    8,
+    46.5,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "rar1",
+     "text": "Tiene una carretera propia hasta Suiza, y tres códigos distintos: el suizo, el francés y uno para los dos.",
+     "keys": [
+      "carretera",
+      "Suiza,",
+      "tres",
+      "códigos",
+      "dos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "FRANCIA",
+    "countries": [
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.53,
+      "lat": 47.6,
+      "label": "BASILEA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "BSL · MLH · EAP",
+      "headline": "Tres códigos distintos",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "rar1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Tres nombres para uno",
+     "src": "ANIMACIÓN G24",
+     "who": "soldado_suizo",
+     "titulo": "SUS CÓDIGOS",
+     "filas": [
+      [
+       "BSL: el suizo",
+       0.3
+      ],
+      [
+       "MLH: el francés",
+       1.0
+      ],
+      [
+       "EAP: el de los dos",
+       1.7
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    8,
+    46.5,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú por qué puerta saldrías? Te leo en comentarios.",
+     "keys": [
+      "puerta",
+      "saldrías?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "FRANCIA",
+    "countries": [
+     {
+      "code": "CH",
+      "flag": "ch",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 7.53,
+      "lat": 47.6,
+      "label": "BASILEA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Francia o Suiza?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "aero79",
+     "label": "¿Por cuál saldrías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "✈️ En este aeropuerto sales por una puerta y estás en Francia. Sales por la otra, y vas directo a Suiza.\n\n• Es el de Basilea-Mulhouse, y está entero en suelo francés\n• Francia puso el terreno y Basilea pagó la obra\n• Se montó en dos meses y se inauguró el 8 de mayo de 1946\n• Una carretera propia lo une con Suiza\n• Tiene tres códigos: BSL, MLH y EAP\n\n¿Por qué puerta saldrías? 👇\n\nFuentes: EuroAirport, Wikipedia, Daily Passport. Caricaturas y animaciones: G24.\n#suiza #francia #aeropuerto #curiosidades #g24",
+ "cover_text": [
+  "FRANCIA Y SUIZA",
+  "UN AEROPUERTO",
+  "CON DOS PAÍSES DENTRO"
+ ],
+ "cover_cast": [
+  {
+   "who": "soldado_suizo",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

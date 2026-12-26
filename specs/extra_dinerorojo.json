@@ -1,0 +1,414 @@
+{
+ "name": "extra_dinerorojo",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Imagina que acaba una guerra, y los billetes que guardas en casa ya no valen nada.",
+     "keys": [
+      "guerra,",
+      "billetes",
+      "casa",
+      "nada."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "billete79",
+     "label": "Billetes de la República",
+     "src": "ANIMACIÓN G24",
+     "sello": 2.6
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Pasó en España, al ganar Franco. En la guerra cada bando tenía sus billetes.",
+     "keys": [
+      "España,",
+      "Franco.",
+      "bando",
+      "billetes."
+     ]
+    },
+    {
+     "id": "que2",
+     "text": "Y él anuló los que hizo la República durante la guerra.",
+     "keys": [
+      "anuló",
+      "República",
+      "guerra."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "GUERRA CIVIL",
+      "headline": "Dos bandos, dos pesetas",
+      "note5": "Fuente: Univ. de Salamanca",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Franco",
+     "src": "ANIMACIÓN G24",
+     "who": "franco_1940",
+     "fondo": "liso"
+    },
+    {
+     "scene": "billete79",
+     "label": "Desde el 18 de julio de 1936",
+     "src": "ANIMACIÓN G24",
+     "sello": 1.6,
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rec",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "rec1",
+     "text": "Había que entregarlos. A muchas familias les dieron un recibo, y poco más.",
+     "keys": [
+      "entregarlos.",
+      "familias",
+      "recibo,"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "POSGUERRA",
+      "headline": "A cambio, un recibo",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "rec1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "recibo79",
+     "label": "Dinero por un papel",
+     "src": "ANIMACIÓN G24",
+     "text": "Un recibo a cambio"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Ese dinero no lo recuperaron. Aún hay nietos que guardan el recibo.",
+     "keys": [
+      "dinero",
+      "recuperaron.",
+      "nietos",
+      "recibo."
+     ]
+    },
+    {
+     "id": "hoy2",
+     "text": "El Gobierno los ha reconocido como víctimas, pero sin devolverles el dinero.",
+     "keys": [
+      "Gobierno",
+      "víctimas,",
+      "sin",
+      "dinero."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL DINERO ROJO",
+      "headline": "Nunca volvió",
+      "note5": "Fuentes: Público · elDiario.es",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Siguen con el recibo",
+     "src": "ANIMACIÓN G24",
+     "who": "pensionista",
+     "fondo": "liso"
+    },
+    {
+     "scene": "pergamino",
+     "label": "Hoy",
+     "src": "ANIMACIÓN G24",
+     "titulo": "RECONOCIMIENTO",
+     "sub": "Pero sin dinero",
+     "flags": [
+      "es"
+     ],
+     "sello": "VÍCTIMA",
+     "sello_t": 1.6,
+     "at": {
+      "line": "hoy2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿En tu casa guardan alguno de esos billetes? Te leo en comentarios.",
+     "keys": [
+      "casa",
+      "billetes?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Queda alguno en casa?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "recibo79",
+     "label": "¿Lo guardaban en tu casa?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "💸 Imagina que acaba una guerra, y los billetes que guardas en casa ya no valen nada.\n\n• En la Guerra Civil, cada bando tenía sus propios billetes\n• Franco anuló los que la República puso en circulación después del 18 de julio de 1936\n• Había que entregarlos, y a muchas familias les dieron solo un recibo\n• Es lo que se conoce como «dinero rojo», y sus descendientes aún lo reclaman\n\n¿En tu casa guardan alguno? 👇\n\nFuentes: Universidad de Salamanca, Público, elDiario.es. Caricaturas y animaciones: G24.\n#historiadeespaña #guerracivil #peseta #franco #g24",
+ "cover_text": [
+  "ESPAÑA, 1939",
+  "TUS AHORROS",
+  "YA NO VALEN NADA"
+ ],
+ "cover_cast": [
+  {
+   "who": "pensionista",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

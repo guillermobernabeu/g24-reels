@@ -1348,3 +1348,6 @@ CAST.update({
         pelo=hair([(312, 420), (290, 330), (304, 230), (368, 172), (450, 156), (536, 170), (598, 230), (612, 330), (590, 420), (582, 320), (544, 240), (450, 214), (360, 240), (320, 320)], "#262024", "M350,206 Q450,170 552,208"),
         torso=lambda c: suit(c, "#34384a", "#22242e", "#e8ecf2"), manga="#34384a", puno="#e8ecf2"),
 })
+
+# Vecino turco de la isla de Ada Kaleh: fez rojo con borla y bigote negro
+CAST.update(isleno_tr=dict(CAST["giron_velasco"], piel="#dca47c", manga="#7a5a3c", pelo='<path d="M312,400 C300,360 296,320 300,292 L600,292 C604,320 600,360 588,400 L578,330 L322,330Z" fill="#231c1e" stroke="#1c1522" stroke-width="9" stroke-linejoin="round"/><path d="M318,300 L346,128 Q450,104 554,128 L582,300 Q450,330 318,300Z" fill="#b8322e" stroke="#1c1522" stroke-width="10" stroke-linejoin="round"/><path d="M450,118 Q540,120 566,170 L570,226" fill="none" stroke="#1c1522" stroke-width="8"/><path d="M558,222 L582,222 L586,266 L554,266Z" fill="#1c1522"/><path d="M450,508 C420,496 384,506 356,536 C392,540 428,536 450,526 C472,536 508,540 544,536 C516,506 480,496 450,508Z" fill="#231c1e" stroke="#1c1522" stroke-width="6" stroke-linejoin="round"/>'))

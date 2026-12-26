@@ -1,0 +1,410 @@
+{
+ "name": "extra_adakaleh",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    22,
+    44,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Al repartir Europa, se olvidaron de una isla. Y siguió siendo turca, en medio del Danubio.",
+     "keys": [
+      "olvidaron",
+      "isla.",
+      "turca,",
+      "Danubio."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "RO",
+      "flag": "ro",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 22.46,
+      "lat": 44.72,
+      "label": "ADA KALEH",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "isla79",
+     "label": "La isla de Ada Kaleh",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "tra",
+   "cam": [
+    22,
+    44,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "tra1",
+     "text": "Pasó en mil ochocientos setenta y ocho. Las potencias se juntaron en Berlín para repartir el Danubio, y nadie nombró la isla.",
+     "keys": [
+      "1878.",
+      "Berlín",
+      "Danubio,",
+      "nadie"
+     ],
+     "caption": "Pasó en 1878. Las potencias se juntaron en Berlín para repartir el Danubio, y nadie nombró la isla."
+    }
+   ],
+   "elements": {
+    "pill": "RUMANÍA",
+    "countries": [
+     {
+      "code": "RO",
+      "flag": "ro",
+      "at": 0.5
+     },
+     {
+      "code": "RS",
+      "flag": "rs",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 22.46,
+      "lat": 44.72,
+      "label": "ADA KALEH",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CONGRESO DE BERLÍN",
+      "headline": "Se les olvidó la isla",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "tra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "mesa79",
+     "label": "Berlín, 1878",
+     "src": "ANIMACIÓN G24",
+     "text": "Nadie la vio en el mapa"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "tur",
+   "cam": [
+    22,
+    44,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "tur1",
+     "text": "Así que siguió siendo del sultán. Con su mezquita, y con vecinos turcos.",
+     "keys": [
+      "sultán.",
+      "mezquita,",
+      "turcos."
+     ]
+    },
+    {
+     "id": "tur2",
+     "text": "Hasta que en mil novecientos veintitrés se la quedó Rumanía.",
+     "keys": [
+      "1923",
+      "Rumanía."
+     ],
+     "caption": "Hasta que en 1923 se la quedó Rumanía."
+    }
+   ],
+   "elements": {
+    "pill": "RUMANÍA",
+    "countries": [
+     {
+      "code": "RO",
+      "flag": "ro",
+      "at": 0.5
+     },
+     {
+      "code": "RS",
+      "flag": "rs",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 22.46,
+      "lat": 44.72,
+      "label": "ADA KALEH",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ADA KALEH",
+      "headline": "Una isla del sultán",
+      "note5": "Fuente: Daily Sabah",
+      "at": {
+       "line": "tur1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "isla79",
+     "label": "Mezquita, casas y murallas",
+     "src": "ANIMACIÓN G24",
+     "text": "Ada Kaleh"
+    },
+    {
+     "scene": "linea78",
+     "label": "Hasta 1923",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       1878,
+       "Olvidada",
+       0.2
+      ],
+      [
+       1923,
+       "Pasa a|Rumanía",
+       1.1
+      ]
+     ],
+     "marca": 1,
+     "at": {
+      "line": "tur2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "agu",
+   "cam": [
+    22,
+    44,
+    2500
+   ],
+   "lines": [
+    {
+     "id": "agu1",
+     "text": "Hoy no la puedes visitar. En mil novecientos setenta hicieron una presa, y la isla entera quedó bajo el agua.",
+     "keys": [
+      "visitar.",
+      "1970",
+      "presa,",
+      "agua."
+     ],
+     "caption": "Hoy no la puedes visitar. En 1970 hicieron una presa, y la isla entera quedó bajo el agua."
+    }
+   ],
+   "elements": {
+    "pill": "RUMANÍA",
+    "countries": [
+     {
+      "code": "RO",
+      "flag": "ro",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 22.46,
+      "lat": 44.72,
+      "label": "ADA KALEH",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "PUERTAS DE HIERRO",
+      "headline": "Bajo el agua",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "agu1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "isla79",
+     "label": "1970",
+     "src": "ANIMACIÓN G24",
+     "hunde": 1,
+     "text": "Bajo el agua"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    22,
+    44,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conoces otro pueblo que esté bajo el agua? Te leo en comentarios.",
+     "keys": [
+      "pueblo",
+      "agua?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "RUMANÍA",
+    "countries": [
+     {
+      "code": "RO",
+      "flag": "ro",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 22.46,
+      "lat": 44.72,
+      "label": "ADA KALEH",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Conoces otro?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "isla79",
+     "label": "¿Habías oído hablar de ella?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏝️ Al repartir Europa, se olvidaron de una isla. Y siguió siendo turca, en medio del Danubio.\n\n• Se llamaba Ada Kaleh y tenía mezquita, casas y murallas\n• En el Congreso de Berlín de 1878 nadie la nombró, y siguió siendo del sultán\n• En 1923 pasó a Rumanía\n• En 1970 la presa de Puertas de Hierro la dejó bajo el agua\n• Sus vecinos se fueron a Turquía o a otras ciudades de los Balcanes\n\n¿Conoces otro pueblo que esté bajo el agua? 👇\n\nFuentes: Wikipedia, Daily Sabah. Caricaturas y animaciones: G24.\n#adakaleh #rumania #danubio #curiosidades #g24",
+ "cover_text": [
+  "RÍO DANUBIO, 1878",
+  "LA ISLA",
+  "QUE OLVIDARON REPARTIR"
+ ],
+ "cover_cast": [
+  {
+   "who": "isleno_tr",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}
