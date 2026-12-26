@@ -20,7 +20,7 @@ GUION = {
               [L("Nicolás y Manuel eran estudiantes. Los condenaron por montar un sindicato prohibido.", ["Nicolás", "Manuel", "estudiantes.", "sindicato", "prohibido."], card=title("Dos estudiantes presos", "Fuente: UAB", "AÑOS CUARENTA"))]),
         story("plan", "España", [-3, 40.5, 2900], ["es"], [pin(CUE, "CUELGAMUROS")],
               [sc("duo", "Las dos Bárbaras", a=C, b="joven_50", na="Barbara", nb="Barbara")],
-              [L("Un amigo ideó el plan en París. Y dos jóvenes americanas, las dos llamadas Bárbara, vinieron en coche.", ["plan", "París.", "americanas,", "Bárbara,", "coche."], card=title("Dos Bárbaras y un coche", "Fuente: ALBA", "EL PLAN"))]),
+              [L("Un amigo preparó el plan en París. Y dos jóvenes americanas, las dos llamadas Bárbara, vinieron en coche.", ["plan", "París.", "americanas,", "Bárbara,", "coche."], card=title("Dos Bárbaras y un coche", "Fuente: ALBA", "EL PLAN"))]),
         story("fug", "España", [-3, 40.8, 2900], ["es"], [pin(CUE, "CUELGAMUROS"), pin(FRA, "FRANCIA")],
               [sc("fuga72", "Hacia la frontera", text="Como turistas de viaje"), sc("maletas", "Exilio", at("fug2"), destino="PARÍS")],
               [L("Salieron de las obras, subieron al coche y cruzaron media España.", ["obras,", "coche", "media", "España."], card=title("Rumbo a Francia", "Fuente: UAB", "LA FUGA")),
