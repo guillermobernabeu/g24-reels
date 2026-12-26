@@ -305,7 +305,7 @@
      "label": "Franco",
      "src": "ANIMACIÓN G24",
      "who": "franco_1940",
-     "fondo": "es"
+     "fondo": "liso"
     },
     {
      "scene": "cerro81",
@@ -407,5 +407,6 @@
    "x": 540,
    "gest": "duda"
   }
- ]
+ ],
+ "voz": "lucia"
 }

@@ -1362,3 +1362,21 @@ CAST.update({
         delante=P("M392,290 Q450,278 508,290", None, "#c48c66", 6) + P("M402,264 Q450,254 498,264", None, "#c48c66", 5),
         torso=lambda c: suit(c, "#5a5048", None, "#eef0f2"), manga="#5a5048"),
 })
+
+CAST.update({
+    "vila_reyes": dict(         # Juan Vila Reyes, empresario de Matesa, 1969: pelo oscuro engominado hacia atras, gafas de pasta y traje
+        piel="#e9bd97", cara=(122, 134, 122, 58, 584), ojos=(58, 370, 29, 20, 0.2), iris="#33241c", cejas=(13, 1, "#2a2222"), nariz=(35, 472, 92), boca=(540, 58),
+        delante=E(392, 372, 46, 38, "none", "#241e1e", 10) + E(508, 372, 46, 38, "none", "#241e1e", 10) + P("M438,366 Q450,358 462,366", None, "#241e1e", 9),
+        pelo=hair([(318, 414), (296, 326), (310, 230), (370, 174), (450, 160), (534, 174), (592, 230), (604, 326), (582, 414), (572, 316), (536, 244), (450, 222), (364, 244), (328, 316)], "#2c2426", "M352,212 Q450,176 548,212"),
+        torso=lambda c: suit(c, "#454c5e", "#8a2f38", "#eef0f2"), manga="#454c5e", puno="#eef0f2"),
+    "alcalde_kw": dict(         # alcalde de Key West, 1982, generico: pelo castano con raya, bigote y camisa clara
+        piel="#e8b48c", cara=(120, 130, 118, 54, 580), ojos=(58, 370, 29, 20, 0.18), iris="#4a6a8a", cejas=(13, 0, "#6a4a30"), nariz=(34, 470, 88), boca=(544, 54),
+        delante=P(smooth([(392, 516), (420, 498), (450, 504), (480, 498), (508, 516), (480, 524), (450, 518), (420, 524)]), "#7a5636", w=6),
+        pelo=hair([(320, 424), (298, 330), (308, 232), (368, 176), (450, 162), (534, 176), (594, 232), (602, 330), (580, 424), (570, 320), (530, 256), (420, 236), (362, 270), (330, 330)], "#8a6040"),
+        torso=lambda c: suit(c, "#dfe6ea", None, "#f6f8f8"), manga="#dfe6ea"),
+    "charlton_heston": dict(    # Charlton Heston como el Cid, 1961: pelo corto oscuro, barba recortada, mandibula ancha, cota gris y capa
+        piel="#dda67e", cara=(124, 142, 136, 70, 590), ojos=(58, 370, 27, 18, 0.26), iris="#4a6a8a", cejas=(15, 3, "#3a2a22"), nariz=(37, 476, 100), boca=(548, 60),
+        pelo_detras=P(smooth([(318, 440), (322, 520), (356, 590), (410, 624), (450, 630), (490, 624), (544, 590), (578, 520), (582, 440), (450, 400)]), "#4a3428", w=8),
+        pelo=hair([(316, 420), (294, 330), (308, 232), (370, 176), (450, 160), (534, 176), (594, 232), (606, 330), (584, 420), (574, 322), (530, 262), (450, 250), (370, 262), (328, 322)], "#4a3428"),
+        torso=lambda c: suit(c, "#8d939e", None, "#8d939e") + P("M376,616 Q450,650 524,616 L530,672 Q450,704 370,672Z", "#767c88"), manga="#8d939e"),
+})

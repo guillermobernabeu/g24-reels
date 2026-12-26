@@ -23,7 +23,7 @@ GUION = {
               [L("En julio de mil novecientos treinta y seis, unos milicianos le dispararon como a un preso.", ["julio", "1936,", "milicianos", "dispararon"], "En julio de 1936, unos milicianos le dispararon como a un preso.", card=title("Un fusilamiento de piedra", "Fuente: ACI Prensa", "JULIO DE 1936")),
                L("Y diez días después lo volaron con dinamita.", ["diez", "días", "dinamita."])]),
         story("fra", "España", [-3.7, 40, 2900], ["es"], [pin(CER, "CERRO DE LOS ÁNGELES")],
-              [sc("atril", "Franco", who=F, fondo="es"), sc("cerro81", "El de ahora", at("fra2"), modo="nuevo", text="Más grande")],
+              [sc("atril", "Franco", who=F, fondo="liso"), sc("cerro81", "El de ahora", at("fra2"), modo="nuevo", text="Más grande")],
               [L("Franco mandó hacer otro, más grande.", ["Franco", "otro,", "grande."], card=title("Uno nuevo, y las ruinas", "Fuente: Diócesis de Getafe", "1944 – 1965")),
                L("Y las ruinas del primero siguen allí, justo enfrente.", ["ruinas", "primero", "enfrente."])]),
         story("q", "España", [-3.7, 40, 2200], ["es"], [pin(CER, "GETAFE")],

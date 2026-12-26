@@ -1,0 +1,395 @@
+{
+ "name": "extra_conch",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -81,
+    28,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Esta ciudad le declaró la guerra a Estados Unidos. Y se rindió un minuto después.",
+     "keys": [
+      "ciudad",
+      "guerra",
+      "Estados",
+      "Unidos.",
+      "rindió",
+      "minuto"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -81.78,
+      "lat": 24.56,
+      "label": "CAYO HUESO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "pan86",
+     "label": "El ataque",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -81,
+    28,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es Cayo Hueso, en Florida. En mil novecientos ochenta y dos la policía puso un control en su única carretera, como si fuera otro país.",
+     "keys": [
+      "Cayo",
+      "Hueso,",
+      "1982",
+      "control",
+      "única",
+      "país."
+     ],
+     "caption": "Es Cayo Hueso, en Florida. En 1982 la policía puso un control en su única carretera, como si fuera otro país."
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -81.78,
+      "lat": 24.56,
+      "label": "CAYO HUESO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "FLORIDA, 1982",
+      "headline": "Un control en su propio país",
+      "note5": "Fuente: CBS News",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cayos86",
+     "label": "La única carretera",
+     "src": "ANIMACIÓN G24",
+     "text": "Kilómetros de atasco"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "gue",
+   "cam": [
+    -81,
+    28,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "gue1",
+     "text": "Y el alcalde dijo: pues lo seremos. Declaró la independencia.",
+     "keys": [
+      "alcalde",
+      "seremos.",
+      "independencia."
+     ]
+    },
+    {
+     "id": "gue2",
+     "text": "Atacó a un marinero con una barra de pan duro. Y al minuto se rindió.",
+     "keys": [
+      "marinero",
+      "pan",
+      "duro.",
+      "minuto",
+      "rindió."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -81.78,
+      "lat": 24.56,
+      "label": "CAYO HUESO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "23 DE ABRIL",
+      "headline": "Pues nos vamos",
+      "note5": "Fuente: AP",
+      "at": {
+       "line": "gue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "El alcalde",
+     "src": "ANIMACIÓN G24",
+     "who": "alcalde_kw",
+     "fondo": "us"
+    },
+    {
+     "scene": "pan86",
+     "label": "Una guerra de un minuto",
+     "src": "ANIMACIÓN G24",
+     "text": "Con pan duro",
+     "at": {
+      "line": "gue2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -81,
+    28,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Luego pidió mil millones de dólares de ayuda. No se los dieron, pero quitaron el control.",
+     "keys": [
+      "mil",
+      "millones",
+      "dólares",
+      "quitaron",
+      "control."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -81.78,
+      "lat": 24.56,
+      "label": "CAYO HUESO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SIN CONTROL",
+      "headline": "Y al final, ganaron",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cayos86",
+     "label": "Carretera libre",
+     "src": "ANIMACIÓN G24",
+     "libre": true,
+     "text": "Ganaron"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -81,
+    28,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿A quién le declararía la guerra tu pueblo? Te leo en comentarios.",
+     "keys": [
+      "guerra",
+      "pueblo?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -81.78,
+      "lat": 24.56,
+      "label": "CAYO HUESO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Y tu pueblo?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "pan86",
+     "label": "¿Tu pueblo se atrevería?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🥖 Esta ciudad le declaró la guerra a Estados Unidos. Y se rindió un minuto después.\n\n• Cayo Hueso (Key West), en Florida, el 23 de abril de 1982\n• La Patrulla Fronteriza había puesto un control en la única carretera de los Cayos\n• El alcalde, Dennis Wardlow, proclamó en broma la República de la Concha\n• «Atacó» a un hombre vestido de marinero con pan cubano duro, se rindió y pidió mil millones de dólares de ayuda\n• El control se quitó, y la «independencia» se celebra cada año\n\n¿A quién le declararía la guerra tu pueblo? 👇\n\nFuentes: CBS News, AP, Wikipedia, WorldAtlas. Caricaturas y animaciones: G24.\n#keywest #florida #curiosidades #fronteras #g24",
+ "cover_text": [
+  "CAYO HUESO, 1982",
+  "LE DECLARÓ LA GUERRA",
+  "A ESTADOS UNIDOS"
+ ],
+ "cover_cast": [
+  {
+   "who": "alcalde_kw",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

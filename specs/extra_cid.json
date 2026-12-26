@@ -1,0 +1,409 @@
+{
+ "name": "extra_cid",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -1,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Esta no es Valencia. Es un pueblo que Hollywood disfrazó con murallas de escayola.",
+     "keys": [
+      "Valencia.",
+      "pueblo",
+      "Hollywood",
+      "murallas",
+      "escayola."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 0.4,
+      "lat": 40.36,
+      "label": "PEÑÍSCOLA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "penis86",
+     "label": "Murallas de escayola",
+     "src": "ANIMACIÓN G24",
+     "falsas": 1.6
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -1,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es Peñíscola. En mil novecientos sesenta y uno rodaron allí El Cid, con Charlton Heston.",
+     "keys": [
+      "Peñíscola.",
+      "1961",
+      "Cid,",
+      "Charlton",
+      "Heston."
+     ],
+     "caption": "Es Peñíscola. En 1961 rodaron allí El Cid, con Charlton Heston."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 0.4,
+      "lat": 40.36,
+      "label": "PEÑÍSCOLA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL CID, 1961",
+      "headline": "Peñíscola hizo de Valencia",
+      "note5": "Fuente: Valencia Plaza",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "El Cid",
+     "src": "ANIMACIÓN G24",
+     "titulo": "EL CID",
+     "sub": "Con Charlton Heston"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "num",
+   "cam": [
+    -1,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "num1",
+     "text": "En el pueblo vivían dos mil quinientas personas. Y llegaron cinco mil extras.",
+     "keys": [
+      "2.500",
+      "personas.",
+      "5.000",
+      "extras."
+     ],
+     "caption": "En el pueblo vivían 2.500 personas. Y llegaron 5.000 extras."
+    },
+    {
+     "id": "num2",
+     "text": "Cambiaron las calles con escayola, pintura y madera.",
+     "keys": [
+      "calles",
+      "escayola,",
+      "pintura",
+      "madera."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 0.4,
+      "lat": 40.36,
+      "label": "PEÑÍSCOLA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CINCO MESES",
+      "headline": "El doble de extras",
+      "note5": "Fuente: Valencia Plaza",
+      "at": {
+       "line": "num1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "El rodaje",
+     "src": "ANIMACIÓN G24",
+     "who": "charlton_heston",
+     "titulo": "PEÑÍSCOLA",
+     "filas": [
+      [
+       "2.500 vecinos",
+       0.5
+      ],
+      [
+       "5.000 extras",
+       2.0
+      ]
+     ]
+    },
+    {
+     "scene": "penis86",
+     "label": "Un pueblo de mentira",
+     "src": "ANIMACIÓN G24",
+     "falsas": 0.4,
+     "text": "Escayola, pintura y madera",
+     "at": {
+      "line": "num2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fra",
+   "cam": [
+    -1,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "fra1",
+     "text": "Al régimen le venía de perlas: un héroe español en todos los cines. Y el productor quería llevarse bien con Franco.",
+     "keys": [
+      "régimen",
+      "héroe",
+      "español",
+      "cines.",
+      "productor",
+      "Franco."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "PROPAGANDA GRATIS",
+      "headline": "A Franco le interesaba",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "fra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Un buen negocio",
+     "src": "ANIMACIÓN G24",
+     "a": "samuel_bronston",
+     "b": "franco_mayor",
+     "na": "Bronston",
+     "nb": "Franco"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -1,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Has estado en Peñíscola? Te leo en comentarios.",
+     "keys": [
+      "Peñíscola?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 0.4,
+      "lat": 40.36,
+      "label": "PEÑÍSCOLA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Has estado?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "penis86",
+     "label": "¿Has estado?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏰 Esta no es Valencia. Es un pueblo que Hollywood disfrazó con murallas de escayola.\n\n• Es Peñíscola, que hizo de Valencia en «El Cid» (1961), con Charlton Heston\n• Pasaron unos 5.000 extras por un pueblo de unos 2.500 vecinos\n• Un equipo de 380 personas cambió las calles con escayola, pintura y madera\n• El productor, Samuel Bronston, buscaba buenas relaciones con el régimen de Franco\n\n¿Has estado en Peñíscola? 👇\n\nFuentes: Valencia Plaza, El Debate, Wikipedia. Caricaturas y animaciones: G24.\n#peñiscola #elcid #cine #historiadeespaña #g24",
+ "cover_text": [
+  "PEÑÍSCOLA, 1961",
+  "EL PUEBLO QUE HOLLYWOOD",
+  "DISFRAZÓ DE VALENCIA"
+ ],
+ "cover_cast": [
+  {
+   "who": "charlton_heston",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}
