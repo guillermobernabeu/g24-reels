@@ -1,0 +1,409 @@
+{
+ "name": "extra_tracer",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -4.5,
+    38,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Seis hombres aceptaron que los emparedaran vivos dentro del Peñón de Gibraltar.",
+     "keys": [
+      "Seis",
+      "emparedaran",
+      "vivos",
+      "Gibraltar."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.35,
+      "lat": 36.14,
+      "label": "GIBRALTAR",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "roca101",
+     "label": "Dentro del Peñón",
+     "src": "ANIMACIÓN G24",
+     "sella": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -4.5,
+    38,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Era la Segunda Guerra Mundial. Los británicos temían que Hitler tomara Gibraltar, con ayuda de Franco.",
+     "keys": [
+      "Segunda",
+      "Guerra",
+      "Hitler",
+      "Gibraltar,",
+      "Franco."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GIBRALTAR",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.35,
+      "lat": 36.14,
+      "label": "GIBRALTAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SEGUNDA GUERRA MUNDIAL",
+      "headline": "Operación Tracer",
+      "note5": "Fuente: Forces News",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "El miedo de Londres",
+     "src": "ANIMACIÓN G24",
+     "a": "adolf_hitler",
+     "b": "franco_1940",
+     "na": "Hitler",
+     "nb": "Franco"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pla",
+   "cam": [
+    -4.5,
+    38,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "pla1",
+     "text": "El plan: quedarse dentro, mirar los barcos por una rendija y avisar por radio.",
+     "keys": [
+      "plan:",
+      "rendija",
+      "radio."
+     ]
+    },
+    {
+     "id": "pla2",
+     "text": "Había dos médicos, y comida para siete años.",
+     "keys": [
+      "médicos,",
+      "comida",
+      "siete",
+      "años."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GIBRALTAR",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.35,
+      "lat": 36.14,
+      "label": "GIBRALTAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL PLAN",
+      "headline": "Espías dentro de la roca",
+      "note5": "Fuente: Amusing Planet",
+      "at": {
+       "line": "pla1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "rendija101",
+     "label": "Espiar por una rendija",
+     "src": "ANIMACIÓN G24"
+    },
+    {
+     "scene": "lista",
+     "label": "El equipo",
+     "src": "ANIMACIÓN G24",
+     "who": "marino_uk",
+     "titulo": "SEIS HOMBRES",
+     "filas": [
+      [
+       "Un jefe",
+       0.3
+      ],
+      [
+       "Dos médicos",
+       0.9
+      ],
+      [
+       "Tres de radio",
+       1.5
+      ],
+      [
+       "Comida: 7 años",
+       2.6
+      ]
+     ],
+     "at": {
+      "line": "pla2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -4.5,
+    38,
+    2600
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Los alemanes no llegaron, y nunca hizo falta. La cueva apareció por casualidad en los años noventa.",
+     "keys": [
+      "nunca",
+      "cueva",
+      "casualidad",
+      "noventa."
+     ],
+     "caption": "Los alemanes no llegaron, y nunca hizo falta. La cueva apareció por casualidad en los años 90."
+    }
+   ],
+   "elements": {
+    "pill": "GIBRALTAR",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.35,
+      "lat": 36.14,
+      "label": "GIBRALTAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "CINCUENTA AÑOS DESPUÉS",
+      "headline": "Un golpe de aire",
+      "note5": "Fuente: Amusing Planet",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "roca101",
+     "label": "La cueva secreta",
+     "src": "ANIMACIÓN G24",
+     "text": "Hallada en los años 90"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -4.5,
+    38,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú habrías entrado? Te leo en comentarios.",
+     "keys": [
+      "entrado?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "GIBRALTAR",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -5.35,
+      "lat": 36.14,
+      "label": "GIBRALTAR",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Tú habrías entrado?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "rendija101",
+     "label": "¿Lo harías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🪨 Seis hombres aceptaron que los emparedaran vivos dentro del Peñón de Gibraltar.\n\n• La Operación Tracer se preparó por si el Eje tomaba Gibraltar en la Segunda Guerra Mundial\n• Eran un jefe, dos médicos y tres operadores de radio\n• Debían vigilar los barcos por unas rendijas y avisar a Londres. Tenían provisiones para siete años\n• Nunca hizo falta. Unos espeleólogos encontraron la cámara en los años noventa\n\n¿Tú habrías entrado? 👇\n\nFuentes: Forces News, Amusing Planet, Wikipedia. Caricaturas y animaciones: G24.\n#gibraltar #segundaguerramundial #espias #historia #g24",
+ "cover_text": [
+  "GIBRALTAR",
+  "SEIS HOMBRES",
+  "ENCERRADOS EN LA ROCA"
+ ],
+ "cover_cast": [
+  {
+   "who": "marino_uk",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

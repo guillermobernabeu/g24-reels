@@ -18,7 +18,7 @@ GUION = {
         story("que", "España", [-3.7, 40, 2300], ["es"], [pin(BU, "BURGOS")],
               [sc("lista", "El plato único", who=F, titulo="LA NORMA", filas=[["El 1 y el 15", 1.6], ["Luego, los viernes", 3.6]])],
               [L("Era el Día del Plato Único. Empezó en plena guerra, dos veces al mes. Y luego fue cada viernes.", ["Plato", "Único.", "guerra,", "dos", "viernes."], card=title("El Día del Plato Único", "Fuente: orden de octubre de 1936", "ZONA DE FRANCO"))]),
-        story("din", "España", [-3.7, 42, 1700], ["es", "de"], [pin(BU, "BURGOS"), pin([13.4, 52.5], "BERLÍN", 2.6)],
+        story("din", "España", [4, 46, 1500], ["es", "de"], [pin(BU, "BURGOS"), pin([13.4, 52.5], "BERLÍN", 2.6)],
               [sc("plato92", "Lo que no te comías", text="Para la beneficencia")],
               [L("Lo que te ahorrabas era para la beneficencia. La idea la copiaron de la Alemania nazi.", ["ahorrabas", "beneficencia.", "copiaron", "Alemania"], card=title("Una idea alemana", "Fuente: Colecciones Militares", "EL EINTOPF"))]),
         story("tra", "España", [-3.7, 40, 2300], ["es"], [pin(BU, "BURGOS")],

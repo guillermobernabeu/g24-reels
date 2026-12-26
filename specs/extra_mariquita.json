@@ -1,0 +1,405 @@
+{
+ "name": "extra_mariquita",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Todas las niñas querían esta muñeca. Y casi ninguna la tuvo.",
+     "keys": [
+      "Todas",
+      "muñeca.",
+      "ninguna"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "muneca101",
+     "label": "Mariquita Pérez",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es Mariquita Pérez. Salió en mil novecientos cuarenta, en plena posguerra, con la comida racionada.",
+     "keys": [
+      "Mariquita",
+      "Pérez.",
+      "1940,",
+      "posguerra,",
+      "racionada."
+     ],
+     "caption": "Es Mariquita Pérez. Salió en 1940, en plena posguerra, con la comida racionada."
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "OTOÑO DE 1940",
+      "headline": "Mariquita Pérez",
+      "note5": "Fuente: RTVE, vía Wikipedia",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "muneca101",
+     "label": "El escaparate",
+     "src": "ANIMACIÓN G24",
+     "text": "Otoño de 1940"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "car",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "car1",
+     "text": "Tenía vestidos, y hasta canciones y programas de radio.",
+     "keys": [
+      "vestidos,",
+      "canciones",
+      "radio."
+     ]
+    },
+    {
+     "id": "car2",
+     "text": "Pero era carísima. La mayoría solo la veía en el escaparate.",
+     "keys": [
+      "carísima.",
+      "mayoría",
+      "escaparate."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "MADRID",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS CUARENTA",
+      "headline": "Una estrella de cartón piedra",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "car1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Un capricho",
+     "src": "ANIMACIÓN G24",
+     "who": "elena_francis",
+     "titulo": "SU MUNDO",
+     "filas": [
+      [
+       "Vestidos",
+       0.6
+      ],
+      [
+       "Canciones",
+       3.0
+      ],
+      [
+       "Radio",
+       3.8
+      ]
+     ]
+    },
+    {
+     "scene": "muneca101",
+     "label": "Desde la calle",
+     "src": "ANIMACIÓN G24",
+     "text": "Al otro lado del cristal",
+     "at": {
+      "line": "car2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Se hizo hasta mil novecientos setenta y seis. Y hoy es pieza de coleccionista.",
+     "keys": [
+      "1976.",
+      "coleccionista."
+     ],
+     "caption": "Se hizo hasta 1976. Y hoy es pieza de coleccionista."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HASTA 1976",
+      "headline": "De juguete a tesoro",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "linea78",
+     "label": "Una vida larga",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       "1940",
+       "Sale a|la venta",
+       0.3
+      ],
+      [
+       "1976",
+       "Deja de|fabricarse",
+       1.6
+      ]
+     ],
+     "marca": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿La tuvo tu abuela? Te leo en comentarios.",
+     "keys": [
+      "abuela?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La tuvo tu abuela?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "muneca101",
+     "label": "¿La tuvo tu abuela?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎀 Todas las niñas querían esta muñeca. Y casi ninguna la tuvo.\n\n• Mariquita Pérez, idea de Leonor Coello de Portugal, salió a la venta en 1940, en plena posguerra\n• Tenía su propio vestuario, canciones y programas de radio\n• Su precio la reservaba a las familias con más dinero. Las demás la veían en los escaparates\n• Se fabricó hasta 1976 y hoy es pieza de coleccionista\n\n¿La tuvo tu abuela? 👇\n\nFuentes: RTVE (citada en Wikipedia), Collectors Weekly. Animaciones: G24.\n#mariquitaperez #posguerra #nostalgia #historiadeespaña #g24",
+ "cover_text": [
+  "ESPAÑA, 1940",
+  "LA MUÑECA",
+  "DE LAS NIÑAS RICAS"
+ ],
+ "cover_cast": []
+}

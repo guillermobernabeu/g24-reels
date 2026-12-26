@@ -1,0 +1,411 @@
+{
+ "name": "extra_toyota",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    18,
+    19,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Un país pobre ganó una guerra a los tanques. Con camionetas Toyota.",
+     "keys": [
+      "pobre",
+      "guerra",
+      "tanques.",
+      "Toyota."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "TD",
+      "flag": "td",
+      "at": 0.5
+     },
+     {
+      "code": "LY",
+      "flag": "ly",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 17.42,
+      "lat": 21.8,
+      "label": "AOUZOU",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "toyota101",
+     "label": "Desierto del Sáhara",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    18,
+    21,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Libia, el país de Gadafi, había ocupado el norte del Chad. Tenía tanques y aviones.",
+     "keys": [
+      "Libia,",
+      "Gadafi,",
+      "Chad.",
+      "tanques",
+      "aviones."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CHAD",
+    "countries": [
+     {
+      "code": "TD",
+      "flag": "td",
+      "at": 0.5
+     },
+     {
+      "code": "LY",
+      "flag": "ly",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 17.42,
+      "lat": 21.8,
+      "label": "AOUZOU",
+      "at": 0.1
+     },
+     {
+      "lon": 15.05,
+      "lat": 12.11,
+      "label": "YAMENA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS OCHENTA",
+      "headline": "Libia contra Chad",
+      "note5": "Fuente: UCDP, Uppsala",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Muamar el Gadafi",
+     "src": "ANIMACIÓN G24",
+     "who": "muamar_gadafi",
+     "fondo": "liso"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "toy",
+   "cam": [
+    18,
+    19,
+    1400
+   ],
+   "lines": [
+    {
+     "id": "toy1",
+     "text": "En mil novecientos ochenta y siete, los chadianos montaron armas en camionetas. Iban tan rápido que los tanques no les acertaban.",
+     "keys": [
+      "1987,",
+      "armas",
+      "camionetas.",
+      "rápido",
+      "tanques"
+     ],
+     "caption": "En 1987, los chadianos montaron armas en camionetas. Iban tan rápido que los tanques no les acertaban."
+    }
+   ],
+   "elements": {
+    "pill": "CHAD",
+    "countries": [
+     {
+      "code": "TD",
+      "flag": "td",
+      "at": 0.5
+     },
+     {
+      "code": "LY",
+      "flag": "ly",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 17.42,
+      "lat": 21.8,
+      "label": "AOUZOU",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑO 1987",
+      "headline": "La guerra de los Toyota",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "toy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "toyota101",
+     "label": "La guerra de los Toyota",
+     "src": "ANIMACIÓN G24",
+     "text": "Año 1987"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    18,
+    19,
+    1400
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Francia les ayudó desde el aire, y Libia acabó cediendo. En mil novecientos noventa y cuatro, La Haya le dio la razón al Chad.",
+     "keys": [
+      "Francia",
+      "aire,",
+      "1994,",
+      "Haya",
+      "Chad."
+     ],
+     "caption": "Francia les ayudó desde el aire, y Libia acabó cediendo. En 1994, La Haya le dio la razón al Chad."
+    }
+   ],
+   "elements": {
+    "pill": "CHAD",
+    "countries": [
+     {
+      "code": "TD",
+      "flag": "td",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 17.42,
+      "lat": 21.8,
+      "label": "AOUZOU",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "FEBRERO DE 1994",
+      "headline": "Los jueces, con Chad",
+      "note5": "Fuente: UCDP, Uppsala",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "linea78",
+     "label": "Cómo acabó",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       "1987",
+       "Alto|el fuego",
+       1.2
+      ],
+      [
+       "1994",
+       "La franja,|para Chad",
+       3.4
+      ]
+     ],
+     "marca": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    18,
+    19,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Conocías la guerra de los Toyota? Te leo en comentarios.",
+     "keys": [
+      "guerra",
+      "Toyota?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "CHAD",
+    "countries": [
+     {
+      "code": "TD",
+      "flag": "td",
+      "at": 0.5
+     },
+     {
+      "code": "LY",
+      "flag": "ly",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 17.42,
+      "lat": 21.8,
+      "label": "AOUZOU",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "toyota101",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🛻 Un país pobre ganó una guerra a los tanques. Con camionetas Toyota.\n\n• Libia, gobernada por Gadafi, ocupaba el norte del Chad desde los años setenta y ochenta\n• En 1987 el ejército chadiano usó pick-ups armadas, mucho más ágiles que los blindados libios\n• Contó con apoyo aéreo de Francia. Por eso se la llama «la guerra de los Toyota»\n• En 1994, el tribunal de La Haya decidió que la franja de Aouzou era del Chad\n\n¿La conocías? 👇\n\nFuentes: UCDP (Universidad de Uppsala), Wikipedia, SOFREP. Caricaturas y animaciones: G24.\n#chad #libia #africa #historia #g24",
+ "cover_text": [
+  "CHAD, 1987",
+  "CAMIONETAS",
+  "CONTRA TANQUES"
+ ],
+ "cover_cast": [
+  {
+   "who": "muamar_gadafi",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}
