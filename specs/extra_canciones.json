@@ -1,0 +1,425 @@
+{
+ "name": "extra_canciones",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Con Franco, más de cuatro mil canciones no podían sonar en la radio.",
+     "keys": [
+      "Franco,",
+      "cuatro",
+      "mil",
+      "canciones",
+      "radio."
+     ],
+     "caption": "Con Franco, más de 4.000 canciones no podían sonar en la radio."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "disco71",
+     "label": "Censurado",
+     "src": "ANIMACIÓN G24",
+     "nombre": "POP",
+     "sello": "NO RADIABLE",
+     "sello_t": 1.6
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Un censor escuchaba los discos y leía las letras, una por una.",
+     "keys": [
+      "censor",
+      "discos",
+      "letras,"
+     ]
+    },
+    {
+     "id": "que2",
+     "text": "Si hablaban de sexo, de política o de la Iglesia, fuera.",
+     "keys": [
+      "sexo,",
+      "política",
+      "Iglesia,",
+      "fuera."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "NO RADIABLE",
+      "headline": "El oído del censor",
+      "note5": "Fuente: Público",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "El censor",
+     "src": "ANIMACIÓN G24",
+     "who": "censor",
+     "fondo": "es"
+    },
+    {
+     "scene": "lista",
+     "label": "¿Qué buscaba?",
+     "src": "ANIMACIÓN G24",
+     "who": "censor",
+     "titulo": "NO SE TOCA",
+     "filas": [
+      [
+       "Nada de sexo",
+       0.3
+      ],
+      [
+       "Nada de política",
+       1.0
+      ],
+      [
+       "Ni la Iglesia",
+       1.8
+      ]
+     ],
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "por",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "por1",
+     "text": "También miraban las portadas. La de la cremallera de los Rolling Stones, por ejemplo, no pasó.",
+     "keys": [
+      "portadas.",
+      "cremallera",
+      "Rolling",
+      "Stones,"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "«STICKY FINGERS», 1971",
+      "headline": "Una cremallera peligrosa",
+      "note5": "Fuente: El País",
+      "at": {
+       "line": "por1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "disco71",
+     "label": "Rolling Stones, 1971",
+     "src": "ANIMACIÓN G24",
+     "nombre": "ROCK",
+     "sello": "FUERA",
+     "sello_t": 1.6,
+     "text": "También las portadas"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "num",
+   "cam": [
+    -3.7,
+    40,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "num1",
+     "text": "Un investigador las contó: cuatro mil trescientas cuarenta y tres. Algunas las perdonaron después.",
+     "keys": [
+      "investigador",
+      "contó:",
+      "4.343.",
+      "perdonaron"
+     ],
+     "caption": "Un investigador las contó: 4.343. Algunas las perdonaron después."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "4.343",
+      "headline": "Una a una",
+      "note5": "Fuente: Xavier Valiño",
+      "at": {
+       "line": "num1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Lo contó un investigador",
+     "src": "ANIMACIÓN G24",
+     "who": "joven_50",
+     "titulo": "LAS CUENTAS",
+     "filas": [
+      [
+       "Vetadas: 4.343",
+       0.4
+      ],
+      [
+       "Perdonadas: 564",
+       2.0
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Qué canción de hoy no habría pasado? Te leo en comentarios.",
+     "keys": [
+      "canción",
+      "pasado?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.4,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Cuál prohibirían?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "disco71",
+     "label": "¿Qué canción sería?",
+     "src": "ANIMACIÓN G24",
+     "nombre": "¿?",
+     "sello": "¿PROHIBIDA?",
+     "sello_t": 0.8
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎵 Con Franco, más de 4.000 canciones no podían sonar en la radio.\n\n• La censura revisaba discos, letras y portadas\n• El investigador Xavier Valiño contó 4.343 canciones declaradas «no radiables»; 564 fueron perdonadas después\n• La portada original de «Sticky Fingers», de los Rolling Stones (1971), no se publicó en España\n\n¿Qué canción de hoy no habría pasado? 👇\n\nFuentes: Xavier Valiño («Veneno en dosis camufladas»), El País, Público. Caricaturas y animaciones: G24.\n#musica #censura #franco #historiadeespaña #g24",
+ "cover_text": [
+  "LA ESPAÑA DE FRANCO",
+  "4.343 CANCIONES",
+  "PROHIBIDAS EN LA RADIO"
+ ],
+ "cover_cast": [
+  {
+   "who": "censor",
+   "x": 540,
+   "gest": "senala"
+  }
+ ]
+}

@@ -1,0 +1,432 @@
+{
+ "name": "extra_tractor",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    4,
+    48.5,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Un agricultor apartó una piedra con el tractor. Y Francia se hizo más pequeña.",
+     "keys": [
+      "agricultor",
+      "piedra",
+      "tractor.",
+      "Francia",
+      "pequeña."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     },
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 4.18,
+      "lat": 50.3,
+      "label": "ERQUELINNES",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "campo71",
+     "label": "¿Quién ha movido esto?",
+     "src": "ANIMACIÓN G24",
+     "mueve": 1
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    4,
+    48.5,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "La piedra marcaba la frontera entre Bélgica y Francia. Llevaba allí dos siglos.",
+     "keys": [
+      "frontera",
+      "Bélgica",
+      "Francia.",
+      "siglos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BÉLGICA Y FRANCIA",
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     },
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 4.18,
+      "lat": 50.3,
+      "label": "ERQUELINNES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA FRONTERA",
+      "headline": "Una piedra de 1819",
+      "note5": "Fuente: CBS News",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "campo71",
+     "label": "Un mojón de 1819",
+     "src": "ANIMACIÓN G24",
+     "text": "Llevaba 200 años ahí"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mov",
+   "cam": [
+    4,
+    48.5,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "mov1",
+     "text": "Estorbaba, y acabó más de dos metros dentro de Francia.",
+     "keys": [
+      "Estorbaba,",
+      "dos",
+      "metros",
+      "Francia."
+     ]
+    },
+    {
+     "id": "mov2",
+     "text": "Lo descubrieron unos aficionados a la historia, que paseaban con mapas antiguos.",
+     "keys": [
+      "aficionados",
+      "historia,",
+      "mapas",
+      "antiguos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BÉLGICA Y FRANCIA",
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     },
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 4.18,
+      "lat": 50.3,
+      "label": "ERQUELINNES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MAYO DE 2021",
+      "headline": "2,29 metros",
+      "note5": "Fuente: Ara",
+      "at": {
+       "line": "mov1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "campo71",
+     "label": "Mayo de 2021",
+     "src": "ANIMACIÓN G24",
+     "mueve": 1
+    },
+    {
+     "scene": "lista",
+     "label": "Quién se dio cuenta",
+     "src": "ANIMACIÓN G24",
+     "who": "periodista_75",
+     "titulo": "LA PISTA",
+     "filas": [
+      [
+       "Un paseo",
+       0.3
+      ],
+      [
+       "Un mapa antiguo",
+       1.1
+      ],
+      [
+       "¡No cuadra!",
+       2.0
+      ]
+     ],
+     "at": {
+      "line": "mov2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    4,
+    48.5,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "No hubo guerra. Los alcaldes se lo tomaron a risa, y pidieron que volviera a su sitio.",
+     "keys": [
+      "guerra.",
+      "alcaldes",
+      "risa,",
+      "sitio."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BÉLGICA Y FRANCIA",
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     },
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 4.18,
+      "lat": 50.3,
+      "label": "ERQUELINNES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SIN GUERRA",
+      "headline": "Entre risas",
+      "note5": "Fuente: CBS News",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Los dos lados",
+     "src": "ANIMACIÓN G24",
+     "a": "conductora",
+     "b": "granjero_au",
+     "na": "El pueblo",
+     "nb": "El campo"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    4,
+    48.5,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tú la habrías devuelto? Te leo en comentarios.",
+     "keys": [
+      "devuelto?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BÉLGICA Y FRANCIA",
+    "countries": [
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.5
+     },
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 4.18,
+      "lat": 50.3,
+      "label": "ERQUELINNES",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La devolverías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "campo71",
+     "label": "¿Tú lo devolverías?",
+     "src": "ANIMACIÓN G24",
+     "mueve": 1
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚜 Un agricultor apartó una piedra con el tractor. Y Francia se hizo más pequeña.\n\n• La piedra, de 1819, marcaba la frontera entre Bélgica y Francia, en Erquelinnes\n• En 2021 apareció 2,29 metros dentro de Francia: según la prensa, estorbaba al paso del tractor\n• Lo descubrieron unos aficionados a la historia con mapas antiguos\n• Sobre el papel la frontera no cambió. El dueño del terreno dijo que él no la había movido\n\n¿Tú la habrías devuelto? 👇\n\nFuentes: CBS News, Ara, Vice. Caricaturas y animaciones: G24.\n#belgica #francia #fronteras #curiosidades #g24",
+ "cover_text": [
+  "BÉLGICA Y FRANCIA, 2021",
+  "MOVIÓ LA FRONTERA",
+  "CON UN TRACTOR"
+ ],
+ "cover_cast": [
+  {
+   "who": "granjero_au",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}
