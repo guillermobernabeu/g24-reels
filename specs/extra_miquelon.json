@@ -1,0 +1,488 @@
+{
+ "name": "extra_miquelon",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -58,
+    45,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Hay un trozo de Francia pegado a Canadá. Y se hizo rico con el alcohol de los gánsteres.",
+     "keys": [
+      "Francia",
+      "Canadá.",
+      "rico",
+      "gánsteres."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -56.2,
+      "lat": 46.8,
+      "label": "SAN PEDRO",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "muelle108",
+     "label": "San Pedro y Miquelón",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -58,
+    45,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Se llama San Pedro y Miquelón. Son unas islas pequeñas, y vivían de pescar bacalao.",
+     "keys": [
+      "San",
+      "Pedro",
+      "Miquelón.",
+      "bacalao."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SAN PEDRO Y MIQUELÓN",
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -56.2,
+      "lat": 46.8,
+      "label": "SAN PEDRO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SAN PEDRO Y MIQUELÓN",
+      "headline": "Francia en América",
+      "note5": "Fuente: Smithsonian Magazine",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "muelle108",
+     "label": "Unas islas de pescadores",
+     "src": "ANIMACIÓN G24",
+     "text": "Francia en América"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ley",
+   "cam": [
+    -70,
+    38,
+    900
+   ],
+   "lines": [
+    {
+     "id": "ley1",
+     "text": "En mil novecientos veinte, Estados Unidos prohibió el alcohol.",
+     "keys": [
+      "1920,",
+      "Estados",
+      "Unidos",
+      "alcohol."
+     ],
+     "caption": "En 1920, Estados Unidos prohibió el alcohol."
+    },
+    {
+     "id": "ley2",
+     "text": "Pero en las islas mandaba Francia. Allí era legal, y mafiosos como Al Capone lo sabían.",
+     "keys": [
+      "Francia.",
+      "legal,",
+      "Al",
+      "Capone"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -56.2,
+      "lat": 46.8,
+      "label": "SAN PEDRO",
+      "at": 0.1
+     },
+     {
+      "lon": -74,
+      "lat": 40.7,
+      "label": "NUEVA YORK",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ESTADOS UNIDOS, 1920",
+      "headline": "La Ley Seca",
+      "note5": "Fuente: Smithsonian Magazine",
+      "at": {
+       "line": "ley1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Estados Unidos, 1920",
+     "src": "ANIMACIÓN G24",
+     "titulo": "PROHIBIDO BEBER",
+     "sello": "LEY SECA",
+     "sello_t": 1.0,
+     "tachar": 0
+    },
+    {
+     "scene": "atril",
+     "label": "Al Capone",
+     "src": "ANIMACIÓN G24",
+     "who": "al_capone",
+     "fondo": "liso",
+     "at": {
+      "line": "ley2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "alm",
+   "cam": [
+    -58,
+    45,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "alm1",
+     "text": "Los pescadores dejaron las redes y se pusieron a descargar botellas.",
+     "keys": [
+      "pescadores",
+      "redes",
+      "botellas."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SAN PEDRO Y MIQUELÓN",
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -56.2,
+      "lat": 46.8,
+      "label": "SAN PEDRO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑOS VEINTE",
+      "headline": "El almacén de la mafia",
+      "note5": "Fuente: Atlas Obscura",
+      "at": {
+       "line": "alm1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "muelle108",
+     "label": "El gran almacén",
+     "src": "ANIMACIÓN G24",
+     "text": "Whisky, vino y champán"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -58,
+    45,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "En mil novecientos treinta y tres volvió a ser legal beber. Y las islas se arruinaron de golpe.",
+     "keys": [
+      "1933",
+      "legal",
+      "arruinaron"
+     ],
+     "caption": "En 1933 volvió a ser legal beber. Y las islas se arruinaron de golpe."
+    }
+   ],
+   "elements": {
+    "pill": "SAN PEDRO Y MIQUELÓN",
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -56.2,
+      "lat": 46.8,
+      "label": "SAN PEDRO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑO 1933",
+      "headline": "Se acabó la fiesta",
+      "note5": "Fuente: The Daily Beast",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "linea78",
+     "label": "De ricos a pobres",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       "1920",
+       "Empieza la|Ley Seca",
+       0.3
+      ],
+      [
+       "Años 20",
+       "Las islas|se forran",
+       1.1
+      ],
+      [
+       "1933",
+       "Fin de la|Ley Seca",
+       2.0
+      ]
+     ],
+     "marca": 2
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -58,
+    45,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "Hoy siguen siendo Francia. ¿Lo sabías? Te leo en comentarios.",
+     "keys": [
+      "Francia.",
+      "sabías?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "SAN PEDRO Y MIQUELÓN",
+    "countries": [
+     {
+      "code": "CA",
+      "flag": "ca",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -56.2,
+      "lat": 46.8,
+      "label": "SAN PEDRO",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo sabías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "muelle108",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🥃 Hay un trozo de Francia pegado a Canadá. Y se hizo rico con el alcohol de los gánsteres.\n\n• San Pedro y Miquelón son islas francesas junto a Terranova\n• Durante la Ley Seca de Estados Unidos (1920-1933) fueron un enorme almacén legal de alcohol\n• Muchos vecinos dejaron la pesca para descargar cajas. Las destilerías canadienses dependían de redes como la de Al Capone para venderlo\n• Al acabar la prohibición, en 1933, el negocio se hundió de un día para otro\n\n¿Lo sabías? 👇\n\nFuentes: Smithsonian Magazine, Atlas Obscura, The Daily Beast. Caricaturas y animaciones: G24.\n#francia #canada #alcapone #leyseca #curiosidades #g24",
+ "cover_text": [
+  "ATLÁNTICO, 1920",
+  "LA ISLA FRANCESA",
+  "DE AL CAPONE"
+ ],
+ "cover_cast": [
+  {
+   "who": "al_capone",
+   "x": 540,
+   "gest": "brazos"
+  }
+ ]
+}

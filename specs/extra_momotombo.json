@@ -1,0 +1,542 @@
+{
+ "name": "extra_momotombo",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -84,
+    9,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El canal de Panamá iba a estar en Nicaragua. Y un sello ayudó a cambiarlo.",
+     "keys": [
+      "canal",
+      "Panamá",
+      "Nicaragua.",
+      "sello"
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "NI",
+      "flag": "ni",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -86.5,
+      "lat": 12.4,
+      "label": "NICARAGUA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "sello108",
+     "label": "El sello del volcán",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -83,
+    9,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "En mil novecientos dos, Estados Unidos tenía que elegir. Y muchos preferían Nicaragua.",
+     "keys": [
+      "1902,",
+      "Estados",
+      "Unidos",
+      "Nicaragua."
+     ],
+     "caption": "En 1902, Estados Unidos tenía que elegir. Y muchos preferían Nicaragua."
+    }
+   ],
+   "elements": {
+    "pill": "NICARAGUA Y PANAMÁ",
+    "countries": [
+     {
+      "code": "NI",
+      "flag": "ni",
+      "at": 0.5
+     },
+     {
+      "code": "PA",
+      "flag": "pa",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -86.5,
+      "lat": 12.4,
+      "label": "NICARAGUA",
+      "at": 0.1
+     },
+     {
+      "lon": -79.7,
+      "lat": 9.1,
+      "label": "PANAMÁ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ESTADOS UNIDOS, 1902",
+      "headline": "Dos sitios para un canal",
+      "note5": "Fuente: Museo Postal Smithsonian",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Washington, 1902",
+     "src": "ANIMACIÓN G24",
+     "titulo": "¿DÓNDE EL CANAL?",
+     "sello": "A VOTAR",
+     "sello_t": 1.0,
+     "tachar": 0
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fra",
+   "cam": [
+    -83,
+    9,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "fra1",
+     "text": "Un ingeniero francés quería que fuera Panamá. Y encontró un sello de Nicaragua.",
+     "keys": [
+      "ingeniero",
+      "francés",
+      "Panamá.",
+      "sello"
+     ]
+    },
+    {
+     "id": "fra2",
+     "text": "Salía un volcán echando humo. Compró un montón, y mandó uno a cada senador.",
+     "keys": [
+      "volcán",
+      "humo.",
+      "uno",
+      "senador."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "PANAMÁ",
+    "countries": [
+     {
+      "code": "NI",
+      "flag": "ni",
+      "at": 0.5
+     },
+     {
+      "code": "PA",
+      "flag": "pa",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -86.5,
+      "lat": 12.4,
+      "label": "NICARAGUA",
+      "at": 0.1
+     },
+     {
+      "lon": -79.7,
+      "lat": 9.1,
+      "label": "PANAMÁ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "PHILIPPE BUNAU-VARILLA",
+      "headline": "El francés de los sellos",
+      "note5": "Fuente: JSTOR Daily",
+      "at": {
+       "line": "fra1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "Philippe Bunau-Varilla",
+     "src": "ANIMACIÓN G24",
+     "who": "bunau_varilla",
+     "fondo": "liso"
+    },
+    {
+     "scene": "sello108",
+     "label": "La prueba",
+     "src": "ANIMACIÓN G24",
+     "marca": true,
+     "text": "Un volcán echando humo",
+     "at": {
+      "line": "fra2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mie",
+   "cam": [
+    -83,
+    9,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "mie1",
+     "text": "El mensaje era claro: ¿de verdad queréis hacer un canal al lado de esto?",
+     "keys": [
+      "claro:",
+      "verdad",
+      "canal",
+      "esto?"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "NICARAGUA",
+    "countries": [
+     {
+      "code": "NI",
+      "flag": "ni",
+      "at": 0.5
+     },
+     {
+      "code": "PA",
+      "flag": "pa",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -86.5,
+      "lat": 12.4,
+      "label": "NICARAGUA",
+      "at": 0.1
+     },
+     {
+      "lon": -79.7,
+      "lat": 9.1,
+      "label": "PANAMÁ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "UNA CARTA PARA CADA SENADOR",
+      "headline": "Miedo al volcán",
+      "note5": "Fuente: JSTOR Daily",
+      "at": {
+       "line": "mie1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "El mensaje",
+     "src": "ANIMACIÓN G24",
+     "who": "bunau_varilla",
+     "titulo": "NICARAGUA",
+     "filas": [
+      [
+       "Tiene volcanes",
+       0.3
+      ],
+      [
+       "Tiembla la tierra",
+       1.2
+      ],
+      [
+       "Mejor Panamá",
+       2.4
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -83,
+    9,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Ganó Panamá. Se discute cuánto pesó el sello, pero Nicaragua se quedó sin canal.",
+     "keys": [
+      "Panamá.",
+      "discute",
+      "sello,",
+      "sin"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "PANAMÁ",
+    "countries": [
+     {
+      "code": "PA",
+      "flag": "pa",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -79.7,
+      "lat": 9.1,
+      "label": "PANAMÁ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUNIO DE 1902",
+      "headline": "Ganó Panamá",
+      "note5": "Fuente: JSTOR Daily",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "linea78",
+     "label": "Y ganó Panamá",
+     "src": "ANIMACIÓN G24",
+     "hitos": [
+      [
+       "1902",
+       "Votan por|Panamá",
+       0.3
+      ],
+      [
+       "1904",
+       "Empiezan|las obras",
+       1.2
+      ],
+      [
+       "1914",
+       "Se abre|el canal",
+       2.0
+      ]
+     ],
+     "marca": 0
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -84,
+    9,
+    1300
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿A ti te habría convencido? Te leo en comentarios.",
+     "keys": [
+      "convencido?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "PANAMÁ",
+    "countries": [
+     {
+      "code": "NI",
+      "flag": "ni",
+      "at": 0.5
+     },
+     {
+      "code": "PA",
+      "flag": "pa",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -86.5,
+      "lat": 12.4,
+      "label": "NICARAGUA",
+      "at": 0.1
+     },
+     {
+      "lon": -79.7,
+      "lat": 9.1,
+      "label": "PANAMÁ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te habría convencido?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "sello108",
+     "label": "¿Te habría convencido?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🌋 El canal de Panamá iba a estar en Nicaragua. Y un sello ayudó a cambiarlo.\n\n• En 1902, el Congreso de Estados Unidos debatía por dónde abrir el canal\n• El ingeniero francés Philippe Bunau-Varilla, interesado en Panamá, mandó a los senadores un sello de Nicaragua con el volcán Momotombo echando humo\n• Ese mismo año, un volcán había arrasado una ciudad en Martinica, y el miedo estaba reciente\n• Los historiadores discuten cuánto influyó el sello: también hubo mucha presión política\n\n¿A ti te habría convencido? 👇\n\nFuentes: Museo Postal Smithsonian, JSTOR Daily, La Estrella de Panamá. Caricaturas y animaciones: G24.\n#panama #nicaragua #canaldepanama #sellos #curiosidades #g24",
+ "cover_text": [
+  "NICARAGUA, 1902",
+  "UN SELLO LE QUITÓ",
+  "EL CANAL"
+ ],
+ "cover_cast": [
+  {
+   "who": "bunau_varilla",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}

@@ -1,0 +1,408 @@
+{
+ "name": "extra_sadhill",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -3.7,
+    40.6,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En Burgos hay un cementerio con cinco mil tumbas. Y no hay nadie enterrado.",
+     "keys": [
+      "Burgos",
+      "5000",
+      "tumbas.",
+      "nadie"
+     ],
+     "caption": "En Burgos hay un cementerio con 5000 tumbas. Y no hay nadie enterrado."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.4,
+      "lat": 41.99,
+      "label": "SAD HILL",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "sadhill108",
+     "label": "Sad Hill, Burgos",
+     "src": "ANIMACIÓN G24",
+     "crece": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40.6,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es el decorado de El bueno, el feo y el malo. Y las tumbas las hicieron soldados del ejército de Franco.",
+     "keys": [
+      "bueno,",
+      "feo",
+      "malo.",
+      "soldados",
+      "Franco."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BURGOS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.4,
+      "lat": 41.99,
+      "label": "SAD HILL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "RODAJE DE 1966",
+      "headline": "Soldados de decoradores",
+      "note5": "Fuente: El Independiente",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "duo",
+     "label": "Verano de 1966",
+     "src": "ANIMACIÓN G24",
+     "a": "sergio_leone",
+     "b": "soldado_es",
+     "na": "Sergio Leone",
+     "nb": "El ejército"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "pue",
+   "cam": [
+    -3.7,
+    40.6,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "pue1",
+     "text": "También volaron un puente para la película. Pero alguien dio la orden antes de tiempo.",
+     "keys": [
+      "volaron",
+      "puente",
+      "orden",
+      "antes"
+     ]
+    },
+    {
+     "id": "pue2",
+     "text": "Ninguna cámara estaba grabando. Los soldados lo tuvieron que hacer otra vez.",
+     "keys": [
+      "Ninguna",
+      "grabando.",
+      "otra"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BURGOS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.4,
+      "lat": 41.99,
+      "label": "SAD HILL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "EL PUENTE DEL RÍO ARLANZA",
+      "headline": "Explotó sin cámaras",
+      "note5": "Fuente: No Film School",
+      "at": {
+       "line": "pue1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "puente108",
+     "label": "El puente",
+     "src": "ANIMACIÓN G24",
+     "text": "¡Bum!"
+    },
+    {
+     "scene": "lista",
+     "label": "Otra vez",
+     "src": "ANIMACIÓN G24",
+     "who": "soldado_es",
+     "titulo": "EL PUENTE",
+     "filas": [
+      [
+       "Construirlo",
+       0.4
+      ],
+      [
+       "¡Bum! Sin grabar",
+       1.4
+      ],
+      [
+       "Construirlo",
+       2.8
+      ]
+     ],
+     "at": {
+      "line": "pue2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    -3.7,
+    40.6,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Luego la hierba lo tapó todo. Hasta que unos fans lo desenterraron, tumba a tumba.",
+     "keys": [
+      "hierba",
+      "fans",
+      "desenterraron,",
+      "tumba."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BURGOS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.4,
+      "lat": 41.99,
+      "label": "SAD HILL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ASOCIACIÓN SAD HILL, 2014",
+      "headline": "Lo salvaron los fans",
+      "note5": "Fuente: Escapada Rural",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "sadhill108",
+     "label": "Lo desenterraron",
+     "src": "ANIMACIÓN G24",
+     "crece": true,
+     "text": "Recuperado por los fans"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -3.7,
+    40.6,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "Hoy se puede visitar gratis. ¿Irías? Te leo en comentarios.",
+     "keys": [
+      "gratis.",
+      "Irías?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BURGOS",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.4,
+      "lat": 41.99,
+      "label": "SAD HILL",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Irías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "sadhill108",
+     "label": "Se puede visitar",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🤠 En Burgos hay un cementerio con 5.000 tumbas. Y no hay nadie enterrado.\n\n• Se llama Sad Hill y es el decorado final de «El bueno, el feo y el malo», rodada en 1966\n• Lo levantaron soldados del ejército español, puestos a disposición de Sergio Leone\n• También construyeron un puente que estalló antes de tiempo, sin cámaras rodando. Los soldados lo rehicieron para repetir la toma\n• La Asociación Cultural Sad Hill, creada en 2014, recuperó el lugar. La visita es gratuita\n\n¿Irías? 👇\n\nFuentes: Diario de León, El Independiente, Escapada Rural, No Film School. Caricaturas y animaciones: G24.\n#sadhill #burgos #clinteastwood #cine #historiadeespaña #g24",
+ "cover_text": [
+  "BURGOS, 1966",
+  "5.000 TUMBAS",
+  "Y NINGÚN MUERTO"
+ ],
+ "cover_cast": [
+  {
+   "who": "sergio_leone",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}
