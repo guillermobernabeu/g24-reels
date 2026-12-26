@@ -1433,3 +1433,15 @@ CAST.update({
         delante=P("M346,350 L438,350 Q440,410 392,412 Q346,410 346,350Z", "#26242c", w=7) + P("M462,350 L554,350 Q554,410 508,412 Q460,410 462,350Z", "#26242c", w=7) + P("M438,358 Q450,352 462,358", None, "#1f1719", 9),
         torso=lambda c: suit(c, "#3a4256", None, "#ece6d8"), manga="#3a4256", puno="#ece6d8"),
 })
+
+CAST.update({
+    "luis_berlanga": dict(      # Luis Garcia Berlanga, director de cine, 1963: cara larga, nariz grande, pelo oscuro ondulado con entradas, chaqueta de pana
+        piel="#ecbf9a", cara=(116, 124, 108, 52, 596), ojos=(55, 372, 27, 16, 0.34), iris="#3a2c24", cejas=(12, 4, "#33292a"), nariz=(44, 490, 106), boca=(560, 54),
+        pelo=hair([(328, 404), (310, 322), (318, 232), (370, 156), (450, 136), (532, 156), (584, 232), (592, 322), (572, 404), (560, 306), (540, 226), (490, 214), (450, 196), (404, 216), (360, 226), (340, 306)], "#3a2f30", "M362,206 Q420,160 456,188 M476,176 Q520,176 552,214"),
+        torso=lambda c: suit(c, "#8a6a4a", "#4a5a4a", "#f0ead8"), manga="#8a6a4a", puno="#f0ead8"),
+    "james_buchanan": dict(     # James Buchanan, presidente de EE. UU., 1858: pelo blanco alto peinado hacia arriba, cuello blanco subido y pajarita
+        piel="#f0c8a8", cara=(126, 132, 120, 62, 588), ojos=(57, 372, 27, 17, 0.28), iris="#5a86a8", cejas=(11, 2, "#d8d6d0"), nariz=(39, 482, 98), boca=(548, 52),
+        pelo=hair([(322, 412), (296, 330), (302, 232), (350, 150), (420, 122), (470, 108), (548, 142), (598, 232), (604, 330), (578, 412), (568, 312), (544, 240), (490, 214), (440, 226), (370, 232), (334, 312)], "#eceae4", "M364,210 Q420,142 470,168 M490,150 Q540,170 564,222"),
+        delante=P("M352,600 L372,560 Q450,604 528,560 L548,600 Q450,650 352,600Z", "#fbfaf6", w=7) + P("M450,622 L396,600 L396,650Z M450,622 L504,600 L504,650Z", "#fbfaf6", w=6),
+        torso=lambda c: suit(c, "#26262e", "#fbfaf6", "#fbfaf6"), manga="#26262e", puno="#fbfaf6"),
+})

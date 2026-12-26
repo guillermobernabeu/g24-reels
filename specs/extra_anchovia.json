@@ -1,0 +1,415 @@
+{
+ "name": "extra_anchovia",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -1,
+    43,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Un tren francés llega a España y no puede seguir. Las vías no encajan.",
+     "keys": [
+      "francés",
+      "España",
+      "seguir.",
+      "encajan."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.79,
+      "lat": 43.34,
+      "label": "LA FRONTERA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "corte94",
+     "label": "Fin de trayecto",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -2,
+    42,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Las nuestras son más anchas. Unos veintitrés centímetros más que las europeas.",
+     "keys": [
+      "anchas.",
+      "23",
+      "centímetros",
+      "europeas."
+     ],
+     "caption": "Las nuestras son más anchas. Unos 23 centímetros más que las europeas."
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.79,
+      "lat": 43.34,
+      "label": "LA FRONTERA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ANCHO DE VÍA",
+      "headline": "Un palmo de diferencia",
+      "note5": "Fuente: Xataka",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "vias94",
+     "label": "La diferencia",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "por",
+   "cam": [
+    -3.7,
+    40,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "por1",
+     "text": "Lo decidieron en mil ochocientos cuarenta y cuatro. España tiene muchas cuestas.",
+     "keys": [
+      "1844.",
+      "España",
+      "cuestas."
+     ],
+     "caption": "Lo decidieron en 1844. España tiene muchas cuestas."
+    },
+    {
+     "id": "por2",
+     "text": "Y pensaron que en vías anchas cabrían máquinas más potentes.",
+     "keys": [
+      "vías",
+      "anchas",
+      "máquinas",
+      "potentes."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "INFORME SUBERCASE",
+      "headline": "Por las cuestas",
+      "note5": "Fuente: Xataka",
+      "at": {
+       "line": "por1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "vias94",
+     "label": "El informe de 1844",
+     "src": "ANIMACIÓN G24",
+     "na": "ESTRECHA",
+     "nb": "ANCHA"
+    },
+    {
+     "line": "por2",
+     "off": 0.0,
+     "word": {
+      "scene": "lista",
+      "label": "La idea",
+      "src": "ANIMACIÓN G24",
+      "who": "burgues",
+      "titulo": "VÍA ANCHA",
+      "filas": [
+       [
+        "Caldera más gorda",
+        1.2
+       ],
+       [
+        "Más fuerza",
+        2.4
+       ]
+      ]
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "res",
+   "cam": [
+    -2,
+    42,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "res1",
+     "text": "Europa eligió otra medida. Y durante más de cien años tocó cambiar de tren en la frontera.",
+     "keys": [
+      "Europa",
+      "otra",
+      "medida.",
+      "cien",
+      "frontera."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "FR",
+      "flag": "fr",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.79,
+      "lat": 43.34,
+      "label": "LA FRONTERA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "Y EUROPA, A LO SUYO",
+      "headline": "Todos abajo",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "res1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "corte94",
+     "label": "En la frontera",
+     "src": "ANIMACIÓN G24",
+     "text": "Todos a cambiar de tren"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -2,
+    42,
+    2000
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Alguna vez te tocó cambiar de tren? Te leo en comentarios.",
+     "keys": [
+      "cambiar",
+      "tren?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -1.79,
+      "lat": 43.34,
+      "label": "LA FRONTERA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Te tocó a ti?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "vias94",
+     "label": "¿Lo sabías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🚂 Un tren francés llega a España y no puede seguir. Las vías no encajan.\n\n• El ancho ibérico mide 1.668 mm. El europeo, 1.435\n• Se eligió tras un informe de 1844, el de Subercase: seis pies castellanos\n• La idea era que cupieran calderas mayores y máquinas más potentes para un país montañoso\n• Los demás países eligieron otra medida, y en la frontera tocaba cambiar de tren\n• El AVE ya usa el ancho europeo\n\n¿Alguna vez te tocó cambiar de tren? 👇\n\nFuentes: Xataka, Wikipedia. Caricaturas y animaciones: G24.\n#trenes #renfe #historiadeespaña #curiosidades #g24",
+ "cover_text": [
+  "ESPAÑA, 1844",
+  "VÍAS QUE NO ENCAJAN",
+  "CON EUROPA"
+ ],
+ "cover_cast": [
+  {
+   "who": "burgues",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

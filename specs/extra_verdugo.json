@@ -1,0 +1,400 @@
+{
+ "name": "extra_verdugo",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    4,
+    43,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El Gobierno de Franco intentó parar una película española en Venecia. Y le salió mal.",
+     "keys": [
+      "Franco",
+      "parar",
+      "española",
+      "Venecia.",
+      "mal."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.34,
+      "lat": 45.44,
+      "label": "VENECIA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "venecia94",
+     "label": "La Mostra de 1963",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Era El verdugo, de Berlanga. Un hombre acepta el oficio de su suegro para que le den un piso.",
+     "keys": [
+      "verdugo,",
+      "Berlanga.",
+      "suegro",
+      "piso."
+     ]
+    },
+    {
+     "id": "que2",
+     "text": "Pero el suegro era verdugo. Te reías, y luego se te helaba la risa.",
+     "keys": [
+      "suegro",
+      "verdugo.",
+      "reías,",
+      "helaba"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "AÑO 1963",
+      "headline": "Por un piso",
+      "note5": "Fuente: Instituto Cervantes",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "La película",
+     "src": "ANIMACIÓN G24",
+     "titulo": "EL VERDUGO",
+     "sub": "Luis García Berlanga, 1963"
+    },
+    {
+     "line": "que2",
+     "off": 0.0,
+     "word": {
+      "scene": "atril",
+      "label": "Berlanga",
+      "src": "ANIMACIÓN G24",
+      "who": "luis_berlanga",
+      "fondo": "liso"
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ven",
+   "cam": [
+    10,
+    44,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "ven1",
+     "text": "Justo ese verano hubo ejecuciones en España. El Gobierno quiso que no se viera en el festival. Se vio, y ganó el premio de la crítica.",
+     "keys": [
+      "ejecuciones",
+      "España.",
+      "festival.",
+      "premio",
+      "crítica."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "VENECIA",
+    "countries": [
+     {
+      "code": "IT",
+      "flag": "it",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 12.34,
+      "lat": 45.44,
+      "label": "VENECIA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "FESTIVAL DE VENECIA",
+      "headline": "Y encima, premio",
+      "note5": "Fuente: Univ. CEU Cardenal Herrera",
+      "at": {
+       "line": "ven1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "venecia94",
+     "label": "El festival",
+     "src": "ANIMACIÓN G24",
+     "cartel": "PREMIO DE LA CRÍTICA",
+     "text": "Verano de 1963"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "cor",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "cor1",
+     "text": "En España la censura sacó las tijeras y le metió un montón de cortes.",
+     "keys": [
+      "España",
+      "censura",
+      "tijeras",
+      "cortes."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "LA CENSURA",
+      "headline": "En España, tijera",
+      "note5": "Fuentes: Louvre · Wikipedia",
+      "at": {
+       "line": "cor1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "tijera94",
+     "label": "De vuelta en casa",
+     "src": "ANIMACIÓN G24",
+     "corta": 1.6,
+     "text": "La censura"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -3.7,
+    40,
+    2200
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Hoy es un clásico. ¿La has visto? Te leo en comentarios.",
+     "keys": [
+      "clásico.",
+      "visto?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -3.7,
+      "lat": 40.42,
+      "label": "MADRID",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿La has visto?",
+      "note5": "G24",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "cine",
+     "label": "¿La has visto?",
+     "src": "ANIMACIÓN G24",
+     "titulo": "EL VERDUGO",
+     "sub": "Un clásico del cine español"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🎬 El Gobierno de Franco intentó parar una película española en Venecia. Y le salió mal.\n\n• «El verdugo», de Luis García Berlanga, es de 1963: un hombre acepta el oficio de su suegro para conseguir un piso\n• Llegó al Festival de Venecia el mismo verano en que hubo ejecuciones en España\n• El Gobierno trató de impedir la proyección. Se vio y ganó el premio de la crítica\n• En España se estrenó con numerosos cortes\n\n¿La has visto? 👇\n\nFuentes: Universidad CEU Cardenal Herrera, Instituto Cervantes, Louvre, Wikipedia. Caricaturas y animaciones: G24.\n#berlanga #elverdugo #cineespañol #franco #g24",
+ "cover_text": [
+  "VENECIA, 1963",
+  "LA PELÍCULA QUE",
+  "QUISIERON PARAR"
+ ],
+ "cover_cast": [
+  {
+   "who": "luis_berlanga",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

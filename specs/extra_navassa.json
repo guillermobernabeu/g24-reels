@@ -1,0 +1,442 @@
+{
+ "name": "extra_navassa",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -75,
+    20,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Estados Unidos se quedó con esta isla por la caca de los pájaros.",
+     "keys": [
+      "Estados",
+      "Unidos",
+      "isla",
+      "caca",
+      "pájaros."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "HT",
+      "flag": "ht",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -75.02,
+      "lat": 18.4,
+      "label": "NAVASSA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "guano94",
+     "label": "Un tesoro que cae del cielo",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -75,
+    20,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Se llama Navassa, y está al lado de Haití. Los excrementos se vendían como abono y valían un dineral.",
+     "keys": [
+      "Navassa,",
+      "Haití.",
+      "abono",
+      "dineral."
+     ]
+    },
+    {
+     "id": "que2",
+     "text": "Hasta hicieron una ley. Si un americano encontraba una isla vacía con guano, podía ser para su país.",
+     "keys": [
+      "ley.",
+      "americano",
+      "isla",
+      "vacía",
+      "guano,"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "NAVASSA",
+    "countries": [
+     {
+      "code": "HT",
+      "flag": "ht",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -75.02,
+      "lat": 18.4,
+      "label": "NAVASSA",
+      "at": 0.1
+     },
+     {
+      "lon": -72.33,
+      "lat": 18.54,
+      "label": "HAITÍ",
+      "at": 1.4
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "SIGLO XIX",
+      "headline": "El guano era oro",
+      "note5": "Fuente: WorldAtlas",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "guano94",
+     "label": "Oro blanco",
+     "src": "ANIMACIÓN G24",
+     "text": "Guano"
+    },
+    {
+     "line": "que2",
+     "off": 0.0,
+     "word": {
+      "scene": "lista",
+      "label": "La ley de 1856",
+      "src": "ANIMACIÓN G24",
+      "who": "james_buchanan",
+      "titulo": "LA LEY",
+      "filas": [
+       [
+        "Isla vacía",
+        0.7
+       ],
+       [
+        "Con guano",
+        1.5
+       ],
+       [
+        "Es nuestra",
+        2.4
+       ]
+      ]
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hai",
+   "cam": [
+    -75,
+    20,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "hai1",
+     "text": "En mil ochocientos cincuenta y siete la reclamó un capitán. Haití protestó.",
+     "keys": [
+      "1857",
+      "capitán.",
+      "Haití",
+      "protestó."
+     ],
+     "caption": "En 1857 la reclamó un capitán. Haití protestó."
+    },
+    {
+     "id": "hai2",
+     "text": "Y el presidente de Estados Unidos mandó defenderla por la fuerza.",
+     "keys": [
+      "presidente",
+      "defenderla",
+      "fuerza."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "NAVASSA",
+    "countries": [
+     {
+      "code": "HT",
+      "flag": "ht",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -75.02,
+      "lat": 18.4,
+      "label": "NAVASSA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1857 – 1858",
+      "headline": "Haití dijo que no",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "hai1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "guano94",
+     "label": "Una isla, dos dueños",
+     "src": "ANIMACIÓN G24",
+     "flags": [
+      "us",
+      "ht"
+     ]
+    },
+    {
+     "line": "hai2",
+     "off": 0.0,
+     "word": {
+      "scene": "atril",
+      "label": "El presidente Buchanan",
+      "src": "ANIMACIÓN G24",
+      "who": "james_buchanan",
+      "fondo": "us"
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "hoy",
+   "cam": [
+    -75,
+    20,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "hoy1",
+     "text": "Hoy no vive nadie. Pero los dos países siguen diciendo que es suya.",
+     "keys": [
+      "nadie.",
+      "dos",
+      "países",
+      "suya."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "NAVASSA",
+    "countries": [
+     {
+      "code": "HT",
+      "flag": "ht",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -75.02,
+      "lat": 18.4,
+      "label": "NAVASSA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "MÁS DE 160 AÑOS DESPUÉS",
+      "headline": "Y siguen igual",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "hoy1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "guano94",
+     "label": "Hoy",
+     "src": "ANIMACIÓN G24",
+     "flags": [
+      "us",
+      "ht"
+     ],
+     "text": "Cero habitantes"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -75,
+    20,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Para quién sería para ti? Te leo en comentarios.",
+     "keys": [
+      "quién",
+      "ti?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "NAVASSA",
+    "countries": [
+     {
+      "code": "HT",
+      "flag": "ht",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -75.02,
+      "lat": 18.4,
+      "label": "NAVASSA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿De quién es?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "guano94",
+     "label": "¿De quién es?",
+     "src": "ANIMACIÓN G24",
+     "flags": [
+      "us",
+      "ht"
+     ]
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "💩 Estados Unidos se quedó con esta isla por la caca de los pájaros.\n\n• El guano era un abono carísimo en el siglo XIX\n• Una ley de 1856 permitía reclamar islas deshabitadas que lo tuvieran\n• En 1857 un capitán reclamó Navassa. Haití protestó, y en 1858 el presidente Buchanan ordenó defenderla\n• Hoy está vacía, la administra Estados Unidos y Haití la sigue reclamando\n\n¿Para quién sería para ti? 👇\n\nFuentes: WorldAtlas, Wikipedia. Caricaturas y animaciones: G24.\n#navassa #haiti #estadosunidos #fronteras #g24",
+ "cover_text": [
+  "NAVASSA, CARIBE",
+  "UNA ISLA POR LA",
+  "CACA DE PÁJARO"
+ ],
+ "cover_cast": [
+  {
+   "who": "james_buchanan",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}
