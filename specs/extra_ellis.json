@@ -1,0 +1,396 @@
+{
+ "name": "extra_ellis",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -80,
+    40,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Millones de personas entraron en Nueva York por esta isla. Pero casi toda es de otro estado.",
+     "keys": [
+      "Millones",
+      "Nueva",
+      "York",
+      "isla.",
+      "otro",
+      "estado."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -74.04,
+      "lat": 40.7,
+      "label": "ELLIS",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "ellis82",
+     "label": "La puerta de América",
+     "src": "ANIMACIÓN G24",
+     "parte": 2.6
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -80,
+    40,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Por un pacto muy antiguo, la isla era de Nueva York. Pero era diminuta.",
+     "keys": [
+      "pacto",
+      "Nueva",
+      "York.",
+      "diminuta."
+     ]
+    },
+    {
+     "id": "que2",
+     "text": "Así que le echaron tierra alrededor, para que cupieran todos.",
+     "keys": [
+      "tierra",
+      "alrededor,",
+      "todos."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -74.04,
+      "lat": 40.7,
+      "label": "ELLIS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "ISLA DE ELLIS",
+      "headline": "El pacto de 1834",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "ellis82",
+     "label": "La isla de Ellis",
+     "src": "ANIMACIÓN G24",
+     "text": "Al lado de la Estatua de la Libertad"
+    },
+    {
+     "scene": "relleno82",
+     "label": "Le echaron tierra",
+     "src": "ANIMACIÓN G24",
+     "text": "Creció con relleno",
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "jui",
+   "cam": [
+    -80,
+    40,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "jui1",
+     "text": "Nueva Jersey, que está enfrente, dijo que esa tierra nueva era suya. Acabaron en el Tribunal Supremo.",
+     "keys": [
+      "Nueva",
+      "Jersey,",
+      "suya.",
+      "Tribunal",
+      "Supremo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -74.04,
+      "lat": 40.7,
+      "label": "ELLIS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "1998",
+      "headline": "Al Tribunal Supremo",
+      "note5": "Fuente: Deseret News",
+      "at": {
+       "line": "jui1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "pergamino",
+     "label": "Mayo de 1998",
+     "src": "ANIMACIÓN G24",
+     "titulo": "TRIBUNAL SUPREMO",
+     "sub": "Nueva Jersey contra Nueva York",
+     "flags": [
+      "us"
+     ],
+     "sello": "6 A 3",
+     "sello_t": 2.4
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    -80,
+    40,
+    1700
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Y ganó. Nueva York se quedó con el trocito original. La raya pasa hasta por dentro del edificio.",
+     "keys": [
+      "ganó.",
+      "trocito",
+      "raya",
+      "edificio."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -74.04,
+      "lat": 40.7,
+      "label": "ELLIS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "PARA NUEVA JERSEY",
+      "headline": "Más del 80 %",
+      "note5": "Fuentes: NJ 101.5 · Wikipedia",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "ellis82",
+     "label": "Así quedó",
+     "src": "ANIMACIÓN G24",
+     "parte": 0.6
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -80,
+    40,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Tienes familia que pasó por allí? Te leo en comentarios.",
+     "keys": [
+      "familia",
+      "allí?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESTADOS UNIDOS",
+    "countries": [
+     {
+      "code": "US",
+      "flag": "us",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -74.04,
+      "lat": 40.7,
+      "label": "ELLIS",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Pasó alguien tuyo?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "ellis82",
+     "label": "¿Tú qué habrías dicho?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🗽 Millones de personas entraron en Nueva York por esta isla. Pero casi toda es de otro estado.\n\n• Un pacto de 1834 dejó la isla de Ellis en manos de Nueva York\n• Para recibir a los inmigrantes la agrandaron con relleno\n• Nueva Jersey reclamó la tierra nueva, y en 1998 el Tribunal Supremo le dio la razón por 6 votos a 3\n• Más del 80 % de la isla es hoy de Nueva Jersey\n\n¿Tienes familia que pasó por allí? 👇\n\nFuentes: Deseret News, NJ 101.5, Wikipedia. Caricaturas y animaciones: G24.\n#nuevayork #ellisisland #fronteras #curiosidades #g24",
+ "cover_text": [
+  "ISLA DE ELLIS",
+  "NO ES",
+  "DE NUEVA YORK"
+ ],
+ "cover_cast": [
+  {
+   "who": "escolar_us",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}
