@@ -1515,3 +1515,19 @@ CAST.update({
         delante=P("M322,452 Q330,574 388,612 Q450,636 514,612 Q572,574 580,452 Q560,524 520,532 Q490,514 450,524 Q410,514 380,532 Q340,524 322,452Z M400,542 Q450,530 500,542 Q492,572 450,574 Q408,572 400,542Z", "#c4c0c2", w=6, extra='fill-rule="evenodd"'),
         torso=lambda c: tunica(c, "#5e7050", None, "#5e7050"), manga="#5e7050", puno="#5e7050"),
 })
+
+CAST.update({
+    "agatha_christie": dict(    # Agatha Christie, 1927 (36 años): pelo rubio ondulado y corto, collar de perlas, chaqueta malva
+        piel="#f2ceb4", cara=(120, 124, 114, 56, 588), ojos=(56, 376, 28, 17, 0.2), iris="#6a7a8a", cejas=(9, 4, "#8a6a48"), nariz=(36, 476, 88), boca=(550, 46),
+        pelo=P("M318,470 Q282,440 296,392 Q270,340 298,300 Q286,222 344,176 Q396,132 454,136 Q530,130 574,182 Q620,226 604,302 Q632,344 606,394 Q618,440 582,470 Q590,400 572,350 Q560,290 520,262 Q440,300 352,268 Q326,310 328,360 Q310,410 318,470Z", "#b88a56") + P("M330,230 Q400,184 470,196 M318,320 Q330,284 350,268 M590,330 Q576,290 548,266", None, "#94683c", 6),
+        torso=lambda c: suit(c, "#8a6a8e", None, "#f6efe4"), manga="#8a6a8e", puno="#f6efe4"),
+    "wifredo_ricart": dict(     # Wifredo Ricart, ingeniero, 1951: cara redonda, pelo negro hacia atrás, gafas y bigote fino, traje gris
+        piel="#eac0a0", cara=(130, 142, 138, 76, 594), ojos=(57, 374, 25, 15, 0.26), iris="#4a3a2c", cejas=(13, 2, "#2c262c"), nariz=(42, 482, 94), boca=(556, 52), arrugas=lines(94, 474, 542), gafas=glasses(58, 374, 44, 38, "#2c262c"),
+        pelo=hair([(312, 398), (296, 320), (304, 226), (358, 156), (450, 138), (544, 156), (598, 226), (606, 320), (590, 398), (578, 296), (552, 220), (506, 190), (450, 198), (394, 190), (350, 220), (324, 296)], "#2c262c", "M368,182 Q450,146 534,182"),
+        delante=P("M450,524 Q412,514 392,528 L398,536 Q426,532 450,536 Q474,532 502,536 L508,528 Q488,514 450,524Z", "#2c262c", w=4),
+        torso=lambda c: suit(c, "#6a6e7a", "#7a2c34", "#f8f4ea"), manga="#6a6e7a", puno="#f8f4ea"),
+    "rey_butan": dict(          # Jigme Singye Wangchuck, 1999: pelo negro corto, traje tradicional naranja y ocre
+        piel="#d8a67a", cara=(126, 134, 126, 64, 590), ojos=(56, 378, 25, 12, 0.3), iris="#2c2220", cejas=(13, 2, "#22202a"), nariz=(42, 478, 92), boca=(550, 54), arrugas=lines(90, 470, 540),
+        pelo=hair([(316, 398), (300, 320), (306, 222), (360, 152), (450, 134), (542, 152), (596, 222), (602, 320), (586, 398), (574, 312), (554, 256), (504, 232), (450, 238), (396, 232), (348, 256), (328, 312)], "#22202a", "M368,186 Q450,146 536,186"),
+        torso=lambda c: suit(c, "#c8782e", None, "#f6efe0"), manga="#c8782e", puno="#f6efe0"),
+})

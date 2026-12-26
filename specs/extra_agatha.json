@@ -1,0 +1,396 @@
+{
+ "name": "extra_agatha",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    -14,
+    31,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "Agatha Christie desapareció once días. Y dos meses después apareció en Tenerife.",
+     "keys": [
+      "Agatha",
+      "Christie",
+      "desapareció",
+      "Tenerife."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -16.55,
+      "lat": 28.41,
+      "label": "TENERIFE",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "teide100",
+     "label": "Puerto de la Cruz, 1927",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    -3,
+    50,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Era diciembre de mil novecientos veintiséis. La buscó media Inglaterra, y la hallaron en un hotel.",
+     "keys": [
+      "1926.",
+      "media",
+      "Inglaterra,",
+      "hotel."
+     ],
+     "caption": "Era diciembre de 1926. La buscó media Inglaterra, y la hallaron en un hotel."
+    },
+    {
+     "id": "que2",
+     "text": "Había muerto su madre, y su marido la dejaba.",
+     "keys": [
+      "madre,",
+      "marido"
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "INGLATERRA",
+    "countries": [
+     {
+      "code": "GB",
+      "flag": "gb",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -0.5,
+      "lat": 51.3,
+      "label": "INGLATERRA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "DICIEMBRE DE 1926",
+      "headline": "La desaparición",
+      "note5": "Fuente: Vozpópuli",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "periodico",
+     "label": "Diciembre de 1926",
+     "src": "ANIMACIÓN G24",
+     "titulo": "¿DÓNDE ESTÁ AGATHA?",
+     "tachar": 0,
+     "sello": "1926",
+     "sello_t": 1.0
+    },
+    {
+     "scene": "atril",
+     "label": "Agatha Christie",
+     "src": "ANIMACIÓN G24",
+     "who": "agatha_christie",
+     "fondo": "liso",
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "ten",
+   "cam": [
+    -15.5,
+    29,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "ten1",
+     "text": "Para recuperarse se fue a Canarias, al Puerto de la Cruz. Y allí se puso a escribir.",
+     "keys": [
+      "Canarias,",
+      "Puerto",
+      "Cruz.",
+      "escribir."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "TENERIFE",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -16.55,
+      "lat": 28.41,
+      "label": "PUERTO DE LA CRUZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "FEBRERO DE 1927",
+      "headline": "Un hotel en el Puerto",
+      "note5": "Fuente: Universidad de La Laguna",
+      "at": {
+       "line": "ten1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "teide100",
+     "label": "El hotel",
+     "src": "ANIMACIÓN G24",
+     "text": "Febrero de 1927"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "lib",
+   "cam": [
+    -15.5,
+    29,
+    2900
+   ],
+   "lines": [
+    {
+     "id": "lib1",
+     "text": "Terminó un libro, El enigmático señor Quin. Y uno de los cuentos pasa en una casa del pueblo.",
+     "keys": [
+      "enigmático",
+      "señor",
+      "Quin.",
+      "cuentos",
+      "pueblo."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "TENERIFE",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -16.55,
+      "lat": 28.41,
+      "label": "PUERTO DE LA CRUZ",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "«EL HOMBRE DEL MAR»",
+      "headline": "Un cuento canario",
+      "note5": "Fuentes: ULL · Lecturalia",
+      "at": {
+       "line": "lib1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "maquina100",
+     "label": "El libro",
+     "src": "ANIMACIÓN G24",
+     "lineas": [
+      "El enigmático",
+      "señor Quin",
+      "«El hombre del mar»"
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    -14,
+    31,
+    2100
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Cuál es tu novela favorita de Agatha? Te leo en comentarios.",
+     "keys": [
+      "novela",
+      "favorita",
+      "Agatha?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "TENERIFE",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": -16.55,
+      "lat": 28.41,
+      "label": "TENERIFE",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Cuál es tu favorita?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "teide100",
+     "label": "¿Tu favorita?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🔎 Agatha Christie desapareció once días. Y dos meses después apareció en Tenerife.\n\n• En diciembre de 1926 la buscó media Inglaterra, hasta que la encontraron en un hotel\n• En febrero de 1927 viajó a Canarias y se alojó en el Hotel Taoro, en el Puerto de la Cruz\n• Allí trabajó en «El enigmático señor Quin»\n• Uno de sus relatos está inspirado en la finca de La Paz, en el mismo municipio\n\n¿Cuál es tu novela favorita? 👇\n\nFuentes: Universidad de La Laguna, Lecturalia, Vozpópuli. Caricaturas y animaciones: G24.\n#agathachristie #tenerife #canarias #libros #g24",
+ "cover_text": [
+  "TENERIFE, 1927",
+  "AGATHA CHRISTIE",
+  "HUYÓ A CANARIAS"
+ ],
+ "cover_cast": [
+  {
+   "who": "agatha_christie",
+   "x": 540,
+   "gest": "duda"
+  }
+ ]
+}

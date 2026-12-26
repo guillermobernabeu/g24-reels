@@ -1,0 +1,417 @@
+{
+ "name": "extra_pegaso",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    0,
+    43,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "El coche de serie más rápido del mundo se hizo en España. En una fábrica de camiones.",
+     "keys": [
+      "coche",
+      "rápido",
+      "España.",
+      "camiones."
+     ]
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "bolido100",
+     "label": "Pegaso Z-102",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    0,
+    41,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Era el Pegaso Z ciento dos, de mil novecientos cincuenta y uno. En plena posguerra.",
+     "keys": [
+      "Pegaso",
+      "Z-102,",
+      "1951.",
+      "posguerra."
+     ],
+     "caption": "Era el Pegaso Z-102, de 1951. En plena posguerra."
+    },
+    {
+     "id": "que2",
+     "text": "Lo diseñó el ingeniero Wifredo Ricart.",
+     "keys": [
+      "ingeniero",
+      "Wifredo",
+      "Ricart."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BARCELONA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "PEGASO Z-102",
+      "headline": "El «Ferrari español»",
+      "note5": "Fuente: Xataka",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "fabrica100",
+     "label": "La fábrica de Barcelona",
+     "src": "ANIMACIÓN G24",
+     "text": "Año 1951"
+    },
+    {
+     "scene": "atril",
+     "label": "Wifredo Ricart",
+     "src": "ANIMACIÓN G24",
+     "who": "wifredo_ricart",
+     "fondo": "liso",
+     "at": {
+      "line": "que2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rec",
+   "cam": [
+    2,
+    47,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "rec1",
+     "text": "En mil novecientos cincuenta y tres lo llevaron a Bélgica. Pasó de doscientos cuarenta por hora, y le quitó el récord a Jaguar.",
+     "keys": [
+      "1953",
+      "Bélgica.",
+      "240",
+      "récord",
+      "Jaguar."
+     ],
+     "caption": "En 1953 lo llevaron a Bélgica. Pasó de 240 por hora, y le quitó el récord a Jaguar."
+    }
+   ],
+   "elements": {
+    "pill": "BÉLGICA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     },
+     {
+      "code": "BE",
+      "flag": "be",
+      "at": 0.75
+     }
+    ],
+    "pins": [
+     {
+      "lon": 3.09,
+      "lat": 51.18,
+      "label": "JABBEKE",
+      "at": 0.1
+     },
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "25 DE SEPTIEMBRE DE 1953",
+      "headline": "243 kilómetros por hora",
+      "note5": "Fuente: Wikipedia",
+      "at": {
+       "line": "rec1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "bolido100",
+     "label": "El récord",
+     "src": "ANIMACIÓN G24",
+     "kmh": 243,
+     "text": "Septiembre de 1953"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "fin",
+   "cam": [
+    0,
+    41,
+    2300
+   ],
+   "lines": [
+    {
+     "id": "fin1",
+     "text": "Pero costaba medio millón de pesetas, y lo hacían casi a mano. Salieron unos ochenta, y se acabó.",
+     "keys": [
+      "medio",
+      "millón",
+      "mano.",
+      "80,"
+     ],
+     "caption": "Pero costaba medio millón de pesetas, y lo hacían casi a mano. Salieron unos 80, y se acabó."
+    }
+   ],
+   "elements": {
+    "pill": "BARCELONA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "HASTA 1957",
+      "headline": "Solo unos ochenta",
+      "note5": "Fuentes: Ara · Diariomotor",
+      "at": {
+       "line": "fin1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "lista",
+     "label": "Por qué se acabó",
+     "src": "ANIMACIÓN G24",
+     "who": "wifredo_ricart",
+     "titulo": "EL FINAL",
+     "filas": [
+      [
+       "Carísimo",
+       0.7
+      ],
+      [
+       "Hecho a mano",
+       1.8
+      ],
+      [
+       "Unos 80 coches",
+       3.0
+      ]
+     ]
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    0,
+    43,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Lo conocías? Te leo en comentarios.",
+     "keys": [
+      "conocías?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "ESPAÑA",
+    "countries": [
+     {
+      "code": "ES",
+      "flag": "es",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 2.17,
+      "lat": 41.38,
+      "label": "BARCELONA",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Lo conocías?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "bolido100",
+     "label": "¿Lo conocías?",
+     "src": "ANIMACIÓN G24"
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "🏎️ El coche de serie más rápido del mundo se hizo en España. En una fábrica de camiones.\n\n• El Pegaso Z-102 se presentó en 1951, diseñado por el equipo de Wifredo Ricart en Barcelona\n• En septiembre de 1953, en Jabbeke (Bélgica), logró 243 km/h de media en el kilómetro lanzado\n• Costaba unas 500.000 pesetas y se hacía casi de forma artesanal\n• Se fabricaron entre 80 y 86 unidades hasta 1957\n\n¿Lo conocías? 👇\n\nFuentes: Xataka, Ara, Diariomotor, Wikipedia. Caricaturas y animaciones: G24.\n#pegaso #coches #barcelona #historiadeespaña #g24",
+ "cover_text": [
+  "PEGASO, 1953",
+  "EL COCHE MÁS RÁPIDO",
+  "ERA ESPAÑOL"
+ ],
+ "cover_cast": [
+  {
+   "who": "wifredo_ricart",
+   "x": 540,
+   "gest": "senala"
+  }
+ ]
+}

@@ -1,0 +1,402 @@
+{
+ "name": "extra_butan",
+ "tempo": 1.0,
+ "brand_sub": "@geo24.news",
+ "template": "g24-v7",
+ "stories": [
+  {
+   "id": "intro",
+   "cam": [
+    89,
+    25,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "intro1",
+     "text": "En este país la televisión estuvo prohibida hasta mil novecientos noventa y nueve.",
+     "keys": [
+      "televisión",
+      "prohibida",
+      "1999."
+     ],
+     "caption": "En este país la televisión estuvo prohibida hasta 1999."
+    }
+   ],
+   "elements": {
+    "countries": [
+     {
+      "code": "BT",
+      "flag": "bt",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 89.64,
+      "lat": 27.47,
+      "label": "BUTÁN",
+      "at": 0.3
+     }
+    ]
+   },
+   "lead": 0.05,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.12
+   ],
+   "media": [
+    {
+     "scene": "butan100",
+     "label": "Reino de Bután",
+     "src": "ANIMACIÓN G24",
+     "antena": true
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "que",
+   "cam": [
+    90,
+    26,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "que1",
+     "text": "Es Bután, un reino escondido en el Himalaya. No querían perder su forma de vida.",
+     "keys": [
+      "Bután,",
+      "reino",
+      "Himalaya.",
+      "vida."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BUTÁN",
+    "countries": [
+     {
+      "code": "BT",
+      "flag": "bt",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 89.64,
+      "lat": 27.47,
+      "label": "TIMBU",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "BUTÁN",
+      "headline": "El último país sin tele",
+      "note5": "Fuente: PBS Frontline",
+      "at": {
+       "line": "que1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "butan100",
+     "label": "En mitad del Himalaya",
+     "src": "ANIMACIÓN G24",
+     "antena": true,
+     "text": "Ni antenas"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "mun",
+   "cam": [
+    90,
+    26,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "mun1",
+     "text": "¿Y qué lo cambió? El fútbol. En el Mundial del noventa y ocho pusieron pantallas gigantes, con un permiso especial.",
+     "keys": [
+      "fútbol.",
+      "Mundial",
+      "98",
+      "pantallas",
+      "gigantes,"
+     ],
+     "caption": "¿Y qué lo cambió? El fútbol. En el Mundial del 98 pusieron pantallas gigantes, con un permiso especial."
+    }
+   ],
+   "elements": {
+    "pill": "BUTÁN",
+    "countries": [
+     {
+      "code": "BT",
+      "flag": "bt",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 89.64,
+      "lat": 27.47,
+      "label": "TIMBU",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JULIO DE 1998",
+      "headline": "Un permiso para el Mundial",
+      "note5": "Fuente: IPS",
+      "at": {
+       "line": "mun1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "butan100",
+     "label": "El Mundial de Francia",
+     "src": "ANIMACIÓN G24",
+     "pantalla": true,
+     "text": "Verano de 1998"
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "rey",
+   "cam": [
+    90,
+    26,
+    1900
+   ],
+   "lines": [
+    {
+     "id": "rey1",
+     "text": "Al año siguiente el rey la autorizó. Pero avisó: tiene cosas buenas y cosas malas.",
+     "keys": [
+      "rey",
+      "autorizó.",
+      "buenas",
+      "malas."
+     ]
+    },
+    {
+     "id": "rey2",
+     "text": "Y con la tele llegó también internet.",
+     "keys": [
+      "tele",
+      "internet."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BUTÁN",
+    "countries": [
+     {
+      "code": "BT",
+      "flag": "bt",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 89.64,
+      "lat": 27.47,
+      "label": "TIMBU",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "JUNIO DE 1999",
+      "headline": "El aviso del rey",
+      "note5": "Fuente: IDFA",
+      "at": {
+       "line": "rey1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    1.08
+   ],
+   "media": [
+    {
+     "scene": "atril",
+     "label": "El rey de Bután",
+     "src": "ANIMACIÓN G24",
+     "who": "rey_butan",
+     "fondo": "bt"
+    },
+    {
+     "scene": "lista",
+     "label": "Todo de golpe",
+     "src": "ANIMACIÓN G24",
+     "who": "rey_butan",
+     "titulo": "JUNIO 1999",
+     "filas": [
+      [
+       "Televisión",
+       0.4
+      ],
+      [
+       "Internet",
+       1.2
+      ]
+     ],
+     "at": {
+      "line": "rey2",
+      "off": 0.0
+     }
+    }
+   ],
+   "cast": []
+  },
+  {
+   "id": "q",
+   "cam": [
+    89,
+    25,
+    1500
+   ],
+   "lines": [
+    {
+     "id": "q1",
+     "text": "¿Vivirías sin pantallas? Te leo en comentarios.",
+     "keys": [
+      "pantallas?",
+      "comentarios."
+     ]
+    }
+   ],
+   "elements": {
+    "pill": "BUTÁN",
+    "countries": [
+     {
+      "code": "BT",
+      "flag": "bt",
+      "at": 0.5
+     }
+    ],
+    "pins": [
+     {
+      "lon": 89.64,
+      "lat": 27.47,
+      "label": "BUTÁN",
+      "at": 0.1
+     }
+    ],
+    "cards": [
+     {
+      "type": "news",
+      "outlet": "G24 explica",
+      "date": "",
+      "headline": "¿Vivirías sin pantallas?",
+      "note5": "G24",
+      "at": {
+       "line": "q1",
+       "off": -0.1
+      },
+      "note": "Titular · fuente: G24 explica",
+      "color": [
+       20,
+       20,
+       20
+      ],
+      "kind": "paper"
+     }
+    ]
+   },
+   "lead": 0.15,
+   "tail": 0.05,
+   "drift": [
+    0,
+    0,
+    0.92
+   ],
+   "media": [
+    {
+     "scene": "butan100",
+     "label": "¿Podrías?",
+     "src": "ANIMACIÓN G24",
+     "antena": true
+    }
+   ],
+   "cast": []
+  }
+ ],
+ "post": "📺 En este país la televisión estuvo prohibida hasta 1999.\n\n• Bután, en el Himalaya, fue el último país del mundo en legalizar la televisión\n• En el Mundial de 1998 se autorizaron pantallas gigantes de forma excepcional\n• En junio de 1999, al cumplir 25 años en el trono, el rey permitió la televisión e internet\n• Y avisó de que tenían ventajas y riesgos\n\n¿Vivirías sin pantallas? 👇\n\nFuentes: PBS Frontline, IPS, IDFA, Foreign Service Journal. Caricaturas y animaciones: G24.\n#butan #television #curiosidades #geografia #g24",
+ "cover_text": [
+  "BUTÁN",
+  "SIN TELEVISIÓN",
+  "HASTA 1999"
+ ],
+ "cover_cast": [
+  {
+   "who": "rey_butan",
+   "x": 540,
+   "gest": "explica"
+  }
+ ]
+}
